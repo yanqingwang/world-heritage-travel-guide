@@ -13,7 +13,7 @@ province_en: "Qinghai"
 city_en: "Xining"
 lat: 36.498621
 lon: 101.575088
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 西宁市塔尔寺景区 / Kumbum Monastery

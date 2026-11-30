@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(iii)(iv)"
 lat: 55.391944444
 lon: 10.389166666
-updated_at: "2026-11-23T13:00:56Z"
+updated_at: "2026-11-30T13:57:55Z"
 ---
 
 # 维京时代的环形堡垒群 / Viking-Age Ring Fortresses

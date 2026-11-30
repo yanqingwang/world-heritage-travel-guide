@@ -13,7 +13,7 @@ province_en: "Beijing"
 city_en: "Tongzhou District"
 lat: 39.920145
 lon: 116.674039
-updated_at: "2026-11-23T13:00:47Z"
+updated_at: "2026-11-30T13:57:46Z"
 ---
 
 # 北京（通州）大运河文化旅游景区 / Grand Canal (China)

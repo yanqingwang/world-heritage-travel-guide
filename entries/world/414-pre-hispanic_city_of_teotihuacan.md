@@ -14,7 +14,7 @@ year: "1987"
 criteria: "(i)(ii)(iii)(iv)(vi)"
 lat: 19.6925
 lon: -98.843888888
-updated_at: "2026-11-23T13:00:51Z"
+updated_at: "2026-11-30T13:57:50Z"
 ---
 
 # 特奥蒂瓦坎 / Pre-Hispanic City of Teotihuacan

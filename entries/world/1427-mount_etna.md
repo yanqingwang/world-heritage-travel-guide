@@ -14,7 +14,7 @@ year: "2013"
 criteria: "(viii)"
 lat: 37.76527778
 lon: 15.0
-updated_at: "2026-11-23T13:00:55Z"
+updated_at: "2026-11-30T13:57:54Z"
 ---
 
 # 埃特纳火山 / Mount Etna

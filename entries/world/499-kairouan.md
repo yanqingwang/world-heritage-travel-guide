@@ -14,7 +14,7 @@ year: "1988"
 criteria: "(i)(ii)(iii)(v)(vi)"
 lat: 35.683333333
 lon: 10.1
-updated_at: "2026-11-23T13:00:51Z"
+updated_at: "2026-11-30T13:57:50Z"
 ---
 
 # 凯鲁万 / Kairouan

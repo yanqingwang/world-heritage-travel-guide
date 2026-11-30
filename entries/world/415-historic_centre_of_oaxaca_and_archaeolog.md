@@ -14,7 +14,7 @@ year: "1987"
 criteria: "(i)(ii)(iii)(iv)"
 lat: 17.06194
 lon: -96.72167
-updated_at: "2026-11-23T13:00:51Z"
+updated_at: "2026-11-30T13:57:50Z"
 ---
 
 # 瓦哈卡历史中心与阿尔班山考古遗址 / Historic Centre of Oaxaca and Archaeological Site of Monte Albán

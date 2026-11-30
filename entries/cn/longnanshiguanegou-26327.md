@@ -13,7 +13,7 @@ province_en: "Gansu"
 city_en: "Longnan City"
 lat: 34.016357
 lon: 104.39915
-updated_at: "2026-11-23T13:00:47Z"
+updated_at: "2026-11-30T13:57:46Z"
 ---
 
 # 陇南市官鹅沟景区 / Longnanshiguanegou Scenic Area

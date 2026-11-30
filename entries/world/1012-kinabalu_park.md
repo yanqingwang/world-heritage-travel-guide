@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(ix)(x)"
 lat: 6.15
 lon: 116.65
-updated_at: "2026-11-23T13:00:54Z"
+updated_at: "2026-11-30T13:57:53Z"
 ---
 
 # 基纳巴卢山公园 / Kinabalu Park

@@ -13,7 +13,7 @@ province_en: "Inner Mongolia"
 city_en: "Hohhot"
 lat: 39.694348
 lon: 111.435569
-updated_at: "2026-11-23T13:00:47Z"
+updated_at: "2026-11-30T13:57:46Z"
 ---
 
 # 呼和浩特市老牛湾黄河大峡谷旅游区 / Yarlung Tsangpo Grand Canyon
@@ -32,8 +32,8 @@ The Yarlung Tsangpo Grand Canyon, also known as the Yarlung Zangbo Grand Canyon,
 
 ## 交通 / Transport
 
+- ✈ **Hohhot Shengle International Airport (HET)** — 88.1 km
 - ✈ **Shuozhou Zirun Airport (SZH)** — 117.5 km
-- ✈ **Hohhot Baita International Airport (HET)** — 132.6 km
 - ✈ **Ordos Ejin Horo International Airport (DSN)** — 136.8 km
 - 🚉 **龙王渠** — 15.6 km
 - 🚉 **南坪矿** — 19.1 km

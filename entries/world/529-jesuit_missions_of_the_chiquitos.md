@@ -14,7 +14,7 @@ year: "1990"
 criteria: "(iv)(v)"
 lat: -16.2748
 lon: -62.5072
-updated_at: "2026-11-23T13:00:51Z"
+updated_at: "2026-11-30T13:57:50Z"
 ---
 
 # 奇基托斯耶稣传教区 / Jesuit Missions of the Chiquitos

@@ -13,7 +13,7 @@ province_en: "Jiangsu"
 city_en: "Xuzhou"
 lat: 34.334121
 lon: 117.291025
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 徐州市云龙湖景区 / Yunlong Lake
@@ -33,8 +33,8 @@ Yunlong Lake (Chinese: 云龙湖) is a lake in Xuzhou, Jiangsu, China. Yunlong M
 ## 交通 / Transport
 
 - ✈ **Xuzhou Guanyin International Airport (XUZ)** — 39.1 km
+- ✈ **Zaozhuang Yiyun Airport (ZZH)** — 64.6 km
 - ✈ **Linyi Qiyang Airport (LYI)** — 130.0 km
-- ✈ **Bengbu Tenghu Airport (BFY)** — 131.6 km
 - 🚄 **徐州东** — 7.3 km
 - 🚉 **茅村** — 5.0 km
 - 🚉 **权台矿** — 6.0 km

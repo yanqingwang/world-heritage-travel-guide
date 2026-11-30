@@ -45,6 +45,16 @@
     "name_zh": "徐州观音机场"
    },
    {
+    "name": "Zaozhuang Yiyun Airport",
+    "iata": "ZZH",
+    "city": "Zaozhuang",
+    "country": "CN",
+    "lat": 34.9074,
+    "lon": 117.408,
+    "type": "small_airport",
+    "distance_km": 64.6
+   },
+   {
     "name": "Linyi Qiyang Airport",
     "iata": "LYI",
     "city": "Linyi (Hedong)",
@@ -54,17 +64,6 @@
     "type": "medium_airport",
     "distance_km": 130.0,
     "name_zh": "临沂启阳国际机场"
-   },
-   {
-    "name": "Bengbu Tenghu Airport",
-    "iata": "BFY",
-    "city": "Bengbu",
-    "country": "CN",
-    "lat": 33.166292,
-    "lon": 117.058344,
-    "type": "medium_airport",
-    "distance_km": 131.6,
-    "name_zh": "蚌埠滕湖机场"
    }
   ],
   "nearest_airport_km": 39.1,
@@ -210,5 +209,5 @@
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-11-23T13:00:48Z"
+ "updated_at": "2026-11-30T13:57:47Z"
 }

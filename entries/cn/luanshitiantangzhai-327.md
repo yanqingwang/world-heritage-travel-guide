@@ -13,7 +13,7 @@ province_en: "Anhui"
 city_en: "Lu'an"
 lat: 31.141125
 lon: 115.785284
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 六安市天堂寨旅游景区 / Tiantangzhai

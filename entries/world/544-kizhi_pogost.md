@@ -14,7 +14,7 @@ year: "1990"
 criteria: "(i)(iv)(v)"
 lat: 62.06767
 lon: 35.22345
-updated_at: "2026-11-23T13:00:51Z"
+updated_at: "2026-11-30T13:57:50Z"
 ---
 
 # 基日岛的木结构教堂 / Kizhi Pogost

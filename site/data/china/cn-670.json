@@ -10,7 +10,7 @@
  "city_zh": "龙岩市",
  "city_en": "Longyan",
  "name_zh": "龙岩市古田旅游区",
- "name_en": "Gutianshuiku Tourist Area",
+ "name_en": "Longyanshigutian Tourist Area",
  "name_en_source": "pinyin",
  "slug": "longyanshigutian-670",
  "lat": 25.22922,
@@ -156,14 +156,13 @@
    "source": "OpenStreetMap"
   }
  ],
- "hotels_nearby_30km": 5,
+ "hotels_nearby_30km": 0,
  "info_languages": {
   "zh": true,
   "en": false,
   "ja": false,
   "ko": false,
   "source": [
-   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -192,13 +191,9 @@
    "url": "https://lyfw.mct.gov.cn/site/special/home"
   },
   {
-   "name": "Wikipedia",
-   "url": "https://zh.wikipedia.org/wiki/古田水库"
-  },
-  {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-11-23T13:00:48Z"
+ "updated_at": "2026-11-30T13:57:47Z"
 }

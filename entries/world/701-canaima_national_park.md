@@ -14,7 +14,7 @@ year: "1994"
 criteria: "(vii)(viii)(ix)(x)"
 lat: 5.3193393
 lon: -61.7953505
-updated_at: "2026-11-23T13:00:52Z"
+updated_at: "2026-11-30T13:57:51Z"
 ---
 
 # 卡奈依马国家公园 / Canaima National Park

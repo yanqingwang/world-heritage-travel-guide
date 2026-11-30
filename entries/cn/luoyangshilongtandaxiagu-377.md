@@ -13,7 +13,7 @@ province_en: "Henan"
 city_en: "Luoyang"
 lat: 34.978651
 lon: 112.022649
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 洛阳市龙潭大峡谷景区 / Longtan Grand Canyon

@@ -20,15 +20,15 @@
  "subdivision_zh": "宁平省",
  "subdivision_en": "Ninh Bình Province",
  "subdivision_source": "nominatim_reverse",
- "name_zh": "长安名胜群",
- "name_zh_source": "wikidata",
+ "name_zh": "长安景观综合体",
+ "name_zh_source": "machine_translation",
  "name_en": "Trang An Landscape Complex",
  "name_local": "Quần thể danh thắng Tràng An",
  "local_lang": "vi",
  "local_lang_name": "Vietnamese",
  "slug": "1438-trang_an_landscape_complex",
- "lat": 20.2557,
- "lon": 105.9156,
+ "lat": 20.256667,
+ "lon": 105.896389,
  "coord_accuracy": "site",
  "category": "Mixed",
  "category_zh": "混合遗产",
@@ -98,7 +98,7 @@
     "lat": 19.901667,
     "lon": 105.467778,
     "type": "small_airport",
-    "distance_km": 61.1,
+    "distance_km": 59.7,
     "name_zh": "壽春機場"
    },
    {
@@ -109,7 +109,7 @@
     "lat": 20.817428,
     "lon": 106.724315,
     "type": "large_airport",
-    "distance_km": 104.8,
+    "distance_km": 106.4,
     "name_zh": "吉碑國際機場"
    },
    {
@@ -120,11 +120,11 @@
     "lat": 21.221201,
     "lon": 105.806999,
     "type": "large_airport",
-    "distance_km": 108.0,
+    "distance_km": 107.7,
     "name_zh": "內排國際機場"
    }
   ],
-  "nearest_airport_km": 61.1,
+  "nearest_airport_km": 59.7,
   "distance_beijing_km": 2481.1,
   "ferry_terminals": [
    {
@@ -336,5 +336,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-23T13:00:55Z"
+ "updated_at": "2026-11-30T13:57:54Z"
 }

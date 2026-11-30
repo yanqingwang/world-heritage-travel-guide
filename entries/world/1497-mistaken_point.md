@@ -14,7 +14,7 @@ year: "2016"
 criteria: "(viii)"
 lat: 46.6319
 lon: -53.1903
-updated_at: "2026-11-23T13:00:55Z"
+updated_at: "2026-11-30T13:57:55Z"
 ---
 
 # 迷斯塔肯角 / Mistaken Point

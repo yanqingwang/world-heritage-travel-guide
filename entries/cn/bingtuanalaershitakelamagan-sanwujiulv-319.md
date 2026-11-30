@@ -2,7 +2,7 @@
 id: "cn-319"
 dataset: "china_5a"
 name_zh: "兵团阿拉尔市塔克拉玛干•三五九旅文化旅游区"
-name_en: "Xingfulujiedao (alaershi) Cultural Tourism Area"
+name_en: "Xinjiangshengchanjianshebingtuandiershi Cultural Tourism Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Xinjiang"
 city_en: "Alaer City"
 lat: 40.54896
 lon: 81.281538
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
-# 兵团阿拉尔市塔克拉玛干•三五九旅文化旅游区 / Xingfulujiedao (alaershi) Cultural Tourism Area
+# 兵团阿拉尔市塔克拉玛干•三五九旅文化旅游区 / Xinjiangshengchanjianshebingtuandiershi Cultural Tourism Area
 
 > 新疆维吾尔自治区 · 阿拉尔市 · 红色旅游
 
@@ -53,5 +53,5 @@ The Taklimakan 359th Brigade Cultural Tourism Zone in Alar City, with the 359th 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/幸福路街道 (阿拉尔市))
+- [Wikipedia](https://zh.wikipedia.org/wiki/新疆生产建设兵团第二师)
 - [OpenStreetMap](https://www.openstreetmap.org/)

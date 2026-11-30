@@ -13,7 +13,7 @@ province_en: "Shandong"
 city_en: "Weihai"
 lat: 37.429984
 lon: 122.122166
-updated_at: "2026-11-23T13:00:47Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 威海市威海华夏城景区 / Weihaishiweihaihuaxiacheng Scenic Area

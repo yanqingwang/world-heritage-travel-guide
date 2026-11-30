@@ -14,7 +14,7 @@ year: "2017"
 criteria: "(ii)(v)(vi)"
 lat: 54.5
 lon: -3.166666666
-updated_at: "2026-11-23T13:00:51Z"
+updated_at: "2026-11-30T13:57:50Z"
 ---
 
 # 英格兰湖区 / The English Lake District

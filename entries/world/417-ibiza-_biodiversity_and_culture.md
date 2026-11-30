@@ -14,7 +14,7 @@ year: "1999"
 criteria: "(ii)(iii)(iv)(ix)(x)"
 lat: 38.98
 lon: 1.43
-updated_at: "2026-11-23T13:00:51Z"
+updated_at: "2026-11-30T13:57:50Z"
 ---
 
 # 伊维萨岛的生物多样性和特有文化 / Ibiza, Biodiversity and Culture

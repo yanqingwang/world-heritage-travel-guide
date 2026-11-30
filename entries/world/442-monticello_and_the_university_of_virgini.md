@@ -14,7 +14,7 @@ year: "1987"
 criteria: "(i)(iv)(vi)"
 lat: 38.03277778
 lon: -78.50388889
-updated_at: "2026-11-23T13:00:51Z"
+updated_at: "2026-11-30T13:57:50Z"
 ---
 
 # 夏洛茨维尔的蒙蒂塞洛和弗吉尼亚大学 / Monticello and the University of Virginia in Charlottesville

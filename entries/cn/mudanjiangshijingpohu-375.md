@@ -13,7 +13,7 @@ province_en: "Heilongjiang"
 city_en: "Mudanjiang City"
 lat: 44.06864
 lon: 128.960684
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 牡丹江市镜泊湖景区 / Jingpo Lake

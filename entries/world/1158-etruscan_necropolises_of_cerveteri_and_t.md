@@ -14,7 +14,7 @@ year: "2004"
 criteria: "(i)(iii)(iv)"
 lat: 42.00683333
 lon: 12.10188889
-updated_at: "2026-11-23T13:00:54Z"
+updated_at: "2026-11-30T13:57:53Z"
 ---
 
 # 塞尔维托里和塔尔奎尼亚的伊特鲁立亚人公墓 / Etruscan Necropolises of Cerveteri and Tarquinia

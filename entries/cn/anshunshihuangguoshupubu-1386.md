@@ -13,7 +13,7 @@ province_en: "Guizhou"
 city_en: "Anshun City"
 lat: 25.985778
 lon: 105.679142
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 安顺市黄果树瀑布景区 / Huangguoshu Waterfall
@@ -28,9 +28,7 @@ updated_at: "2026-11-23T13:00:48Z"
 
 ### English
 
-Huangguoshu Scenic Area is centered on Huangguoshu Waterfall Scenic Area and includes Tianxing Bridge Scenic Area, Doupotang Scenic Area, Dishuitan Waterfall Scenic Area, Baling River Gorge Ancient Post Road Scenic Area of ​​the Three Kingdoms, Langgong Scenic Area, and the Ten Major Buyi Villages. Huangguoshu Waterfall is 30 meters wide (up to 40 meters in summer), has a drop of 66 meters, and has a flow rate of more than 2,000 cubic meters per second. It is famous for its huge water force and is also one of the world's famous waterfalls.
-
-*English introduction: machine translation.*
+Huangguoshu Waterfall (simplified Chinese: 黄果树瀑布; traditional Chinese: 黃果樹瀑布; pinyin: Huáng Guǒshù Pùbù; Wade–Giles: Huang-kuo-shu p'u-pu; lit. 'Yellow-Fruit Tree Waterfalls') is the largest waterfall in China and one of the largest waterfalls in East Asia. It is located on the Liuzhi River in Anshun, Guizhou province. It is 77.8 m (255 ft) high and 101 m (331 ft) wide. The main waterfall, at 67 m (220 ft) high and 83.3 m (273 ft) wide, is the biggest waterfall in Asia.
 
 ## 交通 / Transport
 

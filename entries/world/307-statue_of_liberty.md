@@ -14,7 +14,7 @@ year: "1984"
 criteria: "(i)(vi)"
 lat: 40.69
 lon: -74.045
-updated_at: "2026-11-23T13:00:51Z"
+updated_at: "2026-11-30T13:57:50Z"
 ---
 
 # 自由女神像 / Statue of Liberty

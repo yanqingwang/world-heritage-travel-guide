@@ -14,7 +14,7 @@ year: "1999"
 criteria: "(ii)(iii)"
 lat: 15.76324
 lon: 108.124446
-updated_at: "2026-11-23T13:00:53Z"
+updated_at: "2026-11-30T13:57:52Z"
 ---
 
 # 圣子修道院 / My Son Sanctuary

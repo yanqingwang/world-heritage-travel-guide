@@ -2,7 +2,7 @@
 id: "cn-26441"
 dataset: "china_5a"
 name_zh: "柳州市程阳八寨景区"
-name_en: "Chengyang Bridge"
+name_en: "Liuzhoushichengyangbazhai Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Guangxi"
 city_en: "Liuzhou"
 lat: 25.903032
 lon: 109.647973
-updated_at: "2026-11-23T13:00:47Z"
+updated_at: "2026-11-30T13:57:46Z"
 ---
 
-# 柳州市程阳八寨景区 / Chengyang Bridge
+# 柳州市程阳八寨景区 / Liuzhoushichengyangbazhai Scenic Area
 
 > 广西壮族自治区 · 柳州市 · 自然风光
 
@@ -28,7 +28,9 @@ updated_at: "2026-11-23T13:00:47Z"
 
 ### English
 
-The Yongji Bridge of Chengyang (simplified Chinese: 程阳永济桥; traditional Chinese: 程陽永濟橋; pinyin: Chéngyáng Yǒngjì Qiáo), also called the Chengyang Wind and Rain Bridge (simplified Chinese: 程阳风雨桥; traditional Chinese: 程陽風雨橋; pinyin: Chéngyáng Fēngyǔ Qiáo), is a bridge in Sanjiang County, of Guangxi, China. Chengyang Bridge is a special covered bridge or lángqiáo, and one of several Fengyu bridges in the local Dong Minority region. It was completed in 1912. It is also called the Panlong Bridge (simplified Chinese: 盘龙桥; traditional Chinese: 盤龍橋; pinyin: Pánlóng Qiáo).
+Chengyang Bazhai Scenic Area is located in Sanjiang Dong Autonomous County, the only Dong autonomous county in Guangxi. It consists of eight natural villages: Ma'an, Pingzhai, Yanzhai, Pingping, Dangzhai, Dazhai, Pingpu and Jichang. Tens of thousands of Dong people have lived here, creating a rich, colorful and splendid Dong culture.
+
+*English introduction: machine translation.*
 
 ## 交通 / Transport
 
@@ -51,10 +53,9 @@ The Yongji Bridge of Chengyang (simplified Chinese: 程阳永济桥; traditional
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh, en
+- 可用语言 / Available: zh
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/程阳永济桥)
 - [OpenStreetMap](https://www.openstreetmap.org/)

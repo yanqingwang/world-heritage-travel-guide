@@ -13,7 +13,7 @@ province_en: "Sichuan"
 city_en: "Aba Tibetan and Qiang Autonomous Prefecture"
 lat: 32.748974
 lon: 103.839658
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 阿坝州黄龙风景名胜区 / Stone Forest
@@ -28,7 +28,9 @@ updated_at: "2026-11-23T13:00:48Z"
 
 ### English
 
-The Stone Forest or Shilin (Chinese: 石林; pinyin: Shílín) is a notable set of limestone formations about 500 km2 in area located in Shilin Yi Autonomous County, Yunnan, China. The forest is approximately 90 km (56 mi) east of the provincial capital Kunming. The tall rocks appear to rise from the ground in a manner somewhat reminiscent of stalagmites, with many looking like petrified trees, thereby creating the illusion of a forest made of stone. Since 2007, two parts of the site, the Naigu Stone Forest (乃古石林) and Suogeyi Village (所各邑村), have been UNESCO World Heritage Sites as part of the South China Karst. The site is classified as a AAAAA-class tourist site.
+Huanglong, this shining pearl of the plateau in Songpan, Sichuan, with its charming beauty, fresh and soft, subtle and ethereal, and spotless clear water pool, allows you to enjoy the pastoral style of nature, as well as the tranquil and idyllic relaxation. There is also a viewing platform at the core of the scenic spot, with exquisite structure, simplicity and elegance, each with its own characteristics. The Huanglong Plank Road is like a wild but gentle, free and affectionate main line, connecting colorful pools, waterfalls, and flowing beaches, forming a colorful and meaningful "Earthly Wonderland".
+
+*English introduction: machine translation.*
 
 ## 交通 / Transport
 

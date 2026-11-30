@@ -14,7 +14,7 @@ year: "2011"
 criteria: "(ii)(iv)"
 lat: 51.9837
 lon: 9.81256
-updated_at: "2026-11-23T13:00:55Z"
+updated_at: "2026-11-30T13:57:54Z"
 ---
 
 # 德国法古斯工厂 / Fagus Factory in Alfeld

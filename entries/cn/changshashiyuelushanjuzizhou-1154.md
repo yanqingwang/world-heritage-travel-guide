@@ -13,7 +13,7 @@ province_en: "Hunan"
 city_en: "Changsha"
 lat: 28.189122
 lon: 112.943867
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 长沙市岳麓山-橘子洲旅游区 / Orange Isle

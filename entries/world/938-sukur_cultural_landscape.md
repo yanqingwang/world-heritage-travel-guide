@@ -14,7 +14,7 @@ year: "1999"
 criteria: "(iii)(v)(vi)"
 lat: 10.740555555
 lon: 13.571666666
-updated_at: "2026-11-23T13:00:53Z"
+updated_at: "2026-11-30T13:57:52Z"
 ---
 
 # 宿库卢文化景观 / Sukur Cultural Landscape

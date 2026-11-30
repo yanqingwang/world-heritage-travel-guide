@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(iv)"
 lat: 64.0
 lon: -139.0
-updated_at: "2026-11-23T13:00:56Z"
+updated_at: "2026-11-30T13:57:55Z"
 ---
 
 # 特朗代克-克朗代克 / Tr’ondëk-Klondike

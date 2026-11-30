@@ -14,7 +14,7 @@ year: "1998"
 criteria: "(ii)(v)"
 lat: 49.84166667
 lon: 24.03194444
-updated_at: "2026-11-23T13:00:53Z"
+updated_at: "2026-11-30T13:57:52Z"
 ---
 
 # 里沃夫历史中心 / L'viv – the Ensemble of the Historic Centre

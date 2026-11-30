@@ -14,7 +14,7 @@ year: "2015"
 criteria: "(ii)(iv)"
 lat: -33.117778
 lon: -58.331667
-updated_at: "2026-11-23T13:00:55Z"
+updated_at: "2026-11-30T13:57:55Z"
 ---
 
 # 弗莱本托斯文化工业景区 / Fray Bentos Industrial Landscape

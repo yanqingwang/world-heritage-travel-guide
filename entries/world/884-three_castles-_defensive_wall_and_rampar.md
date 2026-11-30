@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(iv)"
 lat: 46.192777777
 lon: 9.022222222
-updated_at: "2026-11-23T13:00:53Z"
+updated_at: "2026-11-30T13:57:52Z"
 ---
 
 # 贝林佐纳三座要塞及防卫墙和集镇 / Three Castles, Defensive Wall and Ramparts of the Market-Town of Bellinzona

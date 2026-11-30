@@ -14,7 +14,7 @@ year: "2001"
 criteria: "(ii)(iv)"
 lat: -15.93328
 lon: -50.13336
-updated_at: "2026-11-23T13:00:53Z"
+updated_at: "2026-11-30T13:57:52Z"
 ---
 
 # 戈亚斯城历史中心 / Historic Centre of the Town of Goiás

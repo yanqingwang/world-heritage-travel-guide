@@ -1,0 +1,707 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T13:58:00Z",
+ "counts": {
+  "china": 359,
+  "world": 1213
+ },
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "id": "cn-26563",
+   "name": "固原市六盘山红军长征旅游区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-26561",
+   "name": "咸阳市乾陵景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-26559",
+   "name": "成都市天台山景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-26552",
+   "name": "淄博市周村古商城景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-26550",
+   "name": "齐齐哈尔市扎龙生态旅游区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-26548",
+   "name": "呼和浩特市老牛湾黄河大峡谷旅游区",
+   "fields": [
+    "transport.airports"
+   ]
+  },
+  {
+   "id": "cn-26447",
+   "name": "吴忠市青铜峡黄河大峡谷旅游区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-26441",
+   "name": "柳州市程阳八寨景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-26438",
+   "name": "周口市太昊伏羲陵文化旅游区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-26436",
+   "name": "厦门市厦门园林植物园景区",
+   "fields": [
+    "intro_en"
+   ]
+  },
+  {
+   "id": "cn-26435",
+   "name": "滁州市琅琊山景区",
+   "fields": [
+    "intro_en"
+   ]
+  },
+  {
+   "id": "cn-26433",
+   "name": "连云港市连岛景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-26431",
+   "name": "松原市前郭查干湖景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-26430",
+   "name": "本溪市五女山景区",
+   "fields": [
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-26429",
+   "name": "呼伦贝尔市呼伦贝尔大草原·莫尔格勒河景区",
+   "fields": [
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-26428",
+   "name": "唐山市南湖·开滦旅游景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-26325",
+   "name": "成都市安仁古镇景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-26320",
+   "name": "济宁市微山湖旅游区",
+   "fields": [
+    "transport.airports"
+   ]
+  },
+  {
+   "id": "cn-1459",
+   "name": "宜春市袁州区明月山旅游区",
+   "fields": [
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-1448",
+   "name": "吉安市井冈山市井冈山风景旅游区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-1447",
+   "name": "上海野生动物园",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-1446",
+   "name": "东方明珠广播电视塔",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-1437",
+   "name": "石嘴山市沙湖旅游景区",
+   "fields": [
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-1436",
+   "name": "石家庄市西柏坡景区",
+   "fields": [
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-1432",
+   "name": "邯郸市娲皇宫景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-1430",
+   "name": "保定市白石山景区",
+   "fields": [
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-1427",
+   "name": "济宁市明故城三孔旅游区",
+   "fields": [
+    "intro_en",
+    "name_en",
+    "transport.airports"
+   ]
+  },
+  {
+   "id": "cn-1425",
+   "name": "泰安市泰山景区",
+   "fields": [
+    "transport.airports"
+   ]
+  },
+  {
+   "id": "cn-1420",
+   "name": "嘉兴市乌镇古镇旅游区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-1417",
+   "name": "枣庄市台儿庄古城景区",
+   "fields": [
+    "transport.airports"
+   ]
+  },
+  {
+   "id": "cn-1412",
+   "name": "沂蒙山旅游区",
+   "fields": [
+    "transport.airports"
+   ]
+  },
+  {
+   "id": "cn-1393",
+   "name": "衢州市江郎山•廿八都旅游区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-1386",
+   "name": "安顺市黄果树瀑布景区",
+   "fields": [
+    "intro_en"
+   ]
+  },
+  {
+   "id": "cn-1382",
+   "name": "丽水市缙云仙都景区",
+   "fields": [
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-1376",
+   "name": "温州市刘伯温故里景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-1365",
+   "name": "鄂尔多斯市响沙湾旅游景区",
+   "fields": [
+    "transport.airports"
+   ]
+  },
+  {
+   "id": "cn-1350",
+   "name": "呼伦贝尔市中俄边境旅游区",
+   "fields": [
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-1336",
+   "name": "黔南布依族苗族自治州荔波县樟江景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-1300",
+   "name": "黔东南州镇远县镇远古城旅游景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-1194",
+   "name": "阳江市江城区海陵岛大角湾海上丝路旅游区",
+   "fields": [
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-1187",
+   "name": "衡阳市衡山旅游区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-940",
+   "name": "西安市城墙•碑林历史文化景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-837",
+   "name": "张掖市七彩丹霞景区",
+   "fields": [
+    "intro_en"
+   ]
+  },
+  {
+   "id": "cn-835",
+   "name": "忻州市五台山风景名胜区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-825",
+   "name": "晋城市皇城相府生态文化旅游区",
+   "fields": [
+    "intro_en"
+   ]
+  },
+  {
+   "id": "cn-763",
+   "name": "三明市泰宁风景旅游区",
+   "fields": [
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-670",
+   "name": "龙岩市古田旅游区",
+   "fields": [
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-665",
+   "name": "广州市白云区白云山景区",
+   "fields": [
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-656",
+   "name": "清远市连州市地下河旅游景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-604",
+   "name": "林芝市巴松措景区",
+   "fields": [
+    "intro_en"
+   ]
+  },
+  {
+   "id": "cn-597",
+   "name": "日喀则市扎什伦布寺景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-563",
+   "name": "昆明市石林风景区",
+   "fields": [
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-552",
+   "name": "丽江市玉龙雪山景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-539",
+   "name": "西双版纳州中科院西双版纳热带植物园",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-525",
+   "name": "丽江市丽江古城景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-515",
+   "name": "惠州市惠城区惠州西湖旅游景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-509",
+   "name": "肇庆市端州区星湖旅游景区",
+   "fields": [
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-500",
+   "name": "江门市开平市开平碉楼文化旅游区",
+   "fields": [
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-483",
+   "name": "镇江市金山•焦山•北固山风景区",
+   "fields": [
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-443",
+   "name": "苏州市沙家浜-虞山尚湖旅游区",
+   "fields": [
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-442",
+   "name": "郑州市嵩山少林景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-435",
+   "name": "洛阳市龙门石窟景区",
+   "fields": [
+    "intro_en"
+   ]
+  },
+  {
+   "id": "cn-421",
+   "name": "徐州市云龙湖景区",
+   "fields": [
+    "transport.airports"
+   ]
+  },
+  {
+   "id": "cn-404",
+   "name": "常州市春秋淹城旅游区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-397",
+   "name": "宿迁市洪泽湖湿地景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-390",
+   "name": "百色市百色起义纪念园景区",
+   "fields": [
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-381",
+   "name": "保亭县海南槟榔谷黎苗文化旅游区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-374",
+   "name": "南阳市西峡恐龙遗迹园-伏牛山-老界岭旅游区",
+   "fields": [
+    "intro_en"
+   ]
+  },
+  {
+   "id": "cn-373",
+   "name": "伊春市林海奇石景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-362",
+   "name": "商丘市芒砀山汉文化旅游景区",
+   "fields": [
+    "transport.airports"
+   ]
+  },
+  {
+   "id": "cn-360",
+   "name": "通化市高句丽文物古迹旅游景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-358",
+   "name": "南京市钟山风景名胜区-中山陵园风景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-357",
+   "name": "无锡市中央电视台无锡影视基地三国水浒城景区",
+   "fields": [
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-356",
+   "name": "苏州市苏州园林（拙政园-留园-虎丘）",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-355",
+   "name": "昌吉回族自治州天山天池风景名胜区",
+   "fields": [
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-354",
+   "name": "吐鲁番市葡萄沟风景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-349",
+   "name": "伊犁哈萨克自治州那拉提旅游风景区",
+   "fields": [
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-348",
+   "name": "阿勒泰地区可可托海景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-346",
+   "name": "喀什地区金湖杨景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-344",
+   "name": "南京市夫子庙-秦淮风光带",
+   "fields": [
+    "intro_en"
+   ]
+  },
+  {
+   "id": "cn-343",
+   "name": "巴音郭楞蒙古自治州博斯腾湖景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-341",
+   "name": "扬州市瘦西湖风景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-339",
+   "name": "苏州市同里古镇景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-337",
+   "name": "常州市环球恐龙城休闲旅游区",
+   "fields": [
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-335",
+   "name": "喀什地区喀什古城景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-333",
+   "name": "黄山市黄山风景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-326",
+   "name": "宣城市龙川景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-319",
+   "name": "兵团阿拉尔市塔克拉玛干•三五九旅文化旅游区",
+   "fields": [
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-306",
+   "name": "阿坝州黄龙风景名胜区",
+   "fields": [
+    "intro_en"
+   ]
+  },
+  {
+   "id": "cn-304",
+   "name": "广安市邓小平故里旅游区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "cn-301",
+   "name": "湖北省武汉市东湖景区",
+   "fields": [
+    "intro_en",
+    "name_en"
+   ]
+  },
+  {
+   "id": "wh-1438",
+   "name": "长安景观综合体",
+   "fields": [
+    "name_zh"
+   ]
+  }
+ ]
+}

@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(iv)"
 lat: 32.37944444
 lon: -64.67777778
-updated_at: "2026-11-23T13:00:53Z"
+updated_at: "2026-11-30T13:57:52Z"
 ---
 
 # 百慕大群岛上的圣乔治镇及相关的要塞 / Historic Town of St George and Related Fortifications, Bermuda

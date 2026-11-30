@@ -12,9 +12,9 @@ tier: "basic"
 category: "Cultural"
 year: "2025"
 criteria: "(iii)(vi)"
-lat: 21.0768
-lon: 106.719
-updated_at: "2026-11-23T13:00:56Z"
+lat: 21.1617
+lon: 106.7171
+updated_at: "2026-11-30T13:57:56Z"
 ---
 
 # 安子、永严、昆山-劫泊建筑和景观群 / Yen Tu-Vinh Nghiem-Con Son, Kiep Bac Complex of Monuments and Landscapes
@@ -49,9 +49,9 @@ Quần thể di tích và danh thắng Yên Tử – Vĩnh Nghiêm – Côn Sơn
 
 ## 交通 / Transport
 
-- ✈ **Cat Bi International Airport (HPH)** — 28.8 km
-- ✈ **Van Don International Airport (VDO)** — 72.4 km
-- ✈ **Noi Bai International Airport (HAN)** — 95.9 km
+- ✈ **Cat Bi International Airport (HPH)** — 38.3 km
+- ✈ **Van Don International Airport (VDO)** — 72.6 km
+- ✈ **Noi Bai International Airport (HAN)** — 94.6 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **2337.4 km**
 
 ## 签证（中国护照） / Visa (Chinese passport)

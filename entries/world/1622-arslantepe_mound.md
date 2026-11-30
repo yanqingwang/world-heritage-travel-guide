@@ -14,7 +14,7 @@ year: "2021"
 criteria: "(iii)"
 lat: 38.38194444
 lon: 38.36111111
-updated_at: "2026-11-23T13:00:56Z"
+updated_at: "2026-11-30T13:57:55Z"
 ---
 
 # 阿斯兰特佩土丘 / Arslantepe Mound

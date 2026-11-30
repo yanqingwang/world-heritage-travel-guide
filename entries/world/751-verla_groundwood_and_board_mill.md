@@ -14,7 +14,7 @@ year: "1996"
 criteria: "(iv)"
 lat: 61.061992
 lon: 26.640016
-updated_at: "2026-11-23T13:00:52Z"
+updated_at: "2026-11-30T13:57:51Z"
 ---
 
 # 韦尔拉磨木纸板厂 / Verla Groundwood and Board Mill

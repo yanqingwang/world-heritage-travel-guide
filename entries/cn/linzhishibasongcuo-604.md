@@ -13,7 +13,7 @@ province_en: "Tibet"
 city_en: "Linzhi Prefecture"
 lat: 30.014093
 lon: 93.974339
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 林芝市巴松措景区 / Pagsum Lake
@@ -28,7 +28,9 @@ updated_at: "2026-11-23T13:00:48Z"
 
 ### English
 
-Dragsum Tsho (Tibetan: བྲག་གསུམ་མཚོ་, Wylie: brag gsum mtsho, THL: Draksum Tso), Pagsum Co (simplified Chinese: 八松错, 巴松措; traditional Chinese: 八松錯; pinyin: Bāsōng Cuò), literally meaning "three rocks" in Tibetan, is a lake covering 28 square kilometres in Gongbo'gyamda County, Nyingchi of the Tibet Autonomous Region, China, approximately 300 km (190 mi) east of Lhasa. At 3,700 metres over sea level it is about 18 km long and has an average width of approximately 1.5 km (0.93 mi). The deepest point of the green lake measures 120 metres. The lake is also known as Gongga Lake.
+Basongcuo, also known as Cuogao Lake, is a famous sacred lake and holy place in Tibet. The lake is surrounded by mountains and looks like a piece of jasper embedded in a mountain canyon. Basongcuo is famous for its pool of clear water surrounded by lush forests and towering mountains. The scenic area integrates snow-capped mountains, lakes, forests, cultural relics and historical sites, scenic spots and ancient temples, as well as various rare plants. It is a huge biological gene bank.
+
+*English introduction: machine translation.*
 
 ## 交通 / Transport
 

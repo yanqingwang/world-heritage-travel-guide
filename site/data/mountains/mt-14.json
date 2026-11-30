@@ -55,15 +55,14 @@
     "name_zh": "济南遥墙国际机场"
    },
    {
-    "name": "Heze Mudan Airport",
-    "iata": "HZA",
-    "city": "Heze (Dingtao)",
+    "name": "Zaozhuang Yiyun Airport",
+    "iata": "ZZH",
+    "city": "Zaozhuang",
     "country": "CN",
-    "lat": 35.212972,
-    "lon": 115.736748,
-    "type": "medium_airport",
-    "distance_km": 168.1,
-    "name_zh": "菏泽牡丹机场"
+    "lat": 34.9074,
+    "lon": 117.408,
+    "type": "small_airport",
+    "distance_km": 147.0
    }
   ],
   "nearest_airport_km": 71.9,
@@ -126,5 +125,5 @@
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-11-23T13:01:00Z"
+ "updated_at": "2026-11-30T13:57:59Z"
 }

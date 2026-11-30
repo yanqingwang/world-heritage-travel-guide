@@ -13,7 +13,7 @@ province_en: "Shandong"
 city_en: "Linyi"
 lat: 35.715492
 lon: 118.458368
-updated_at: "2026-11-23T13:00:47Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 临沂市萤火虫水洞•地下大峡谷旅游区 / Linyishiyinghuochongshuidong•dixiadaxiagu Tourist Area
@@ -57,5 +57,4 @@ Shandong Underground Grand Canyon is a unique cave kingdom and the core scenic s
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/矮寨·十八洞·德夯大峡谷景区)
 - [OpenStreetMap](https://www.openstreetmap.org/)

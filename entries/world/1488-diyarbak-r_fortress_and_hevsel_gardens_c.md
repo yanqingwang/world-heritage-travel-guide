@@ -14,7 +14,7 @@ year: "2015"
 criteria: "(iv)"
 lat: 37.9075
 lon: 40.2475
-updated_at: "2026-11-23T13:00:55Z"
+updated_at: "2026-11-30T13:57:55Z"
 ---
 
 # 迪亚巴克要塞和哈乌塞尔花园文化景观 / Diyarbakır Fortress and Hevsel Gardens Cultural Landscape

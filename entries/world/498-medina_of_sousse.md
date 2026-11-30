@@ -14,7 +14,7 @@ year: "1988"
 criteria: "(iii)(iv)(v)"
 lat: 35.8278
 lon: 10.6386
-updated_at: "2026-11-23T13:00:51Z"
+updated_at: "2026-11-30T13:57:50Z"
 ---
 
 # 苏塞老城 / Medina of Sousse

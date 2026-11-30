@@ -14,7 +14,7 @@ year: "1981"
 criteria: "(vii)(x)"
 lat: 16.358494949
 lon: -16.27410156
-updated_at: "2026-11-23T13:00:49Z"
+updated_at: "2026-11-30T13:57:48Z"
 ---
 
 # 朱贾国家鸟类保护区 / Djoudj National Bird Sanctuary

@@ -14,7 +14,7 @@ year: "1981"
 criteria: "(vii)(viii)(x)"
 lat: 37.186944444
 lon: -86.101111111
-updated_at: "2026-11-23T13:00:50Z"
+updated_at: "2026-11-30T13:57:49Z"
 ---
 
 # 猛玛洞穴国家公园 / Mammoth Cave National Park

@@ -27,8 +27,8 @@
  "local_lang": "de",
  "local_lang_name": "German",
  "slug": "1447-carolingian_westwork_and_civitas_corvey",
- "lat": 51.777778,
- "lon": 9.41,
+ "lat": 51.7786109,
+ "lon": 9.4091351,
  "coord_accuracy": "site",
  "category": "Cultural",
  "category_zh": "文化遗产",
@@ -98,7 +98,7 @@
     "lat": 51.418395,
     "lon": 9.391638,
     "type": "large_airport",
-    "distance_km": 40.0,
+    "distance_km": 40.1,
     "name_zh": "卡塞尔-卡尔登机场"
    },
    {
@@ -120,11 +120,11 @@
     "lat": 52.461102,
     "lon": 9.68508,
     "type": "large_airport",
-    "distance_km": 78.3,
+    "distance_km": 78.2,
     "name_zh": "汉诺威-朗根哈根机场"
    }
   ],
-  "nearest_airport_km": 40.0,
+  "nearest_airport_km": 40.1,
   "distance_beijing_km": 7645.8,
   "ferry_terminals": [
    {
@@ -337,5 +337,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-23T13:00:55Z"
+ "updated_at": "2026-11-30T13:57:55Z"
 }

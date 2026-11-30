@@ -14,7 +14,7 @@ year: "1982"
 criteria: "(iii)(iv)"
 lat: 38.653888888
 lon: -90.064444444
-updated_at: "2026-11-23T13:00:50Z"
+updated_at: "2026-11-30T13:57:49Z"
 ---
 
 # 卡俄基亚土丘历史遗址 / Cahokia Mounds State Historic Site

@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(i)(iv)"
 lat: 10.490833333
 lon: -66.890555555
-updated_at: "2026-11-23T13:00:53Z"
+updated_at: "2026-11-30T13:57:52Z"
 ---
 
 # 加拉加斯大学城 / Ciudad Universitaria de Caracas

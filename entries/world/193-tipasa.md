@@ -14,7 +14,7 @@ year: "1982"
 criteria: "(iii)(iv)"
 lat: 36.5951
 lon: 2.44077
-updated_at: "2026-11-23T13:00:50Z"
+updated_at: "2026-11-30T13:57:49Z"
 ---
 
 # 提帕萨 / Tipasa

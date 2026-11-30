@@ -13,7 +13,7 @@ province_en: "Xinjiang"
 city_en: "Urumqi"
 lat: 43.499388
 lon: 87.448685
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 乌鲁木齐市天山大峡谷 / Wulumuqishitianshan Grand Canyon

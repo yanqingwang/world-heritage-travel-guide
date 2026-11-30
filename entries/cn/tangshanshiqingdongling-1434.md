@@ -13,7 +13,7 @@ province_en: "Hebei"
 city_en: "Tangshan"
 lat: 40.041526
 lon: 117.726881
-updated_at: "2026-11-23T13:00:47Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 唐山市清东陵景区 / Eastern Qing tombs

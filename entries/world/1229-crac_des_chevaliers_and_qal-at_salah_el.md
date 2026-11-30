@@ -14,7 +14,7 @@ year: "2006"
 criteria: "(ii)(iv)"
 lat: 34.78166667
 lon: 36.26305556
-updated_at: "2026-11-23T13:00:54Z"
+updated_at: "2026-11-30T13:57:53Z"
 ---
 
 # 武士堡和萨拉丁堡 / Crac des Chevaliers and Qal’at Salah El-Din

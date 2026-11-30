@@ -14,7 +14,7 @@ year: "2002"
 criteria: "(ii)(iv)"
 lat: 54.3025
 lon: 13.08527778
-updated_at: "2026-11-23T13:00:54Z"
+updated_at: "2026-11-30T13:57:53Z"
 ---
 
 # 施特拉尔松德与维斯马历史中心 / Historic Centres of Stralsund and Wismar

@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(iv)(v)"
 lat: 56.466667
 lon: 16.55
-updated_at: "2026-11-23T13:00:53Z"
+updated_at: "2026-11-30T13:57:52Z"
 ---
 
 # 南厄兰岛的农业风景区 / Agricultural Landscape of Southern Öland

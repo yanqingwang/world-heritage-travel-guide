@@ -14,7 +14,7 @@ year: "2003"
 criteria: "(viii)(ix)(x)"
 lat: 17.533333333
 lon: 106.15
-updated_at: "2026-11-23T13:00:53Z"
+updated_at: "2026-11-30T13:57:52Z"
 ---
 
 # 峰牙-己榜国家公园 / Phong Nha-Ke Bang National Park and Hin Nam No National Park

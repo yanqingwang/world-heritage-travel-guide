@@ -14,7 +14,7 @@ year: "1995"
 criteria: "(iii)"
 lat: 2.583
 lon: -76.033
-updated_at: "2026-11-23T13:00:52Z"
+updated_at: "2026-11-30T13:57:51Z"
 ---
 
 # 铁拉登特罗国家考古公园 / National Archeological Park of Tierradentro

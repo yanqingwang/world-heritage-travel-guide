@@ -10,8 +10,8 @@
  "city_zh": "柳州市",
  "city_en": "Liuzhou",
  "name_zh": "柳州市程阳八寨景区",
- "name_en": "Chengyang Bridge",
- "name_en_source": "wikipedia",
+ "name_en": "Liuzhoushichengyangbazhai Scenic Area",
+ "name_en_source": "pinyin",
  "slug": "liuzhoushichengyangbazhai-26441",
  "lat": 25.903032,
  "lon": 109.647973,
@@ -26,8 +26,8 @@
  "admission_source": "",
  "admission_checked_at": "2026-11-19",
  "intro_zh": "程阳八寨景区位于广西唯一的侗族自治县——三江侗族自治县境内，由马鞍、平寨、岩寨、平坦、懂寨、大寨、平铺、吉昌八个自然村寨组成，上万侗族人世居于此，创造了丰富多彩、灿烂辉煌的侗族文化。",
- "intro_en": "The Yongji Bridge of Chengyang (simplified Chinese: 程阳永济桥; traditional Chinese: 程陽永濟橋; pinyin: Chéngyáng Yǒngjì Qiáo), also called the Chengyang Wind and Rain Bridge (simplified Chinese: 程阳风雨桥; traditional Chinese: 程陽風雨橋; pinyin: Chéngyáng Fēngyǔ Qiáo), is a bridge in Sanjiang County, of Guangxi, China. Chengyang Bridge is a special covered bridge or lángqiáo, and one of several Fengyu bridges in the local Dong Minority region. It was completed in 1912. It is also called the Panlong Bridge (simplified Chinese: 盘龙桥; traditional Chinese: 盤龍橋; pinyin: Pánlóng Qiáo).",
- "intro_en_source": "wikipedia",
+ "intro_en": "Chengyang Bazhai Scenic Area is located in Sanjiang Dong Autonomous County, the only Dong autonomous county in Guangxi. It consists of eight natural villages: Ma'an, Pingzhai, Yanzhai, Pingping, Dangzhai, Dazhai, Pingpu and Jichang. Tens of thousands of Dong people have lived here, creating a rich, colorful and splendid Dong culture.",
+ "intro_en_source": "machine_translation",
  "images": [],
  "web": "",
  "booking": "http://www.sjcybz.com/Content/1896427.html",
@@ -159,11 +159,10 @@
  "hotels_nearby_30km": 11,
  "info_languages": {
   "zh": true,
-  "en": true,
+  "en": false,
   "ja": false,
   "ko": false,
   "source": [
-   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -182,7 +181,7 @@
   "voltage": "220V/50Hz"
  },
  "foreign_visitors": {
-  "status": "likely_open",
+  "status": "unknown",
   "note_zh": "中国 5A 景区通常对境外游客开放；部分景区需护照实名预约，出行前请以官网为准。",
   "note_en": "Most 5A sites admit international visitors; passport-based reservations may be required. Check the official site before travelling."
  },
@@ -192,13 +191,9 @@
    "url": "https://lyfw.mct.gov.cn/site/special/home"
   },
   {
-   "name": "Wikipedia",
-   "url": "https://zh.wikipedia.org/wiki/程阳永济桥"
-  },
-  {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-11-23T13:00:47Z"
+ "updated_at": "2026-11-30T13:57:46Z"
 }

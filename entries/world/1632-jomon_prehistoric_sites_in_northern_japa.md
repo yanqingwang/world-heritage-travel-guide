@@ -14,7 +14,7 @@ year: "2021"
 criteria: "(iii)(v)"
 lat: 41.065555555
 lon: 140.552216666
-updated_at: "2026-11-23T13:00:56Z"
+updated_at: "2026-11-30T13:57:55Z"
 ---
 
 # 日本北部的绳纹史前遗址群 / Jomon Prehistoric Sites in Northern Japan

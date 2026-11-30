@@ -14,7 +14,7 @@ year: "2014"
 criteria: "(iii)"
 lat: 8.938453
 lon: -83.502539
-updated_at: "2026-11-23T13:00:55Z"
+updated_at: "2026-11-30T13:57:55Z"
 ---
 
 # 迪基斯前哥伦布时期酋长聚落与石球 / Precolumbian Chiefdom Settlements with Stone Spheres of the Diquís

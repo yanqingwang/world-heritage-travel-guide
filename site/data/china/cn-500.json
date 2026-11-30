@@ -10,7 +10,7 @@
  "city_zh": "江门市",
  "city_en": "Jiangmen City",
  "name_zh": "江门市开平市开平碉楼文化旅游区",
- "name_en": "Jiangmenshikaipingshikaipingdiaolou Cultural Tourism Area",
+ "name_en": "Kaipingdiaolou Cultural Tourism Area",
  "name_en_source": "pinyin",
  "slug": "jiangmenshikaipingshikaipingdiaolou-500",
  "lat": 22.378728,
@@ -156,13 +156,14 @@
    "source": "OpenStreetMap"
   }
  ],
- "hotels_nearby_30km": 31,
+ "hotels_nearby_30km": 0,
  "info_languages": {
   "zh": true,
   "en": false,
-  "ja": false,
-  "ko": false,
+  "ja": true,
+  "ko": true,
   "source": [
+   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -191,9 +192,13 @@
    "url": "https://lyfw.mct.gov.cn/site/special/home"
   },
   {
+   "name": "Wikipedia",
+   "url": "https://zh.wikipedia.org/wiki/开平碉楼"
+  },
+  {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-11-23T13:00:48Z"
+ "updated_at": "2026-11-30T13:57:47Z"
 }

@@ -2,7 +2,7 @@
 id: "cn-397"
 dataset: "china_5a"
 name_zh: "宿迁市洪泽湖湿地景区"
-name_en: "Hongze Lake"
+name_en: "Suqianshihongzehushidi Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Jiangsu"
 city_en: "Suqian City"
 lat: 33.252125
 lon: 118.338694
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
-# 宿迁市洪泽湖湿地景区 / Hongze Lake
+# 宿迁市洪泽湖湿地景区 / Suqianshihongzehushidi Scenic Area
 
 > 江苏省 · 宿迁市 · 度假休闲
 
@@ -28,7 +28,9 @@ updated_at: "2026-11-23T13:00:48Z"
 
 ### English
 
-Hongze Lake, previously romanized as Lake Hungtze or Hung-tse, is the fourth-largest freshwater lake in China. Although it is known to have existed from antiquity, it drastically increased in size during the Qing when the Yellow River—then still flowing south of Shandong—merged with the Huai. The increased sediment and flow combined to greatly expand the lake, swallowing the previous regional center of Sizhou and the Ming Zuling tombs. During the imperial and republican periods, the lake formed part of the border between Jiangsu and Anhui provinces but since 1955, border changes have put it entirely in Jiangsu, in the counties of Sihong and Siyang in Suqian Prefecture and Xuyi and Hongze in Huai'an Prefecture. Since the establishment of the People's Republic of China, the lake has generally decreased in size as more of its inflow has been diverted for irrigation.
+The scenic area is divided into five major tourist areas, namely the wetland cultural experience area represented by the reed maze, the wetland science interactive area represented by the Hongze Lake Fish Aquarium, the wetland plant display area represented by the Qianhe Garden, the wetland ecological health area represented by the deep breathing channel, and the wetland resort and leisure area represented by the wetland resort. The scenic spot integrates sightseeing, ecological leisure, popular science education, vacation and health care, etc., and has now become a representative ecological wetland scenic spot in East China.
+
+*English introduction: machine translation.*
 
 ## 交通 / Transport
 
@@ -54,5 +56,4 @@ Hongze Lake, previously romanized as Lake Hungtze or Hung-tse, is the fourth-lar
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/洪泽湖)
 - [OpenStreetMap](https://www.openstreetmap.org/)

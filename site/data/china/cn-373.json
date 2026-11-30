@@ -10,8 +10,8 @@
  "city_zh": "伊春市",
  "city_en": "Yichun City",
  "name_zh": "伊春市林海奇石景区",
- "name_en": "Yichunshilinhaiqishi Scenic Area",
- "name_en_source": "pinyin",
+ "name_en": "Jan Lamb",
+ "name_en_source": "wikipedia",
  "slug": "yichunshilinhaiqishi-373",
  "lat": 48.465019,
  "lon": 129.458354,
@@ -26,8 +26,8 @@
  "admission_source": "",
  "admission_checked_at": "2026-11-19",
  "intro_zh": "林海奇石风景区是一处由人文景观和自然景观构成的生态旅游区和国家地质遗迹公园。景区可分为天然牧场、雪色松林、溪水湿地、民族风情、山水浏览、兴安石林、秋色松林、花卉观赏八大区域。",
- "intro_en": "Linhai Qishishi Scenic Area is an eco-tourism area and national geological heritage park composed of cultural landscapes and natural landscapes. The scenic spot can be divided into eight major areas: natural pasture, snow-colored pine forest, stream wetland, ethnic customs, landscape viewing, Xing'an stone forest, autumn pine forest, and flower viewing.",
- "intro_en_source": "machine_translation",
+ "intro_en": "Jan Lamb Hoi-fong (Chinese: 林海峰; born 28 January 1967) is a Hong Kong DJ, singer and actor. Lamb is the elder brother of Jerry Lamb and younger brother of singer and radio personality Sandy Lamb. He formed a comedic musical duo during the late 1980s with fellow actor and comedian Eric Kot called Softhard). His wife Cass Phang is a singer.",
+ "intro_en_source": "wikipedia",
  "images": [],
  "web": "",
  "booking": "",
@@ -126,10 +126,11 @@
  "hotels_nearby_30km": 2,
  "info_languages": {
   "zh": true,
-  "en": false,
+  "en": true,
   "ja": false,
   "ko": false,
   "source": [
+   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -148,7 +149,7 @@
   "voltage": "220V/50Hz"
  },
  "foreign_visitors": {
-  "status": "unknown",
+  "status": "likely_open",
   "note_zh": "中国 5A 景区通常对境外游客开放；部分景区需护照实名预约，出行前请以官网为准。",
   "note_en": "Most 5A sites admit international visitors; passport-based reservations may be required. Check the official site before travelling."
  },
@@ -158,9 +159,13 @@
    "url": "https://lyfw.mct.gov.cn/site/special/home"
   },
   {
+   "name": "Wikipedia",
+   "url": "https://zh.wikipedia.org/wiki/林海峰 (香港)"
+  },
+  {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-11-23T13:00:48Z"
+ "updated_at": "2026-11-30T13:57:47Z"
 }

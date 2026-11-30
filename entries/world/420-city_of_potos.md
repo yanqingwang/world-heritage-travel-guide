@@ -14,7 +14,7 @@ year: "1987"
 criteria: "(ii)(iv)(vi)"
 lat: -19.589166666
 lon: -65.753333333
-updated_at: "2026-11-23T13:00:51Z"
+updated_at: "2026-11-30T13:57:50Z"
 ---
 
 # 波托西城 / City of Potosí

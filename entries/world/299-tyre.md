@@ -14,7 +14,7 @@ year: "1984"
 criteria: "(iii)(vi)"
 lat: 33.269167
 lon: 35.195833
-updated_at: "2026-11-23T13:00:50Z"
+updated_at: "2026-11-30T13:57:50Z"
 ---
 
 # 提尔城 / Tyre

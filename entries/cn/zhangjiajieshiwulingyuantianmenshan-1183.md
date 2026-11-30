@@ -13,7 +13,7 @@ province_en: "Hunan"
 city_en: "Zhangjiajie"
 lat: 29.360276
 lon: 110.402594
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 张家界市武陵源-天门山旅游区 / Zhangjiajieshiwulingyuan-tianmenshan Tourist Area

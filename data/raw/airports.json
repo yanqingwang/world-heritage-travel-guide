@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-11-23T12:54:44Z",
+ "fetched_at": "2026-11-30T13:50:23Z",
  "source": "OurAirports (public domain)",
- "count": 4007,
+ "count": 4008,
  "airports": [
   {
    "name": "Utirik Airport",
@@ -1270,6 +1270,24 @@
    "country": "CN",
    "lat": 44.166086,
    "lon": 89.55014,
+   "type": "small_airport"
+  },
+  {
+   "name": "Hohhot Shengle International Airport",
+   "iata": "HET",
+   "city": "Hohhot",
+   "country": "CN",
+   "lat": 40.479722,
+   "lon": 111.573056,
+   "type": "large_airport"
+  },
+  {
+   "name": "Zaozhuang Yiyun Airport",
+   "iata": "ZZH",
+   "city": "Zaozhuang",
+   "country": "CN",
+   "lat": 34.9074,
+   "lon": 117.408,
    "type": "small_airport"
   },
   {
@@ -4947,7 +4965,7 @@
   {
    "name": "Cornwall Airport Newquay",
    "iata": "NQY",
-   "city": "Newquay",
+   "city": "Newquay, Cornwall",
    "country": "GB",
    "lat": 50.440601,
    "lon": -4.99541,
@@ -9724,15 +9742,6 @@
    "type": "medium_airport"
   },
   {
-   "name": "Rocky Mountain Metropolitan Airport",
-   "iata": "BJC",
-   "city": "Denver",
-   "country": "US",
-   "lat": 39.908798,
-   "lon": -105.116997,
-   "type": "medium_airport"
-  },
-  {
    "name": "Raleigh County Memorial Airport",
    "iata": "BKW",
    "city": "Beaver",
@@ -10111,7 +10120,7 @@
    "type": "medium_airport"
   },
   {
-   "name": "City of Colorado Springs Municipal Airport",
+   "name": "Colorado Springs Airport",
    "iata": "COS",
    "city": "Colorado Springs",
    "country": "US",
@@ -15065,8 +15074,8 @@
    "iata": "INN",
    "city": "Innsbruck",
    "country": "AT",
-   "lat": 47.260201,
-   "lon": 11.344,
+   "lat": 47.260278,
+   "lon": 11.343889,
    "type": "large_airport"
   },
   {
@@ -26459,8 +26468,8 @@
    "iata": "STT",
    "city": "Charlotte Amalie",
    "country": "VI",
-   "lat": 18.337091,
-   "lon": -64.977251,
+   "lat": 18.337243,
+   "lon": -64.973349,
    "type": "large_airport"
   },
   {
@@ -32908,6 +32917,15 @@
    "type": "small_airport"
   },
   {
+   "name": "Gudai Darri Mine Airport",
+   "iata": "OOD",
+   "city": "Gudai Darri Mine",
+   "country": "AU",
+   "lat": -22.504291,
+   "lon": 119.07683,
+   "type": "small_airport"
+  },
+  {
    "name": "King Island Airport",
    "iata": "KNS",
    "city": "",
@@ -33824,15 +33842,6 @@
    "lat": 36.524824,
    "lon": 114.424126,
    "type": "medium_airport"
-  },
-  {
-   "name": "Hohhot Baita International Airport",
-   "iata": "HET",
-   "city": "Hohhot",
-   "country": "CN",
-   "lat": 40.849658,
-   "lon": 111.824598,
-   "type": "large_airport"
   },
   {
    "name": "Holingol Huolinhe Airport",

@@ -14,7 +14,7 @@ year: "1993"
 criteria: "(ii)"
 lat: 45.1686
 lon: 24.0069
-updated_at: "2026-11-23T13:00:52Z"
+updated_at: "2026-11-30T13:57:51Z"
 ---
 
 # 霍雷祖修道院 / Hurezi Monastery

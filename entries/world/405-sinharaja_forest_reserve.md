@@ -14,7 +14,7 @@ year: "1988"
 criteria: "(ix)(x)"
 lat: 6.24
 lon: 80.28
-updated_at: "2026-11-23T13:00:51Z"
+updated_at: "2026-11-30T13:57:50Z"
 ---
 
 # 辛哈拉加森林保护区 / Sinharaja Forest Reserve

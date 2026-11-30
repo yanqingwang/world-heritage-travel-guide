@@ -14,7 +14,7 @@ year: "1994"
 criteria: "(i)(iii)(iv)"
 lat: 58.69995
 lon: 11.33641
-updated_at: "2026-11-23T13:00:51Z"
+updated_at: "2026-11-30T13:57:51Z"
 ---
 
 # 塔努姆的岩刻画 / Rock Carvings in Tanum

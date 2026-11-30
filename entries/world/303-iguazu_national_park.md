@@ -14,7 +14,7 @@ year: "1984"
 criteria: "(vii)(x)"
 lat: -25.666666666
 lon: -54.4
-updated_at: "2026-11-23T13:00:51Z"
+updated_at: "2026-11-30T13:57:50Z"
 ---
 
 # 伊瓜苏国家公园 / Iguazu National Park

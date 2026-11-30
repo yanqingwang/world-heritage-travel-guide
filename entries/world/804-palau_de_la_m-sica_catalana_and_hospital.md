@@ -14,7 +14,7 @@ year: "1997"
 criteria: "(i)(ii)(iv)"
 lat: 41.38778
 lon: 2.175
-updated_at: "2026-11-23T13:00:53Z"
+updated_at: "2026-11-30T13:57:52Z"
 ---
 
 # 巴塞罗那的帕劳音乐厅及圣保罗医院 / Palau de la Música Catalana and Hospital de Sant Pau, Barcelona

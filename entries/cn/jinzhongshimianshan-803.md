@@ -13,7 +13,7 @@ province_en: "Shanxi"
 city_en: "Jinzhong"
 lat: 36.912044
 lon: 111.966208
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 晋中市绵山风景区 / Jinzhongshimianshanfeng Scenic Area

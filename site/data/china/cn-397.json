@@ -10,8 +10,8 @@
  "city_zh": "宿迁市",
  "city_en": "Suqian City",
  "name_zh": "宿迁市洪泽湖湿地景区",
- "name_en": "Hongze Lake",
- "name_en_source": "wikipedia",
+ "name_en": "Suqianshihongzehushidi Scenic Area",
+ "name_en_source": "pinyin",
  "slug": "suqianshihongzehushidi-397",
  "lat": 33.252125,
  "lon": 118.338694,
@@ -26,8 +26,8 @@
  "admission_source": "",
  "admission_checked_at": "2026-11-19",
  "intro_zh": "景区分为五大游览区，分别是以芦苇迷宫为代表的湿地文化体验区、以洪泽湖鱼族馆为代表的湿地科普互动区、以千荷园为代表的湿地植物展示区、以深呼吸通道为代表的湿地生态养生区以及以湿地度假村为代表的湿地度假休闲区。景区集观光旅游、生态休闲、科普教育、度假养生等为一体，现已成为华东地区具有代表性的生态湿地景区。",
- "intro_en": "Hongze Lake, previously romanized as Lake Hungtze or Hung-tse, is the fourth-largest freshwater lake in China. Although it is known to have existed from antiquity, it drastically increased in size during the Qing when the Yellow River—then still flowing south of Shandong—merged with the Huai. The increased sediment and flow combined to greatly expand the lake, swallowing the previous regional center of Sizhou and the Ming Zuling tombs. During the imperial and republican periods, the lake formed part of the border between Jiangsu and Anhui provinces but since 1955, border changes have put it entirely in Jiangsu, in the counties of Sihong and Siyang in Suqian Prefecture and Xuyi and Hongze in Huai'an Prefecture. Since the establishment of the People's Republic of China, the lake has generally decreased in size as more of its inflow has been diverted for irrigation.",
- "intro_en_source": "wikipedia",
+ "intro_en": "The scenic area is divided into five major tourist areas, namely the wetland cultural experience area represented by the reed maze, the wetland science interactive area represented by the Hongze Lake Fish Aquarium, the wetland plant display area represented by the Qianhe Garden, the wetland ecological health area represented by the deep breathing channel, and the wetland resort and leisure area represented by the wetland resort. The scenic spot integrates sightseeing, ecological leisure, popular science education, vacation and health care, etc., and has now become a representative ecological wetland scenic spot in East China.",
+ "intro_en_source": "machine_translation",
  "images": [],
  "web": "http://www.shhzhsd.cn",
  "booking": "http://www.shhzhsd.cn/sdmp/",
@@ -141,7 +141,6 @@
   "ja": true,
   "ko": true,
   "source": [
-   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -170,13 +169,9 @@
    "url": "https://lyfw.mct.gov.cn/site/special/home"
   },
   {
-   "name": "Wikipedia",
-   "url": "https://zh.wikipedia.org/wiki/洪泽湖"
-  },
-  {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-11-23T13:00:48Z"
+ "updated_at": "2026-11-30T13:57:47Z"
 }

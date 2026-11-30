@@ -13,7 +13,7 @@ province_en: "Hunan"
 city_en: "Yueyang City"
 lat: 29.383944
 lon: 113.101191
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 岳阳市岳阳楼-君山岛景区 / Yueyanglou Scenic Area

@@ -2,7 +2,7 @@
 id: "cn-26430"
 dataset: "china_5a"
 name_zh: "本溪市五女山景区"
-name_en: "Wunvshanzhan Scenic Area"
+name_en: "Benxishiwunvshan Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Liaoning"
 city_en: "Benxi City"
 lat: 41.332991
 lon: 125.419948
-updated_at: "2026-11-23T13:00:47Z"
+updated_at: "2026-11-30T13:57:46Z"
 ---
 
-# 本溪市五女山景区 / Wunvshanzhan Scenic Area
+# 本溪市五女山景区 / Benxishiwunvshan Scenic Area
 
 > 辽宁省 · 本溪市 · 主题乐园
 
@@ -54,5 +54,4 @@ Wunvshan Scenic Area is located on the right bank of the Hun River, 8 kilometers
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/五女山站)
 - [OpenStreetMap](https://www.openstreetmap.org/)

@@ -13,7 +13,7 @@ province_en: "Shandong"
 city_en: "Tai'an"
 lat: 36.210482
 lon: 117.136047
-updated_at: "2026-11-23T13:00:47Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 泰安市泰山景区 / Mount Tai
@@ -34,7 +34,7 @@ Mount Tai (Chinese: 泰山; pinyin: Tài Shān) or Taishan is a mountain of hist
 
 - ✈ **Jining Da'an Airport (JNG)** — 71.9 km
 - ✈ **Jinan Yaoqiang International Airport (TNA)** — 72.3 km
-- ✈ **Heze Mudan Airport (HZA)** — 168.1 km
+- ✈ **Zaozhuang Yiyun Airport (ZZH)** — 147.0 km
 - 🚄 **泰安** — 10.5 km
 - 🚉 **泰山** — 4.0 km
 - 🚉 **上高镇** — 4.9 km

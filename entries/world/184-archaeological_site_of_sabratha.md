@@ -14,7 +14,7 @@ year: "1982"
 criteria: "(iii)"
 lat: 32.80528
 lon: 12.485
-updated_at: "2026-11-23T13:00:50Z"
+updated_at: "2026-11-30T13:57:49Z"
 ---
 
 # 萨布拉塔考古遗址 / Archaeological Site of Sabratha

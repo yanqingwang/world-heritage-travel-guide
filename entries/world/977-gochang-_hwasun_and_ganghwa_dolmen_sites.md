@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(iii)"
 lat: 34.96667
 lon: 126.92917
-updated_at: "2026-11-23T13:00:53Z"
+updated_at: "2026-11-30T13:57:52Z"
 ---
 
 # 高昌、华森和江华的史前墓遗址 / Gochang, Hwasun and Ganghwa Dolmen Sites

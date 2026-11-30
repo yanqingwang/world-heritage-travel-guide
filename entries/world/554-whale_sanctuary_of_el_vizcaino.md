@@ -14,7 +14,7 @@ year: "1993"
 criteria: "(x)"
 lat: 27.79222222
 lon: -114.22777778
-updated_at: "2026-11-23T13:00:51Z"
+updated_at: "2026-11-30T13:57:51Z"
 ---
 
 # 埃尔比斯开诺鲸鱼禁渔区 / Whale Sanctuary of El Vizcaino

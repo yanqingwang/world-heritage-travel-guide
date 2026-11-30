@@ -13,7 +13,7 @@ province_en: "Jiangxi"
 city_en: "Pingxiang City"
 lat: 27.495319
 lon: 114.135944
-updated_at: "2026-11-23T13:00:47Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 萍乡市芦溪县萍乡武功山景区 / Wugong Mountains

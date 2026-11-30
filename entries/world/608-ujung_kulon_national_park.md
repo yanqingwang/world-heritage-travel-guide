@@ -14,7 +14,7 @@ year: "1991"
 criteria: "(vii)(x)"
 lat: -6.75
 lon: 105.333333333
-updated_at: "2026-11-23T13:00:52Z"
+updated_at: "2026-11-30T13:57:51Z"
 ---
 
 # 马戎格库龙国家公园 / Ujung Kulon National Park

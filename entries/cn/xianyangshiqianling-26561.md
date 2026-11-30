@@ -2,7 +2,7 @@
 id: "cn-26561"
 dataset: "china_5a"
 name_zh: "咸阳市乾陵景区"
-name_en: "Tangqianling Scenic Area"
+name_en: "Qianling Mausoleum"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Shaanxi"
 city_en: "Xianyang"
 lat: 34.574647
 lon: 108.226645
-updated_at: "2026-11-23T13:00:47Z"
+updated_at: "2026-11-30T13:57:46Z"
 ---
 
-# 咸阳市乾陵景区 / Tangqianling Scenic Area
+# 咸阳市乾陵景区 / Qianling Mausoleum
 
 > 陕西省 · 咸阳市 · 历史遗址
 
@@ -28,9 +28,7 @@ updated_at: "2026-11-23T13:00:47Z"
 
 ### English
 
-The Qianling Mausoleum was built during the prosperous Tang Dynasty. The mausoleum is large in scale and the architecture is magnificent and majestic. It can be called "the crown of all imperial mausoleums in the past". Among them, the ground floor buildings of the cemetery are modeled after Chang'an City, the capital of the Tang Dynasty, and are divided into three parts: the inner city, the outer city and the burial tomb area (equivalent to the palace city, imperial city and outer city of Chang'an City respectively). There were originally 378 buildings in the cemetery, including dedicated halls, side rooms, cloisters, and towers. After more than 1,300 years, the majestic ground-level buildings of Qianling Mausoleum no longer exist. Today, the most intact ones are the symmetrical rows of shrines on both sides of the Shinto outside the Suzaku Gate in the inner city. There are more than 100 large-scale and exquisite stone sculptures on display, among which the most famous ones include the wordless stele, the Shusheng Ji stele, the statues of sixty-one ministers, stone lions and other unique stone sculptures. Therefore, the Qianling Mausoleum is known as the "Open-air Stone Sculpture 
-
-*English introduction: machine translation.*
+The Qian Mausoleum (Chinese: 乾陵; pinyin: Qiánlíng) is a Tang dynasty (618–907) tomb site located in Qian County, Shaanxi Province, China, and is 85 km (53 mi) northwest of Xi'an. Built in 684 (with additional construction until 706), the tombs of the mausoleum complex house the remains of various members of the House of Li, the imperial family of the Tang dynasty. This includes Emperor Gaozong (r. 649–83), as well as his wife, Wu Zetian, who assumed the Tang throne and became China's only reigning female emperor from 690 to 705. The mausoleum is renowned for its many Tang dynasty stone statues located above ground and the mural paintings adorning the subterranean walls of the tombs. Besides the main tumulus mound and underground tomb of Emperor Gaozong and Wu Zetian, there are 17 smaller attendant tombs, or peizang mu. Presently, only five of these attendant tombs have been excavated by archaeologists, three belonging to members of the imperial family, one to a chancellor, and the other to a general of the left guard. The Shaanxi Administration of Cultural Heritage declared in 2012 that no further excavations would take place for at least 50 years.
 
 ## 交通 / Transport
 
@@ -49,7 +47,7 @@ The Qianling Mausoleum was built during the prosperous Tang Dynasty. The mausole
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh, en, ja
+- 可用语言 / Available: zh, en, ja, ko
 
 ## 来源 / Sources
 

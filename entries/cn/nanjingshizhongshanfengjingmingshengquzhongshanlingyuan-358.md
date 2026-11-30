@@ -2,7 +2,7 @@
 id: "cn-358"
 dataset: "china_5a"
 name_zh: "南京市钟山风景名胜区-中山陵园风景区"
-name_en: "Sun Yat-sen Mausoleum"
+name_en: "Nanjingshizhongshanfengjingmingshengqu-zhongshanlingyuanfeng Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Jiangsu"
 city_en: "Nanjing"
 lat: 32.061544
 lon: 118.860636
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
-# 南京市钟山风景名胜区-中山陵园风景区 / Sun Yat-sen Mausoleum
+# 南京市钟山风景名胜区-中山陵园风景区 / Nanjingshizhongshanfengjingmingshengqu-zhongshanlingyuanfeng Scenic Area
 
 > 江苏省 · 南京市 · 红色旅游
 
@@ -28,7 +28,9 @@ updated_at: "2026-11-23T13:00:48Z"
 
 ### English
 
-The Sun Yat-sen Mausoleum (Chinese: 中山陵; pinyin: Zhōngshān Líng) is situated at the foot of the second peak of Purple Mountain in Nanjing, Jiangsu, China. Construction of the tomb started in January 1926, shortly after Sun Yat-sen's death, and was finished in spring of 1929. The architect was Lü Yanzhi, who died shortly after it was finished. His representative and project partner was his close friend Huang Tanpu.
+Zhongshan Scenic Area is a famous scenic spot in China and one of the first batch of national-level scenic spots. Sun Yat-sen Mausoleum is the mausoleum of Sun Yat-sen, the founding father of the Republic of China and the forerunner of the Chinese democratic revolution. Its main buildings include archways, tomb passages, mausoleum gates, stone steps, stele pavilions, sacrificial halls, and tomb chambers.
+
+*English introduction: machine translation.*
 
 ## 交通 / Transport
 
@@ -51,10 +53,9 @@ The Sun Yat-sen Mausoleum (Chinese: 中山陵; pinyin: Zhōngshān Líng) is sit
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh, en, ja, ko
+- 可用语言 / Available: zh
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/中山陵)
 - [OpenStreetMap](https://www.openstreetmap.org/)

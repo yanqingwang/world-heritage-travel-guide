@@ -14,7 +14,7 @@ year: "2018"
 criteria: "(iii)"
 lat: 34.996581
 lon: 127.331118
-updated_at: "2026-11-23T13:00:56Z"
+updated_at: "2026-11-30T13:57:55Z"
 ---
 
 # 山寺，韩国佛教名山寺庙 / Sansa, Buddhist Mountain Monasteries in Korea

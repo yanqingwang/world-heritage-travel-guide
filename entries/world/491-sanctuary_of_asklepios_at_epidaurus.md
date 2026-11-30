@@ -14,7 +14,7 @@ year: "1988"
 criteria: "(i)(ii)(iii)(iv)(vi)"
 lat: 37.5986
 lon: 23.0744
-updated_at: "2026-11-23T13:00:51Z"
+updated_at: "2026-11-30T13:57:50Z"
 ---
 
 # 埃皮达鲁斯考古遗址 / Sanctuary of Asklepios at Epidaurus

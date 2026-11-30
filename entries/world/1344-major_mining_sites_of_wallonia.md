@@ -14,7 +14,7 @@ year: "2012"
 criteria: "(ii)(iv)"
 lat: 50.43527778
 lon: 3.838333333
-updated_at: "2026-11-23T13:00:55Z"
+updated_at: "2026-11-30T13:57:54Z"
 ---
 
 # 瓦隆主要矿业遗址 / Major Mining Sites of Wallonia

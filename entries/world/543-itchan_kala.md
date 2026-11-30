@@ -14,7 +14,7 @@ year: "1990"
 criteria: "(iii)(iv)(v)"
 lat: 41.377718
 lon: 60.359476
-updated_at: "2026-11-23T13:00:51Z"
+updated_at: "2026-11-30T13:57:50Z"
 ---
 
 # 伊钦•卡拉内城 / Itchan Kala

@@ -14,7 +14,7 @@ year: "2017"
 criteria: "(iii)(iv)"
 lat: -6.266666666
 lon: 14.25
-updated_at: "2026-11-23T13:00:55Z"
+updated_at: "2026-11-30T13:57:55Z"
 ---
 
 # 姆班扎剛果 / Mbanza Kongo, Vestiges of the Capital of the former Kingdom of Kongo

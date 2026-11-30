@@ -2,7 +2,7 @@
 id: "cn-26563"
 dataset: "china_5a"
 name_zh: "固原市六盘山红军长征旅游区"
-name_en: "Liupan Mountains"
+name_en: "Long March"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Ningxia"
 city_en: "Guyuan City"
 lat: 35.673415
 lon: 106.20037
-updated_at: "2026-11-23T13:00:47Z"
+updated_at: "2026-11-30T13:57:46Z"
 ---
 
-# 固原市六盘山红军长征旅游区 / Liupan Mountains
+# 固原市六盘山红军长征旅游区 / Long March
 
 > 宁夏回族自治区 · 固原市 · 红色旅游
 
@@ -28,7 +28,7 @@ updated_at: "2026-11-23T13:00:47Z"
 
 ### English
 
-The Liupan Mountains (Chinese: 六盘山; pinyin: Lìupán Shān) are a mountain range in northwestern China, located mostly in southern Ningxia Hui Autonomous Region. The range marks the southwestern boundary of the Ordos Basin. Its southern section is known as Mount Long (Chinese: 陇山; pinyin: Lǒng Shān), which strides southeast through eastern Gansu and western Shaanxi province before joining into the Qinling Mountains, giving rise to regional names like "Longxi" (陇西, lit. "west of Mount Long"), "Longdong" (陇东, "east of Mount Long", referring to the Jing River valley basin region around eastern Pingliang, southern Qingyang and northern Xianyang) and "Longnan" (陇南, "south of Mount Long"). It is the western boundary of the Guanzhong Plain, and is also the source of the Qian River (千河), a left tributary of the Wei River that flows through the prefectural city of Baoji.
+The Long March (Chinese: 长征; pinyin: Chángzhēng; lit. 'Long Expedition') was a military retreat by the Chinese Communist Party (CCP) and Chinese Red Army from advancing Kuomintang (KMT) National Revolutionary Army during the Chinese Civil War, occurring between October 1934 and October 1935. About 100,000 troops retreated from the Jiangxi Soviet and other bases to a new headquarters in Yan'an, Shaanxi, travelling approximately 10,000 kilometres (6,200 miles). About 8,000 troops ultimately survived the Long March. After the defeat of the Red Army in Chiang Kai-shek's Fifth Encirclement Campaign, on 10 October 1934 the CCP decided to abandon its Jiangxi Soviet and headquarters in Ruijin, Jiangxi. The First Front Red Army of some 86,000 troops headed west, traveling over the rugged terrain of China's western provinces, including eastern Tibet. The Red Army broke several of Chiang's blockades with heavy losses, and by the time it crossed the Xiang River on 1 December had only 36,000 men left. Its leaders, including Comintern military adviser Otto Braun and Moscow-trained Bo Gu, decided to take the troops through Hunan, but Chiang set up defenses to block their way. Mao Zedong, who was 
 
 ## 交通 / Transport
 
@@ -49,10 +49,10 @@ The Liupan Mountains (Chinese: 六盘山; pinyin: Lìupán Shān) are a mountain
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh, en, ja
+- 可用语言 / Available: zh, en, ja, ko
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/六盘山)
+- [Wikipedia](https://zh.wikipedia.org/wiki/长征)
 - [OpenStreetMap](https://www.openstreetmap.org/)

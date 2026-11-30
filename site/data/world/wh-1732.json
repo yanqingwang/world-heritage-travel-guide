@@ -27,9 +27,9 @@
  "local_lang": "vi",
  "local_lang_name": "Vietnamese",
  "slug": "1732-yen_tu-vinh_nghiem-con_son,_kiep_bac_com",
- "lat": 21.0768,
- "lon": 106.719,
- "coord_accuracy": "site",
+ "lat": 21.1617,
+ "lon": 106.7171,
+ "coord_accuracy": "wikipedia",
  "category": "Cultural",
  "category_zh": "文化遗产",
  "category_en": "Cultural",
@@ -74,7 +74,7 @@
     "lat": 20.817428,
     "lon": 106.724315,
     "type": "large_airport",
-    "distance_km": 28.8,
+    "distance_km": 38.3,
     "name_zh": "吉碑國際機場"
    },
    {
@@ -85,7 +85,7 @@
     "lat": 21.120693,
     "lon": 107.41539,
     "type": "medium_airport",
-    "distance_km": 72.4,
+    "distance_km": 72.6,
     "name_zh": "云屯国际机场"
    },
    {
@@ -96,11 +96,11 @@
     "lat": 21.221201,
     "lon": 105.806999,
     "type": "large_airport",
-    "distance_km": 95.9,
+    "distance_km": 94.6,
     "name_zh": "內排國際機場"
    }
   ],
-  "nearest_airport_km": 28.8,
+  "nearest_airport_km": 38.3,
   "distance_beijing_km": 2337.4,
   "ferry_terminals": [],
   "railway_stations": []
@@ -177,5 +177,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-23T13:00:56Z"
+ "updated_at": "2026-11-30T13:57:56Z"
 }

@@ -2,7 +2,7 @@
 id: "cn-1436"
 dataset: "china_5a"
 name_zh: "石家庄市西柏坡景区"
-name_en: "Xibaipojinianguan Scenic Area"
+name_en: "Zouchuxibaipo Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Hebei"
 city_en: "Shijiazhuang"
 lat: 38.345935
 lon: 113.950648
-updated_at: "2026-11-23T13:00:47Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
-# 石家庄市西柏坡景区 / Xibaipojinianguan Scenic Area
+# 石家庄市西柏坡景区 / Zouchuxibaipo Scenic Area
 
 > 河北省 · 石家庄市 · 红色旅游
 
@@ -54,5 +54,5 @@ Xibaipo was once the seat of the Central Committee of the Communist Party of Chi
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/西柏坡纪念馆)
+- [Wikipedia](https://zh.wikipedia.org/wiki/走出西柏坡)
 - [OpenStreetMap](https://www.openstreetmap.org/)

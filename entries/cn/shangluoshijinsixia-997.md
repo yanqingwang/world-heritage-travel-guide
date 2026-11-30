@@ -13,7 +13,7 @@ province_en: "Shaanxi"
 city_en: "Shangluo"
 lat: 33.456314
 lon: 110.585101
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 商洛市金丝峡景区 / Jinsixia Scenic Area

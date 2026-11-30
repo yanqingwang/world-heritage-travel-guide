@@ -2,7 +2,7 @@
 id: "cn-26431"
 dataset: "china_5a"
 name_zh: "松原市前郭查干湖景区"
-name_en: "Chagan Lake (China)"
+name_en: "Songyuanshiqianguochaganhu Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Jilin"
 city_en: "Songyuan City"
 lat: 45.210503
 lon: 124.441599
-updated_at: "2026-11-23T13:00:47Z"
+updated_at: "2026-11-30T13:57:46Z"
 ---
 
-# 松原市前郭查干湖景区 / Chagan Lake (China)
+# 松原市前郭查干湖景区 / Songyuanshiqianguochaganhu Scenic Area
 
 > 吉林省 · 松原市 · 自然风光
 
@@ -28,7 +28,9 @@ updated_at: "2026-11-23T13:00:47Z"
 
 ### English
 
-Chagan Lake (Chinese: 查干湖; pinyin: chágān hú) is a lake in Jilin, China. The name "Chagan" is from Mongolian (ᠴᠠᠭᠠᠨᠨᠠᠭᠤᠷ, transliteration: Chaɣan naɣur, Cyrillic Mongolian: цагаан нуур, transliteration MNS: tsagaan nuur), meaning white / pure lake). It is often referred to as the Sacred Lake or Holy Water Lake (simplified Chinese: 圣水湖; traditional Chinese: 聖水湖; pinyin: shèngshuǐ hú) by local people. The lake is known for its traditional winter fishing, featuring a technique which dates back to prehistoric times.
+Chagan Lake, "Chagan Nur" in Mongolian, means white holy lake. It is located in the former Gorros Mongolian Autonomous County in the northwest of Jilin Province. It is in the water network area where the Nen River and the Huolin River meet. It is 37 kilometers long from north to south and 17 kilometers wide from east to west. It has a total area of ​​500 square kilometers and an average annual water storage capacity of 700 million cubic meters. It is one of the top ten freshwater lakes in the country and the largest inland lake in Jilin Province. There are 239 species of birds in 16 orders, 47 families, etc. in the lake area. There are 9 species of red-crowned cranes, white-headed cranes, and oriental white storks under national first-level protection, and 35 species such as black-faced spoonbills, gray cranes, and sparrow hawks under national second-level protection.
+
+*English introduction: machine translation.*
 
 ## 交通 / Transport
 
@@ -47,10 +49,9 @@ Chagan Lake (Chinese: 查干湖; pinyin: chágān hú) is a lake in Jilin, China
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh, en, ja, ko
+- 可用语言 / Available: zh
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/查干湖)
 - [OpenStreetMap](https://www.openstreetmap.org/)

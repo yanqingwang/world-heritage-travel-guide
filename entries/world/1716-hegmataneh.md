@@ -14,7 +14,7 @@ year: "2024"
 criteria: "(ii)(iii)"
 lat: 34.8065
 lon: 48.516247
-updated_at: "2026-11-23T13:00:56Z"
+updated_at: "2026-11-30T13:57:56Z"
 ---
 
 # 埃克巴坦那 / Hegmataneh

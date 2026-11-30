@@ -10,8 +10,8 @@
  "city_zh": "南京市",
  "city_en": "Nanjing",
  "name_zh": "南京市钟山风景名胜区-中山陵园风景区",
- "name_en": "Sun Yat-sen Mausoleum",
- "name_en_source": "wikipedia",
+ "name_en": "Nanjingshizhongshanfengjingmingshengqu-zhongshanlingyuanfeng Scenic Area",
+ "name_en_source": "pinyin",
  "slug": "nanjingshizhongshanfengjingmingshengquzhongshanlingyuan-358",
  "lat": 32.061544,
  "lon": 118.860636,
@@ -26,8 +26,8 @@
  "admission_source": "景区公告/政府发布（2026-11 核验）",
  "admission_checked_at": "2026-11-19",
  "intro_zh": "钟山风景名胜区是中国著名的风景游览胜地、首批国家级风景名胜区之一。中山陵是中华民国国父、中国民主革命先行者孙中山的陵墓，主要建筑有牌坊、墓道、陵门、石阶、碑亭、祭堂和墓室等。",
- "intro_en": "The Sun Yat-sen Mausoleum (Chinese: 中山陵; pinyin: Zhōngshān Líng) is situated at the foot of the second peak of Purple Mountain in Nanjing, Jiangsu, China. Construction of the tomb started in January 1926, shortly after Sun Yat-sen's death, and was finished in spring of 1929. The architect was Lü Yanzhi, who died shortly after it was finished. His representative and project partner was his close friend Huang Tanpu.",
- "intro_en_source": "wikipedia",
+ "intro_en": "Zhongshan Scenic Area is a famous scenic spot in China and one of the first batch of national-level scenic spots. Sun Yat-sen Mausoleum is the mausoleum of Sun Yat-sen, the founding father of the Republic of China and the forerunner of the Chinese democratic revolution. Its main buildings include archways, tomb passages, mausoleum gates, stone steps, stele pavilions, sacrificial halls, and tomb chambers.",
+ "intro_en_source": "machine_translation",
  "images": [],
  "web": "http://www.zschina.org.cn/index.html",
  "booking": "",
@@ -159,11 +159,10 @@
  "hotels_nearby_30km": 168,
  "info_languages": {
   "zh": true,
-  "en": true,
-  "ja": true,
-  "ko": true,
+  "en": false,
+  "ja": false,
+  "ko": false,
   "source": [
-   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -182,7 +181,7 @@
   "voltage": "220V/50Hz"
  },
  "foreign_visitors": {
-  "status": "likely_open",
+  "status": "unknown",
   "note_zh": "中国 5A 景区通常对境外游客开放；部分景区需护照实名预约，出行前请以官网为准。",
   "note_en": "Most 5A sites admit international visitors; passport-based reservations may be required. Check the official site before travelling."
  },
@@ -192,13 +191,9 @@
    "url": "https://lyfw.mct.gov.cn/site/special/home"
   },
   {
-   "name": "Wikipedia",
-   "url": "https://zh.wikipedia.org/wiki/中山陵"
-  },
-  {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-11-23T13:00:48Z"
+ "updated_at": "2026-11-30T13:57:47Z"
 }

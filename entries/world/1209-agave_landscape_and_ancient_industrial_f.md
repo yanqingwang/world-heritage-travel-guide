@@ -14,7 +14,7 @@ year: "2006"
 criteria: "(ii)(iv)(v)(vi)"
 lat: 20.628286
 lon: -103.769989
-updated_at: "2026-11-23T13:00:54Z"
+updated_at: "2026-11-30T13:57:53Z"
 ---
 
 # 龙舌兰景观和特基拉的古代工业设施 / Agave Landscape and Ancient Industrial Facilities of Tequila

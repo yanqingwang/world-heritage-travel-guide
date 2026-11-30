@@ -14,7 +14,7 @@ year: "1996"
 criteria: "(iv)(vi)"
 lat: 47.552777777
 lon: 17.761111111
-updated_at: "2026-11-23T13:00:52Z"
+updated_at: "2026-11-30T13:57:51Z"
 ---
 
 # 潘诺恩哈尔姆千年修道院及其自然环境 / Millenary Benedictine Abbey of Pannonhalma and its Natural Environment

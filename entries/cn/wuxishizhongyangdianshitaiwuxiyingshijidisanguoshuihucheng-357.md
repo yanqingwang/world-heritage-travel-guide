@@ -2,7 +2,7 @@
 id: "cn-357"
 dataset: "china_5a"
 name_zh: "无锡市中央电视台无锡影视基地三国水浒城景区"
-name_en: "Wuxiyingshijidi Scenic Area"
+name_en: "Wuxishizhongyangdianshitaiwuxiyingshijidisanguoshuihucheng Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Jiangsu"
 city_en: "Wuxi"
 lat: 31.481725
 lon: 120.239237
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
-# 无锡市中央电视台无锡影视基地三国水浒城景区 / Wuxiyingshijidi Scenic Area
+# 无锡市中央电视台无锡影视基地三国水浒城景区 / Wuxishizhongyangdianshitaiwuxiyingshijidisanguoshuihucheng Scenic Area
 
 > 江苏省 · 无锡市 · 自然风光
 
@@ -60,5 +60,4 @@ CCTV Wuxi Film and Television Base is China's first large-scale film and televis
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/无锡影视基地)
 - [OpenStreetMap](https://www.openstreetmap.org/)

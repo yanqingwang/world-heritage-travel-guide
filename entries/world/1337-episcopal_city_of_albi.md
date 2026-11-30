@@ -14,7 +14,7 @@ year: "2010"
 criteria: "(iv)(v)"
 lat: 43.9283
 lon: 2.1425
-updated_at: "2026-11-23T13:00:55Z"
+updated_at: "2026-11-30T13:57:54Z"
 ---
 
 # 阿尔比市的主教旧城 / Episcopal City of Albi

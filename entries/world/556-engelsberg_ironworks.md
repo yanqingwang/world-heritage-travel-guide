@@ -14,7 +14,7 @@ year: "1993"
 criteria: "(iv)"
 lat: 59.969166666
 lon: 16.010277777
-updated_at: "2026-11-23T13:00:51Z"
+updated_at: "2026-11-30T13:57:51Z"
 ---
 
 # 恩格尔斯堡铁矿工场 / Engelsberg Ironworks

@@ -12,9 +12,9 @@ tier: "full"
 category: "Cultural"
 year: "2014"
 criteria: "(ii)(iii)(iv)"
-lat: 51.777778
-lon: 9.41
-updated_at: "2026-11-23T13:00:55Z"
+lat: 51.7786109
+lon: 9.4091351
+updated_at: "2026-11-30T13:57:55Z"
 ---
 
 # 科尔维修道院西部建筑 / Carolingian Westwork and Civitas Corvey
@@ -61,9 +61,9 @@ Corvey (auch Corvei, Korvei, Korvey; mittellateinisch Corbeia nova) ist eine ehe
 
 ## 交通 / Transport
 
-- ✈ **Kassel Airport (KSF)** — 40.0 km
+- ✈ **Kassel Airport (KSF)** — 40.1 km
 - ✈ **Paderborn Lippstadt Airport (PAD)** — 57.6 km
-- ✈ **Hannover Airport (HAJ)** — 78.3 km
+- ✈ **Hannover Airport (HAJ)** — 78.2 km
 - 🚉 **Holzminden** — 5.6 km
 - 🚉 **Höxter-Ottbergen** — 10.3 km
 - 🚉 **Lauenförde-Beverungen** — 13.3 km

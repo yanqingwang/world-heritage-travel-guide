@@ -27,8 +27,8 @@
  "local_lang": "de",
  "local_lang_name": "German",
  "slug": "687-völklingen_ironworks",
- "lat": 49.25056,
- "lon": 6.84528,
+ "lat": 49.248872222,
+ "lon": 6.8438,
  "coord_accuracy": "site",
  "category": "Cultural",
  "category_zh": "文化遗产",
@@ -98,7 +98,7 @@
     "lat": 49.214545,
     "lon": 7.109735,
     "type": "medium_airport",
-    "distance_km": 19.6,
+    "distance_km": 19.7,
     "name_zh": "萨尔布吕肯机场"
    },
    {
@@ -109,7 +109,7 @@
     "lat": 48.982101,
     "lon": 6.25132,
     "type": "medium_airport",
-    "distance_km": 52.5,
+    "distance_km": 52.3,
     "name_zh": "梅斯-南錫-洛林機場"
    },
    {
@@ -120,11 +120,11 @@
     "lat": 49.626845,
     "lon": 6.212134,
     "type": "large_airport",
-    "distance_km": 62.0,
+    "distance_km": 62.1,
     "name_zh": "卢森堡－芬德尔国际机场"
    }
   ],
-  "nearest_airport_km": 19.6,
+  "nearest_airport_km": 19.7,
   "distance_beijing_km": 7926.5,
   "ferry_terminals": [
    {
@@ -339,5 +339,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-23T13:00:52Z"
+ "updated_at": "2026-11-30T13:57:51Z"
 }

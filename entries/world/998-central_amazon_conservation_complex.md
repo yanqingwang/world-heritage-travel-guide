@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(ix)(x)"
 lat: -2.33333
 lon: -62.0083
-updated_at: "2026-11-23T13:00:53Z"
+updated_at: "2026-11-30T13:57:53Z"
 ---
 
 # 亚马逊河中心综合保护区 / Central Amazon Conservation Complex

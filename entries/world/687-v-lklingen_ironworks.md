@@ -12,9 +12,9 @@ tier: "full"
 category: "Cultural"
 year: "1994"
 criteria: "(ii)(iv)"
-lat: 49.25056
-lon: 6.84528
-updated_at: "2026-11-23T13:00:52Z"
+lat: 49.248872222
+lon: 6.8438
+updated_at: "2026-11-30T13:57:51Z"
 ---
 
 # 弗尔克林根钢铁厂 / Völklingen Ironworks
@@ -61,9 +61,9 @@ Die Völklinger Hütte ist ein 1873 gegründetes ehemaliges Eisenwerk in der saa
 
 ## 交通 / Transport
 
-- ✈ **Saarbrücken Airport (SCN)** — 19.6 km
-- ✈ **Metz-Nancy-Lorraine Airport (ETZ)** — 52.5 km
-- ✈ **Luxembourg-Findel International Airport (LUX)** — 62.0 km
+- ✈ **Saarbrücken Airport (SCN)** — 19.7 km
+- ✈ **Metz-Nancy-Lorraine Airport (ETZ)** — 52.3 km
+- ✈ **Luxembourg-Findel International Airport (LUX)** — 62.1 km
 - 🚉 **Völklingen** — 0.3 km
 - 🚉 **Luisenthal (Saar)** — 4.3 km
 - 🚉 **Bous (Saar)** — 4.8 km

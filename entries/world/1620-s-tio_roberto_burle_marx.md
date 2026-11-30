@@ -14,7 +14,7 @@ year: "2021"
 criteria: "(ii)(iv)"
 lat: -23.02385
 lon: -43.54474
-updated_at: "2026-11-23T13:00:56Z"
+updated_at: "2026-11-30T13:57:55Z"
 ---
 
 # 罗伯托·布雷·马克思庄园 / Sítio Roberto Burle Marx

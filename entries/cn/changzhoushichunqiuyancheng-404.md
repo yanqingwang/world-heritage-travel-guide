@@ -2,7 +2,7 @@
 id: "cn-404"
 dataset: "china_5a"
 name_zh: "常州市春秋淹城旅游区"
-name_en: "Chunqiu Yancheng"
+name_en: "Changzhoushichunqiuyancheng Tourist Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Jiangsu"
 city_en: "Changzhou"
 lat: 31.7109
 lon: 119.926847
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
-# 常州市春秋淹城旅游区 / Chunqiu Yancheng
+# 常州市春秋淹城旅游区 / Changzhoushichunqiuyancheng Tourist Area
 
 > 江苏省 · 常州市 · 主题乐园
 
@@ -28,7 +28,9 @@ updated_at: "2026-11-23T13:00:48Z"
 
 ### English
 
-Chunqiu Yancheng is the remains of an ancient city from the Spring and Autumn period. It is now rebuilt and displayed as a tourist attraction rated as an AAAAA site, the highest official tourism rating. Changzhou Spring and Autumn Yancheng site is located in Wujin, the southern suburb of Changzhou, about 15 minutes away by car. Yancheng was surrounded by three rivers inside and outside. From the inside to the outside, the city, the city river, the inner city, the inner city river, the outer city, the outer city river, three cities, and three rivers. This architectural form is unique among the ancient city ruins in China. Most ancient cities have one city and one river, and a few have two cities and one river or two cities and two rivers. The site currently consists of three concentric artificial rivers that once surrounded the village. Around 2007, construction was being finished on shops and a museum in traditional style catering to the many tourists that come to Yancheng each year. With much of the original site now covered in grass with many remaining trees, it is most popular with Changzhou locals as a historical theme amusement park.
+China Spring and Autumn Yancheng Tourist Area is the most complete and unique above-ground city ruins of the Spring and Autumn Period in China. The tourist area is divided into five major areas: Spring and Autumn Yancheng Ruins, Yancheng Spring and Autumn Paradise, Yancheng Wildlife World, Yancheng Traditional Commercial Neighborhoods and Yancheng Baolin Temple. In 1988, the Yancheng site was listed as a national key cultural relic protection unit.
+
+*English introduction: machine translation.*
 
 ## 交通 / Transport
 
@@ -59,5 +61,4 @@ Chunqiu Yancheng is the remains of an ancient city from the Spring and Autumn pe
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/淹城遗址)
 - [OpenStreetMap](https://www.openstreetmap.org/)

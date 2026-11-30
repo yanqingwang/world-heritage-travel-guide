@@ -14,7 +14,7 @@ year: "1985"
 criteria: "(iii)"
 lat: -9.592775
 lon: -77.178452777
-updated_at: "2026-11-23T13:00:51Z"
+updated_at: "2026-11-30T13:57:50Z"
 ---
 
 # 夏文考古遗址 / Chavin (Archaeological Site)

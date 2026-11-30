@@ -13,7 +13,7 @@ province_en: "Yunnan"
 city_en: "Baoshan"
 lat: 24.953077
 lon: 98.447149
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 保山市火山热海旅游区 / Baoshanshihuoshanrehai Tourist Area

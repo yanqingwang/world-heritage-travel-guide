@@ -14,7 +14,7 @@ year: "2019"
 criteria: "(v)(x)"
 lat: -23.0186
 lon: -44.6854
-updated_at: "2026-11-23T13:00:55Z"
+updated_at: "2026-11-30T13:57:54Z"
 ---
 
 # 帕拉蒂和格兰德岛-文化与生物多样性 / Paraty and Ilha Grande – Culture and Biodiversity

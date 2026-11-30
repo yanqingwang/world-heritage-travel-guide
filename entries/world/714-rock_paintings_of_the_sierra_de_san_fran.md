@@ -14,7 +14,7 @@ year: "1993"
 criteria: "(i)(iii)"
 lat: 27.655555555
 lon: -112.916111111
-updated_at: "2026-11-23T13:00:52Z"
+updated_at: "2026-11-30T13:57:51Z"
 ---
 
 # 圣弗兰西斯科山脉岩画 / Rock Paintings of the Sierra de San Francisco

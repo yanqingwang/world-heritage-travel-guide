@@ -14,7 +14,7 @@ year: "1996"
 criteria: "(i)(iv)"
 lat: 48.18667
 lon: 16.31333
-updated_at: "2026-11-23T13:00:52Z"
+updated_at: "2026-11-30T13:57:52Z"
 ---
 
 # 申布伦宫殿和花园 / Palace and Gardens of Schönbrunn

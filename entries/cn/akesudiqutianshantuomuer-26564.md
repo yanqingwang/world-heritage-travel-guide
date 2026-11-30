@@ -13,7 +13,7 @@ province_en: "Xinjiang"
 city_en: "Aksu Prefecture"
 lat: 41.725426
 lon: 80.558971
-updated_at: "2026-11-23T13:00:47Z"
+updated_at: "2026-11-30T13:57:46Z"
 ---
 
 # 阿克苏地区天山托木尔景区 / Akesudiqutianshantuomuer Scenic Area
@@ -52,5 +52,4 @@ The Aksu region, with its magnificent natural scenery, has the highest peak in t
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/阿克苏地区柯柯牙纪念馆)
 - [OpenStreetMap](https://www.openstreetmap.org/)

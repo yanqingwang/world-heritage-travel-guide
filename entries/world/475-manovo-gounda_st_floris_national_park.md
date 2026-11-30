@@ -14,7 +14,7 @@ year: "1988"
 criteria: "(ix)(x)"
 lat: 8.5
 lon: 21.5
-updated_at: "2026-11-23T13:00:51Z"
+updated_at: "2026-11-30T13:57:50Z"
 ---
 
 # 马诺沃贡达圣绅罗里斯国家公园 / Manovo-Gounda St Floris National Park

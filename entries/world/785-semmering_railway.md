@@ -14,7 +14,7 @@ year: "1998"
 criteria: "(ii)(iv)"
 lat: 47.643
 lon: 15.831
-updated_at: "2026-11-23T13:00:52Z"
+updated_at: "2026-11-30T13:57:52Z"
 ---
 
 # 塞默灵铁路 / Semmering Railway

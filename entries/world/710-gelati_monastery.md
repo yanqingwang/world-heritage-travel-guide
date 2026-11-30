@@ -14,7 +14,7 @@ year: "1994"
 criteria: "(iv)"
 lat: 42.294722222
 lon: 42.768055555
-updated_at: "2026-11-23T13:00:52Z"
+updated_at: "2026-11-30T13:57:51Z"
 ---
 
 # 格拉蒂修道院 / Gelati Monastery

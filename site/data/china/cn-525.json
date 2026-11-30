@@ -10,8 +10,8 @@
  "city_zh": "丽江市",
  "city_en": "Lijiang",
  "name_zh": "丽江市丽江古城景区",
- "name_en": "Lijianggucheng Scenic Area",
- "name_en_source": "pinyin",
+ "name_en": "Old Town of Lijiang",
+ "name_en_source": "wikipedia",
  "slug": "lijiangshilijianggucheng-525",
  "lat": 26.871365,
  "lon": 100.248143,
@@ -26,8 +26,8 @@
  "admission_source": "",
  "admission_checked_at": "2026-11-19",
  "intro_zh": "丽江古城是中国四大古城之一，被列入“世界文化遗产名录”。丽江古城是一座没有城墙的古城，主要由古街、古桥、木府、各种古建筑组成，这里有着多彩的地方民族习俗和娱乐活动包括别具特色的纳西古乐、东巴仪式、占卜文化、古镇酒吧以及纳西族火把节等。",
- "intro_en": "Lijiang Old Town is one of the four ancient cities in China and is included in the \"World Cultural Heritage List\". Lijiang Old Town is an ancient city without city walls. It is mainly composed of ancient streets, ancient bridges, wooden mansions, and various ancient buildings. It has colorful local ethnic customs and entertainment activities, including unique Naxi ancient music, Dongba rituals, divination culture, ancient town bars, and the Naxi Torch Festival.",
- "intro_en_source": "machine_translation",
+ "intro_en": "Dayan (Chinese: 大研), commonly called the Old Town of Lijiang (simplified Chinese: 丽江古城; traditional Chinese: 麗江古城) is the historical center of Lijiang City, in Yunnan, China. It is a UNESCO World Heritage Site.",
+ "intro_en_source": "wikipedia",
  "images": [],
  "web": "https://ljgc517.com/",
  "booking": "https://ljgc517.com/",
@@ -42,7 +42,7 @@
     "lon": 100.244944,
     "type": "large_airport",
     "distance_km": 21.6,
-    "name_zh": "丽江三义机场"
+    "name_zh": "丽江三义国际机场"
    },
    {
     "name": "Ninglang Luguhu Airport",
@@ -156,13 +156,14 @@
    "source": "OpenStreetMap"
   }
  ],
- "hotels_nearby_30km": 122,
+ "hotels_nearby_30km": 0,
  "info_languages": {
   "zh": true,
-  "en": false,
-  "ja": false,
-  "ko": false,
+  "en": true,
+  "ja": true,
+  "ko": true,
   "source": [
+   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -181,7 +182,7 @@
   "voltage": "220V/50Hz"
  },
  "foreign_visitors": {
-  "status": "unknown",
+  "status": "likely_open",
   "note_zh": "中国 5A 景区通常对境外游客开放；部分景区需护照实名预约，出行前请以官网为准。",
   "note_en": "Most 5A sites admit international visitors; passport-based reservations may be required. Check the official site before travelling."
  },
@@ -199,5 +200,5 @@
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-11-23T13:00:48Z"
+ "updated_at": "2026-11-30T13:57:47Z"
 }

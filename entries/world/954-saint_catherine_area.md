@@ -14,7 +14,7 @@ year: "2002"
 criteria: "(i)(iii)(iv)(vi)"
 lat: 28.55623
 lon: 33.97543
-updated_at: "2026-11-23T13:00:53Z"
+updated_at: "2026-11-30T13:57:52Z"
 ---
 
 # 圣卡特琳娜地区 / Saint Catherine Area

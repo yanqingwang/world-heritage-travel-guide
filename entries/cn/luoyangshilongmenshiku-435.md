@@ -13,7 +13,7 @@ province_en: "Henan"
 city_en: "Luoyang"
 lat: 34.567674
 lon: 112.484359
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 洛阳市龙门石窟景区 / Longmen Grottoes
@@ -28,7 +28,7 @@ updated_at: "2026-11-23T13:00:48Z"
 
 ### English
 
-The Longmen Grottoes (simplified Chinese: 龙门石窟; traditional Chinese: 龍門石窟; pinyin: Lóngmén Shíkū; lit. 'Dragon's Gate Grottoes') or Longmen Caves are some of the finest examples of Chinese Buddhist art. Housing tens of thousands of statues of Shakyamuni Buddha and his disciples, they are located 12 kilometres (7.5 mi) south of present-day Luoyang in Henan province, China. The images, many once painted, were carved as outside rock reliefs and inside artificial caves excavated from the limestone cliffs of the Xiangshan (香山) and Longmenshan, running east and west. The Yi River flows northward between them and the area used to be called Yique (伊阙; 'The Gate of the Yi River'). The alternative name of "Dragon's Gate Grottoes" derives from the resemblance of the two hills that check the flow of the Yi River to the typical "Chinese gate towers" that once marked the entrance to Luoyang from the south. There are as many as 100,000 statues within the 2,345 caves, ranging from 1 inch (25 mm) to 57 feet (17 m) in height. The area also contains nearly 2,500 stelae and inscriptions, hence the name "Forest of Ancient Stelae", as well as over sixty Buddhist pagodas. Situated in a scenic natural env
+The Longmen Grottoes (simplified Chinese: 龙门石窟; traditional Chinese: 龍門石窟; pinyin: Lóngmén Shíkū; lit. 'Dragon's Gate Grottoes') or Longmen Caves are some of the finest examples of Chinese Buddhist art. Housing tens of thousands of statues of Shakyamuni Buddha and his disciples, they are located 12 kilometres (7.5 mi) south of present-day Luoyang in Henan province, China (not to be confused with caves of the same name located near Kunming, Yunnan Province). The images, many once painted, were carved as outside rock reliefs and inside artificial caves excavated from the limestone cliffs of the Xiangshan (香山) and Longmenshan, running east and west. The Yi River flows northward between them and the area used to be called Yique (伊阙; 'The Gate of the Yi River'). The alternative name of "Dragon's Gate Grottoes" derives from the resemblance of the two hills that check the flow of the Yi River to the typical "Chinese gate towers" that once marked the entrance to Luoyang from the south. There are as many as 100,000 statues within the 2,345 caves, ranging from 1 inch (25 mm) to 57 feet (17 m) in height. The area also contains nearly 2,500 stelae and inscriptions, hence the name "Forest of An
 
 ## 交通 / Transport
 

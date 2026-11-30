@@ -12,9 +12,9 @@ tier: "basic"
 category: "Cultural"
 year: "1993"
 criteria: "(ii)(iv)"
-lat: 49.891666666667
-lon: 10.891666666667
-updated_at: "2026-11-23T13:00:52Z"
+lat: 49.894085
+lon: 10.889553888
+updated_at: "2026-11-30T13:57:51Z"
 ---
 
 # 班贝格城 / Town of Bamberg
@@ -55,8 +55,8 @@ From the 10th century onwards, this town became an important link with the Slav 
 
 ## 交通 / Transport
 
-- ✈ **Nuremberg Airport (NUE)** — 45.7 km
-- ✈ **Erfurt-Weimar Airport (ERF)** — 120.9 km
+- ✈ **Nuremberg Airport (NUE)** — 46.0 km
+- ✈ **Erfurt-Weimar Airport (ERF)** — 120.7 km
 - ✈ **Karlovy Vary Airport (KLV)** — 148.6 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7683.7 km**
 

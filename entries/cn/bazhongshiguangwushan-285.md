@@ -13,7 +13,7 @@ province_en: "Sichuan"
 city_en: "Bazhong City"
 lat: 32.720751
 lon: 106.866943
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 巴中市光雾山旅游景区 / Bazhongdongzhan Scenic Area

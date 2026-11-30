@@ -13,7 +13,7 @@ province_en: "Chongqing"
 city_en: "Wushan County"
 lat: 31.086327
 lon: 109.894762
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 小三峡-小小三峡旅游区 / Xiaosanxiadaqiao Tourist Area

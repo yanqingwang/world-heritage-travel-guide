@@ -14,7 +14,7 @@ year: "2026"
 criteria: "(iii)"
 lat: 32.266666666
 lon: 35.183333333
-updated_at: "2026-11-23T13:00:57Z"
+updated_at: "2026-11-30T13:57:56Z"
 ---
 
 # 塞巴斯蒂亚 / Sebastia

@@ -1,7 +1,7 @@
 ---
 id: "wh-1438"
 dataset: "unesco"
-name_zh: "长安名胜群"
+name_zh: "长安景观综合体"
 name_en: "Trang An Landscape Complex"
 name_local: "Quần thể danh thắng Tràng An"
 country: "VN"
@@ -12,12 +12,12 @@ tier: "full"
 category: "Mixed"
 year: "2014"
 criteria: "(v)(vii)(viii)"
-lat: 20.2557
-lon: 105.9156
-updated_at: "2026-11-23T13:00:55Z"
+lat: 20.256667
+lon: 105.896389
+updated_at: "2026-11-30T13:57:54Z"
 ---
 
-# 长安名胜群 / Trang An Landscape Complex
+# 长安景观综合体 / Trang An Landscape Complex
 
 > 越南 · 混合遗产
 
@@ -61,9 +61,9 @@ Quần thể danh thắng Tràng An là một vùng du lịch tổng hợp gồm
 
 ## 交通 / Transport
 
-- ✈ **Tho Xuan Airport (THD)** — 61.1 km
-- ✈ **Cat Bi International Airport (HPH)** — 104.8 km
-- ✈ **Noi Bai International Airport (HAN)** — 108.0 km
+- ✈ **Tho Xuan Airport (THD)** — 59.7 km
+- ✈ **Cat Bi International Airport (HPH)** — 106.4 km
+- ✈ **Noi Bai International Airport (HAN)** — 107.7 km
 - 🚉 **Ninh Bình** — 6.3 km
 - 🚉 **Cầu Yên** — 7.8 km
 - 🚉 **Ghềnh** — 9.9 km

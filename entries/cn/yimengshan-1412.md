@@ -13,7 +13,7 @@ province_en: "Shandong"
 city_en: "Linyi"
 lat: 35.567217
 lon: 117.984396
-updated_at: "2026-11-23T13:00:47Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 沂蒙山旅游区 / Yimengshan Tourist Area
@@ -35,8 +35,8 @@ The Yimeng Mountain Tourist Area covers an area of ​​148 square kilometers a
 ## 交通 / Transport
 
 - ✈ **Linyi Qiyang Airport (LYI)** — 69.1 km
+- ✈ **Zaozhuang Yiyun Airport (ZZH)** — 90.1 km
 - ✈ **Jining Da'an Airport (JNG)** — 112.6 km
-- ✈ **Rizhao Shanzihe Airport (RIZ)** — 122.7 km
 - 🚉 **费县北** — 28.0 km
 - 🚉 **地方** — 28.4 km
 - 🚉 **蒙山** — 31.5 km

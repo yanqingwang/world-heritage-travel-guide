@@ -13,7 +13,7 @@ province_en: "Guangxi"
 city_en: "Chongzuo City"
 lat: 22.186133
 lon: 107.071606
-updated_at: "2026-11-23T13:00:47Z"
+updated_at: "2026-11-30T13:57:46Z"
 ---
 
 # 崇左市花山岩画景区 / Zuojiang Huashan Rock Art

@@ -13,7 +13,7 @@ province_en: "Henan"
 city_en: "Nanyang"
 lat: 33.234916
 lon: 111.691965
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 南阳市西峡恐龙遗迹园-伏牛山-老界岭旅游区 / Funiu Mountains
@@ -28,9 +28,7 @@ updated_at: "2026-11-23T13:00:48Z"
 
 ### English
 
-The scenic spot is located in Xixia County, Nanyang City, Henan Province. It mainly has two main scenic spots, Laojie Ridge and Dinosaur Relics Park. It is the essence and core of the Funiu Mountain Global Geopark in Nanyang, China. It is a national nature reserve. It is located on the dividing line between the climate of north and south China. It is the watershed of the Yangtze River Basin and the Yellow River Basin. It is a comprehensive tourist destination integrating sightseeing experience, popular science and research, and leisure vacation.
-
-*English introduction: machine translation.*
+The Funiu Mountains, also known by their Chinese name Funiu Shan, are a mountain range in southern Shanxi and western Henan provinces in China.
 
 ## 交通 / Transport
 

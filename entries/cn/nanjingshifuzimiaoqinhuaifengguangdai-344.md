@@ -13,7 +13,7 @@ province_en: "Jiangsu"
 city_en: "Nanjing"
 lat: 32.027197
 lon: 118.794426
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 南京市夫子庙-秦淮风光带 / Nanjing Fuzimiao
@@ -28,7 +28,7 @@ updated_at: "2026-11-23T13:00:48Z"
 
 ### English
 
-Nanjing Fuzimiao (Chinese: 南京夫子庙) or Fuzimiao (Chinese: 夫子庙; lit. 'Confucian Temple'), is a Confucius Temple and former site of imperial examination hall located in southern Nanjing City on banks of the Qinhuai River. It is now a popular tourist attraction with pedestrian shopping streets around the restored temple buildings. Nanjing Confucius Temple is located in Qinhuai District, Nanjing City, on the north bank of the Qinhuai River Gongyuan Street, Jiangnan Gongyuan west, located in the Confucius temple Qinhuai scenery belt core area, namely Nanjing Confucius Temple, Nanjing Confucian Temple, Wenxuanwang Temple, for the place of worship and sacrifice of Confucius. It is the first national highest institution of learning in China, one of the four major temples of literature in China, the hub of ancient Chinese culture, the place where Nanking history and humanities gather and is not only the cultural and educational centre of Nanjing in the Ming and Qing dynasties but also the cultural and educational architectural complex that ranks first in the southeastern provinces.
+Nanjing Fuzimiao (Chinese: 南京夫子庙; pinyin: Nánjīng Fūzǐmiào), also known as the Nanjing Confucius Temple, is a historic Confucian temple complex located on the northern bank of the Qinhuai River in Qinhuai District, Nanjing, Jiangsu, China. Established at its present site during the Song dynasty, the temple served as a centre of Confucian worship and education. Together with the adjacent prefectural school and Jiangnan Gongyuan, it formed an important cultural and educational complex during the Ming and Qing dynasties. Following repeated destruction and reconstruction throughout its history, the temple complex underwent extensive restoration beginning in 1984. It now forms the historic core of the Fuzimiao–Qinhuai scenic area.
 
 ## 交通 / Transport
 

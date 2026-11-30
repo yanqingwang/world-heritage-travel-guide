@@ -13,7 +13,7 @@ province_en: "Henan"
 city_en: "Shangqiu City"
 lat: 34.176129
 lon: 116.522746
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 商丘市芒砀山汉文化旅游景区 / Shangqiushimangdangshanhanwenhua Scenic Area
@@ -35,8 +35,8 @@ The Mangdang Mountain Scenic Area is a comprehensive tourist attraction integrat
 ## 交通 / Transport
 
 - ✈ **Xuzhou Guanyin International Airport (XUZ)** — 95.9 km
+- ✈ **Zaozhuang Yiyun Airport (ZZH)** — 114.8 km
 - ✈ **Bengbu Tenghu Airport (BFY)** — 122.7 km
-- ✈ **Heze Mudan Airport (HZA)** — 135.9 km
 - 🚄 **永城北** — 4.7 km
 - 🚉 **薛湖** — 13.2 km
 - 🚉 **姚楼** — 21.8 km

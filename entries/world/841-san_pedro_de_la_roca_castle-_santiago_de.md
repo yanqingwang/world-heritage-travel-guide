@@ -14,7 +14,7 @@ year: "1997"
 criteria: "(iv)(v)"
 lat: 19.968705555
 lon: -75.8703
-updated_at: "2026-11-23T13:00:53Z"
+updated_at: "2026-11-30T13:57:52Z"
 ---
 
 # 古巴圣地亚哥的圣佩德罗德拉罗卡堡 / San Pedro de la Roca Castle, Santiago de Cuba

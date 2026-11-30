@@ -13,7 +13,7 @@ province_en: "Guangxi"
 city_en: "Beihai"
 lat: 21.679604
 lon: 109.300715
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 北海市涠洲岛南湾鳄鱼山景区 / Beihaishiweizhoudaonanwaneyushan Scenic Area

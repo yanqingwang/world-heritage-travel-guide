@@ -13,7 +13,7 @@ province_en: "Shanghai"
 city_en: "Huangpu District"
 lat: 31.210884
 lon: 121.445075
-updated_at: "2026-11-23T13:00:47Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 中国共产党一大•二大•四大纪念馆景区 / Zhongguogongchandangyida•erda•sidajinianguan Scenic Area
@@ -61,5 +61,4 @@ The original site of the "National Congress" of the Communist Party of China was
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/中国共产党第二次全国代表大会会址)
 - [OpenStreetMap](https://www.openstreetmap.org/)

@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(i)(iii)(vii)(x)"
 lat: -29.4665
 lon: 29.3939
-updated_at: "2026-11-23T13:00:53Z"
+updated_at: "2026-11-30T13:57:52Z"
 ---
 
 # 马罗提-德拉肯斯堡公园 / Maloti-Drakensberg Park

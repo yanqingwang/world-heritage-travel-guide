@@ -14,7 +14,7 @@ year: "1994"
 criteria: "(iv)"
 lat: 51.78333
 lon: 11.15
-updated_at: "2026-11-23T13:00:51Z"
+updated_at: "2026-11-30T13:57:50Z"
 ---
 
 # 奎德林堡神学院、城堡和古城 / Collegiate Church, Castle and Old Town of Quedlinburg

@@ -14,7 +14,7 @@ year: "2005"
 criteria: "(ii)(iv)"
 lat: 57.623611
 lon: 39.8875
-updated_at: "2026-11-23T13:00:54Z"
+updated_at: "2026-11-30T13:57:53Z"
 ---
 
 # 雅罗斯拉夫尔城的历史中心 / Historical Centre of the City of Yaroslavl

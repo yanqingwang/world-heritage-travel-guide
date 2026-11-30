@@ -13,7 +13,7 @@ province_en: "Xinjiang"
 city_en: "Changji Hui Autonomous Prefecture"
 lat: 43.654124
 lon: 89.732454
-updated_at: "2026-11-23T13:00:47Z"
+updated_at: "2026-11-30T13:57:46Z"
 ---
 
 # 昌吉回族自治州江布拉克景区 / Changjihuizuzizhizhoujiangbulake Scenic Area

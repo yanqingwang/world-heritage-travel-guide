@@ -14,7 +14,7 @@ year: "1981"
 criteria: "(ii)(iii)(vi)"
 lat: 31.778214
 lon: 35.23191
-updated_at: "2026-11-23T13:00:50Z"
+updated_at: "2026-11-30T13:57:49Z"
 ---
 
 # 耶路撒冷古城及其城墙 / Old City of Jerusalem and its Walls

@@ -2,7 +2,7 @@
 id: "cn-509"
 dataset: "china_5a"
 name_zh: "肇庆市端州区星湖旅游景区"
-name_en: "Zhaoqingshibowuguan Scenic Area"
+name_en: "Zhaoqingshiduanzhouquxinghu Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Guangdong"
 city_en: "Zhaoqing City"
 lat: 23.081657
 lon: 112.476283
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
-# 肇庆市端州区星湖旅游景区 / Zhaoqingshibowuguan Scenic Area
+# 肇庆市端州区星湖旅游景区 / Zhaoqingshiduanzhouquxinghu Scenic Area
 
 > 广东省 · 肇庆市 · 山地风光
 
@@ -58,5 +58,5 @@ Zhaoqing Xinghu Scenic Area consists of two major scenic spots, Qixing Rock and 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/肇庆市博物馆)
+- [Wikipedia](https://zh.wikipedia.org/wiki/肇庆星湖旅游景区)
 - [OpenStreetMap](https://www.openstreetmap.org/)

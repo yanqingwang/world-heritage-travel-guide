@@ -2,7 +2,7 @@
 id: "cn-597"
 dataset: "china_5a"
 name_zh: "日喀则市扎什伦布寺景区"
-name_en: "Tashi Lhunpo Monastery"
+name_en: "Rikazeshizhashenlunbusi Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Tibet"
 city_en: "Rikaze Prefecture"
 lat: 29.2694
 lon: 88.879074
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
-# 日喀则市扎什伦布寺景区 / Tashi Lhunpo Monastery
+# 日喀则市扎什伦布寺景区 / Rikazeshizhashenlunbusi Scenic Area
 
 > 西藏自治区 · 日喀则地区 · 宗教文化
 
@@ -28,7 +28,9 @@ updated_at: "2026-11-23T13:00:48Z"
 
 ### English
 
-Tashi Lhunpo Monastery (Tibetan: བཀྲ་ཤིས་ལྷུན་པོ་) is an historically and culturally important monastery in Shigatse, the second-largest city in Tibet. Founded in 1447 by the 1st Dalai Lama, it is the traditional monastic seat of the Panchen Lama. The monastery was sacked in 1791, when the Gorkha Kingdom invaded Tibet and captured Shigatse. A combined Tibetan and Chinese army drove them back as far as the outskirts of Kathmandu, when they were forced to agree to keep the peace in the future, pay tribute every five years, and return what they had looted from Tashi Lhunpo. The monastery is the traditional seat of successive Panchen Lamas, the second highest ranking tulku lineage in the Gelug tradition of Tibetan Buddhism. The "Tashi" or Panchen Lama had temporal power over three small districts, though not over the town of Shigatse itself, which was administered by a dzongpön (prefect) appointed from Lhasa. The monastery is located on a hill in the center of Shigatse. Pilgrims circumambulate the monastery on the lingkhor (sacred path) outside the walls. The full name in Tibetan of the monastery means "all fortune and happiness gathered here" or "heap of glory". Captain Samuel Turner,
+Tashilhunpo Temple means "Auspicious Sumeru Temple" and is the largest temple in the area. Tashilhunpo Monastery, together with the "three major monasteries" Ganden Monastery, Sera Monastery and Drepung Monastery in Lhasa, are collectively known as the "Four Major Monasteries" of the Gelug Sect of Tibetan Buddhism. Together with Kumbum Monastery in Qinghai and Labrang Monastery in Gansu, they are listed as the "Six Major Monasteries" of the Gelug Sect. Tashilhunpo Temple is one of the six famous Yellow Sect temples in China. In 2017, it was approved as a national AAAAA tourist attraction.
+
+*English introduction: machine translation.*
 
 ## 交通 / Transport
 
@@ -51,10 +53,9 @@ Tashi Lhunpo Monastery (Tibetan: བཀྲ་ཤིས་ལྷུན་པོ�
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh, en, ja, ko
+- 可用语言 / Available: zh
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/扎什伦布寺)
 - [OpenStreetMap](https://www.openstreetmap.org/)

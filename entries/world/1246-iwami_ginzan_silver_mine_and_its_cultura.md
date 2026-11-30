@@ -14,7 +14,7 @@ year: "2007"
 criteria: "(ii)(iii)(v)"
 lat: 35.107222
 lon: 132.4375
-updated_at: "2026-11-23T13:00:54Z"
+updated_at: "2026-11-30T13:57:53Z"
 ---
 
 # 石见银山遗迹及其文化景观 / Iwami Ginzan Silver Mine and its Cultural Landscape

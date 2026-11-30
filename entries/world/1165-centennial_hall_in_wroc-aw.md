@@ -14,7 +14,7 @@ year: "2006"
 criteria: "(i)(ii)(iv)"
 lat: 51.106944444
 lon: 17.077222222
-updated_at: "2026-11-23T13:00:54Z"
+updated_at: "2026-11-30T13:57:53Z"
 ---
 
 # 弗罗茨瓦夫百年厅 / Centennial Hall in Wrocław

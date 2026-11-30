@@ -2,7 +2,7 @@
 id: "cn-348"
 dataset: "china_5a"
 name_zh: "阿勒泰地区可可托海景区"
-name_en: "Fuyun Koktokay Airport"
+name_en: "Keketuohaishuidianzhan Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Xinjiang"
 city_en: "Altay Prefecture"
 lat: 47.216809
 lon: 89.875277
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
-# 阿勒泰地区可可托海景区 / Fuyun Koktokay Airport
+# 阿勒泰地区可可托海景区 / Keketuohaishuidianzhan Scenic Area
 
 > 新疆维吾尔自治区 · 阿勒泰地区 · 度假休闲
 
@@ -28,7 +28,9 @@ updated_at: "2026-11-23T13:00:48Z"
 
 ### English
 
-Fuyun Keketuohai (Koktokay) Airport (IATA: FYN, ICAO: ZWFY) is an airport serving Fuyun County in Altay Prefecture, Xinjiang, China. The old airport of Fuyun was built in 1965, located 38 kilometres (24 mi) from the county seat. It served a single route to Ürümqi until it was canceled in 1994, after the closing of the Koktokay mine. In November 2011, the State Council of China approved the proposal to move and rebuild Fuyun Airport. The new airport is located near the intersection of the provincial highway 226 and the national highway 216, 21 kilometres (13 mi) from the county seat. It is a class 4C regional airport, and the airport was projected to cost 410 million yuan to build. The airport was opened on 1 August 2015, when the inaugural China Southern Airlines flight from Urumqi Diwopu International Airport landed at the airport.
+The Fuyun Keketuo Sea Scenic Area in the Altay region covers an area of 788 square kilometers. It is mainly composed of the Karasengar Earthquake Fault Zone, Kekesuli, Iremu Lake, and the Irtysh Grand Canyon. It integrates beautiful canyon and river source scenery, swamp wetland landscape, cold arctic lakes, unique landforms and other natural features. The scenery is integrated into one, integrating grassland nomadic culture, ethnic customs of the Western Regions, regional folk customs and other cultural landscapes. It is a national 5A tourist attraction and an international original ecological tourist attraction with the main features of sightseeing, leisure vacation, special tourism (hiking, photography, etc.), scientific investigation, etc.
+
+*English introduction: machine translation.*
 
 ## 交通 / Transport
 
@@ -46,10 +48,10 @@ Fuyun Keketuohai (Koktokay) Airport (IATA: FYN, ICAO: ZWFY) is an airport servin
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh, en, ja
+- 可用语言 / Available: zh
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/富蕴可可托海机场)
+- [Wikipedia](https://zh.wikipedia.org/wiki/可可托海水电站)
 - [OpenStreetMap](https://www.openstreetmap.org/)

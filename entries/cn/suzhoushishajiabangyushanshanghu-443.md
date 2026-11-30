@@ -2,7 +2,7 @@
 id: "cn-443"
 dataset: "china_5a"
 name_zh: "苏州市沙家浜-虞山尚湖旅游区"
-name_en: "Yushanlinchang Tourist Area"
+name_en: "Shanghu Tourist Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Jiangsu"
 city_en: "Suzhou"
 lat: 31.67434
 lon: 120.732699
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
-# 苏州市沙家浜-虞山尚湖旅游区 / Yushanlinchang Tourist Area
+# 苏州市沙家浜-虞山尚湖旅游区 / Shanghu Tourist Area
 
 > 江苏省 · 苏州市 · 红色旅游
 
@@ -61,5 +61,5 @@ Yushan is a national forest park and an important birthplace of Wu culture in Ch
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/虞山林场)
+- [Wikipedia](https://zh.wikipedia.org/wiki/尚湖)
 - [OpenStreetMap](https://www.openstreetmap.org/)

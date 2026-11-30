@@ -2,7 +2,7 @@
 id: "cn-355"
 dataset: "china_5a"
 name_zh: "昌吉回族自治州天山天池风景名胜区"
-name_en: "Wuyishanfengjingmingshengqu Scenic and Historic Area"
+name_en: "Changjihuizuzizhizhoutianshantianchi Scenic and Historic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Xinjiang"
 city_en: "Changji Hui Autonomous Prefecture"
 lat: 44.108996
 lon: 88.073918
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
-# 昌吉回族自治州天山天池风景名胜区 / Wuyishanfengjingmingshengqu Scenic and Historic Area
+# 昌吉回族自治州天山天池风景名胜区 / Changjihuizuzizhizhoutianshantianchi Scenic and Historic Area
 
 > 新疆维吾尔自治区 · 昌吉回族自治州 · 草原沙漠
 
@@ -55,5 +55,4 @@ The Tianshan Tianchi Scenic Area is centered on Tianchi, with four complete vert
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/武夷山风景名胜区)
 - [OpenStreetMap](https://www.openstreetmap.org/)

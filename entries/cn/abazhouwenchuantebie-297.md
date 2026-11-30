@@ -13,7 +13,7 @@ province_en: "Sichuan"
 city_en: "Aba Tibetan and Qiang Autonomous Prefecture"
 lat: 30.937221
 lon: 103.427301
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 阿坝州汶川特别旅游区 / Abazhouwenchuantebie Tourist Area
@@ -58,5 +58,5 @@ The tourist area is located on Xuansan Road, Wenchuan County, Aba Tibetan and Qi
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/水磨镇 (汶川县))
+- [Wikipedia](https://zh.wikipedia.org/wiki/汶川大地震捐款列表)
 - [OpenStreetMap](https://www.openstreetmap.org/)

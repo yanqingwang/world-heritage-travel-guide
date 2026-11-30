@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(ii)(iv)"
 lat: -31.656111111
 lon: -64.435277777
-updated_at: "2026-11-23T13:00:53Z"
+updated_at: "2026-11-30T13:57:52Z"
 ---
 
 # 科尔多巴耶稣会牧场和街区 / Jesuit Block and Estancias of Córdoba

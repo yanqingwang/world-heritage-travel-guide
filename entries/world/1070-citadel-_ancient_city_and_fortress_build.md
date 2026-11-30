@@ -14,7 +14,7 @@ year: "2003"
 criteria: "(iii)(iv)"
 lat: 42.06134
 lon: 48.29601
-updated_at: "2026-11-23T13:00:54Z"
+updated_at: "2026-11-30T13:57:53Z"
 ---
 
 # 德尔本特城堡、古城及要塞 / Citadel, Ancient City and Fortress Buildings of Derbent

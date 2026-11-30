@@ -14,7 +14,7 @@ year: "1990"
 criteria: "(ii)(iv)(vi)"
 lat: 18.473
 lon: -69.883
-updated_at: "2026-11-23T13:00:51Z"
+updated_at: "2026-11-30T13:57:50Z"
 ---
 
 # 圣多明各殖民城市 / Colonial City of Santo Domingo

@@ -14,7 +14,7 @@ year: "1987"
 criteria: "(ii)(iii)(iv)(v)"
 lat: 19.41833
 lon: -99.13278
-updated_at: "2026-11-23T13:00:51Z"
+updated_at: "2026-11-30T13:57:50Z"
 ---
 
 # 墨西哥城与赫霍奇米尔科历史中心 / Historic Centre of Mexico City and Xochimilco

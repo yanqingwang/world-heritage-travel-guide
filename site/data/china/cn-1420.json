@@ -10,8 +10,8 @@
  "city_zh": "嘉兴市",
  "city_en": "Jiaxing City",
  "name_zh": "嘉兴市乌镇古镇旅游区",
- "name_en": "Wuzhen",
- "name_en_source": "wikipedia",
+ "name_en": "Wuzhenmaodunguju Tourist Area",
+ "name_en_source": "pinyin",
  "slug": "jiaxingshiwuzhenguzhen-1420",
  "lat": 30.754046,
  "lon": 120.496778,
@@ -26,8 +26,8 @@
  "admission_source": "景区公告/政府发布（2026-11 核验）",
  "admission_checked_at": "2026-11-19",
  "intro_zh": "乌镇作为江南水乡六大古镇之一，拥有1300年建镇史。雕梁、画栋、石巷、老屋见证着古镇沧桑历史与斑驳光影。这里是我国现代文学巨匠茅盾的出生地，是世界互联网大会永久会址，是首批中国历史文化名镇、中国十大魅力名镇之一，有“鱼米之乡、丝绸之府”之称。",
- "intro_en": "Wuzhen (Chinese: 乌镇; pinyin: Wūzhèn, Wu: Whu-tsen lit. \"Wu Town\") is a historic scenic town, part of Tongxiang, located in the north of Zhejiang Province, China. It was primarily built in the 7th century during the Tang dynasty. It lies within the triangle formed by Hangzhou, Suzhou and Shanghai. Covering an area of 71.19 km2 (27.49 sq mi), Wuzhen has a total population of 60,000, of which 12,000 are permanent residents. Wuzhen has been the permanent host place of the annual World Internet Conference, an international Internet conference held in China, since 2014.",
- "intro_en_source": "wikipedia",
+ "intro_en": "As one of the six ancient towns in Jiangnan Water Town, Wuzhen has a history of 1,300 years. Carved beams, painted buildings, stone alleys, and old houses bear witness to the ancient town’s vicissitudes of history and mottled light and shadow. This is the birthplace of Mao Dun, a giant of modern Chinese literature, and the permanent site of the World Internet Conference. It is one of the first batch of Chinese historical and cultural towns and one of the top ten charming towns in China. It is known as the \"Land of Fish and Rice and the House of Silk\".",
+ "intro_en_source": "machine_translation",
  "images": [],
  "web": "http://www.wuzhen.com.cn",
  "booking": "https://www.ewuzhen.com",
@@ -170,8 +170,8 @@
  "info_languages": {
   "zh": true,
   "en": true,
-  "ja": true,
-  "ko": true,
+  "ja": false,
+  "ko": false,
   "source": [
    "Wikipedia language editions",
    "official website language switcher"
@@ -203,12 +203,12 @@
   },
   {
    "name": "Wikipedia",
-   "url": "https://zh.wikipedia.org/wiki/乌镇镇"
+   "url": "https://zh.wikipedia.org/wiki/乌镇茅盾故居"
   },
   {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-11-23T13:00:47Z"
+ "updated_at": "2026-11-30T13:57:47Z"
 }

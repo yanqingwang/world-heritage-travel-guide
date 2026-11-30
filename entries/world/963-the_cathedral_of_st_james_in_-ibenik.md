@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(i)(ii)(iv)"
 lat: 43.735555555
 lon: 15.889166666
-updated_at: "2026-11-23T13:00:53Z"
+updated_at: "2026-11-30T13:57:52Z"
 ---
 
 # 西贝尼克的圣詹姆斯大教堂 / The Cathedral of St James in Šibenik

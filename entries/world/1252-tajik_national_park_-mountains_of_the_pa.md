@@ -14,7 +14,7 @@ year: "2013"
 criteria: "(vii)(viii)"
 lat: 38.741231
 lon: 72.119751
-updated_at: "2026-11-23T13:00:54Z"
+updated_at: "2026-11-30T13:57:53Z"
 ---
 
 # 塔吉克国家公园（帕米尔山脉） / Tajik National Park (Mountains of the Pamirs)

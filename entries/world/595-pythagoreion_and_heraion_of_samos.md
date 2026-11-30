@@ -14,7 +14,7 @@ year: "1992"
 criteria: "(ii)(iii)"
 lat: 37.672043
 lon: 26.886635
-updated_at: "2026-11-23T13:00:52Z"
+updated_at: "2026-11-30T13:57:51Z"
 ---
 
 # 萨莫斯岛的毕达哥利翁及赫拉神殿 / Pythagoreion and Heraion of Samos

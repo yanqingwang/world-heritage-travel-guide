@@ -14,7 +14,7 @@ year: "1992"
 criteria: "(i)(iv)"
 lat: 49.18333
 lon: 15.45
-updated_at: "2026-11-23T13:00:52Z"
+updated_at: "2026-11-30T13:57:51Z"
 ---
 
 # 泰尔奇历史中心 / Historic Centre of Telč

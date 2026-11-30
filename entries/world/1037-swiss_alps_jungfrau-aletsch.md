@@ -14,7 +14,7 @@ year: "2001"
 criteria: "(vii)(viii)(ix)"
 lat: 46.5
 lon: 8.033333
-updated_at: "2026-11-23T13:00:54Z"
+updated_at: "2026-11-30T13:57:53Z"
 ---
 
 # 少女峰–阿雷奇冰河–毕奇霍恩峰 / Swiss Alps Jungfrau-Aletsch

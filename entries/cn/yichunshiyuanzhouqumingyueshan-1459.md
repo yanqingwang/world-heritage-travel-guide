@@ -2,7 +2,7 @@
 id: "cn-1459"
 dataset: "china_5a"
 name_zh: "宜春市袁州区明月山旅游区"
-name_en: "Mingyueshan (jiangxi) Tourist Area"
+name_en: "Yichunshiyuanzhouqumingyueshan Tourist Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Jiangxi"
 city_en: "Yichun"
 lat: 27.60543
 lon: 114.299102
-updated_at: "2026-11-23T13:00:47Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
-# 宜春市袁州区明月山旅游区 / Mingyueshan (jiangxi) Tourist Area
+# 宜春市袁州区明月山旅游区 / Yichunshiyuanzhouqumingyueshan Tourist Area
 
 > 江西省 · 宜春市 · 度假休闲
 
@@ -55,5 +55,5 @@ Mingyue Mountain Scenic Area is a mountain-type scenic spot with the main featur
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/明月山 (江西))
+- [Wikipedia](https://zh.wikipedia.org/wiki/西村镇 (宜春市))
 - [OpenStreetMap](https://www.openstreetmap.org/)

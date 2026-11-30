@@ -14,7 +14,7 @@ year: "1998"
 criteria: "(i)(iii)"
 lat: 41.03333333
 lon: -7.11666667
-updated_at: "2026-11-23T13:00:53Z"
+updated_at: "2026-11-30T13:57:52Z"
 ---
 
 # 席尔加•维德（Siega Verde）岩石艺术考古区 / Prehistoric Rock Art Sites in the Côa Valley and Siega Verde

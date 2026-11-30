@@ -13,7 +13,7 @@ province_en: "Inner Mongolia"
 city_en: "Ordos"
 lat: 40.250956
 lon: 109.968272
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 鄂尔多斯市响沙湾旅游景区 / Eerduosishixiangshawan Scenic Area
@@ -36,7 +36,7 @@ The sand in Xiangshawan is 110 meters high, with a slope of 45 degrees and a cre
 
 - ✈ **Baotou Donghe International Airport (BAV)** — 34.5 km
 - ✈ **Ordos Ejin Horo International Airport (DSN)** — 84.7 km
-- ✈ **Hohhot Baita International Airport (HET)** — 170.4 km
+- ✈ **Hohhot Shengle International Airport (HET)** — 138.3 km
 - 🚉 **沙坝子** — 5.4 km
 - 🚉 **大塔北** — 5.8 km
 - 🚉 **关碾房** — 6.1 km
@@ -56,4 +56,5 @@ The sand in Xiangshawan is 110 meters high, with a slope of 45 degrees and a cre
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
+- [Wikipedia](https://zh.wikipedia.org/wiki/鄂尔多斯旅游轨道交通)
 - [OpenStreetMap](https://www.openstreetmap.org/)

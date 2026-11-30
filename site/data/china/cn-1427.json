@@ -10,8 +10,8 @@
  "city_zh": "济宁市",
  "city_en": "Jining",
  "name_zh": "济宁市明故城三孔旅游区",
- "name_en": "Qufuluguogucheng Tourist Area",
- "name_en_source": "pinyin",
+ "name_en": "Jiaohe ruins",
+ "name_en_source": "wikipedia",
  "slug": "jiningshimingguchengsankong-1427",
  "lat": 35.60299,
  "lon": 116.997127,
@@ -26,8 +26,8 @@
  "admission_source": "景区公告/政府发布（2026-11 核验）",
  "admission_checked_at": "2026-11-19",
  "intro_zh": "曲阜是孔子的故乡。城中孔府、孔庙、孔林，统称“三孔”，是中国历代纪念孔子，推崇儒学的象征。其中，孔庙是国内最大的祭祀孔子的庙宇，也是全世界孔庙的始祖。三孔景区具有丰厚的文化积淀，丰富的文物珍藏和科学艺术价值。",
- "intro_en": "Qufu is the hometown of Confucius. The Confucius Mansion, Confucius Temple, and Confucius Forest in the city are collectively referred to as the \"Three Confucius\". They are symbols of the commemoration of Confucius and the admiration of Confucianism in Chinese dynasties. Among them, the Confucius Temple is the largest temple dedicated to Confucius in China and the ancestor of Confucius temples in the world. Sankong Scenic Area has rich cultural accumulation, rich cultural relic collection and scientific and artistic value.",
- "intro_en_source": "machine_translation",
+ "intro_en": "The Jiaohe ruins, known by the local Uyghur populace as Yarghul, is a ruined city in the Yarnaz Valley, 10 km (6.2 mi) west of the city of Turpan in Xinjiang, China. It was the capital of the Tocharian kingdom of Jushi. It is a natural fortress located atop a steep cliff on a leaf-shaped plateau between two deep river valleys, and was an important stop along the Silk Road.",
+ "intro_en_source": "wikipedia",
  "images": [],
  "web": "http://www.qfskly.com/",
  "booking": "http://www.qfskly.com/",
@@ -45,6 +45,16 @@
     "name_zh": "济宁大安机场"
    },
    {
+    "name": "Zaozhuang Yiyun Airport",
+    "iata": "ZZH",
+    "city": "Zaozhuang",
+    "country": "CN",
+    "lat": 34.9074,
+    "lon": 117.408,
+    "type": "small_airport",
+    "distance_km": 85.9
+   },
+   {
     "name": "Heze Mudan Airport",
     "iata": "HZA",
     "city": "Heze (Dingtao)",
@@ -54,17 +64,6 @@
     "type": "medium_airport",
     "distance_km": 122.2,
     "name_zh": "菏泽牡丹机场"
-   },
-   {
-    "name": "Jinan Yaoqiang International Airport",
-    "iata": "TNA",
-    "city": "Jinan (Licheng)",
-    "country": "CN",
-    "lat": 36.857201,
-    "lon": 117.216003,
-    "type": "large_airport",
-    "distance_km": 140.8,
-    "name_zh": "济南遥墙国际机场"
    }
   ],
   "nearest_airport_km": 23.5,
@@ -169,10 +168,11 @@
  "hotels_nearby_30km": 0,
  "info_languages": {
   "zh": true,
-  "en": false,
-  "ja": false,
-  "ko": false,
+  "en": true,
+  "ja": true,
+  "ko": true,
   "source": [
+   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -191,7 +191,7 @@
   "voltage": "220V/50Hz"
  },
  "foreign_visitors": {
-  "status": "unknown",
+  "status": "likely_open",
   "note_zh": "中国 5A 景区通常对境外游客开放；部分景区需护照实名预约，出行前请以官网为准。",
   "note_en": "Most 5A sites admit international visitors; passport-based reservations may be required. Check the official site before travelling."
  },
@@ -202,12 +202,12 @@
   },
   {
    "name": "Wikipedia",
-   "url": "https://zh.wikipedia.org/wiki/曲阜鲁国故城"
+   "url": "https://zh.wikipedia.org/wiki/交河故城"
   },
   {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-11-23T13:00:47Z"
+ "updated_at": "2026-11-30T13:57:47Z"
 }

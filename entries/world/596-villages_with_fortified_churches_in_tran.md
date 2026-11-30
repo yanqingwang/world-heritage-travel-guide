@@ -14,7 +14,7 @@ year: "1993"
 criteria: "(iv)"
 lat: 46.25402316066666
 lon: 24.57501819722222
-updated_at: "2026-11-23T13:00:52Z"
+updated_at: "2026-11-30T13:57:51Z"
 ---
 
 # 特兰西瓦尼亚村落及其设防的教堂 / Villages with Fortified Churches in Transylvania

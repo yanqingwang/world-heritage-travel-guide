@@ -34,6 +34,16 @@
  "transport": {
   "airports": [
    {
+    "name": "Zaozhuang Yiyun Airport",
+    "iata": "ZZH",
+    "city": "Zaozhuang",
+    "country": "CN",
+    "lat": 34.9074,
+    "lon": 117.408,
+    "type": "small_airport",
+    "distance_km": 44.7
+   },
+   {
     "name": "Xuzhou Guanyin International Airport",
     "iata": "XUZ",
     "city": "Xuzhou",
@@ -54,20 +64,9 @@
     "type": "medium_airport",
     "distance_km": 94.7,
     "name_zh": "临沂启阳国际机场"
-   },
-   {
-    "name": "Jining Da'an Airport",
-    "iata": "JNG",
-    "city": "Jining",
-    "country": "CN",
-    "lat": 35.647358,
-    "lon": 116.743269,
-    "type": "medium_airport",
-    "distance_km": 145.8,
-    "name_zh": "济宁大安机场"
    }
   ],
-  "nearest_airport_km": 52.9,
+  "nearest_airport_km": 44.7,
   "high_speed_stations": [],
   "railway_stations": [
    {
@@ -166,5 +165,5 @@
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-11-23T13:00:47Z"
+ "updated_at": "2026-11-30T13:57:47Z"
 }

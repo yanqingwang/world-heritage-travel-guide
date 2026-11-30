@@ -13,7 +13,7 @@ province_en: "Shandong"
 city_en: "Zaozhuang"
 lat: 34.533821
 lon: 117.589556
-updated_at: "2026-11-23T13:00:47Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 枣庄市台儿庄古城景区 / Taierzhuanggucheng Scenic Area
@@ -34,9 +34,9 @@ The ancient city of Taierzhuang integrates eight architectural styles and has 72
 
 ## 交通 / Transport
 
+- ✈ **Zaozhuang Yiyun Airport (ZZH)** — 44.7 km
 - ✈ **Xuzhou Guanyin International Airport (XUZ)** — 52.9 km
 - ✈ **Linyi Qiyang Airport (LYI)** — 94.7 km
-- ✈ **Jining Da'an Airport (JNG)** — 145.8 km
 - 🚉 **阚山电厂** — 13.3 km
 - 🚉 **台儿庄** — 15.4 km
 - 🚉 **贾汪** — 18.0 km

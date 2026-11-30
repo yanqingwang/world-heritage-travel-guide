@@ -14,7 +14,7 @@ year: "1994"
 criteria: "(ii)(iv)"
 lat: 59.275555555
 lon: 18.099444444
-updated_at: "2026-11-23T13:00:51Z"
+updated_at: "2026-11-30T13:57:51Z"
 ---
 
 # 斯科斯累格加登公墓 / Skogskyrkogården

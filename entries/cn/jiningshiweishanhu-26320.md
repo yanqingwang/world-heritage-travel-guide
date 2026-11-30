@@ -13,7 +13,7 @@ province_en: "Shandong"
 city_en: "Jining"
 lat: 34.689652
 lon: 117.28291
-updated_at: "2026-11-23T13:00:47Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 济宁市微山湖旅游区 / Weishanhu Tourist Area
@@ -34,9 +34,9 @@ Weishan Lake is the largest freshwater lake in the north and an old red revoluti
 
 ## 交通 / Transport
 
+- ✈ **Zaozhuang Yiyun Airport (ZZH)** — 26.8 km
 - ✈ **Xuzhou Guanyin International Airport (XUZ)** — 74.4 km
 - ✈ **Linyi Qiyang Airport (LYI)** — 110.6 km
-- ✈ **Jining Da'an Airport (JNG)** — 117.2 km
 - 🚄 **枣庄** — 10.4 km
 - 🚉 **沙沟** — 4.2 km
 - 🚉 **韩庄** — 11.4 km

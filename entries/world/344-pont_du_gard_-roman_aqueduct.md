@@ -14,7 +14,7 @@ year: "1985"
 criteria: "(i)(iii)(iv)"
 lat: 43.9473
 lon: 4.5355
-updated_at: "2026-11-23T13:00:51Z"
+updated_at: "2026-11-30T13:57:50Z"
 ---
 
 # 加德桥（罗马式水渠） / Pont du Gard (Roman Aqueduct)

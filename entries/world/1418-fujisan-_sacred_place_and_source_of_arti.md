@@ -14,7 +14,7 @@ year: "2013"
 criteria: "(iii)(vi)"
 lat: 35.3608
 lon: 138.7275
-updated_at: "2026-11-23T13:00:55Z"
+updated_at: "2026-11-30T13:57:54Z"
 ---
 
 # 富士山——信仰之对象与艺术之源 / Fujisan, sacred place and source of artistic inspiration

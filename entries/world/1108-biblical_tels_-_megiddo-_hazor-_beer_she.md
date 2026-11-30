@@ -14,7 +14,7 @@ year: "2005"
 criteria: "(ii)(iii)(iv)(vi)"
 lat: 32.59722
 lon: 35.18222
-updated_at: "2026-11-23T13:00:54Z"
+updated_at: "2026-11-30T13:57:53Z"
 ---
 
 # 米吉多、夏琐和基色圣地 / Biblical Tels - Megiddo, Hazor, Beer Sheba

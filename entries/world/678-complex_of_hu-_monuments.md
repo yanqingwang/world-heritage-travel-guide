@@ -14,7 +14,7 @@ year: "1993"
 criteria: "(iv)"
 lat: 16.4639
 lon: 107.5867
-updated_at: "2026-11-23T13:00:52Z"
+updated_at: "2026-11-30T13:57:51Z"
 ---
 
 # 顺化历史建筑群 / Complex of Hué Monuments

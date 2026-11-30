@@ -14,7 +14,7 @@ year: "2001"
 criteria: "(iii)(iv)(vi)"
 lat: 51.053914
 lon: 16.189041
-updated_at: "2026-11-23T13:00:54Z"
+updated_at: "2026-11-30T13:57:53Z"
 ---
 
 # 扎沃尔和思维得尼加的和平教堂 / Churches of Peace in Jawor and Świdnica

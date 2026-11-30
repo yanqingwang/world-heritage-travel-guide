@@ -2,7 +2,7 @@
 id: "cn-26325"
 dataset: "china_5a"
 name_zh: "成都市安仁古镇景区"
-name_en: "Chengdu"
+name_en: "Chengdushianrenguzhen Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Sichuan"
 city_en: "Chengdu"
 lat: 30.510789
 lon: 103.63057
-updated_at: "2026-11-23T13:00:47Z"
+updated_at: "2026-11-30T13:57:46Z"
 ---
 
-# 成都市安仁古镇景区 / Chengdu
+# 成都市安仁古镇景区 / Chengdushianrenguzhen Scenic Area
 
 > 四川省 · 成都市 · 古镇村落
 
@@ -28,7 +28,9 @@ updated_at: "2026-11-23T13:00:47Z"
 
 ### English
 
-Chengdu is the capital city of the Chinese province of Sichuan. With a population of 20,937,757 at the 2020 census, it is the country's fourth most populous city and the only city with a population of over 20 million apart from provincial-level municipalities. It is traditionally the hub of Western China. Chengdu is in central Sichuan. The surrounding Chengdu Plain is known as the "Country of Heaven" and the "Land of Abundance". Its prehistoric settlers included the Sanxingdui culture. The site of Dujiangyan, an ancient irrigation system, is designated as a World Heritage Site. The Jin River flows through the city. Chengdu's culture reflects that of its province, Sichuan; in 2011, it was recognized by UNESCO as a city of gastronomy. It is associated with the giant panda, a Chinese national symbol that inhabits the area of Sichuan; the city is home to the Chengdu Research Base of Giant Panda Breeding. Founded by the Kingdom of Shu in the 4th century BC, Chengdu is unique as the only Chinese settlement that has maintained its name unchanged throughout the imperial, republican, and communist eras for more than two thousand years. It was the capital of Liu Bei's Shu Han Empire during t
+Anren Ancient Town has a long history, and its core scenic area covers an area of ​​3 square kilometers. It contains three core resources: Liu's Manor Museum, Jianchuan Museum, and Anren Mansion Old Street. It enjoys the reputation of "Chinese Museum Town".
+
+*English introduction: machine translation.*
 
 ## 交通 / Transport
 
@@ -51,10 +53,10 @@ Chengdu is the capital city of the Chinese province of Sichuan. With a populatio
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh, en, ja, ko
+- 可用语言 / Available: zh
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/成都市)
+- [Wikipedia](https://zh.wikipedia.org/wiki/安仁镇 (大邑县))
 - [OpenStreetMap](https://www.openstreetmap.org/)

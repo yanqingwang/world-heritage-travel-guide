@@ -13,7 +13,7 @@ province_en: "Henan"
 city_en: "Xinxiang"
 lat: 35.550987
 lon: 113.629414
-updated_at: "2026-11-23T13:00:48Z"
+updated_at: "2026-11-30T13:57:47Z"
 ---
 
 # 新乡市八里沟景区 / Xinxiangshibaligou Scenic Area
@@ -57,5 +57,4 @@ Xinxiang Baligou Scenic Area is located in Hui County, northwest of Xinxiang Cit
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/八里河风景区)
 - [OpenStreetMap](https://www.openstreetmap.org/)
