@@ -14,7 +14,7 @@ year: "1999"
 criteria: "(i)(ii)(iii)(iv)(vi)"
 lat: 37.73333333
 lon: 22.75
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:56:04Z"
 ---
 
 # 迈锡尼和提那雅恩斯的考古遗址 / Archaeological Sites of Mycenae and Tiryns

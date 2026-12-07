@@ -14,7 +14,7 @@ year: "1987"
 criteria: "(ix)(x)"
 lat: 21.75
 lon: 88.75
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:55:00Z"
 ---
 
 # 孙德尔本斯国家公园 / Sundarbans National Park
@@ -81,7 +81,7 @@ The Sundarbans covers 10,000 km 2 of land and water (more than half of it in Ind
 
 **visa_required**
 
-Visa required[6] e-Visa is no longer available due to military tension between China and India.[58]
+Visa required[6] e-Visa is no longer available due to military tension between China and India.[59]
 
 *签证政策会变化，出行前请核实。*
 

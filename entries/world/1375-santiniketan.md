@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(iv)(vi)"
 lat: 23.6776
 lon: 87.6852
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:30Z"
 ---
 
 # 桑地尼克坦 / Santiniketan
@@ -52,7 +52,7 @@ Established in rural West Bengal in 1901 by the renowned poet and philosopher Ra
 
 **visa_required**
 
-Visa required[6] e-Visa is no longer available due to military tension between China and India.[58]
+Visa required[6] e-Visa is no longer available due to military tension between China and India.[59]
 
 *签证政策会变化，出行前请核实。*
 

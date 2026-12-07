@@ -14,7 +14,7 @@ year: "1989"
 criteria: "(i)(ii)(iii)(iv)(vi)"
 lat: 23.47944444
 lon: 77.73972222
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:55:00Z"
 ---
 
 # 桑吉佛教古迹 / Buddhist Monuments at Sanchi
@@ -86,7 +86,7 @@ On a hill overlooking the plain and about 40 km from Bhopal, the site of Sanchi 
 
 **visa_required**
 
-Visa required[6] e-Visa is no longer available due to military tension between China and India.[58]
+Visa required[6] e-Visa is no longer available due to military tension between China and India.[59]
 
 *签证政策会变化，出行前请核实。*
 

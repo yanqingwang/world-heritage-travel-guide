@@ -14,7 +14,7 @@ year: "1980"
 criteria: "(ix)(x)"
 lat: 4.0
 lon: 29.25
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:19Z"
 ---
 
 # 加兰巴国家公园 / Garamba National Park
@@ -51,13 +51,13 @@ updated_at: "2026-11-30T13:57:49Z"
 
 ### English
 
-The property, located in the north-eastern Democratic Republic of the Congo, forms part of one of the last extensive and continuous forest–savanna mosaic landscapes in Central Africa. Representing a major ecological transition zone between the Guineo-Congolian forest biome and the Sudanian savanna, it encompasses a diverse range of habitats, including grasslands, wooded savannas, semi-deciduous forests, rivers, gallery forests, marshes, and papyrus wetlands. Ecological processes such as fire, herbivory, and seasonal flooding continue to shape the landscape and maintain its forest–savanna dynamics. The park supports a rich assemblage of wildlife, including significant populations of African Forest Elephants, Kordofan Giraffes, Common Hippopotamuses, African buffaloes, lions, pangolins, and numerous primate species. It is home to more than 150 mammal species, 459 bird species, 83 reptile species, and 43 amphibian species, including threatened and regional endemic species.
+The property, located in the north-eastern Democratic Republic of the Congo, forms part of one of the last extensive and continuous forest–savanna mosaic landscapes in Central Africa. Representing a major ecological transition zone between the Guineo-Congolian forest biome and the Sudano-Guinean savanna, it encompasses a diverse range of habitats, including grasslands, wooded savannas, semi-deciduous forests, rivers, gallery forests, marshes, and papyrus wetlands. Ecological processes such as fire, herbivory, and seasonal flooding continue to shape the landscape and maintain its forest–savanna dynamics. The park supports a rich assemblage of wildlife, including significant populations of African forest elephants, Kordofan giraffes, common hippopotamuses, African buffalo, northern lions, pangolins, and numerous primate species. It is home to more than 150 mammal species, 459 bird species, 83 reptile species, and 43 amphibian species, including threatened and regionally endemic species.
 
 ## 本地语言 / Local language (French)
 
 **Parc national de la Garamba**
 
-Le bien, situé dans le nord-est de la République démocratique du Congo, fait partie de l’une des dernières vastes mosaïques continues de forêts et de savanes d’Afrique centrale. Représentant une importante zone de transition écologique entre le biome forestier guinéo-congolais et la savane soudanienne, il englobe une grande diversité d’habitats, notamment des prairies, des savanes boisées, des forêts semi-décidues, des cours d’eau, des forêts-galeries, des marécages et des zones humides à papyrus. Des processus écologiques tels que les incendies naturels, l’herbivorie et les inondations saisonnières continuent de modeler le paysage et de maintenir la dynamique forêt-savane. Le parc abrite une faune d’une grande richesse, comprenant d’importantes populations d’éléphants de forêt d’Afrique, de girafes du Kordofan, d’hippopotames communs, de buffles d’Afrique, de lions, de pangolins, ainsi que de nombreuses espèces de primates. Il accueille plus de 150 espèces de mammifères, 459 espèces d’oiseaux, 83 espèces de reptiles et 43 espèces d’amphibiens, parmi lesquelles figurent des espèces menacées ainsi que des espèces endémiques à l’échelle régionale.
+Le bien, situé dans le nord-est de la République démocratique du Congo, fait partie de l’une des dernières vastes mosaïques continues de forêts et de savanes d’Afrique centrale. Représentant une importante zone de transition écologique entre le biome forestier guinéo-congolais et la savane soudano-guinéenne, il englobe une grande diversité d’habitats, notamment des prairies, des savanes boisées, des forêts semi-décidues, des cours d’eau, des forêts-galeries, des marécages et des zones humides à papyrus. Des processus écologiques tels que les les feux, l’herbivorie et les inondations saisonnières continuent de modeler le paysage et de maintenir la dynamique forêt-savane. Le parc abrite une faune d’une grande richesse, comprenant d’importantes populations d’éléphants de forêt d’Afrique, de girafes du Kordofan, d’hippopotames communs, de buffles d’Afrique, de lions du nord, de pangolins, ainsi que de nombreuses espèces de primates. Il accueille plus de 150 espèces de mammifères, 459 espèces d’oiseaux, 83 espèces de reptiles et 43 espèces d’amphibiens, parmi lesquelles figurent des espèces menacées ainsi que des espèces endémiques à l’échelle régionale.
 
 ## 交通 / Transport
 
@@ -76,7 +76,7 @@ Le bien, situé dans le nord-est de la République démocratique du Congo, fait 
 
 **evisa** · 7 days
 
-eVisa[6][42] nan
+eVisa[6][43] nan
 
 *签证政策会变化，出行前请核实。*
 

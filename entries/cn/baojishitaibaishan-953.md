@@ -13,7 +13,7 @@ province_en: "Shaanxi"
 city_en: "Baoji"
 lat: 34.138888
 lon: 107.91526
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
 # 宝鸡市太白山旅游景区 / Mount Taibai

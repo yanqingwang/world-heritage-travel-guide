@@ -14,7 +14,7 @@ year: "2021"
 criteria: "(ii)(iii)(vi)"
 lat: 49.316211
 lon: 8.439539
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:16Z"
 ---
 
 # 施派尔、沃尔姆斯和美因茨的犹太社区遗址 / ShUM Sites of Speyer, Worms and Mainz

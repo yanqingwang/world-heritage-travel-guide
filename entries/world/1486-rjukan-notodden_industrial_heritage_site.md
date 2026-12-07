@@ -8,13 +8,13 @@ country: "NO"
 country_zh: "挪威"
 country_en: "Norway"
 unesco_id: "1486"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2015"
 criteria: "(ii)(iv)"
 lat: 59.878611111
 lon: 8.593611111
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:57:52Z"
 ---
 
 # 尤坎-诺托登工业遗产 / Rjukan-Notodden Industrial Heritage Site
@@ -50,9 +50,15 @@ Rjukan–Notodden industriarv er et verdensarvsted i Telemark, opprettet for å 
 ## 交通 / Transport
 
 - ✈ **Sandefjord Airport, Torp (TRF)** — 121.4 km
-- ✈ **Oslo-Gardermoen International Airport (OSL)** — 143.6 km
+- ✈ **Oslo Airport (OSL)** — 143.6 km
 - ✈ **Sogndal Airport, Haukåsen (SOG)** — 162.9 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7085.1 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

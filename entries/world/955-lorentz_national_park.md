@@ -14,7 +14,7 @@ year: "1999"
 criteria: "(viii)(ix)(x)"
 lat: -4.75
 lon: 137.833333
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:56:04Z"
 ---
 
 # 洛伦茨国家公园 / Lorentz National Park
@@ -76,7 +76,7 @@ Taman Nasional Lorentz adalah sebuah taman nasional yang terletak di antara 3 pr
 
 **visa_on_arrival** · 30 days
 
-e-VOA / Visa on arrival[6][59] nan
+e-VOA / Visa on arrival[6][60] nan
 
 *签证政策会变化，出行前请核实。*
 

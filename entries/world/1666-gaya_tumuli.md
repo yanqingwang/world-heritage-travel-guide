@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(iii)"
 lat: 35.237263888
 lon: 128.873725
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:20Z"
 ---
 
 # 伽倻古坟群 / Gaya Tumuli
@@ -58,7 +58,7 @@ This serial property includes archaeological cemetery sites with burial mounds a
 
 **visa_required**
 
-Online Visa required[6] Visa not required for direct or transit visitors to Jeju Island up to 30 days.[73] Visa not required for 30 days as a transit tourist (category B-2) to or from the United States, Canada, Australia, New Zealand, the United Kingdom, Ireland, Cyprus and 29 Schengen member states. They must hold an onwa
+Online Visa required[6] Visa not required for direct or transit visitors to Jeju Island up to 30 days.[74] Visa not required for 30 days as a transit tourist (category B-2) to or from the United States, Canada, Australia, New Zealand, the United Kingdom, Ireland, Cyprus and 29 Schengen member states. They must hold an onwa
 
 *签证政策会变化，出行前请核实。*
 

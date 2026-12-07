@@ -14,7 +14,7 @@ year: "2018"
 criteria: "(ii)(iii)(v)"
 lat: 29.777481
 lon: 51.57045
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:06Z"
 ---
 
 # 法尔斯地区的萨珊王朝考古遗址 / Sassanid Archaeological Landscape of Fars Region
@@ -58,7 +58,7 @@ The eight archaeological sites situated in three geographical areas in the south
 
 **visa_free** · 21 days
 
-Visa not required[6][60] nan
+Visa not required[6][61] nan
 
 *签证政策会变化，出行前请核实。*
 

@@ -3,8 +3,8 @@
  "unesco_id": "1358",
  "dataset": "unesco",
  "tier": "full",
- "popularity_rank": 475,
- "popularity_score": 12535,
+ "popularity_rank": 394,
+ "popularity_score": 12011,
  "country": "VN",
  "country_zh": "越南",
  "country_en": "Vietnam",
@@ -250,7 +250,7 @@
   "country_en": "Vietnam",
   "status": "evisa",
   "days": null,
-  "requirement": "eVisa[6][161]",
+  "requirement": "eVisa[6][162]",
   "notes": "e-Visa is valid for 90 days and multiple entry. Holders of passports for public affairs do not require a visa.[18] Visa not required for 30 days for Phu Quoc island, including transiting through Noi Bai International Airport or Tan Son Nhat International Airport. Visa collection on arrival can be ar"
  },
  "visa_by_country": [
@@ -260,7 +260,7 @@
    "country_en": "Vietnam",
    "status": "evisa",
    "days": null,
-   "requirement": "eVisa[6][161]",
+   "requirement": "eVisa[6][162]",
    "notes": "e-Visa is valid for 90 days and multiple entry. Holders of passports for public affairs do not require a visa.[18] Visa not required for 30 days for Phu Quoc island, including transiting through Noi Bai International Airport or Tan Son Nhat International Airport. Visa collection on arrival can be ar"
   }
  ],
@@ -295,7 +295,7 @@
    "ru",
    "ar"
   ],
-  "wikipedia_editions": 52
+  "wikipedia_editions": 53
  },
  "sources": [
   {
@@ -315,5 +315,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-30T13:57:54Z"
+ "updated_at": "2026-12-07T13:57:25Z"
 }

@@ -14,7 +14,7 @@ year: "1979"
 criteria: "(iii)"
 lat: 60.3975
 lon: 5.323333333
-updated_at: "2026-11-30T13:57:48Z"
+updated_at: "2026-12-07T13:54:11Z"
 ---
 
 # 卑尔根市布吕根区 / Bryggen

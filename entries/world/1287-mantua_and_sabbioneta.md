@@ -14,7 +14,7 @@ year: "2008"
 criteria: "(ii)(iii)"
 lat: 45.15944444
 lon: 10.79444444
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:22Z"
 ---
 
 # 曼托瓦和萨比奥内塔 / Mantua and Sabbioneta

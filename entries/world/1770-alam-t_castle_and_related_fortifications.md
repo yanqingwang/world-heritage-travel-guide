@@ -14,7 +14,7 @@ year: "2026"
 criteria: "(iii)"
 lat: 36.44472222
 lon: 50.58611111
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:53Z"
 ---
 
 # 阿拉穆特城堡及相关防御工事 / Alamūt Castle and Related Fortifications
@@ -64,7 +64,7 @@ The serial property consists of Alamūt Castle and six associated fortifications
 
 **visa_free** · 21 days
 
-Visa not required[6][60] nan
+Visa not required[6][61] nan
 
 *签证政策会变化，出行前请核实。*
 

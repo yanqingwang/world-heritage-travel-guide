@@ -14,7 +14,7 @@ year: "1987"
 criteria: "(iii)(iv)"
 lat: 15.951333333
 lon: 75.814638888
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:32Z"
 ---
 
 # 帕塔达卡尔建筑群 / Group of Monuments at Pattadakal
@@ -85,7 +85,7 @@ Pattadakal, in Karnataka, represents the high point of an eclectic art which, in
 
 **visa_required**
 
-Visa required[6] e-Visa is no longer available due to military tension between China and India.[58]
+Visa required[6] e-Visa is no longer available due to military tension between China and India.[59]
 
 *签证政策会变化，出行前请核实。*
 

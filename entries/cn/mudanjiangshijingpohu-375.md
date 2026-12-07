@@ -13,7 +13,7 @@ province_en: "Heilongjiang"
 city_en: "Mudanjiang City"
 lat: 44.06864
 lon: 128.960684
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:08Z"
 ---
 
 # 牡丹江市镜泊湖景区 / Jingpo Lake
@@ -28,7 +28,7 @@ updated_at: "2026-11-30T13:57:47Z"
 
 ### English
 
-Jingpo Lake or Lake Jingpo (Chinese: 镜泊湖; Pinyin: Jìng Pō Hú) is a lake located in the upper reaches of the Mudan River among the Wanda Mountains in Ningan County, Heilongjiang Province, in the People's Republic of China. Earlier names for the lake include Meituohu Lake (湄沱湖), Huhanhai Lake (忽汗海), and Bilten Lake (Manchurian: ᠪᡳᠯᡨᡝᠨ; Chinese: 畢爾騰湖). The length of the lake from north to south is 45 kilometers (28 mi) and the widest distance between east and west is only 6 kilometers (3.7 mi). The area is 95 km2 (37 sq mi) and the storage capacity is 1.63 billion cubic metres (2.13 billion cubic yards). The south part of lake is shallow with the deepest place in the northern part at 62 meters (203 ft). The winter average temperature in Heilongjiang Province is below -20°C (-4°F), but the temperature at the bottom of the water is always above 10°C (50°F). On Titan, the largest moon of the planet Saturn, there is a large surface body of liquid hydrocarbons, Jingpo Lacus, named after Jingpo Lake.
+Jingpo Lake or Lake Jingpo (Chinese: 镜泊湖; pinyin: Jìngpōhú) is a lake located in the upper reaches of the Mudan River among the Wanda Mountains in Ningan County, Heilongjiang Province, in the People's Republic of China. Earlier names for the lake include Meituohu Lake (湄沱湖), Huhanhai Lake (忽汗海), and Bilten Lake (Manchurian: ᠪᡳᠯᡨᡝᠨ; Chinese: 畢爾騰湖). The length of the lake from north to south is 45 kilometers (28 mi) and the widest distance between east and west is only 6 kilometers (3.7 mi). The area is 95 km2 (37 sq mi) and the storage capacity is 1.63 billion cubic metres (2.13 billion cubic yards). The south part of lake is shallow with the deepest place in the northern part at 62 meters (203 ft). The winter average temperature in Heilongjiang Province is below -20°C (-4°F), but the temperature at the bottom of the water is always above 10°C (50°F). On Titan, the largest moon of the planet Saturn, there is a large surface body of liquid hydrocarbons, Jingpo Lacus, named after Jingpo Lake.
 
 ## 交通 / Transport
 

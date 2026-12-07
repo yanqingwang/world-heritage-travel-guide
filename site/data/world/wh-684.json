@@ -2,9 +2,9 @@
  "id": "wh-684",
  "unesco_id": "684",
  "dataset": "unesco",
- "tier": "basic",
- "popularity_rank": 606,
- "popularity_score": 7807,
+ "tier": "full",
+ "popularity_rank": 510,
+ "popularity_score": 7289,
  "country": "UG",
  "country_zh": "乌干达",
  "country_en": "Uganda",
@@ -110,8 +110,8 @@
   "country_en": "Uganda",
   "status": "evisa",
   "days": 90,
-  "requirement": "eVisa[6][152]",
-  "notes": "Can also be entered on an East Africa Tourist Visa issued by Kenya or Rwanda.[153]"
+  "requirement": "eVisa[6][153]",
+  "notes": "Can also be entered on an East Africa Tourist Visa issued by Kenya or Rwanda.[154]"
  },
  "visa_by_country": [
   {
@@ -120,8 +120,8 @@
    "country_en": "Uganda",
    "status": "evisa",
    "days": 90,
-   "requirement": "eVisa[6][152]",
-   "notes": "Can also be entered on an East Africa Tourist Visa issued by Kenya or Rwanda.[153]"
+   "requirement": "eVisa[6][153]",
+   "notes": "Can also be entered on an East Africa Tourist Visa issued by Kenya or Rwanda.[154]"
   }
  ],
  "visa_summary": "evisa",
@@ -156,7 +156,7 @@
    "ru",
    "ar"
   ],
-  "wikipedia_editions": 43
+  "wikipedia_editions": 44
  },
  "sources": [
   {
@@ -176,5 +176,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-30T13:57:51Z"
+ "updated_at": "2026-12-07T13:55:18Z"
 }

@@ -2,7 +2,7 @@
 id: "cn-1420"
 dataset: "china_5a"
 name_zh: "嘉兴市乌镇古镇旅游区"
-name_en: "Wuzhenmaodunguju Tourist Area"
+name_en: "Jiaxingshiwuzhenguzhen Tourist Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Zhejiang"
 city_en: "Jiaxing City"
 lat: 30.754046
 lon: 120.496778
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
-# 嘉兴市乌镇古镇旅游区 / Wuzhenmaodunguju Tourist Area
+# 嘉兴市乌镇古镇旅游区 / Jiaxingshiwuzhenguzhen Tourist Area
 
 > 浙江省 · 嘉兴市 · 古镇村落
 
@@ -59,5 +59,4 @@ As one of the six ancient towns in Jiangnan Water Town, Wuzhen has a history of 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/乌镇茅盾故居)
 - [OpenStreetMap](https://www.openstreetmap.org/)

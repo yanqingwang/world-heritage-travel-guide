@@ -14,7 +14,7 @@ year: "2007"
 criteria: "(iii)(v)"
 lat: -20.595583333
 lon: 14.372583333
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:18Z"
 ---
 
 # 推菲尔泉岩画 / Twyfelfontein or /Ui-//aes
@@ -74,7 +74,7 @@ Twyfelfontein or /Ui-//aes has one of the largest concentrations of [...] petrog
 
 **evisa** · 90 days
 
-eVisa[6][96] Namibian authorities have proposed waiving visa requirements for citizens of China.[97]
+eVisa[6][97] Namibian authorities have proposed waiving visa requirements for citizens of China.[98]
 
 *签证政策会变化，出行前请核实。*
 

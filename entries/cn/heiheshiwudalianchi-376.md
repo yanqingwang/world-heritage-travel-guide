@@ -13,7 +13,7 @@ province_en: "Heilongjiang"
 city_en: "Heihe City"
 lat: 48.699183
 lon: 126.168957
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:08Z"
 ---
 
 # 黑河市五大连池景区 / Wudalianchi Scenic Area

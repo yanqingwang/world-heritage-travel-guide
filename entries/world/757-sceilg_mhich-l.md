@@ -8,13 +8,13 @@ country: "IE"
 country_zh: "爱尔兰"
 country_en: "Ireland"
 unesco_id: "757"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "1996"
 criteria: "(iii)(iv)"
 lat: 51.771111111
 lon: -10.540555555
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:34Z"
 ---
 
 # 斯凯利格•迈克尔岛 / Sceilg Mhichíl
@@ -58,13 +58,26 @@ Sceilg Mhichíl is an outstanding, and in many respects unique, example of an ea
 - ✈ **Kerry Airport (KIR)** — 83.2 km
 - ✈ **Cork International Airport (ORK)** — 141.1 km
 - ✈ **Shannon Airport (SNN)** — 151.1 km
+- ⛴ **Valentia Island Car Ferry** — 24.5 km
+- ⛴ **Dunquin Harbour** — 39.6 km
+- ⛴ **Castletownbere Ferry Slipway** — 45.6 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **8515.1 km**
+
+## 附近酒店 / Nearby hotels
+
+- **Butler Arms** — 26.1 km — star — 4★
+- **Parknasilla Resort & Spa** — 46.1 km — star — 4★
+- **Beara Coast Hotel** — 45.5 km — star — 3★
+- **The Royal Valentia** — 24.5 km — hotel
+- **Ring of Kerry Hotel** — 28.1 km — hotel
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_required**
 
-Visa required[6] National visa may be substituted with a valid C visa (until December 2026) or visas endorsed with BIVS issued by the United Kingdom.[63] Entry is permitted only if a first point of entry to the Common Travel Area was in the UK.[64]
+Visa required[6] National visa may be substituted with a valid C visa (until December 2026) or visas endorsed with BIVS issued by the United Kingdom.[64] Entry is permitted only if a first point of entry to the Common Travel Area was in the UK.[65]
 
 *签证政策会变化，出行前请核实。*
 
@@ -77,6 +90,6 @@ Visa required[6] National visa may be substituted with a valid C visa (until Dec
 ## 来源 / Sources
 
 - [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/757)
-- [Wikidata](https://www.wikidata.org/wiki/None)
+- [Wikipedia](https://en.wikipedia.org/wiki/Skellig%20Michael)
 - [OpenStreetMap](https://www.openstreetmap.org/)
 - [OurAirports](https://ourairports.com/data/)

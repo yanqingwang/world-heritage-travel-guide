@@ -8,13 +8,13 @@ country: "ME"
 country_zh: "黑山"
 country_en: "Montenegro"
 unesco_id: "125"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "1979"
 criteria: "(i)(ii)(iii)(iv)"
 lat: 42.43
 lon: 18.77
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:17Z"
 ---
 
 # 科托尔自然保护区和文化历史区 / Natural and Culturo-Historical Region of Kotor
@@ -47,6 +47,12 @@ In the Middle Ages, this natural harbour on the Adriatic coast in Montenegro was
 - ✈ **Podgorica Airport / Podgorica Golubovci Airbase (TGD)** — 40.3 km
 - ✈ **Dubrovnik Ruđer Bošković Airport (DBV)** — 43.9 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7682.4 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

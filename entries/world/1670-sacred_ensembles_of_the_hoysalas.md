@@ -8,13 +8,13 @@ country: "IN"
 country_zh: "印度"
 country_en: "India"
 unesco_id: "1670"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "2023"
 criteria: "(i)(ii)(iv)"
 lat: 13.212453
 lon: 75.994072
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:22Z"
 ---
 
 # 曷萨拉王朝神庙群 / Sacred Ensembles of the Hoysalas
@@ -23,25 +23,9 @@ updated_at: "2026-11-30T13:57:55Z"
 
 ## 图片 / Images
 
-![12th century Belur Chenna Kesava temples complex plan, Karnataka India.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/12th_century_Belur_Chenna_Kesava_temples_complex_plan%2C_Karnataka_India.jpg/1280px-12th_century_Belur_Chenna_Kesava_temples_complex_plan%2C_Karnataka_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Sacred Ensembles of the Hoysalas](https://whc.unesco.org/uploads/sites/site_1670.jpg)
 
-*12th century Belur Chenna Kesava temples complex plan, Karnataka India.jpg · B L Rice (1902) · Public domain*
-
-![12th century Belur Chenna Kesava temples layout ground plan, Karnataka India.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/12th_century_Belur_Chenna_Kesava_temples_layout_ground_plan%2C_Karnataka_India.jpg/1280px-12th_century_Belur_Chenna_Kesava_temples_layout_ground_plan%2C_Karnataka_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*12th century Belur Chenna Kesava temples layout ground plan, Karnataka India.jpg · Ms Sarah Welch · CC BY-SA 4.0*
-
-![12th-century Belur Hindu temples complex, exterior.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/12th-century_Belur_Hindu_temples_complex%2C_exterior.jpg/1280px-12th-century_Belur_Hindu_temples_complex%2C_exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*12th-century Belur Hindu temples complex, exterior.jpg · Ms Sarah Welch · CC BY-SA 4.0*
-
-![12th-century Belur Vaishnavism Hindu temples complex, main shrine eastern entrance with two Garuda in namaste pose and celestial dancers.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/12th-century_Belur_Vaishnavism_Hindu_temples_complex%2C_main_shrine_eastern_entrance_with_two_Garuda_in_namaste_pose_and_celestial_dancers.jpg/1280px-12th-century_Belur_Vaishnavism_Hindu_temples_complex%2C_main_shrine_eastern_entrance_with_two_Garuda_in_namaste_pose_and_celestial_dancers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*12th-century Belur Vaishnavism Hindu temples complex, main shrine eastern entrance with two Garuda in namaste pose and celestial dancers.jpg · Ms Sarah Welch · CC BY-SA 4.0*
-
-![12th-century Belur Vaishnavism Hindu temples complex, main shrine exterior Shiva Nataraja on right panel.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/12th-century_Belur_Vaishnavism_Hindu_temples_complex%2C_main_shrine_exterior_Shiva_Nataraja_on_right_panel.jpg/1280px-12th-century_Belur_Vaishnavism_Hindu_temples_complex%2C_main_shrine_exterior_Shiva_Nataraja_on_right_panel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*12th-century Belur Vaishnavism Hindu temples complex, main shrine exterior Shiva Nataraja on right panel.jpg · Ms Sarah Welch · CC BY-SA 4.0*
+*Sacred Ensembles of the Hoysalas · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
 
 ## 简介 / Introduction
 
@@ -64,28 +48,13 @@ This serial property encompasses the three most representative examples of Hoysa
 - ✈ **Mangaluru International Airport (IXE)** — 123.3 km
 - ✈ **Mysore Airport (MYQ)** — 130.6 km
 - ✈ **Kannur International Airport (CNN)** — 152.1 km
-- 🚉 **Chikkamagaluru** — 24.4 km
-- 🚉 **Sakharayapatna** — 25.2 km
-- 🚉 **Koravangala** — 25.2 km
-- 🚉 **Alur** — 25.7 km
-- 🚉 **Banavar** — 25.8 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **5057.7 km**
-
-## 附近酒店 / Nearby hotels
-
-- **The Gateway Hotel** — 23.6 km — star — 4★ · Taj Hotels
-- **The Ashhok Hassan** — 26.2 km — star — 4★
-- **Palguni Residency** — 25.5 km — star — 2★
-- **Hotel Sri Krishna** — 26.4 km — star — 2★
-- **Eco Holiday Home** — 35.4 km — chain
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_required**
 
-Visa required[6] e-Visa is no longer available due to military tension between China and India.[58]
+Visa required[6] e-Visa is no longer available due to military tension between China and India.[59]
 
 *签证政策会变化，出行前请核实。*
 
@@ -98,6 +67,6 @@ Visa required[6] e-Visa is no longer available due to military tension between C
 ## 来源 / Sources
 
 - [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/1670)
-- [Wikipedia](https://en.wikipedia.org/wiki/Sacred%20Ensembles%20of%20the%20Hoysalas)
+- [Wikidata](https://www.wikidata.org/wiki/None)
 - [OpenStreetMap](https://www.openstreetmap.org/)
 - [OurAirports](https://ourairports.com/data/)

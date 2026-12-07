@@ -8,13 +8,13 @@ country: "PL"
 country_zh: "波兰"
 country_en: "Poland"
 unesco_id: "835"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "1997"
 criteria: "(ii)(iv)"
 lat: 53.010277777
 lon: 18.604722222
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:55:46Z"
 ---
 
 # 中世纪古镇托伦 / Medieval Town of Toruń
@@ -53,6 +53,12 @@ Zespół Staromiejski Torunia – najstarsza część Torunia, składająca się
 - ✈ **Poznań-Ławica Airport (POZ)** — 136.7 km
 - ✈ **Warsaw Modlin Airport (WMI)** — 151.2 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7061.6 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

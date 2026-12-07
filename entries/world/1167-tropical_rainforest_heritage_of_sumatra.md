@@ -14,7 +14,7 @@ year: "2004"
 criteria: "(vii)(ix)(x)"
 lat: -2.5
 lon: 101.5
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:03Z"
 ---
 
 # 苏门答腊热带雨林 / Tropical Rainforest Heritage of Sumatra
@@ -80,7 +80,7 @@ Warisan Hutan Hujan Tropis Sumatra adalah tempat pelestarian bagi hutan hujan tr
 
 **visa_on_arrival** · 30 days
 
-e-VOA / Visa on arrival[6][59] nan
+e-VOA / Visa on arrival[6][60] nan
 
 *签证政策会变化，出行前请核实。*
 

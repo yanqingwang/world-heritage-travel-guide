@@ -14,7 +14,7 @@ year: "2011"
 criteria: "(i)(ii)(iii)(iv)(vi)"
 lat: 33.614404428444445
 lon: 51.4889180087037
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:30Z"
 ---
 
 # 波斯园林 / The Persian Garden
@@ -64,7 +64,7 @@ The property includes nine gardens in as many provinces. They exemplify the dive
 
 **visa_free** · 21 days
 
-Visa not required[6][60] nan
+Visa not required[6][61] nan
 
 *签证政策会变化，出行前请核实。*
 

@@ -14,7 +14,7 @@ year: "1978"
 criteria: "(ii)(iv)"
 lat: -0.22
 lon: -78.512083
-updated_at: "2026-11-30T13:57:48Z"
+updated_at: "2026-12-07T13:54:09Z"
 ---
 
 # 基多旧城 / City of Quito
@@ -58,7 +58,7 @@ Fundada en el siglo XVI sobre las ruinas de una antigua ciudad inca y encaramada
 
 **evisa**
 
-eVisa[6] Effective from 1 July 2024, Ecuador reinstates visa requirements for Chinese citizens.[46]
+eVisa[6] Effective from 1 July 2024, Ecuador reinstates visa requirements for Chinese citizens.[47]
 
 *签证政策会变化，出行前请核实。*
 

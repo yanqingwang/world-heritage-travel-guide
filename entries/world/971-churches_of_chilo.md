@@ -8,13 +8,13 @@ country: "CL"
 country_zh: "智利"
 country_en: "Chile"
 unesco_id: "971"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2000"
 criteria: "(ii)(iii)"
 lat: -42.5
 lon: -73.766666666
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:56:06Z"
 ---
 
 # 奇洛埃教堂 / Churches of Chiloé
@@ -26,6 +26,14 @@ updated_at: "2026-11-30T13:57:52Z"
 ![Iglesia de Achao-fachada.jpg](https://commons.wikimedia.org/wiki/Special:FilePath/Iglesia%20de%20Achao-fachada.jpg?width=1280)
 
 *Iglesia de Achao-fachada.jpg · see Wikimedia Commons file page*
+
+!["ENTRADA LIBERADA" EN EL MUSEO DE LAS IGLESIAS DE CHILOÉ.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/%22ENTRADA_LIBERADA%22_EN_EL_MUSEO_DE_LAS_IGLESIAS_DE_CHILO%C3%89.jpg/1280px-%22ENTRADA_LIBERADA%22_EN_EL_MUSEO_DE_LAS_IGLESIAS_DE_CHILO%C3%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*"ENTRADA LIBERADA" EN EL MUSEO DE LAS IGLESIAS DE CHILOÉ.jpg · Espaciosculturaleschile · CC BY 4.0*
+
+![UNESCO World Heritage Churches of Chiloe.png](https://upload.wikimedia.org/wikipedia/commons/6/67/UNESCO_World_Heritage_Churches_of_Chiloe.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+
+*UNESCO World Heritage Churches of Chiloe.png · Lin linao · Public domain*
 
 ![Churches of Chiloé](https://whc.unesco.org/uploads/sites/site_971.jpg)
 
@@ -54,11 +62,17 @@ Construidas enteramente de madera, las iglesias de Chiloé constituyen un ejempl
 - ✈ **Cañal Bajo Carlos Hott Siebert Airport (ZOS)** — 218.1 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **19118.2 km**
 
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
+
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_required**
 
-Visa required[6][39] National visa may be substituted with a visa issued by Canada or the United States which is valid for a minimum of 6 months from the arrival date, or PR Card (green card).
+Visa required[6][40] National visa may be substituted with a visa issued by Canada or the United States which is valid for a minimum of 6 months from the arrival date, or PR Card (green card).
 
 *签证政策会变化，出行前请核实。*
 

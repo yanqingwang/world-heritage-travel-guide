@@ -13,7 +13,7 @@ province_en: "Shanghai"
 city_en: "Pudong New Area"
 lat: 31.244613
 lon: 121.506046
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
 # 东方明珠广播电视塔 / Tianjin Radio and Television Tower

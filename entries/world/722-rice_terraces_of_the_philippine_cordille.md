@@ -14,7 +14,7 @@ year: "1995"
 criteria: "(iii)(iv)(v)"
 lat: 16.93389
 lon: 121.13667
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:25Z"
 ---
 
 # 菲律宾科迪勒拉山的水稻梯田 / Rice Terraces of the Philippine Cordilleras
@@ -74,7 +74,7 @@ For 2,000 years, the high rice fields of the Ifugao have followed the contours o
 
 **visa_free** · 14 days
 
-Visa not required eVisas issued to Chinese citizens are good for single-entry only. Holders of a valid eVisa must arrive via Ninoy Aquino International Airport (in Manila) or Mactan-Cebu International Airport (in Cebu).[114] Holders of a visa issued by Australia, Japan, Canada, USA or Schengen area do not require a v
+Visa not required eVisas issued to Chinese citizens are good for single-entry only. Holders of a valid eVisa must arrive via Ninoy Aquino International Airport (in Manila) or Mactan-Cebu International Airport (in Cebu).[115] Holders of a visa issued by Australia, Japan, Canada, USA or Schengen area do not require a v
 
 *签证政策会变化，出行前请核实。*
 

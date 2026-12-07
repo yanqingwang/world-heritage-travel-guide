@@ -14,7 +14,7 @@ year: "1988"
 criteria: "(iv)(vi)"
 lat: 7.293055555
 lon: 80.635
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:55:00Z"
 ---
 
 # 康提圣城 / Sacred City of Kandy
@@ -85,7 +85,7 @@ This sacred Buddhist site, popularly known as the city of Senkadagalapura, was t
 
 **visa_on_arrival** · 30 days
 
-Free ETA / Visa on arrival[6][138] Sri Lanka introduced an ETA valid for 30 days.[139]
+Free ETA / Visa on arrival[6][139] Sri Lanka introduced an ETA valid for 30 days.[140]
 
 *签证政策会变化，出行前请核实。*
 

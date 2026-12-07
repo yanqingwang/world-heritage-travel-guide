@@ -14,7 +14,7 @@ year: "1997"
 criteria: "(ix)(x)"
 lat: 5.53333
 lon: -87.0667
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:55:44Z"
 ---
 
 # 科科斯岛国家公园 / Cocos Island National Park

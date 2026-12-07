@@ -14,7 +14,7 @@ year: "2011"
 criteria: "(iii)"
 lat: 49.333888888
 lon: 88.395277777
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:36Z"
 ---
 
 # 阿尔泰山脉岩画群 / Petroglyphic Complexes of the Mongolian Altai
@@ -58,7 +58,7 @@ The numerous rock carvings and funerary monuments found in these three sites ill
 
 **evisa** · 30 days
 
-eVisa[6][90] nan
+eVisa[6][91] nan
 
 *签证政策会变化，出行前请核实。*
 

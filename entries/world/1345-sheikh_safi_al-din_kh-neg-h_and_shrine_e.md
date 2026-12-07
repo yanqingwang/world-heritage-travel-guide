@@ -14,7 +14,7 @@ year: "2010"
 criteria: "(i)(ii)(iv)"
 lat: 38.248611111
 lon: 48.291388888
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:25Z"
 ---
 
 # 阿尔达比勒市的谢赫萨菲•丁（Sheikh Safi al-Din）圣殿与哈内加(Khānegāh) 建筑群 / Sheikh Safi al-din Khānegāh and Shrine Ensemble in Ardabil
@@ -83,7 +83,7 @@ Built between the beginning of the 16 th century and the end of the 18 th centur
 
 **visa_free** · 21 days
 
-Visa not required[6][60] nan
+Visa not required[6][61] nan
 
 *签证政策会变化，出行前请核实。*
 

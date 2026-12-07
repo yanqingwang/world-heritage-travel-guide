@@ -13,7 +13,7 @@ province_en: "Zhejiang"
 city_en: "Huzhou City"
 lat: 30.874788
 lon: 120.437508
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
 # 湖州市南浔古镇景区 / Nanxun

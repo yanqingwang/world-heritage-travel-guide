@@ -14,7 +14,7 @@ year: "1981"
 criteria: "(vii)(viii)(ix)(x)"
 lat: -16.4
 lon: 145.8
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:21Z"
 ---
 
 # 大堡礁 / Great Barrier Reef

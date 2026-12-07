@@ -14,7 +14,7 @@ year: "1994"
 criteria: "(ix)(x)"
 lat: 7.8
 lon: -77.15
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:23Z"
 ---
 
 # 洛斯卡蒂奥斯国家公园 / Los Katíos National Park
@@ -70,7 +70,7 @@ Situado en el noroeste de Colombia, el parque de los Katios se extiende por unas
 
 **visa_required**
 
-Online Visa[6][40] National visa may be substituted with a visa or residence permit issued by a Schengen Area member state or the United States which is valid for a minimum of 180 days from the arrival date.[41]
+Online Visa[6][41] National visa may be substituted with a visa or residence permit issued by a Schengen Area member state or the United States which is valid for a minimum of 180 days from the arrival date.[42]
 
 *签证政策会变化，出行前请核实。*
 

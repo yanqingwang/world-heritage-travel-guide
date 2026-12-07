@@ -8,13 +8,13 @@ country: "US"
 country_zh: "美国"
 country_en: "United States"
 unesco_id: "1496"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2019"
 criteria: "(ii)"
 lat: 39.905571
 lon: -79.466476
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:57:55Z"
 ---
 
 # 弗兰克·劳埃德·赖特的20世纪建筑作品 / The 20th-Century Architecture of Frank Lloyd Wright
@@ -27,21 +27,9 @@ updated_at: "2026-11-30T13:57:55Z"
 
 *Fallingwater - by Frank Lloyd Wright.jpg · see Wikimedia Commons file page*
 
-![Fallingwater - by Frank Lloyd Wright.jpg](https://upload.wikimedia.org/wikipedia/commons/d/d9/Fallingwater_-_by_Frank_Lloyd_Wright.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+![The 20th-Century Architecture of Frank Lloyd Wright](https://whc.unesco.org/uploads/sites/site_1496.jpg)
 
-*Fallingwater - by Frank Lloyd Wright.jpg · Somach · CC BY-SA 3.0*
-
-![Nathan G. Moore House, Oak Park, Illinois, early 20th century (NBY 548).jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Nathan_G._Moore_House%2C_Oak_Park%2C_Illinois%2C_early_20th_century_%28NBY_548%29.jpg/1280px-Nathan_G._Moore_House%2C_Oak_Park%2C_Illinois%2C_early_20th_century_%28NBY_548%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Nathan G. Moore House, Oak Park, Illinois, early 20th century (NBY 548).jpg · Sloan, Percy H. (Percy Haydn), 1867- · Public domain*
-
-![Nathan G. Moore House, Oak Park, Illinois, early 20th century (NBY 744).jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Nathan_G._Moore_House%2C_Oak_Park%2C_Illinois%2C_early_20th_century_%28NBY_744%29.jpg/1280px-Nathan_G._Moore_House%2C_Oak_Park%2C_Illinois%2C_early_20th_century_%28NBY_744%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Nathan G. Moore House, Oak Park, Illinois, early 20th century (NBY 744).jpg · Sloan, Percy H. (Percy Haydn), 1867- · Public domain*
-
-![Nathan G. Moore House, Oak Park, Illinois, early 20th century (NBY 875).jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Nathan_G._Moore_House%2C_Oak_Park%2C_Illinois%2C_early_20th_century_%28NBY_875%29.jpg/1280px-Nathan_G._Moore_House%2C_Oak_Park%2C_Illinois%2C_early_20th_century_%28NBY_875%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Nathan G. Moore House, Oak Park, Illinois, early 20th century (NBY 875).jpg · Sloan, Percy H. (Percy Haydn), 1867- · Public domain*
+*The 20th-Century Architecture of Frank Lloyd Wright · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
 
 ## 简介 / Introduction
 
@@ -60,11 +48,17 @@ The property consists of eight buildings in the United States designed by the ar
 - ✈ **John Murtha Johnstown Cambria County Airport (JST)** — 70.6 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **10934.2 km**
 
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
+
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_required**
 
-Visa required[6] Chinese citizens who do receive a visa are normally issued "120-month multiple-entry combination B1/B2 visas." However, such B1/B2 visas are limited to "One month single-entry" for Chinese Communist Party members, their spouses and children under 21-year-old.[156] 10-year multiple-entry B visa holde
+Visa required[6] Chinese citizens who do receive a visa are normally issued "120-month multiple-entry combination B1/B2 visas." However, such B1/B2 visas are limited to "One month single-entry" for Chinese Communist Party members, their spouses and children under 21-year-old.[157] 10-year multiple-entry B visa holde
 
 *签证政策会变化，出行前请核实。*
 

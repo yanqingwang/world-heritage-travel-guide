@@ -14,7 +14,7 @@ year: "1996"
 criteria: "(ix)(x)"
 lat: 11.53
 lon: 2.29
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:32Z"
 ---
 
 # W-阿尔利-彭贾里跨国联合公园 / W-Arly-Pendjari Complex
@@ -53,7 +53,7 @@ This transnational extension (Benin, Burkina Faso) to the W National Park of Nig
 
 **evisa**
 
-eVisa[6][33] Holders of passports for public affairs do not require a visa.[18]
+eVisa[6][34] Holders of passports for public affairs do not require a visa.[18]
 
 *签证政策会变化，出行前请核实。*
 

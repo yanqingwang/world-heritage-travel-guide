@@ -8,13 +8,13 @@ country: "FR"
 country_zh: "法国"
 country_en: "France"
 unesco_id: "1115"
-tier: "basic"
+tier: "full"
 category: "Natural"
 year: "2008"
 criteria: "(vii)(ix)(x)"
 lat: -20.411944444
 lon: 164.566388888
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:56:58Z"
 ---
 
 # 新喀里多尼亚潟湖：礁石多样性和相关生态系统 / Lagoons of New Caledonia: Reef Diversity and Associated Ecosystems
@@ -53,6 +53,12 @@ Ce bien en série est composé de six zones marines représentant l’ensemble d
 - ✈ **Koné Airport (KNQ)** — 76.8 km
 - ✈ **Touho Airport (TOU)** — 83.5 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **8355.0 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

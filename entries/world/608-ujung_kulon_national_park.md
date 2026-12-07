@@ -14,7 +14,7 @@ year: "1991"
 criteria: "(vii)(x)"
 lat: -6.75
 lon: 105.333333333
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:08Z"
 ---
 
 # 马戎格库龙国家公园 / Ujung Kulon National Park
@@ -57,7 +57,7 @@ This national park, located in the extreme south-western tip of Java on the Sund
 
 **Taman Nasional Ujung Kulon**
 
-Taman Nasional Ujung Kulon terletak di Semenanjung Ujung Kulon, bagian paling barat di Pulau Jawa, Indonesia. Kawasan taman nasional ini pada mulanya meliputi wilayah Krakatau dan beberapa pulau kecil di sekitarnya seperti Pulau Handeuleum dan Pulau Peucang dan Pulau Panaitan. Kawasan taman nasional ini mempunyai luas sekitar 122.956 Ha; (443 km² di antaranya adalah laut), yang dimulai dari tanah genting Semenanjung Ujung Kulon sampai dengan Samudra Hindia. Ujung Kulon merupakan salah satu taman nasional tertua di Indonesia yang telah diresmikan sebagai situs Warisan Dunia yang dilindungi oleh UNESCO pada tahun 1991, karena wilayahnya mencakupi hutan lindung yang sangat luas. Sampai saat ini kurang lebih 50 sampai dengan 60 badak hidup di habitat ini. Pada awalnya Ujung Kulon adalah daerah pertanian pada beberapa masa sampai akhirnya hancur lebur dan habis seluruh penduduknya akibat Letusan Gunung Krakatau pada tanggal 27 Agustus 1883 yang akhirnya mengubahnya kawasan ini kembali menjadi hutan. Tiket masuk ke Taman Nasional ini dapat diperoleh di kantor Balai Taman Nasional di Labuan atau di pos Tamanjaya. Fasilitas penginapan terdapat di desa Tamanjaya, dan villa / wisma tamu di Pulau Peucang. Untuk meningkatkan kemampuan pengelolaan Taman Nasional Ujung Kulon sebagai Situs Warisan Alam Dunia, UNESCO telah memberikan dukungan pendanaan dan bantuan teknis. Di bawah kepemimpinan
+Taman Nasional Ujung Kulon adalah taman nasional di ujung paling barat Jawa, terletak di Kecamatan Sumur, Kabupaten Pandeglang, bagian dari Provinsi Banten, di Indonesia. Dahulu, taman ini mencakup gugusan pulau vulkanik Krakatau di Provinsi Lampung, meskipun peta saat ini menunjukkan gugusan pulau Krakatau sebagai kawasan lindung tersendiri, yaitu Cagar Alam Kepulauan Krakatau. Kawasan ini telah ditetapkan sebagai Situs Warisan Dunia UNESCO karena "memiliki area hutan hujan dataran rendah terbesar yang tersisa di Jawa", serta menjadi habitat bagi spesies badak yang paling terancam punah, yaitu badak Jawa. Penetapan tersebut dilakukan bahkan sebelum kawasan ini resmi dibentuk sebagai taman nasional. Taman ini mencakup seluruh semenanjung Ujung Kulon, beserta pulau-pulau di sekitarnya dan rangkaian pegunungan Gunung Honje. Ujung Kulon sendiri berarti Ujung Barat atau Titik Barat dalam bahasa Sunda Banten. Pada 11 November 2026, Utusan Khusus Presiden Bidang Iklim dan Energi Hashim Djojohadikusumo menyatakan wacana pemindahan badak Jawa di kawasan Ujung Kulon ke Taman Nasional Alas Purwo, Jawa Timur. Wacana ini menuai kontroversi mengenai indikasi ekspansi pertambangan emas di lingkungan Ujung Kulon, sehubungan dengan ditetapkannya Keputusan Menteri (Kepmen) ESDM Nomor 65 Tahun 2026 tentang penetapan Wilayah Usaha Pertambangan (WUP) di Provinsi Banten pada Februari 2026 silam.
 
 ## 交通 / Transport
 
@@ -77,13 +77,13 @@ Taman Nasional Ujung Kulon terletak di Semenanjung Ujung Kulon, bagian paling ba
 
 **visa_on_arrival** · 30 days
 
-e-VOA / Visa on arrival[6][59] nan
+e-VOA / Visa on arrival[6][60] nan
 
 *签证政策会变化，出行前请核实。*
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh, en, ja, local
+- 可用语言 / Available: zh, en, ja, ko, local
 
 - UNESCO 官方文本 / official editions: en, zh, fr, es, ru, ar
 

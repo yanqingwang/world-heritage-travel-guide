@@ -14,7 +14,7 @@ year: "2016"
 criteria: "(iv)(vi)"
 lat: 25.136797222
 lon: 85.443827777
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:57:56Z"
 ---
 
 # 那烂陀寺考古遗址（那烂陀大学），比哈尔邦那烂陀 / Archaeological Site of Nalanda Mahavihara at Nalanda, Bihar
@@ -82,7 +82,7 @@ The Nalanda Mahavihara site is in the State of Bihar, in north-eastern India. It
 
 **visa_required**
 
-Visa required[6] e-Visa is no longer available due to military tension between China and India.[58]
+Visa required[6] e-Visa is no longer available due to military tension between China and India.[59]
 
 *签证政策会变化，出行前请核实。*
 

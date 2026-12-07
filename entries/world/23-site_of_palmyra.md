@@ -14,7 +14,7 @@ year: "1980"
 criteria: "(i)(ii)(iv)"
 lat: 34.56
 lon: 38.267222
-updated_at: "2026-11-30T13:57:48Z"
+updated_at: "2026-12-07T13:54:10Z"
 ---
 
 # 帕尔米拉古城遗址 / Site of Palmyra
@@ -80,7 +80,7 @@ An oasis in the Syrian desert, north-east of Damascus, Palmyra contains the monu
 
 **evisa**
 
-eVisa[6][143] nan
+eVisa[6][144] nan
 
 *签证政策会变化，出行前请核实。*
 

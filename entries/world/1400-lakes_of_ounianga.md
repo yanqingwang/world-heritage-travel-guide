@@ -14,7 +14,7 @@ year: "2012"
 criteria: "(vii)"
 lat: 18.98333333
 lon: 20.66666667
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:40Z"
 ---
 
 # 乌尼昂加湖泊群 / Lakes of Ounianga
@@ -75,7 +75,7 @@ Le site comprend 18 lacs interconnectés, situés dans le désert du Sahara, dan
 
 **evisa**
 
-eVisa[6][38] nan
+eVisa[6][39] nan
 
 *签证政策会变化，出行前请核实。*
 

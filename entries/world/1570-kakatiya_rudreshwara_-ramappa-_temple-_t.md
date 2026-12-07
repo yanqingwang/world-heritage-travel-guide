@@ -14,7 +14,7 @@ year: "2021"
 criteria: "(i)(iii)"
 lat: 18.259444444
 lon: 79.9425
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:06Z"
 ---
 
 # 特伦甘纳邦的卡卡提亚王朝卢德什瓦拉（拉玛帕）神庙 / Kakatiya Rudreshwara (Ramappa) Temple, Telangana
@@ -85,7 +85,7 @@ Rudreshwara, popularly known as Ramappa Temple, is located in the village of Pal
 
 **visa_required**
 
-Visa required[6] e-Visa is no longer available due to military tension between China and India.[58]
+Visa required[6] e-Visa is no longer available due to military tension between China and India.[59]
 
 *签证政策会变化，出行前请核实。*
 

@@ -8,13 +8,13 @@ country: "RU"
 country_zh: "俄罗斯"
 country_en: "Russia"
 unesco_id: "633"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "1992"
 criteria: "(i)(ii)(iv)"
 lat: 56.15
 lon: 40.4167
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:14Z"
 ---
 
 # 弗拉基米尔和苏兹达尔历史遗迹 / White Monuments of Vladimir and Suzdal
@@ -54,11 +54,17 @@ These two artistic centres in central Russia hold an important place in the coun
 - ✈ **Golden Ring Yaroslavl International Airport (IAR)** — 157.7 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **5557.1 km**
 
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
+
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_free** · 30 days
 
-Visa not required Visa-free until 31 December 2027.[118] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
+Visa not required Visa-free until 31 December 2027.[119] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
 
 *签证政策会变化，出行前请核实。*
 

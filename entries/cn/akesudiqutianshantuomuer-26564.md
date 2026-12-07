@@ -2,7 +2,7 @@
 id: "cn-26564"
 dataset: "china_5a"
 name_zh: "阿克苏地区天山托木尔景区"
-name_en: "Akesudiqutianshantuomuer Scenic Area"
+name_en: "Tuomuerfeng Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Xinjiang"
 city_en: "Aksu Prefecture"
 lat: 41.725426
 lon: 80.558971
-updated_at: "2026-11-30T13:57:46Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
-# 阿克苏地区天山托木尔景区 / Akesudiqutianshantuomuer Scenic Area
+# 阿克苏地区天山托木尔景区 / Tuomuerfeng Scenic Area
 
 > 新疆维吾尔自治区 · 阿克苏地区 · 草原沙漠
 
@@ -52,4 +52,5 @@ The Aksu region, with its magnificent natural scenery, has the highest peak in t
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
+- [Wikipedia](https://zh.wikipedia.org/wiki/托木尔峰)
 - [OpenStreetMap](https://www.openstreetmap.org/)

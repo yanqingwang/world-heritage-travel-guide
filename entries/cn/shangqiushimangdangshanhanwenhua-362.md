@@ -13,7 +13,7 @@ province_en: "Henan"
 city_en: "Shangqiu City"
 lat: 34.176129
 lon: 116.522746
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:08Z"
 ---
 
 # 商丘市芒砀山汉文化旅游景区 / Shangqiushimangdangshanhanwenhua Scenic Area

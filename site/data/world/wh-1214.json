@@ -2,9 +2,9 @@
  "id": "wh-1214",
  "unesco_id": "1214",
  "dataset": "unesco",
- "tier": "basic",
- "popularity_rank": 601,
- "popularity_score": 8004,
+ "tier": "full",
+ "popularity_rank": 507,
+ "popularity_score": 7418,
  "country": "CL",
  "country_zh": "智利",
  "country_en": "Chile",
@@ -53,12 +53,36 @@
    "provider": "wikimedia_commons"
   },
   {
-   "url": "https://whc.unesco.org/uploads/sites/site_1214.jpg",
-   "title": "Sewell Mining Town",
-   "author": "UNESCO World Heritage Centre",
-   "license": "UNESCO / linked thumbnail",
-   "source": "https://whc.unesco.org/en/list/1214",
-   "provider": "unesco"
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Aviso_con_renombre_de_Sewell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Aviso con renombre de Sewell.jpg",
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "credit": "Nevasport",
+   "source": "https://commons.wikimedia.org/wiki/File:Aviso_con_renombre_de_Sewell.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Camarotes_campamento_Sewell.JPG/1280px-Camarotes_campamento_Sewell.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Camarotes campamento Sewell.JPG",
+   "author": "Miguel De Pablo",
+   "license": "CC BY-SA 3.0",
+   "credit": "Own work",
+   "source": "https://commons.wikimedia.org/wiki/File:Camarotes_campamento_Sewell.JPG"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Campamento_Minero_de_Sewell_%281%29.jpg/1280px-Campamento_Minero_de_Sewell_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Campamento Minero de Sewell (1).jpg",
+   "author": "Lorna-Lorna",
+   "license": "CC BY-SA 3.0",
+   "credit": "Own work",
+   "source": "https://commons.wikimedia.org/wiki/File:Campamento_Minero_de_Sewell_%281%29.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Campamento_Minero_de_Sewell_%282%29.jpg/1280px-Campamento_Minero_de_Sewell_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Campamento Minero de Sewell (2).jpg",
+   "author": "Lorna-Lorna",
+   "license": "CC BY-SA 3.0",
+   "credit": "Own work",
+   "source": "https://commons.wikimedia.org/wiki/File:Campamento_Minero_de_Sewell_%282%29.jpg"
   }
  ],
  "unesco_url": "https://whc.unesco.org/en/list/1214",
@@ -112,7 +136,7 @@
   "country_en": "Chile",
   "status": "visa_required",
   "days": null,
-  "requirement": "Visa required[6][39]",
+  "requirement": "Visa required[6][40]",
   "notes": "National visa may be substituted with a visa issued by Canada or the United States which is valid for a minimum of 6 months from the arrival date, or PR Card (green card)."
  },
  "visa_by_country": [
@@ -122,7 +146,7 @@
    "country_en": "Chile",
    "status": "visa_required",
    "days": null,
-   "requirement": "Visa required[6][39]",
+   "requirement": "Visa required[6][40]",
    "notes": "National visa may be substituted with a visa issued by Canada or the United States which is valid for a minimum of 6 months from the arrival date, or PR Card (green card)."
   }
  ],
@@ -177,5 +201,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-30T13:57:53Z"
+ "updated_at": "2026-12-07T13:57:10Z"
 }

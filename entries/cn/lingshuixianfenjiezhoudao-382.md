@@ -13,7 +13,7 @@ province_en: "Hainan"
 city_en: "Lingshuilizuzizhi County"
 lat: 18.895816
 lon: 109.789111
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:08Z"
 ---
 
 # 陵水县分界洲岛旅游区 / Boundary Island (Hainan)

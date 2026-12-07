@@ -13,7 +13,7 @@ province_en: "Henan"
 city_en: "Zhengzhou"
 lat: 34.520888
 lon: 112.962116
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:08Z"
 ---
 
 # 郑州市嵩山少林景区 / Mount Song

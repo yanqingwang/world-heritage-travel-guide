@@ -14,7 +14,7 @@ year: "1993"
 criteria: "(i)(iii)(iv)"
 lat: 53.69284
 lon: -6.44932
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:14Z"
 ---
 
 # 博恩河河曲考古遗址群 / Brú na Bóinne - Archaeological Ensemble of the Bend of the Boyne
@@ -52,7 +52,7 @@ The three main prehistoric sites of the Brú na Bóinne Complex, Newgrange, Know
 
 **visa_required**
 
-Visa required[6] National visa may be substituted with a valid C visa (until December 2026) or visas endorsed with BIVS issued by the United Kingdom.[63] Entry is permitted only if a first point of entry to the Common Travel Area was in the UK.[64]
+Visa required[6] National visa may be substituted with a valid C visa (until December 2026) or visas endorsed with BIVS issued by the United Kingdom.[64] Entry is permitted only if a first point of entry to the Common Travel Area was in the UK.[65]
 
 *签证政策会变化，出行前请核实。*
 

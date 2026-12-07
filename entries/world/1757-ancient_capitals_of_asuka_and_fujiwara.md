@@ -14,7 +14,7 @@ year: "2026"
 criteria: "(ii)(iii)"
 lat: 34.470277777
 lon: 135.823611111
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:50Z"
 ---
 
 # 飞鸟与藤原古都 / Ancient Capitals of Asuka and Fujiwara
@@ -39,7 +39,7 @@ updated_at: "2026-11-30T13:57:56Z"
 
 ### English
 
-Located in the southern part of the Nara Basin, Asuka and Fujiwara were the two ancient capitals of the Japanese archipelago that marked the establishment of a centralised state system modelled after the Chinese codified law known as ritsuryō. Nineteen component parts, comprising palaces/government offices, Buddhist temples and mounded tombs, contain archaeological evidence of the Asuka Capital (588-694 CE) and the Fujiwara Capital (694-710 CE). The Asuka capital was established at the site of the Asuka-dera Temple, the first Buddhist temple in Japan. Together, the sites illustrate the introduction and consolidation of key elements of early centralized governance and influenced the later Japanese capitals of Nara and Kyoto.
+Located in the southern part of the Nara Basin, Asuka and Fujiwara were the two ancient capitals of the Japanese archipelago that marked the establishment of a centralised state system modelled after the Chinese codified law known as ritsuryō. Nineteen component parts contain archaeological evidence of the Asuka Capital (588-694 CE) and the Fujiwara Capital (694-710 CE). The sites comprise palaces and government offices, Buddhist temples including Asuka-dera, the first Buddhist temple in Japan, and mounded tombs that demonstrate the introduction and consolidation of the key elements of the centralized governance system. Together, the sites illustrate the introduction and consolidation of key elements of early centralized governance and influenced the later Japanese capitals of Nara and Kyoto.
 
 ## 本地语言 / Local language (Japanese)
 

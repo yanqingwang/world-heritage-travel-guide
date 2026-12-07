@@ -14,7 +14,7 @@ year: "2012"
 criteria: "(ii)"
 lat: 32.669722222
 lon: 51.685277777
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:40Z"
 ---
 
 # 伊斯法罕聚礼清真寺 / Masjed-e Jāmé of Isfahan
@@ -60,7 +60,7 @@ Located in the historic centre of Isfahan, the Masjed-e Jāmé (‘Friday mosque
 
 **visa_free** · 21 days
 
-Visa not required[6][60] nan
+Visa not required[6][61] nan
 
 *签证政策会变化，出行前请核实。*
 

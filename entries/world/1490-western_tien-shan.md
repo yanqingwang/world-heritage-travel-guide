@@ -14,7 +14,7 @@ year: "2016"
 criteria: "(x)"
 lat: 42.5
 lon: 74.583333333
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:57:52Z"
 ---
 
 # 西部天山 / Western Tien-Shan
@@ -52,7 +52,7 @@ The transnational property is located in the Tien-Shan mountain system, one of t
 
 **visa_free** · 21 days
 
-Visa not required (conditional) / eVisa[6][75] Groups of 5 to 25 tourists can enter Kyrgyzstan without a visa for up to 21 days through pre-approved travel agencies.[76] e-Visa holders must arrive via Manas International Airport or Osh Airport or through land crossings with China (at Irkeshtam and Torugart), Kazakhstan (at Ak-jol, Ak-Tilek, Chal
+Visa not required (conditional) / eVisa[6][76] Groups of 5 to 25 tourists can enter Kyrgyzstan without a visa for up to 21 days through pre-approved travel agencies.[77] e-Visa holders must arrive via Manas International Airport or Osh Airport or through land crossings with China (at Irkeshtam and Torugart), Kazakhstan (at Ak-jol, Ak-Tilek, Chal
 
 *签证政策会变化，出行前请核实。*
 

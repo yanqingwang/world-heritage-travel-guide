@@ -8,13 +8,13 @@ country: "SY"
 country_zh: "叙利亚"
 country_en: "Syria"
 unesco_id: "22"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "1980"
 criteria: "(i)(iii)(vi)"
 lat: 32.51805556
 lon: 36.48166667
-updated_at: "2026-11-30T13:57:48Z"
+updated_at: "2026-12-07T13:54:10Z"
 ---
 
 # 布斯拉古城 / Ancient City of Bosra
@@ -27,9 +27,21 @@ updated_at: "2026-11-30T13:57:48Z"
 
 *Nabatean Pillars Bosra.jpg · see Wikimedia Commons file page*
 
-![Ancient City of Bosra](https://whc.unesco.org/uploads/sites/site_22.jpg)
+![004Bosra.JPG](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/004Bosra.JPG/1280px-004Bosra.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Ancient City of Bosra · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
+*004Bosra.JPG · Huldra · CC0*
+
+![005Bosra.JPG](https://upload.wikimedia.org/wikipedia/commons/d/d3/005Bosra.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+
+*005Bosra.JPG · Huldra · CC0*
+
+![015 Bosra, shop.JPG](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/015_Bosra%2C_shop.JPG/1280px-015_Bosra%2C_shop.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*015 Bosra, shop.JPG · Huldra · CC0*
+
+![021Bosra.JPG](https://upload.wikimedia.org/wikipedia/commons/b/b0/021Bosra.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+
+*021Bosra.JPG · Huldra · CC0*
 
 ## 简介 / Introduction
 
@@ -54,11 +66,17 @@ Bosra, once the capital of the Roman province of Arabia, was an important stopov
 - ✈ **Queen Alia International Airport (AMM)** — 99.7 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7055.1 km**
 
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
+
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **evisa**
 
-eVisa[6][143] nan
+eVisa[6][144] nan
 
 *签证政策会变化，出行前请核实。*
 

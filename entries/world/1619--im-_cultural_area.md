@@ -8,13 +8,13 @@ country: "SA"
 country_zh: "沙特阿拉伯"
 country_en: "Saudi Arabia"
 unesco_id: "1619"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2021"
 criteria: "(iii)"
 lat: 18.249239
 lon: 44.451839
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:15Z"
 ---
 
 # 奈季兰的希马岩画 / Ḥimā Cultural Area
@@ -54,11 +54,17 @@ Located in an arid, mountainous area of southwest Saudi Arabia, on one of the Ar
 - ✈ **Jizan Regional Airport / King Abdullah bin Abdulaziz Airport (GIZ)** — 248.2 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7259.0 km**
 
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
+
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_on_arrival** · 90 days
 
-eVisa / Visa on arrival[6][126] nan
+eVisa / Visa on arrival[6][127] nan
 
 *签证政策会变化，出行前请核实。*
 

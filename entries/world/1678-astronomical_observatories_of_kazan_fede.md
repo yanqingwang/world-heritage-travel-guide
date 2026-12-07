@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(ii)(iv)"
 lat: 55.790908333
 lon: 49.119097222
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:26Z"
 ---
 
 # 喀山联邦大学天文台 / Astronomical Observatories of Kazan Federal University
@@ -58,7 +58,7 @@ The property is comprised of two component parts: one in the historical centre o
 
 **visa_free** · 30 days
 
-Visa not required Visa-free until 31 December 2027.[118] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
+Visa not required Visa-free until 31 December 2027.[119] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
 
 *签证政策会变化，出行前请核实。*
 

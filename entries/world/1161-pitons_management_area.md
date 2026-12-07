@@ -14,7 +14,7 @@ year: "2004"
 criteria: "(vii)(viii)"
 lat: 13.807083333
 lon: -61.070361111
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:03Z"
 ---
 
 # 皮通山保护区 / Pitons Management Area
@@ -78,7 +78,7 @@ The 2,909-ha site near the town of Soufriere includes the Pitons, two volcanic s
 
 **visa_free**
 
-Visa not required[6][121] nan
+Visa not required[6][122] nan
 
 *签证政策会变化，出行前请核实。*
 

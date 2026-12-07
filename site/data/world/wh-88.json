@@ -2,9 +2,9 @@
  "id": "wh-88",
  "unesco_id": "88",
  "dataset": "unesco",
- "tier": "basic",
- "popularity_rank": 709,
- "popularity_score": 4456,
+ "tier": "full",
+ "popularity_rank": 594,
+ "popularity_score": 4116,
  "country": "EG",
  "country_zh": "埃及",
  "country_en": "Egypt",
@@ -53,12 +53,36 @@
    "provider": "wikimedia_commons"
   },
   {
-   "url": "https://whc.unesco.org/uploads/sites/site_88.jpg",
-   "title": "Nubian Monuments from Abu Simbel to Philae",
-   "author": "UNESCO World Heritage Centre",
-   "license": "UNESCO / linked thumbnail",
-   "source": "https://whc.unesco.org/en/list/88",
-   "provider": "unesco"
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Abuhoda_church.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Abuhoda church.jpg",
+   "author": "James Breasted",
+   "license": "Public domain",
+   "credit": "\"The Temples of Lower Nubia\"",
+   "source": "https://commons.wikimedia.org/wiki/File:Abuhoda_church.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ancient_civilizations%2C_Nubia_-_UNESCO_-_PHOTO0000003069_0000.tiff/lossy-page1-1280px-Ancient_civilizations%2C_Nubia_-_UNESCO_-_PHOTO0000003069_0000.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Ancient civilizations, Nubia - UNESCO - PHOTO0000003069 0000.tiff",
+   "author": "Van der Haagen",
+   "license": "CC BY-SA 3.0 igo",
+   "credit": "This file was provided to Wikimedia Commons by UNESCO as part of cooperation project with Wikimedia Sverige.",
+   "source": "https://commons.wikimedia.org/wiki/File:Ancient_civilizations%2C_Nubia_-_UNESCO_-_PHOTO0000003069_0000.tiff"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Ancient_civilizations%2C_Nubia_-_UNESCO_-_PHOTO0000003069_0001.tiff/lossy-page1-1280px-Ancient_civilizations%2C_Nubia_-_UNESCO_-_PHOTO0000003069_0001.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Ancient civilizations, Nubia - UNESCO - PHOTO0000003069 0001.tiff",
+   "author": "Van der Haagen",
+   "license": "CC BY-SA 3.0 igo",
+   "credit": "This file was provided to Wikimedia Commons by UNESCO as part of cooperation project with Wikimedia Sverige.",
+   "source": "https://commons.wikimedia.org/wiki/File:Ancient_civilizations%2C_Nubia_-_UNESCO_-_PHOTO0000003069_0001.tiff"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Egyptology%2C_Nubia_-_UNESCO_-_PHOTO0000003407_0000.tiff/lossy-page1-1280px-Egyptology%2C_Nubia_-_UNESCO_-_PHOTO0000003407_0000.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Egyptology, Nubia - UNESCO - PHOTO0000003407 0000.tiff",
+   "author": "",
+   "license": "CC BY-SA 3.0 igo",
+   "credit": "This file was provided to Wikimedia Commons by UNESCO as part of cooperation project with Wikimedia Sverige.",
+   "source": "https://commons.wikimedia.org/wiki/File:Egyptology%2C_Nubia_-_UNESCO_-_PHOTO0000003407_0000.tiff"
   }
  ],
  "unesco_url": "https://whc.unesco.org/en/list/88",
@@ -112,7 +136,7 @@
   "country_en": "Egypt",
   "status": "visa_on_arrival",
   "days": 30,
-  "requirement": "eVisa / Visa on arrival[6][47]",
+  "requirement": "eVisa / Visa on arrival[6][48]",
   "notes": "Chinese citizens are eligible to apply for e-Visa. Per IATA, Chinese citizens are eligible to apply for visa on arrival for a maximum stay of one month with a Letter of Guarantee from a local travel agency."
  },
  "visa_by_country": [
@@ -122,7 +146,7 @@
    "country_en": "Egypt",
    "status": "visa_on_arrival",
    "days": 30,
-   "requirement": "eVisa / Visa on arrival[6][47]",
+   "requirement": "eVisa / Visa on arrival[6][48]",
    "notes": "Chinese citizens are eligible to apply for e-Visa. Per IATA, Chinese citizens are eligible to apply for visa on arrival for a maximum stay of one month with a Letter of Guarantee from a local travel agency."
   }
  ],
@@ -177,5 +201,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-30T13:57:49Z"
+ "updated_at": "2026-12-07T13:54:12Z"
 }

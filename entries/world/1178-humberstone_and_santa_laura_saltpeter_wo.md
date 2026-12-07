@@ -14,7 +14,7 @@ year: "2005"
 criteria: "(ii)(iii)(iv)"
 lat: -20.208333333
 lon: -69.794444444
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:06Z"
 ---
 
 # 亨伯斯通和圣劳拉硝石采石场 / Humberstone and Santa Laura Saltpeter Works
@@ -86,7 +86,7 @@ Las oficinas de Humberstone y Santa Laura cuentan con un total de 200 lugares de
 
 **visa_required**
 
-Visa required[6][39] National visa may be substituted with a visa issued by Canada or the United States which is valid for a minimum of 6 months from the arrival date, or PR Card (green card).
+Visa required[6][40] National visa may be substituted with a visa issued by Canada or the United States which is valid for a minimum of 6 months from the arrival date, or PR Card (green card).
 
 *签证政策会变化，出行前请核实。*
 

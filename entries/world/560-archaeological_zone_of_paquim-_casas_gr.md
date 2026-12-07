@@ -8,13 +8,13 @@ country: "MX"
 country_zh: "墨西哥"
 country_en: "Mexico"
 unesco_id: "560"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "1998"
 criteria: "(iii)(iv)"
 lat: 30.37583
 lon: -107.95556
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:04Z"
 ---
 
 # 大卡萨斯的帕魁姆考古区 / Archaeological Zone of Paquimé, Casas Grandes
@@ -27,10 +27,6 @@ updated_at: "2026-11-30T13:57:51Z"
 
 *Zona arqueológica de Paquimé 2020.jpg · see Wikimedia Commons file page*
 
-![Ancient-Regions.svg](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Ancient-Regions.svg/1280px-Ancient-Regions.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Ancient-Regions.svg · Ricraider · CC BY 3.0*
-
 ![Archaeological Zone of Paquimé, Casas Grandes-111093.jpg](https://upload.wikimedia.org/wikipedia/commons/4/48/Archaeological_Zone_of_Paquim%C3%A9%2C_Casas_Grandes-111093.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
 *Archaeological Zone of Paquimé, Casas Grandes-111093.jpg · Francesco Bandarin · CC BY-SA 3.0 igo*
@@ -42,6 +38,10 @@ updated_at: "2026-11-30T13:57:51Z"
 ![Archaeological Zone of Paquimé, Casas Grandes-111097.jpg](https://upload.wikimedia.org/wikipedia/commons/8/8b/Archaeological_Zone_of_Paquim%C3%A9%2C_Casas_Grandes-111097.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
 *Archaeological Zone of Paquimé, Casas Grandes-111097.jpg · Francesco Bandarin · CC BY-SA 3.0 igo*
+
+![Archaeological Zone of Paquimé, Casas Grandes-111099.jpg](https://upload.wikimedia.org/wikipedia/commons/6/64/Archaeological_Zone_of_Paquim%C3%A9%2C_Casas_Grandes-111099.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+
+*Archaeological Zone of Paquimé, Casas Grandes-111099.jpg · Francesco Bandarin · CC BY-SA 3.0 igo*
 
 ## 简介 / Introduction
 
@@ -65,16 +65,6 @@ Paquimé (Casas Grandes) desempeñó un papel clave en las relaciones comerciale
 - ✈ **El Paso International Airport (ELP)** — 219.2 km
 - ✈ **Las Cruces International Airport (LRU)** — 234.3 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **10893.5 km**
-
-## 附近酒店 / Nearby hotels
-
-- **Estancia universal** — 0.7 km — hotel
-- **Casa del Nopal** — 0.8 km — hotel
-- **Pueblo del Soul** — 0.8 km — hotel
-- **Hotel Casa de los Vientos** — 0.8 km — hotel
-- **Hotel Paquime** — 6.1 km — hotel
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

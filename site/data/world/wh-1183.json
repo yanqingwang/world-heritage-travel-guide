@@ -2,9 +2,9 @@
  "id": "wh-1183",
  "unesco_id": "1183",
  "dataset": "unesco",
- "tier": "basic",
- "popularity_rank": 717,
- "popularity_score": 4292,
+ "tier": "full",
+ "popularity_rank": 599,
+ "popularity_score": 3998,
  "country": "TZ",
  "country_zh": "坦桑尼亚",
  "country_en": "Tanzania",
@@ -45,6 +45,22 @@
  "intro_local_source": "wikipedia",
  "images": [
   {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kondoa%20mchoro%20mwambani%202012%20Tamino.jpg?width=1280",
+   "title": "Kondoa mchoro mwambani 2012 Tamino.jpg",
+   "author": "",
+   "license": "see Wikimedia Commons file page",
+   "source": "https://commons.wikimedia.org/wiki/File:Kondoa%20mchoro%20mwambani%202012%20Tamino.jpg",
+   "provider": "wikimedia_commons"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Kondoa_Irangi_Rock_Paintings_%2851506892707%29.jpg/1280px-Kondoa_Irangi_Rock_Paintings_%2851506892707%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Kondoa Irangi Rock Paintings (51506892707).jpg",
+   "author": "Nina R from Africa",
+   "license": "CC BY 2.0",
+   "credit": "Kondoa Irangi Rock Paintings",
+   "source": "https://commons.wikimedia.org/wiki/File:Kondoa_Irangi_Rock_Paintings_%2851506892707%29.jpg"
+  },
+  {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Kondoa_Irangi_Rock_Paintings_%2851506898147%29.jpg/1280px-Kondoa_Irangi_Rock_Paintings_%2851506898147%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "title": "Kondoa Irangi Rock Paintings (51506898147).jpg",
    "author": "Nina R from Africa",
@@ -61,28 +77,12 @@
    "source": "https://commons.wikimedia.org/wiki/File:Kondoa_Irangi_Rock_Paintings_%2851507704521%29.jpg"
   },
   {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Kondoa_Irangi_Rock_Paintings_%2851507958568%29.jpg/1280px-Kondoa_Irangi_Rock_Paintings_%2851507958568%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "Kondoa Irangi Rock Paintings (51507958568).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Kondoa_Irangi_Rock_Paintings_%2851507756351%29.jpg/1280px-Kondoa_Irangi_Rock_Paintings_%2851507756351%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Kondoa Irangi Rock Paintings (51507756351).jpg",
    "author": "Nina R from Africa",
    "license": "CC BY 2.0",
    "credit": "Kondoa Irangi Rock Paintings",
-   "source": "https://commons.wikimedia.org/wiki/File:Kondoa_Irangi_Rock_Paintings_%2851507958568%29.jpg"
-  },
-  {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Kondoa_Irangi_Rock_Paintings_%2851508415609%29.jpg/1280px-Kondoa_Irangi_Rock_Paintings_%2851508415609%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "Kondoa Irangi Rock Paintings (51508415609).jpg",
-   "author": "Nina R from Africa",
-   "license": "CC BY 2.0",
-   "credit": "Kondoa Irangi Rock Paintings",
-   "source": "https://commons.wikimedia.org/wiki/File:Kondoa_Irangi_Rock_Paintings_%2851508415609%29.jpg"
-  },
-  {
-   "url": "https://whc.unesco.org/uploads/sites/site_1183.jpg",
-   "title": "Kondoa Rock-Art Sites",
-   "author": "UNESCO World Heritage Centre",
-   "license": "UNESCO / linked thumbnail",
-   "source": "https://whc.unesco.org/en/list/1183",
-   "provider": "unesco"
+   "source": "https://commons.wikimedia.org/wiki/File:Kondoa_Irangi_Rock_Paintings_%2851507756351%29.jpg"
   }
  ],
  "unesco_url": "https://whc.unesco.org/en/list/1183",
@@ -136,7 +136,7 @@
   "country_en": "Tanzania",
   "status": "visa_on_arrival",
   "days": 90,
-  "requirement": "eVisa / Visa on arrival[6][146]",
+  "requirement": "eVisa / Visa on arrival[6][147]",
   "notes": "nan"
  },
  "visa_by_country": [
@@ -146,7 +146,7 @@
    "country_en": "Tanzania",
    "status": "visa_on_arrival",
    "days": 90,
-   "requirement": "eVisa / Visa on arrival[6][146]",
+   "requirement": "eVisa / Visa on arrival[6][147]",
    "notes": "nan"
   }
  ],
@@ -202,5 +202,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-30T13:57:53Z"
+ "updated_at": "2026-12-07T13:57:08Z"
 }

@@ -13,7 +13,7 @@ province_en: "Shanxi"
 city_en: "Linfen"
 lat: 36.121129
 lon: 110.653845
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
 # 黄河壶口瀑布旅游区(陕西省延安市·山西省临汾市) / Hukou Waterfalls

@@ -13,8 +13,8 @@ category: "Cultural"
 year: "2026"
 criteria: "(iii)"
 lat: 42.78262152251852
-lon: 12.085211656240741
-updated_at: "2026-11-30T13:57:56Z"
+lon: 12.085211656444445
+updated_at: "2026-12-07T13:58:53Z"
 ---
 
 # 意大利式共管剧院体系 / The system of Italian-style condominio theatres of the 18th and 19th centuries in Central Italy
@@ -39,7 +39,7 @@ updated_at: "2026-11-30T13:57:56Z"
 
 ### English
 
-The serial property comprises ten Italian‑style condominio theatres built between the mid‑18th and late 19th centuries across Emilia‑Romagna, Marche, and Umbria in central Italy. Architecturally representative of Neoclassicism with Late Baroque influences, these theatres feature tiered boxes, carefully designed auditoriums for optimal acoustics and visibility, stalls, foyers, ridotti, and historic stage machinery. They embody the innovative “condominio” system, a model of collective ownership and public‑private financing that enabled municipalities and private citizens to collaborate in constructing theatres in small and medium‑sized towns. This system fostered the growth of a widespread cultural network, providing new representational spaces for the emerging bourgeoisie and broadening public access to the performing arts. Located at the heart of historic town centres, these theatres became important civic meeting places, hosting performances and public events and contributing to the formation of public opinion.
+The serial property comprises ten Italian‑style condominio theatres built between the 18th and late 19th centuries across Emilia‑Romagna, Marche, and Umbria in central Italy. Architecturally representative mainly of Neoclassicism, with Late Baroque influences, these theatres feature tiered boxes, carefully designed auditoriums for optimal acoustics and visibility, stalls, foyers, ridotti, and historic stage machinery. They embody the innovative “condominio” system, a model of collective ownership and public‑private financing that enabled municipalities and private citizens to collaborate in constructing and managing theatres in small and medium‑sized towns. This system fostered the growth of a widespread cultural network, providing new representational spaces for the emerging bourgeoisie and broadening public access to the performing arts. Located at the heart of historic town centres, these theatres became important civic meeting places, hosting performances and public events and contributing to the formation of public opinion.
 
 ## 本地语言 / Local language (Italian)
 

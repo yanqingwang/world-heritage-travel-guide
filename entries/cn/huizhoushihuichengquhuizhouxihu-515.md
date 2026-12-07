@@ -13,7 +13,7 @@ province_en: "Guangdong"
 city_en: "Huizhou"
 lat: 23.095461
 lon: 114.403979
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:08Z"
 ---
 
 # 惠州市惠城区惠州西湖旅游景区 / West Lake (Huizhou)

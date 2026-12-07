@@ -8,13 +8,13 @@ country: "DM"
 country_zh: "多米尼克"
 country_en: "Dominica"
 unesco_id: "814"
-tier: "basic"
+tier: "full"
 category: "Natural"
 year: "1997"
 criteria: "(viii)(x)"
 lat: 15.266667
 lon: -61.283333
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:55:43Z"
 ---
 
 # 毛恩特鲁瓦皮顿山国家公园 / Morne Trois Pitons National Park
@@ -47,6 +47,12 @@ Luxuriant natural tropical forest blends with scenic volcanic features of great 
 - ✈ **Douglas-Charles Airport (DOM)** — 31.2 km
 - ✈ **Marie-Galante Airport (GBJ)** — 67.0 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **13849.5 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

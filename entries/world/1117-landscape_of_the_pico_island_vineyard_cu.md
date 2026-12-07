@@ -14,7 +14,7 @@ year: "2004"
 criteria: "(iii)(v)"
 lat: 38.51333333
 lon: -28.54111111
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:56:58Z"
 ---
 
 # 皮库岛葡萄园文化景观 / Landscape of the Pico Island Vineyard Culture

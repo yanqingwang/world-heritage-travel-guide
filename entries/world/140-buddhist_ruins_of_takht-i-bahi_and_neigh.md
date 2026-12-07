@@ -14,7 +14,7 @@ year: "1980"
 criteria: "(iv)"
 lat: 34.32083333
 lon: 71.94583333
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:21Z"
 ---
 
 # 塔克特依巴依佛教遗址和萨尔依巴赫洛古遗址 / Buddhist Ruins of Takht-i-Bahi and Neighbouring City Remains at Sahr-i-Bahlol
@@ -64,7 +64,7 @@ The Buddhist monastic complex of Takht-i-Bahi (Throne of Origins) was founded in
 
 **evisa** · 90 days
 
-Free eVisa[107][108] Online Visa eligible.[109] Issued in 7-10 business days.
+Free eVisa[108][109] Online Visa eligible.[110] Issued in 7-10 business days.
 
 *签证政策会变化，出行前请核实。*
 

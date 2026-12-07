@@ -14,7 +14,7 @@ year: "1997"
 criteria: "(ii)(iv)"
 lat: 43.5125
 lon: 16.25167
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:55:41Z"
 ---
 
 # 历史名城特罗吉尔 / Historic City of Trogir

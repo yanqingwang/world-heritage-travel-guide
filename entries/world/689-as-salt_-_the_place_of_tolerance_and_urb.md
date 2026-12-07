@@ -14,7 +14,7 @@ year: "2021"
 criteria: "(ii)(iii)"
 lat: 32.039166666
 lon: 35.727222222
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:19Z"
 ---
 
 # 阿萨尔特——包容之地与好客之城 / As-Salt - The Place of Tolerance and Urban Hospitality
@@ -82,7 +82,7 @@ Built on three closely-spaced hills in the Balqa highland of west-central Jordan
 
 **visa_on_arrival**
 
-eVisa / Visa on arrival[6][69] Visa can be obtained upon arrival, it will cost a total of 40 JOD, obtainable at most international ports of entry and land border crossings. (except King Hussein/Allenby Bridge)
+eVisa / Visa on arrival[6][70] Visa can be obtained upon arrival, it will cost a total of 40 JOD, obtainable at most international ports of entry and land border crossings. (except King Hussein/Allenby Bridge)
 
 *签证政策会变化，出行前请核实。*
 

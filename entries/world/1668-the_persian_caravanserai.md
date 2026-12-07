@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(ii)(iii)"
 lat: 35.058352777
 lon: 51.420136111
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:20Z"
 ---
 
 # 波斯商队驿站 / The Persian Caravanserai
@@ -58,7 +58,7 @@ Caravanserais were roadside inns, providing shelter, food and water for caravans
 
 **visa_free** · 21 days
 
-Visa not required[6][60] nan
+Visa not required[6][61] nan
 
 *签证政策会变化，出行前请核实。*
 
@@ -71,6 +71,6 @@ Visa not required[6][60] nan
 ## 来源 / Sources
 
 - [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/1668)
-- [Wikipedia](https://en.wikipedia.org/wiki/The%20Persian%20Caravanserai)
+- [Wikidata](https://www.wikidata.org/wiki/None)
 - [OpenStreetMap](https://www.openstreetmap.org/)
 - [OurAirports](https://ourairports.com/data/)

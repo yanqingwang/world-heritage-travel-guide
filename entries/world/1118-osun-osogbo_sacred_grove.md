@@ -14,7 +14,7 @@ year: "2005"
 criteria: "(ii)(iii)(vi)"
 lat: 7.75491
 lon: 4.550625
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:56:58Z"
 ---
 
 # 奥孙－奥索博神树林 / Osun-Osogbo Sacred Grove
@@ -79,7 +79,7 @@ The dense forest of the Osun Sacred Grove, on the outskirts of the city of Osogb
 
 **evisa** · 90 days
 
-eVisa[6][104] Holders of passports for public affairs do not require a visa.[18]
+eVisa[6][105] Holders of passports for public affairs do not require a visa.[18]
 
 *签证政策会变化，出行前请核实。*
 

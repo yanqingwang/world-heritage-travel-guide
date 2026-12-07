@@ -14,7 +14,7 @@ year: "2015"
 criteria: "(ii)(iii)"
 lat: 32.704166666
 lon: 35.128055555
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:57:48Z"
 ---
 
 # 贝特沙瑞姆大型公墓—犹太复兴中心 / Necropolis of Bet She’arim: A Landmark of Jewish Renewal
@@ -87,7 +87,7 @@ Consisting of a series of catacombs, the necropolis developed from the 2 nd cent
 
 **visa_required**
 
-Visa required[6] As of 2017 visas are issued with a 10-year validity period.[65]
+Visa required[6] As of 2017 visas are issued with a 10-year validity period.[66]
 
 *签证政策会变化，出行前请核实。*
 

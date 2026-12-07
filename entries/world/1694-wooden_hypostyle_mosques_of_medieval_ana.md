@@ -8,13 +8,13 @@ country: "TR"
 country_zh: "土耳其"
 country_en: "Turkey"
 unesco_id: "1694"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "2023"
 criteria: "(ii)(iv)"
 lat: 38.755036111
 lon: 30.529575
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:31Z"
 ---
 
 # 中世纪安纳托利亚的木柱式清真寺 / Wooden Hypostyle Mosques of Medieval Anatolia
@@ -52,28 +52,13 @@ Anadolu'nun Orta Çağ Dönemi Ahşap Hipostil Camileri, Türkiye'de yer alan ve
 - ✈ **Zafer Airport (KZR)** — 52.5 km
 - ✈ **Süleyman Demirel International Airport (ISE)** — 101.0 km
 - ✈ **Hasan Polatkan Airport (AOE)** — 117.5 km
-- 🚉 **Afyonkarahisar Şehir** — 1.4 km
-- 🚉 **Ali Çetinkaya** — 2.3 km
-- 🚉 **Sülün** — 9.8 km
-- 🚉 **Tınaztepe** — 12.6 km
-- 🚉 **Gecek** — 13.9 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7084.5 km**
-
-## 附近酒店 / Nearby hotels
-
-- **DoubleTree by Hilton Afyonkarahisar** — 2.1 km — star — 4★ · DoubleTree
-- **Polybotum Hotel** — 45.2 km — star — 2★
-- **Opium Hotel** — 0.9 km — hotel
-- **Sabir Hotel (cheap)** — 0.9 km — hotel
-- **Soydan Bussines Hotel** — 1.0 km — hotel
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_free** · 90 days
 
-Visa not required[6] 90 days within any 180-day period.[151]
+Visa not required[6] 90 days within any 180-day period.[152]
 
 *签证政策会变化，出行前请核实。*
 
@@ -86,6 +71,6 @@ Visa not required[6] 90 days within any 180-day period.[151]
 ## 来源 / Sources
 
 - [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/1694)
-- [Wikipedia](https://en.wikipedia.org/wiki/Wooden%20Hypostyle%20Mosques%20of%20Medieval%20Anatolia)
+- [Wikidata](https://www.wikidata.org/wiki/None)
 - [OpenStreetMap](https://www.openstreetmap.org/)
 - [OurAirports](https://ourairports.com/data/)

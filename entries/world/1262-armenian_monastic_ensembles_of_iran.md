@@ -8,13 +8,13 @@ country: "IR"
 country_zh: "伊朗"
 country_en: "Iran"
 unesco_id: "1262"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2008"
 criteria: "(ii)(iii)(vi)"
 lat: 38.978888888
 lon: 45.473333333
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:20Z"
 ---
 
 # 伊朗的亚美尼亚隐修院集合体 / Armenian Monastic Ensembles of Iran
@@ -54,11 +54,17 @@ The Armenian Monastic Ensembles of Iran, in the north-west of the country, consi
 - ✈ **Lachin International Airport (LHL)** — 126.3 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **5918.4 km**
 
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
+
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_free** · 21 days
 
-Visa not required[6][60] nan
+Visa not required[6][61] nan
 
 *签证政策会变化，出行前请核实。*
 

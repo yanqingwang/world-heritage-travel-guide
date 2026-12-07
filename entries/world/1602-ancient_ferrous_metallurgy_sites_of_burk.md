@@ -14,7 +14,7 @@ year: "2019"
 criteria: "(iii)(iv)(vi)"
 lat: 12.5878
 lon: -3.329
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:08Z"
 ---
 
 # 布基纳法索古冶铁遗址 / Ancient Ferrous Metallurgy Sites of Burkina Faso
@@ -56,7 +56,7 @@ This property is composed of five elements located in different provinces of the
 
 **evisa**
 
-eVisa[6][33] Holders of passports for public affairs do not require a visa.[18]
+eVisa[6][34] Holders of passports for public affairs do not require a visa.[18]
 
 *签证政策会变化，出行前请核实。*
 

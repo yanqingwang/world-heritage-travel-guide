@@ -14,7 +14,7 @@ year: "1993"
 criteria: "(vii)(ix)"
 lat: 30.358611111
 lon: 130.528611111
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:14Z"
 ---
 
 # 屋久岛 / Yakushima

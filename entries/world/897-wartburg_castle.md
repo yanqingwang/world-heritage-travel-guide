@@ -14,7 +14,7 @@ year: "1999"
 criteria: "(iii)(vi)"
 lat: 50.966111111
 lon: 10.306388888
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:55:59Z"
 ---
 
 # 瓦尔特堡城堡 / Wartburg Castle

@@ -14,7 +14,7 @@ year: "2006"
 criteria: "(ii)(iii)(iv)(v)"
 lat: 9.3091
 lon: 42.1372
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:08Z"
 ---
 
 # 历史要塞城市哈勒尔 / Harar Jugol, the Fortified Historic Town
@@ -52,7 +52,7 @@ The fortified historic town of Harar is located in the eastern part of the count
 
 **visa_on_arrival** · 90 days
 
-eVisa / Visa on arrival[6] Visa on arrival is obtainable only at Addis Ababa Bole International Airport.[49] e-Visa holders must arrive via Addis Ababa Bole International Airport. e-Visa is available for 30 or 90 days.[50] Visa free for holders of passports for public affairs.[18]
+eVisa / Visa on arrival[6] Visa on arrival is obtainable only at Addis Ababa Bole International Airport.[50] e-Visa holders must arrive via Addis Ababa Bole International Airport. e-Visa is available for 30 or 90 days.[51] Visa free for holders of passports for public affairs.[18]
 
 *签证政策会变化，出行前请核实。*
 

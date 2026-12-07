@@ -14,7 +14,7 @@ year: "2011"
 criteria: "(iii)(iv)(v)"
 lat: 36.33416667
 lon: 36.84416667
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:25Z"
 ---
 
 # 叙利亚北部古村落群 / Ancient Villages of Northern Syria
@@ -83,7 +83,7 @@ Some 40 villages grouped in eight parks situated in north-western Syria provide 
 
 **evisa**
 
-eVisa[6][143] nan
+eVisa[6][144] nan
 
 *签证政策会变化，出行前请核实。*
 

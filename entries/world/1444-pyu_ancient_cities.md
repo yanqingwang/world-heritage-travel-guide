@@ -14,7 +14,7 @@ year: "2014"
 criteria: "(ii)(iii)(iv)"
 lat: 22.47
 lon: 95.81861111
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:44Z"
 ---
 
 # 骠国古城遗址 / Pyu Ancient Cities
@@ -52,7 +52,7 @@ Pyu Ancient Cities includes the remains of three brick, walled and moated cities
 
 **visa_on_arrival** · 28 days
 
-eVisa / Visa on arrival[6][94] Visa policy of the Myanmar government does not apply to militia-controlled areas where the central government does not exercise actual control. e-Visa holders must arrive via Yangon, Nay Pyi Taw or Mandalay airports or via land border crossings with Thailand — Tachileik, Myawaddy and Kawthaung or In
+eVisa / Visa on arrival[6][95] Visa policy of the Myanmar government does not apply to militia-controlled areas where the central government does not exercise actual control. e-Visa holders must arrive via Yangon, Nay Pyi Taw or Mandalay airports or via land border crossings with Thailand — Tachileik, Myawaddy and Kawthaung or In
 
 *签证政策会变化，出行前请核实。*
 

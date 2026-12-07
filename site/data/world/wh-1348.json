@@ -3,8 +3,8 @@
  "unesco_id": "1348",
  "dataset": "unesco",
  "tier": "full",
- "popularity_rank": 374,
- "popularity_score": 19424,
+ "popularity_rank": 302,
+ "popularity_score": 19254,
  "country": "SY",
  "country_zh": "叙利亚",
  "country_en": "Syria",
@@ -217,7 +217,7 @@
   "country_en": "Syria",
   "status": "evisa",
   "days": null,
-  "requirement": "eVisa[6][143]",
+  "requirement": "eVisa[6][144]",
   "notes": "nan"
  },
  "visa_by_country": [
@@ -227,7 +227,7 @@
    "country_en": "Syria",
    "status": "evisa",
    "days": null,
-   "requirement": "eVisa[6][143]",
+   "requirement": "eVisa[6][144]",
    "notes": "nan"
   }
  ],
@@ -282,5 +282,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-30T13:57:54Z"
+ "updated_at": "2026-12-07T13:57:25Z"
 }

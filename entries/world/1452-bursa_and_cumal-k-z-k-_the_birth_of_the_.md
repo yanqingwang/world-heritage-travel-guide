@@ -14,7 +14,7 @@ year: "2014"
 criteria: "(i)(ii)(iv)(vi)"
 lat: 40.18473
 lon: 29.06234
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:57:46Z"
 ---
 
 # 布尔萨和居马勒克兹克：奥斯曼帝国的诞生 / Bursa and Cumalıkızık: the Birth of the Ottoman Empire
@@ -60,7 +60,7 @@ Bursa ve Cumalıkızık: Osmanlı İmparatorluğu'nun Doğuşu, Türkiye'nin Bur
 
 **visa_free** · 90 days
 
-Visa not required[6] 90 days within any 180-day period.[151]
+Visa not required[6] 90 days within any 180-day period.[152]
 
 *签证政策会变化，出行前请核实。*
 

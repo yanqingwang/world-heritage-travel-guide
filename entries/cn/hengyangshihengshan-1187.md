@@ -2,7 +2,7 @@
 id: "cn-1187"
 dataset: "china_5a"
 name_zh: "衡阳市衡山旅游区"
-name_en: "Hengshan Tourist Area"
+name_en: "Hengyangshihengshan Tourist Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Hunan"
 city_en: "Hengyang City"
 lat: 27.252032
 lon: 112.738641
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
-# 衡阳市衡山旅游区 / Hengshan Tourist Area
+# 衡阳市衡山旅游区 / Hengyangshihengshan Tourist Area
 
 > 湖南省 · 衡阳市 · 山地风光
 
@@ -58,5 +58,4 @@ Hengshan Scenic Area is 1,300.2 meters above sea level. The climate is mild and 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/衡山)
 - [OpenStreetMap](https://www.openstreetmap.org/)

@@ -14,7 +14,7 @@ year: "2014"
 criteria: "(v)"
 lat: 31.61305556
 lon: 34.89833333
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:30Z"
 ---
 
 # 马雷沙和贝特古夫林洞穴 / Caves of Maresha and Bet-Guvrin in the Judean Lowlands as a Microcosm of the Land of the Caves
@@ -58,7 +58,7 @@ The archaeological site contains some 3,500 underground chambers distributed amo
 
 **visa_required**
 
-Visa required[6] As of 2017 visas are issued with a 10-year validity period.[65]
+Visa required[6] As of 2017 visas are issued with a 10-year validity period.[66]
 
 *签证政策会变化，出行前请核实。*
 

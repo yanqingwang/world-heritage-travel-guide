@@ -14,7 +14,7 @@ year: "2003"
 criteria: "(ix)(x)"
 lat: 50.338055555
 lon: 92.7575
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:36Z"
 ---
 
 # 乌布苏盆地 / Uvs Nuur Basin
@@ -76,7 +76,7 @@ The Uvs Nuur Basin (1,068,853 ha), is the northernmost of the enclosed basins of
 
 **evisa** · 30 days
 
-eVisa[6][90] nan
+eVisa[6][91] nan
 
 *签证政策会变化，出行前请核实。*
 

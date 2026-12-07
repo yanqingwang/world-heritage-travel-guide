@@ -8,13 +8,13 @@ country: "TZ"
 country_zh: "坦桑尼亚"
 country_en: "Tanzania"
 unesco_id: "1183"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2006"
 criteria: "(iii)(vi)"
 lat: -4.72444
 lon: 35.83389
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:08Z"
 ---
 
 # 孔多阿岩画遗址 / Kondoa Rock-Art Sites
@@ -22,6 +22,14 @@ updated_at: "2026-11-30T13:57:53Z"
 > 坦桑尼亚 · Region Dodoma, District Kondoa · 文化遗产
 
 ## 图片 / Images
+
+![Kondoa mchoro mwambani 2012 Tamino.jpg](https://commons.wikimedia.org/wiki/Special:FilePath/Kondoa%20mchoro%20mwambani%202012%20Tamino.jpg?width=1280)
+
+*Kondoa mchoro mwambani 2012 Tamino.jpg · see Wikimedia Commons file page*
+
+![Kondoa Irangi Rock Paintings (51506892707).jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Kondoa_Irangi_Rock_Paintings_%2851506892707%29.jpg/1280px-Kondoa_Irangi_Rock_Paintings_%2851506892707%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Kondoa Irangi Rock Paintings (51506892707).jpg · Nina R from Africa · CC BY 2.0*
 
 ![Kondoa Irangi Rock Paintings (51506898147).jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Kondoa_Irangi_Rock_Paintings_%2851506898147%29.jpg/1280px-Kondoa_Irangi_Rock_Paintings_%2851506898147%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
@@ -31,17 +39,9 @@ updated_at: "2026-11-30T13:57:53Z"
 
 *Kondoa Irangi Rock Paintings (51507704521).jpg · Nina R from Africa · CC BY 2.0*
 
-![Kondoa Irangi Rock Paintings (51507958568).jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Kondoa_Irangi_Rock_Paintings_%2851507958568%29.jpg/1280px-Kondoa_Irangi_Rock_Paintings_%2851507958568%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Kondoa Irangi Rock Paintings (51507756351).jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Kondoa_Irangi_Rock_Paintings_%2851507756351%29.jpg/1280px-Kondoa_Irangi_Rock_Paintings_%2851507756351%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Kondoa Irangi Rock Paintings (51507958568).jpg · Nina R from Africa · CC BY 2.0*
-
-![Kondoa Irangi Rock Paintings (51508415609).jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Kondoa_Irangi_Rock_Paintings_%2851508415609%29.jpg/1280px-Kondoa_Irangi_Rock_Paintings_%2851508415609%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Kondoa Irangi Rock Paintings (51508415609).jpg · Nina R from Africa · CC BY 2.0*
-
-![Kondoa Rock-Art Sites](https://whc.unesco.org/uploads/sites/site_1183.jpg)
-
-*Kondoa Rock-Art Sites · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
+*Kondoa Irangi Rock Paintings (51507756351).jpg · Nina R from Africa · CC BY 2.0*
 
 ## 简介 / Introduction
 
@@ -66,11 +66,17 @@ Michoro ya Kondoa ni kundi la michoro ya miambani ya kale kwenye kuta za miamba 
 - ✈ **Kilimanjaro International Airport (JRO)** — 199.3 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **9675.9 km**
 
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
+
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_on_arrival** · 90 days
 
-eVisa / Visa on arrival[6][146] nan
+eVisa / Visa on arrival[6][147] nan
 
 *签证政策会变化，出行前请核实。*
 

@@ -14,7 +14,7 @@ year: "2015"
 criteria: "(ii)(iv)"
 lat: 55.9136
 lon: 12.3578
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:57:48Z"
 ---
 
 # 北西兰岛狩猎园林 / The par force hunting landscape in North Zealand

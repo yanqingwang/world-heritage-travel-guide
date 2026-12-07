@@ -8,13 +8,13 @@ country: "HN"
 country_zh: "洪都拉斯"
 country_en: "Honduras"
 unesco_id: "196"
-tier: "basic"
+tier: "full"
 category: "Natural"
 year: "1982"
 criteria: "(vii)(viii)(ix)(x)"
 lat: 15.25
 lon: -84.73
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:28Z"
 ---
 
 # 雷奥普拉塔诺生物圈保留地 / Río Plátano Biosphere Reserve
@@ -53,6 +53,12 @@ Ubicada en la cuenca del río Plátano, esta reserva alberga uno de los escasos 
 - ✈ **La Laguna Airport (GJA)** — 183.1 km
 - ✈ **Puerto Cabezas Airport (PUZ)** — 196.9 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **13510.4 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

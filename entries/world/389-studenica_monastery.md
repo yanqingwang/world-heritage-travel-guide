@@ -14,7 +14,7 @@ year: "1986"
 criteria: "(i)(ii)(iv)(vi)"
 lat: 43.486722222
 lon: 20.531638888
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:54:54Z"
 ---
 
 # 斯图德尼察修道院 / Studenica Monastery
@@ -86,7 +86,7 @@ The Studenica Monastery was established in the late 12th century by Stevan Neman
 
 **visa_free** · 30 days
 
-Visa not required[6] Holders of passports for public affairs do not require a visa up to 90 days within a 6-month period. Long stay (up to 180 days) visas are issued free of charge.[128]
+Visa not required[6] Holders of passports for public affairs do not require a visa up to 90 days within a 6-month period. Long stay (up to 180 days) visas are issued free of charge.[129]
 
 *签证政策会变化，出行前请核实。*
 

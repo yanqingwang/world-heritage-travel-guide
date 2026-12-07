@@ -8,13 +8,13 @@ country: "NO"
 country_zh: "挪威"
 country_en: "Norway"
 unesco_id: "1143"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2004"
 criteria: "(v)"
 lat: 65.633333333
 lon: 11.9
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:00Z"
 ---
 
 # 维嘎群岛文化景观 / Vegaøyan – The Vega Archipelago
@@ -26,6 +26,18 @@ updated_at: "2026-11-30T13:57:53Z"
 ![Vegaoyan.jpg](https://commons.wikimedia.org/wiki/Special:FilePath/Vegaoyan.jpg?width=1280)
 
 *Vegaoyan.jpg · see Wikimedia Commons file page*
+
+![Vegaoyan.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Vegaoyan.jpg/1280px-Vegaoyan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Vegaoyan.jpg · Ann Elin Bratseth · CC BY 2.5*
+
+![Vegavista.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Vegavista.jpg/1280px-Vegavista.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Vegavista.jpg · Dana Morris · CC BY 2.5*
+
+![Vegaøyan at sunset.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Vega%C3%B8yan_at_sunset.jpg/1280px-Vega%C3%B8yan_at_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Vegaøyan at sunset.jpg · Deerlamb · CC BY-SA 4.0*
 
 ![Vegaøyan – The Vega Archipelago](https://whc.unesco.org/uploads/sites/site_1143.jpg)
 
@@ -53,6 +65,12 @@ Vegaøyene er en øygruppe i Vega kommune på Helgelandskysten i Nordland. Den u
 - ✈ **Sandnessjøen Airport, Stokka (SSJ)** — 44.3 km
 - ✈ **Mosjøen Airport, Kjærstad (MJF)** — 62.4 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **6621.2 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

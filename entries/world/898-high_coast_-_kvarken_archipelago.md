@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(viii)"
 lat: 63.066666666
 lon: 20.45
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:55:59Z"
 ---
 
 # 高海岸∕瓦尔肯群岛 / High Coast / Kvarken Archipelago

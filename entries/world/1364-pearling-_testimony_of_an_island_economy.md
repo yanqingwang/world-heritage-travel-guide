@@ -14,7 +14,7 @@ year: "2012"
 criteria: "(iii)"
 lat: 26.25
 lon: 50.61
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:28Z"
 ---
 
 # 采珠业，岛屿经济的见证 / Pearling, Testimony of an Island Economy

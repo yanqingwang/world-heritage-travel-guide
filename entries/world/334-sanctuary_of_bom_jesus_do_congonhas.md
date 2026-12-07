@@ -14,7 +14,7 @@ year: "1985"
 criteria: "(i)(iv)"
 lat: -20.507777777
 lon: -43.860694444
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:54:47Z"
 ---
 
 # 孔戈尼亚斯的仁慈耶稣圣殿 / Sanctuary of Bom Jesus do Congonhas
@@ -58,7 +58,7 @@ O Santuário do Bom Jesus de Matosinhos é um conjunto arquitetônico e paisagí
 
 **visa_free** · 30 days
 
-Visa not required[6] Visa-exemption up to 30 days in 12 months until 31 Dec 2026.[31] As of 19 February 2024, visas are issued with a 10-year validity period for holidays, business and family visit purposes.
+Visa not required[6] Visa-exemption up to 30 days in 12 months until 31 Dec 2028.[31][32] As of 19 February 2024, visas are issued with a 10-year validity period for holidays, business and family visit purposes.
 
 *签证政策会变化，出行前请核实。*
 

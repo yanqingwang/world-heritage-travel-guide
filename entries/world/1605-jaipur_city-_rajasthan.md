@@ -14,7 +14,7 @@ year: "2019"
 criteria: "(ii)(iv)(vi)"
 lat: 26.915
 lon: 75.82
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:09Z"
 ---
 
 # 斋浦尔城 / Jaipur City, Rajasthan
@@ -66,7 +66,7 @@ The walled city of Jaipur, in India’s north-western state of Rajasthan was fou
 
 **visa_required**
 
-Visa required[6] e-Visa is no longer available due to military tension between China and India.[58]
+Visa required[6] e-Visa is no longer available due to military tension between China and India.[59]
 
 *签证政策会变化，出行前请核实。*
 

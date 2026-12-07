@@ -13,7 +13,7 @@ province_en: "Anhui"
 city_en: "Chuzhou City"
 lat: 32.28648
 lon: 118.293741
-updated_at: "2026-11-30T13:57:46Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
 # 滁州市琅琊山景区 / Mount Langya (Anhui)

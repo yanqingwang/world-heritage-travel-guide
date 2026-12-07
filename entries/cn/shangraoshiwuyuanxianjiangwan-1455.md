@@ -2,7 +2,7 @@
 id: "cn-1455"
 dataset: "china_5a"
 name_zh: "上饶市婺源县江湾景区"
-name_en: "Shangraoshiwuyuanxianjiangwan Scenic Area"
+name_en: "Jiangwancun Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Jiangxi"
 city_en: "Shangrao"
 lat: 29.374196
 lon: 118.058013
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
-# 上饶市婺源县江湾景区 / Shangraoshiwuyuanxianjiangwan Scenic Area
+# 上饶市婺源县江湾景区 / Jiangwancun Scenic Area
 
 > 江西省 · 上饶市 · 古镇村落
 
@@ -59,5 +59,5 @@ Jiangwan is an ancient village with rich Huizhou cultural heritage. In the villa
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/江湾镇 (婺源县))
+- [Wikipedia](https://zh.wikipedia.org/wiki/江湾村)
 - [OpenStreetMap](https://www.openstreetmap.org/)

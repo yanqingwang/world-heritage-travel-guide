@@ -14,7 +14,7 @@ year: "1983"
 criteria: "(iii)"
 lat: 27.179583333
 lon: 78.021297222
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:32Z"
 ---
 
 # 阿格拉古堡 / Agra Fort
@@ -85,7 +85,7 @@ Near the gardens of the Taj Mahal stands the important 16th-century Mughal monum
 
 **visa_required**
 
-Visa required[6] e-Visa is no longer available due to military tension between China and India.[58]
+Visa required[6] e-Visa is no longer available due to military tension between China and India.[59]
 
 *签证政策会变化，出行前请核实。*
 

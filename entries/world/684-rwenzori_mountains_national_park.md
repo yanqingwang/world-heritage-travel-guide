@@ -8,13 +8,13 @@ country: "UG"
 country_zh: "乌干达"
 country_en: "Uganda"
 unesco_id: "684"
-tier: "basic"
+tier: "full"
 category: "Natural"
 year: "1994"
 criteria: "(vii)(x)"
 lat: 0.4
 lon: 29.95
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:18Z"
 ---
 
 # 鲁文佐里山国家公园 / Rwenzori Mountains National Park
@@ -54,11 +54,17 @@ Hifadhi ya Taifa ya Milima ya Rwenzori ni mbuga ya taifa ya nchini Uganda na moj
 - ✈ **Kisoro Airport (KXO)** — 189.0 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **9794.0 km**
 
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
+
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **evisa** · 90 days
 
-eVisa[6][152] Can also be entered on an East Africa Tourist Visa issued by Kenya or Rwanda.[153]
+eVisa[6][153] Can also be entered on an East Africa Tourist Visa issued by Kenya or Rwanda.[154]
 
 *签证政策会变化，出行前请核实。*
 

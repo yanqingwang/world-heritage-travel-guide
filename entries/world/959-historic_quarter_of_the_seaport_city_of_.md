@@ -14,7 +14,7 @@ year: "2003"
 criteria: "(iii)"
 lat: -33.04063889
 lon: -71.628
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:56:04Z"
 ---
 
 # 瓦尔帕莱索港口城市历史区 / Historic Quarter of the Seaport City of Valparaíso
@@ -70,7 +70,7 @@ La ciudad colonial de Valparaíso constituye un ejemplo notable del desarrollo u
 
 **visa_required**
 
-Visa required[6][39] National visa may be substituted with a visa issued by Canada or the United States which is valid for a minimum of 6 months from the arrival date, or PR Card (green card).
+Visa required[6][40] National visa may be substituted with a visa issued by Canada or the United States which is valid for a minimum of 6 months from the arrival date, or PR Card (green card).
 
 *签证政策会变化，出行前请核实。*
 

@@ -14,7 +14,7 @@ year: "1980"
 criteria: "(iii)(vi)"
 lat: 34.75833
 lon: 32.40556
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:12Z"
 ---
 
 # 帕福斯 / Paphos
@@ -52,7 +52,7 @@ Paphos has been inhabited since the Neolithic period. It was a centre of the cul
 
 **visa_required**
 
-Visa required[6] Holders of valid double or multiple entry Schengen visa, as well as residence permits issued by Schengen Member States are not required to hold a short-stay visa to enter the Republic of Cyprus for a time period that does not exceed 90 days in any 180 day period.[44]
+Visa required[6] Holders of valid double or multiple entry Schengen visa, as well as residence permits issued by Schengen Member States are not required to hold a short-stay visa to enter the Republic of Cyprus for a time period that does not exceed 90 days in any 180 day period.[45]
 
 *签证政策会变化，出行前请核实。*
 

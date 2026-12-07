@@ -2,8 +2,8 @@
  "id": "wh-1720",
  "unesco_id": "1720",
  "dataset": "unesco",
- "tier": "full",
- "popularity_rank": 403,
+ "tier": "basic",
+ "popularity_rank": 937,
  "popularity_score": 16895,
  "country": "KE",
  "country_zh": "肯尼亚",
@@ -51,30 +51,6 @@
    "license": "see Wikimedia Commons file page",
    "source": "https://commons.wikimedia.org/wiki/File:Great%20Mosque%20of%20Gede.jpg",
    "provider": "wikimedia_commons"
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Lamu_Old_Town.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "title": "Lamu Old Town.jpg",
-   "author": "Almaddy2022",
-   "license": "CC BY-SA 4.0",
-   "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:Lamu_Old_Town.jpg"
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Lamu_old_Town.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "title": "Lamu old Town.jpg",
-   "author": "Almaddy2022",
-   "license": "CC BY-SA 4.0",
-   "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:Lamu_old_Town.jpg"
-  },
-  {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Lamu_old_town_street.jpg/1280px-Lamu_old_town_street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "Lamu old town street.jpg",
-   "author": "Mzein04",
-   "license": "CC BY-SA 4.0",
-   "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:Lamu_old_town_street.jpg"
   },
   {
    "url": "https://whc.unesco.org/uploads/sites/site_1720.jpg",
@@ -128,63 +104,7 @@
   "ferry_terminals": [],
   "railway_stations": []
  },
- "hotels": [
-  {
-   "name": "Hemingway Resort",
-   "name_en": null,
-   "stars": 5,
-   "brand": null,
-   "lat": -3.36121,
-   "lon": 40.0069171,
-   "distance_km": 5.9,
-   "kind": "star",
-   "source": "OpenStreetMap"
-  },
-  {
-   "name": "Lion On The Sand",
-   "name_en": null,
-   "stars": 5,
-   "brand": null,
-   "lat": -3.2602218,
-   "lon": 40.1288516,
-   "distance_km": 13.6,
-   "kind": "star",
-   "source": "OpenStreetMap"
-  },
-  {
-   "name": "Ocean Beach Resort",
-   "name_en": null,
-   "stars": 5,
-   "brand": null,
-   "lat": -3.1914002,
-   "lon": 40.1214849,
-   "distance_km": 17.5,
-   "kind": "star",
-   "source": "OpenStreetMap"
-  },
-  {
-   "name": "Gede Resort",
-   "name_en": null,
-   "stars": 3,
-   "brand": null,
-   "lat": -3.3319559,
-   "lon": 40.0113977,
-   "distance_km": 2.6,
-   "kind": "star",
-   "source": "OpenStreetMap"
-  },
-  {
-   "name": "Baobab Safari Hotel",
-   "name_en": null,
-   "stars": 3,
-   "brand": null,
-   "lat": -3.6288654,
-   "lon": 39.8705387,
-   "distance_km": 39.1,
-   "kind": "star",
-   "source": "OpenStreetMap"
-  }
- ],
+ "hotels": [],
  "visa": {
   "iso2": "KE",
   "country_zh": "肯尼亚",
@@ -245,8 +165,8 @@
    "url": "https://whc.unesco.org/en/list/1720"
   },
   {
-   "name": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Ruins%20of%20Gedi"
+   "name": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/None"
   },
   {
    "name": "OpenStreetMap",
@@ -257,5 +177,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-30T13:57:56Z"
+ "updated_at": "2026-12-07T13:58:40Z"
 }

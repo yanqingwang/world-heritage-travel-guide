@@ -8,13 +8,13 @@ country: "SR"
 country_zh: "苏里南"
 country_en: "Suriname"
 unesco_id: "1017"
-tier: "basic"
+tier: "full"
 category: "Natural"
 year: "2000"
 criteria: "(ix)(x)"
 lat: 4.0
 lon: -56.5
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:56:28Z"
 ---
 
 # 苏里南中心自然保护区 / Central Suriname Nature Reserve
@@ -54,11 +54,17 @@ Het Centraal Suriname Natuurreservaat (CSNR) is het grootste natuurreservaat van
 - ✈ **Johan Adolf Pengel International Airport (PBM)** — 217.4 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **15020.7 km**
 
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
+
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_free** · 30 days
 
-Visa not required[6][140] An entrance fee of USD 50 or EUR 50 must be paid online prior to arrival.[141] Multiple entry e-Visa is also available.[142]
+Visa not required[6][141] An entrance fee of USD 50 or EUR 50 must be paid online prior to arrival.[142] Multiple entry e-Visa is also available.[143]
 
 *签证政策会变化，出行前请核实。*
 

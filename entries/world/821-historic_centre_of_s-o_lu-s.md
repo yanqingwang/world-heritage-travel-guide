@@ -14,7 +14,7 @@ year: "1997"
 criteria: "(iii)(iv)(v)"
 lat: -2.52773314
 lon: -44.305795125
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:55:44Z"
 ---
 
 # 圣路易斯历史中心 / Historic Centre of São Luís
@@ -58,7 +58,7 @@ Centro Histórico de São Luís compreende uma área de 220 hectares de extensã
 
 **visa_free** · 30 days
 
-Visa not required[6] Visa-exemption up to 30 days in 12 months until 31 Dec 2026.[31] As of 19 February 2024, visas are issued with a 10-year validity period for holidays, business and family visit purposes.
+Visa not required[6] Visa-exemption up to 30 days in 12 months until 31 Dec 2028.[31][32] As of 19 February 2024, visas are issued with a 10-year validity period for holidays, business and family visit purposes.
 
 *签证政策会变化，出行前请核实。*
 
@@ -71,6 +71,6 @@ Visa not required[6] Visa-exemption up to 30 days in 12 months until 31 Dec 2026
 ## 来源 / Sources
 
 - [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/821)
-- [Wikidata](https://www.wikidata.org/wiki/None)
+- [Wikipedia](https://en.wikipedia.org/wiki/Historic%20Centre%20of%20S%C3%A3o%20Lu%C3%ADs)
 - [OpenStreetMap](https://www.openstreetmap.org/)
 - [OurAirports](https://ourairports.com/data/)

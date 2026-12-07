@@ -14,7 +14,7 @@ year: "1984"
 criteria: "(i)(ii)(iv)(vi)"
 lat: 41.904
 lon: 12.453
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:38Z"
 ---
 
 # 梵蒂冈城 / Vatican City

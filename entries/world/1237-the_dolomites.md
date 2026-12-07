@@ -14,7 +14,7 @@ year: "2009"
 criteria: "(vii)(viii)"
 lat: 46.61306
 lon: 12.16306
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:14Z"
 ---
 
 # 多洛米蒂山 / The Dolomites

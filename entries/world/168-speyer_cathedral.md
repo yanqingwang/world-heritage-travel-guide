@@ -14,7 +14,7 @@ year: "1981"
 criteria: "(ii)"
 lat: 49.317222
 lon: 8.4425
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:26Z"
 ---
 
 # 施佩耶尔大教堂 / Speyer Cathedral

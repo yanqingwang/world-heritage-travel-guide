@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(ii)(iii)"
 lat: -7.8013889
 lon: 110.3647778
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:22Z"
 ---
 
 # 日惹的宇宙中轴线及其历史地标 / The Cosmological Axis of Yogyakarta and its Historic Landmarks
@@ -58,7 +58,7 @@ Sumbu Filosofis Yogyakarta atau yang sering disebut juga sebagai Garis Imajiner 
 
 **visa_on_arrival** · 30 days
 
-e-VOA / Visa on arrival[6][59] nan
+e-VOA / Visa on arrival[6][60] nan
 
 *签证政策会变化，出行前请核实。*
 

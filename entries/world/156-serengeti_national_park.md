@@ -14,7 +14,7 @@ year: "1981"
 criteria: "(vii)(x)"
 lat: -2.4
 lon: 34.6
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:23Z"
 ---
 
 # 塞伦盖蒂国家公园 / Serengeti National Park
@@ -80,7 +80,7 @@ Hifadhi ya Serengeti ni eneo kubwa la mbuga na misitu katika Tanzania ya kaskazi
 
 **visa_on_arrival** · 90 days
 
-eVisa / Visa on arrival[6][146] nan
+eVisa / Visa on arrival[6][147] nan
 
 *签证政策会变化，出行前请核实。*
 

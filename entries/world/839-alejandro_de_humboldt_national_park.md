@@ -14,7 +14,7 @@ year: "2001"
 criteria: "(ix)(x)"
 lat: 20.496745
 lon: -74.857897
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:55:46Z"
 ---
 
 # 阿里杰罗德胡波尔德国家公园 / Alejandro de Humboldt National Park
@@ -83,6 +83,6 @@ Visa not required[6] nan
 ## 来源 / Sources
 
 - [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/839)
-- [Wikipedia](https://en.wikipedia.org/wiki/Alejandro%20de%20Humboldt%20National%20Park)
+- [Wikidata](https://www.wikidata.org/wiki/None)
 - [OpenStreetMap](https://www.openstreetmap.org/)
 - [OurAirports](https://ourairports.com/data/)

@@ -14,7 +14,7 @@ year: "1996"
 criteria: "(x)"
 lat: 2.0
 lon: 28.5
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:25Z"
 ---
 
 # 俄卡皮鹿野生动物保护地 / Okapi Wildlife Reserve
@@ -58,7 +58,7 @@ La réserve de faune à okapis occupe environ un cinquième de la forêt d'Ituri
 
 **evisa** · 7 days
 
-eVisa[6][42] nan
+eVisa[6][43] nan
 
 *签证政策会变化，出行前请核实。*
 

@@ -8,13 +8,13 @@ country: "MW"
 country_zh: "马拉维"
 country_en: "Malawi"
 unesco_id: "289"
-tier: "basic"
+tier: "full"
 category: "Natural"
 year: "1984"
 criteria: "(vii)(ix)(x)"
 lat: -14.033333333
 lon: 34.883333333
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:40Z"
 ---
 
 # 马拉维湖国家公园 / Lake Malawi National Park
@@ -48,11 +48,17 @@ Located at the southern end of the great expanse of Lake Malawi, with its deep, 
 - ✈ **Chileka International Airport (BLZ)** — 183.0 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **10233.3 km**
 
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
+
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **evisa** · 30 days
 
-eVisa[6][83] nan
+eVisa[6][84] nan
 
 *签证政策会变化，出行前请核实。*
 

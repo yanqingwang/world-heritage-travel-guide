@@ -8,13 +8,13 @@ country: "CO"
 country_zh: "哥伦比亚"
 country_en: "Colombia"
 unesco_id: "1174"
-tier: "basic"
+tier: "full"
 category: "Mixed"
 year: "2018"
 criteria: "(iii)(ix)(x)"
 lat: 0.700607
 lon: -72.8054
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:06Z"
 ---
 
 # 奇里比克特国家公园，“美洲豹的居所” / Chiribiquete National Park – “The Maloca of the Jaguar”
@@ -26,6 +26,18 @@ updated_at: "2026-11-30T13:57:53Z"
 ![Chiribiquete view.jpg](https://commons.wikimedia.org/wiki/Special:FilePath/Chiribiquete%20view.jpg?width=1280)
 
 *Chiribiquete view.jpg · see Wikimedia Commons file page*
+
+![Parque Nacional Natural Chiribiquete map de.png](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Parque_Nacional_Natural_Chiribiquete_map_de.png/1280px-Parque_Nacional_Natural_Chiribiquete_map_de.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Parque Nacional Natural Chiribiquete map de.png · Lencer · CC BY-SA 3.0*
+
+![Parque Nacional Natural Chiribiquete map es.png](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Parque_Nacional_Natural_Chiribiquete_map_es.png/1280px-Parque_Nacional_Natural_Chiribiquete_map_es.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Parque Nacional Natural Chiribiquete map es.png · Lencer · CC BY-SA 3.0*
+
+![Parque Nacional Natural Serranía de Chiribiquete.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Parque_Nacional_Natural_Serran%C3%ADa_de_Chiribiquete.jpg/1280px-Parque_Nacional_Natural_Serran%C3%ADa_de_Chiribiquete.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Parque Nacional Natural Serranía de Chiribiquete.jpg · Ministerio de Ambiente de Colombia · CC BY-SA 4.0*
 
 ![Chiribiquete National Park – “The Maloca of the Jaguar”](https://whc.unesco.org/uploads/sites/site_1174.jpg)
 
@@ -54,11 +66,17 @@ Situado al noroeste de la Amazonia colombiana, el Parque Nacional de Chiribiquet
 - ✈ **Caucaya Airport (LQM)** — 239.6 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **15199.3 km**
 
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
+
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_required**
 
-Online Visa[6][40] National visa may be substituted with a visa or residence permit issued by a Schengen Area member state or the United States which is valid for a minimum of 180 days from the arrival date.[41]
+Online Visa[6][41] National visa may be substituted with a visa or residence permit issued by a Schengen Area member state or the United States which is valid for a minimum of 180 days from the arrival date.[42]
 
 *签证政策会变化，出行前请核实。*
 

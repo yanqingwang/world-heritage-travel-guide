@@ -14,7 +14,7 @@ year: "2001"
 criteria: "(iii)(iv)(vi)"
 lat: -18.759167
 lon: 47.562778
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:56:04Z"
 ---
 
 # 安布希曼加的皇家蓝山行宫 / Royal Hill of Ambohimanga
@@ -86,7 +86,7 @@ La colline royale d'Ambohimanga se compose d'une cité royale, d'un site funéra
 
 **visa_on_arrival** · 60 days
 
-Online Visa / Visa on arrival[6][82] nan
+Online Visa / Visa on arrival[6][83] nan
 
 *签证政策会变化，出行前请核实。*
 

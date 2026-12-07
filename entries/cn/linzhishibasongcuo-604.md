@@ -2,7 +2,7 @@
 id: "cn-604"
 dataset: "china_5a"
 name_zh: "林芝市巴松措景区"
-name_en: "Pagsum Lake"
+name_en: "Linzhishibasongcuo Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Tibet"
 city_en: "Linzhi Prefecture"
 lat: 30.014093
 lon: 93.974339
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
-# 林芝市巴松措景区 / Pagsum Lake
+# 林芝市巴松措景区 / Linzhishibasongcuo Scenic Area
 
 > 西藏自治区 · 林芝地区 · 地质奇观
 
@@ -46,10 +46,9 @@ Basongcuo, also known as Cuogao Lake, is a famous sacred lake and holy place in 
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh, en
+- 可用语言 / Available: zh
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/巴松措)
 - [OpenStreetMap](https://www.openstreetmap.org/)

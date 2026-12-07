@@ -14,7 +14,7 @@ year: "2025"
 criteria: "(iii)"
 lat: 33.466666666
 lon: 48.316666666
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:48Z"
 ---
 
 # 霍拉马巴德谷地的史前遗址 / Prehistoric Sites of the Khorramabad Valley
@@ -66,7 +66,7 @@ The prehistoric sites of the Khorramabad Valley include five caves and one rock 
 
 **visa_free** · 21 days
 
-Visa not required[6][60] nan
+Visa not required[6][61] nan
 
 *签证政策会变化，出行前请核实。*
 

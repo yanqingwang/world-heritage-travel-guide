@@ -2,9 +2,9 @@
  "id": "wh-1203",
  "unesco_id": "1203",
  "dataset": "unesco",
- "tier": "basic",
- "popularity_rank": 692,
- "popularity_score": 4841,
+ "tier": "full",
+ "popularity_rank": 574,
+ "popularity_score": 4634,
  "country": "LK",
  "country_zh": "斯里兰卡",
  "country_en": "Sri Lanka",
@@ -53,12 +53,36 @@
    "provider": "wikimedia_commons"
   },
   {
-   "url": "https://whc.unesco.org/uploads/sites/site_1203.jpg",
-   "title": "Central Highlands of Sri Lanka",
-   "author": "UNESCO World Heritage Centre",
-   "license": "UNESCO / linked thumbnail",
-   "source": "https://whc.unesco.org/en/list/1203",
-   "provider": "unesco"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Central_highlands_of_Sri_Lanka.jpg/1280px-Central_highlands_of_Sri_Lanka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Central highlands of Sri Lanka.jpg",
+   "author": "Satheesha J.",
+   "license": "CC BY-SA 4.0",
+   "credit": "Own work",
+   "source": "https://commons.wikimedia.org/wiki/File:Central_highlands_of_Sri_Lanka.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Sri_Lanka%2C_Horton_Plains%2C_Central_Highlands.jpg/1280px-Sri_Lanka%2C_Horton_Plains%2C_Central_Highlands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Sri Lanka, Horton Plains, Central Highlands.jpg",
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "credit": "Own work",
+   "source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka%2C_Horton_Plains%2C_Central_Highlands.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Sri_Lanka%2C_Horton_Plains%2C_Central_Highlands_of_Sri_Lanka.jpg/1280px-Sri_Lanka%2C_Horton_Plains%2C_Central_Highlands_of_Sri_Lanka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Sri Lanka, Horton Plains, Central Highlands of Sri Lanka.jpg",
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "credit": "Own work",
+   "source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka%2C_Horton_Plains%2C_Central_Highlands_of_Sri_Lanka.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Sri_Lanka%2C_mountain_slopes.jpg/1280px-Sri_Lanka%2C_mountain_slopes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Sri Lanka, mountain slopes.jpg",
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "credit": "http://www.vascoplanet.com/",
+   "source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka%2C_mountain_slopes.jpg"
   }
  ],
  "unesco_url": "https://whc.unesco.org/en/list/1203",
@@ -112,8 +136,8 @@
   "country_en": "Sri Lanka",
   "status": "visa_on_arrival",
   "days": 30,
-  "requirement": "Free ETA / Visa on arrival[6][138]",
-  "notes": "Sri Lanka introduced an ETA valid for 30 days.[139]"
+  "requirement": "Free ETA / Visa on arrival[6][139]",
+  "notes": "Sri Lanka introduced an ETA valid for 30 days.[140]"
  },
  "visa_by_country": [
   {
@@ -122,8 +146,8 @@
    "country_en": "Sri Lanka",
    "status": "visa_on_arrival",
    "days": 30,
-   "requirement": "Free ETA / Visa on arrival[6][138]",
-   "notes": "Sri Lanka introduced an ETA valid for 30 days.[139]"
+   "requirement": "Free ETA / Visa on arrival[6][139]",
+   "notes": "Sri Lanka introduced an ETA valid for 30 days.[140]"
   }
  ],
  "visa_summary": "visa_on_arrival",
@@ -178,5 +202,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-30T13:57:53Z"
+ "updated_at": "2026-12-07T13:57:09Z"
 }

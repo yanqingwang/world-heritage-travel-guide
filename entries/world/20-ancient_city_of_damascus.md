@@ -14,7 +14,7 @@ year: "1979"
 criteria: "(i)(ii)(iii)(iv)(vi)"
 lat: 33.51111222
 lon: 36.30639
-updated_at: "2026-11-30T13:57:48Z"
+updated_at: "2026-12-07T13:54:09Z"
 ---
 
 # 大马士革古城 / Ancient City of Damascus
@@ -85,7 +85,7 @@ Founded in the 3rd millennium B.C., Damascus is one of the oldest cities in the 
 
 **evisa**
 
-eVisa[6][143] nan
+eVisa[6][144] nan
 
 *签证政策会变化，出行前请核实。*
 

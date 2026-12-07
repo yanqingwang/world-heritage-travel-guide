@@ -14,7 +14,7 @@ year: "2025"
 criteria: "(iii)"
 lat: 10.91666667
 lon: 13.83333333
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:48Z"
 ---
 
 # 曼达拉山脉的迪吉比文化景观 / Diy-Gid-Biy Cultural Landscape of the Mandara Mountains
@@ -54,7 +54,7 @@ Situé dans la région de l’Extrême-Nord du Cameroun, ce bien comprend seize 
 
 **evisa**
 
-eVisa[6][36] nan
+eVisa[6][37] nan
 
 *签证政策会变化，出行前请核实。*
 

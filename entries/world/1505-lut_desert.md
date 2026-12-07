@@ -14,7 +14,7 @@ year: "2016"
 criteria: "(vii)(viii)"
 lat: 30.263888888
 lon: 59.241111111
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:57:56Z"
 ---
 
 # 卢特沙漠 / Lut Desert
@@ -76,7 +76,7 @@ The Lut Desert, or Dasht-e-Lut, is located in the south-east of the country. Bet
 
 **visa_free** · 21 days
 
-Visa not required[6][60] nan
+Visa not required[6][61] nan
 
 *签证政策会变化，出行前请核实。*
 

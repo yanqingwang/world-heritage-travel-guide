@@ -10,8 +10,8 @@
  "city_zh": "西双版纳傣族自治州",
  "city_en": "Xishuangbanna Dai Autonomous Prefecture",
  "name_zh": "西双版纳州中科院西双版纳热带植物园",
- "name_en": "Xishuangbannazhouzhongkeyuanxishuangbannaredaizhiwuyuan",
- "name_en_source": "pinyin",
+ "name_en": "Xishuangbanna Tropical Botanical Garden",
+ "name_en_source": "wikipedia",
  "slug": "xishuangbannazhouzhongkeyuanxishuangbannaredaizhiwuyuan-539",
  "lat": 21.931604,
  "lon": 101.262951,
@@ -26,8 +26,8 @@
  "admission_source": "",
  "admission_checked_at": "2026-11-19",
  "intro_zh": "中国科学院西双版纳热带植物园是中国面积较大、收集物种较丰富、植物专类园区较多的植物园，也是集科学研究、物种保存和科普教育为一体的综合性研究机构和风景名胜区。2017年被国家旅游局、中国科学院推选为“首批中国十大科技旅游基地”。",
- "intro_en": "The Xishuangbanna Tropical Botanical Garden of the Chinese Academy of Sciences is the largest botanical garden in China with a rich collection of species and many specialized botanical gardens. It is also a comprehensive research institution and scenic spot that integrates scientific research, species conservation and popular science education. In 2017, it was selected as one of the “First Batch of China’s Top Ten Science and Technology Tourism Bases” by the National Tourism Administration and the Chinese Academy of Sciences.",
- "intro_en_source": "machine_translation",
+ "intro_en": "Xishuangbanna Tropical Botanical Garden (XTBG), of the Chinese Academy of Sciences (CAS), founded in 1959, is located in Mengla County, Xishuangbanna at 21º55' N, 101º15'E, covering an area of 1125 ha. Over 13,000 species of tropical plants are preserved in its 35 living collections, including over 301 families and 2110 genera.",
+ "intro_en_source": "wikipedia",
  "images": [],
  "web": "http://www.xtbg.ac.cn/",
  "booking": "http://www.xtbg.ac.cn/",
@@ -148,10 +148,11 @@
  "hotels_nearby_30km": 0,
  "info_languages": {
   "zh": true,
-  "en": false,
+  "en": true,
   "ja": false,
   "ko": false,
   "source": [
+   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -170,7 +171,7 @@
   "voltage": "220V/50Hz"
  },
  "foreign_visitors": {
-  "status": "unknown",
+  "status": "likely_open",
   "note_zh": "中国 5A 景区通常对境外游客开放；部分景区需护照实名预约，出行前请以官网为准。",
   "note_en": "Most 5A sites admit international visitors; passport-based reservations may be required. Check the official site before travelling."
  },
@@ -180,9 +181,13 @@
    "url": "https://lyfw.mct.gov.cn/site/special/home"
   },
   {
+   "name": "Wikipedia",
+   "url": "https://zh.wikipedia.org/wiki/中国科学院西双版纳热带植物园"
+  },
+  {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-11-30T13:57:47Z"
+ "updated_at": "2026-12-07T13:54:08Z"
 }

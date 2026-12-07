@@ -14,7 +14,7 @@ year: "1988"
 criteria: "(iii)(iv)"
 lat: 23.27
 lon: 56.745
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:55:00Z"
 ---
 
 # 巴特•库特姆和艾因考古遗址 / Archaeological Sites of Bat, Al-Khutm and Al-Ayn
@@ -80,7 +80,7 @@ The protohistoric site of Bat lies near a palm grove in the interior of the Sult
 
 **visa_free** · 14 days
 
-Visa not required / eVisa[6][106] Chinese national are also eligible for single / multiple entry e-Visa valid for 30 days.
+Visa not required / eVisa[6][107] Chinese national are also eligible for single / multiple entry e-Visa valid for 30 days.
 
 *签证政策会变化，出行前请核实。*
 

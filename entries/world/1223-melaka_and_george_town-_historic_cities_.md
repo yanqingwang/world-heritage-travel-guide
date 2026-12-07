@@ -14,7 +14,7 @@ year: "2008"
 criteria: "(ii)(iii)(iv)"
 lat: 2.2
 lon: 102.25
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:10Z"
 ---
 
 # 马六甲海峡的历史名城：马六甲和乔治城 / Melaka and George Town, Historic Cities of the Straits of Malacca
@@ -70,7 +70,7 @@ Melaka and George Town, historic cities of the Straits of Malacca have developed
 
 **visa_free** · 30 days
 
-Visa not required[6][84] 90 days within any 180-day period.
+Visa not required[6][85] 90 days within any 180-day period.
 
 *签证政策会变化，出行前请核实。*
 

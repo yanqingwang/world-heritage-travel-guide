@@ -8,13 +8,13 @@ country: "DK"
 country_zh: "丹麦"
 country_en: "Denmark"
 unesco_id: "1536"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2017"
 criteria: "(v)"
 lat: 61.164444444
 lon: -45.598055555
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:04Z"
 ---
 
 # 库亚塔 / Kujataa Greenland: Norse and Inuit Farming at the Edge of the Ice Cap
@@ -52,6 +52,12 @@ Der er for få eller ingen kildehenvisninger i denne artikel, hvilket er et prob
 - ✈ **Qaqortoq Airport (JJU)** — 51.2 km
 - ✈ **Paamiut Airport (JFR)** — 235.3 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **8691.3 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

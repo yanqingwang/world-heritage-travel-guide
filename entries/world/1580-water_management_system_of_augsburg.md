@@ -14,7 +14,7 @@ year: "2019"
 criteria: "(ii)(iv)"
 lat: 48.3655
 lon: 10.902
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:08Z"
 ---
 
 # 奥格斯堡水利管理系统 / Water Management System of Augsburg
@@ -71,6 +71,6 @@ Visa required[6] nan
 ## 来源 / Sources
 
 - [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/1580)
-- [Wikipedia](https://en.wikipedia.org/wiki/Augsburg%20Water%20Management%20System)
+- [Wikidata](https://www.wikidata.org/wiki/None)
 - [OpenStreetMap](https://www.openstreetmap.org/)
 - [OurAirports](https://ourairports.com/data/)

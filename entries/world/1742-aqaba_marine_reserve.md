@@ -14,7 +14,7 @@ year: "2026"
 criteria: "(ix)(x)"
 lat: 29.4307022
 lon: 34.9718427
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:46Z"
 ---
 
 # 亚喀巴海洋保护区 / Aqaba Marine Reserve
@@ -70,7 +70,7 @@ The property, located at the northernmost tip of the Red Sea, comprises a mosaic
 
 **visa_on_arrival**
 
-eVisa / Visa on arrival[6][69] Visa can be obtained upon arrival, it will cost a total of 40 JOD, obtainable at most international ports of entry and land border crossings. (except King Hussein/Allenby Bridge)
+eVisa / Visa on arrival[6][70] Visa can be obtained upon arrival, it will cost a total of 40 JOD, obtainable at most international ports of entry and land border crossings. (except King Hussein/Allenby Bridge)
 
 *签证政策会变化，出行前请核实。*
 
@@ -83,6 +83,6 @@ eVisa / Visa on arrival[6][69] Visa can be obtained upon arrival, it will cost a
 ## 来源 / Sources
 
 - [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/1742)
-- [Wikipedia](https://en.wikipedia.org/wiki/Aqaba%20Marine%20Reserve)
+- [Wikidata](https://www.wikidata.org/wiki/None)
 - [OpenStreetMap](https://www.openstreetmap.org/)
 - [OurAirports](https://ourairports.com/data/)

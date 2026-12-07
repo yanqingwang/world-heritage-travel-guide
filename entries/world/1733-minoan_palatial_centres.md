@@ -14,7 +14,7 @@ year: "2025"
 criteria: "(ii)(iii)(iv)(vi)"
 lat: 35.297222222
 lon: 25.1625
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:45Z"
 ---
 
 # 米诺斯王宫中心 / Minoan Palatial Centres
@@ -71,6 +71,6 @@ Visa required[6] nan
 ## 来源 / Sources
 
 - [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/1733)
-- [Wikipedia](https://en.wikipedia.org/wiki/Minoan%20Palatial%20Centres)
+- [Wikidata](https://www.wikidata.org/wiki/None)
 - [OpenStreetMap](https://www.openstreetmap.org/)
 - [OurAirports](https://ourairports.com/data/)

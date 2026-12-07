@@ -14,7 +14,7 @@ year: "1979"
 criteria: "(ix)(x)"
 lat: 52.75
 lon: 23.95
-updated_at: "2026-11-30T13:57:48Z"
+updated_at: "2026-12-07T13:54:10Z"
 ---
 
 # 比亚沃维耶扎原始森林 / Białowieża Forest

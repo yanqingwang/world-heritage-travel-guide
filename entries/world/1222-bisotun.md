@@ -14,7 +14,7 @@ year: "2006"
 criteria: "(ii)(iii)"
 lat: 34.390361111
 lon: 47.435888888
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:10Z"
 ---
 
 # 比索顿古迹 / Bisotun
@@ -82,7 +82,7 @@ Bisotun is located along the ancient trade route linking the Iranian high platea
 
 **visa_free** · 21 days
 
-Visa not required[6][60] nan
+Visa not required[6][61] nan
 
 *签证政策会变化，出行前请核实。*
 

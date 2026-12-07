@@ -14,7 +14,7 @@ year: "2013"
 criteria: "(iii)(iv)(v)"
 lat: 25.9833949
 lon: 51.0272187
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:40Z"
 ---
 
 # 祖巴拉 / Al Zubarah Archaeological Site
@@ -80,7 +80,7 @@ The walled coastal town of Al Zubarah in the Persian Gulf flourished as a pearli
 
 **visa_free** · 30 days
 
-Visa not required[6][117] nan
+Visa not required[6][118] nan
 
 *签证政策会变化，出行前请核实。*
 

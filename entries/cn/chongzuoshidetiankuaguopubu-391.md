@@ -2,7 +2,7 @@
 id: "cn-391"
 dataset: "china_5a"
 name_zh: "崇左市德天跨国瀑布景区"
-name_en: "Waterfall"
+name_en: "Ban Gioc–Detian Falls"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Guangxi"
 city_en: "Chongzuo City"
 lat: 22.858761
 lon: 106.735011
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:08Z"
 ---
 
-# 崇左市德天跨国瀑布景区 / Waterfall
+# 崇左市德天跨国瀑布景区 / Ban Gioc–Detian Falls
 
 > 广西壮族自治区 · 崇左市 · 自然风光
 
@@ -28,7 +28,7 @@ updated_at: "2026-11-30T13:57:47Z"
 
 ### English
 
-A waterfall is any point in a river or stream where water flows over a vertical drop or a series of steep drops. Waterfalls also occur where meltwater drops over the edge of a tabular iceberg or ice shelf. Waterfalls can be formed in several ways, but the most common method of formation is that a river courses over a top layer of resistant bedrock before falling onto softer rock, which erodes faster, leading to an increasingly high fall. Waterfalls have been studied for their impact on species living in and around them. Humans have had a distinct relationship with waterfalls since prehistory, travelling to see them, exploring and naming them. They can present formidable barriers to navigation along rivers. Waterfalls are religious sites in many cultures. Since the 18th century, they have received increased attention as tourist destinations, sources of hydropower, and—particularly since the mid-20th century—as subjects of research.
+Bản Giốc – Detian Falls or Bản Giốc Falls is a collective name for two waterfalls on the Quây Sơn River (Vietnamese: Sông Quây Sơn, chữ Nôm: 滝𢮿山; Chinese: 归春河, Pinyin: Guīchūn hé) that straddle the international border between China and Vietnam; more specifically located between the Karst hills of Daxin County, Guangxi and Trùng Khánh District, Cao Bằng Province. The waterfalls are located 272 km (169 mi) north of Hanoi.
 
 ## 交通 / Transport
 
@@ -56,5 +56,5 @@ A waterfall is any point in a river or stream where water flows over a vertical 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/瀑布)
+- [Wikipedia](https://zh.wikipedia.org/wiki/板约瀑布)
 - [OpenStreetMap](https://www.openstreetmap.org/)

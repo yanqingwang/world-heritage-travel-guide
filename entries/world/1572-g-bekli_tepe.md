@@ -14,7 +14,7 @@ year: "2018"
 criteria: "(i)(ii)(iv)"
 lat: 37.223055555
 lon: 38.9225
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:06Z"
 ---
 
 # 哥贝克力石阵 / Göbekli Tepe
@@ -80,7 +80,7 @@ Göbeklitepe veya Göbekli Tepe, Türkiye'nin Güneydoğu Anadolu Bölgesi'ndeki
 
 **visa_free** · 90 days
 
-Visa not required[6] 90 days within any 180-day period.[151]
+Visa not required[6] 90 days within any 180-day period.[152]
 
 *签证政策会变化，出行前请核实。*
 

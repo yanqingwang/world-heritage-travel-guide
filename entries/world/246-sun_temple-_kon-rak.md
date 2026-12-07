@@ -14,7 +14,7 @@ year: "1984"
 criteria: "(i)(iii)(vi)"
 lat: 19.887444
 lon: 86.094596
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:32Z"
 ---
 
 # 科纳拉克太阳神庙 / Sun Temple, Konârak
@@ -85,7 +85,7 @@ On the shores of the Bay of Bengal, bathed in the rays of the rising sun, the te
 
 **visa_required**
 
-Visa required[6] e-Visa is no longer available due to military tension between China and India.[58]
+Visa required[6] e-Visa is no longer available due to military tension between China and India.[59]
 
 *签证政策会变化，出行前请核实。*
 

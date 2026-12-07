@@ -14,7 +14,7 @@ year: "1981"
 criteria: "(vii)(viii)(x)"
 lat: 37.186944444
 lon: -86.101111111
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:21Z"
 ---
 
 # 猛玛洞穴国家公园 / Mammoth Cave National Park
@@ -76,7 +76,7 @@ Mammoth Cave National Park, located in the state of Kentucky, has the world's la
 
 **visa_required**
 
-Visa required[6] Chinese citizens who do receive a visa are normally issued "120-month multiple-entry combination B1/B2 visas." However, such B1/B2 visas are limited to "One month single-entry" for Chinese Communist Party members, their spouses and children under 21-year-old.[156] 10-year multiple-entry B visa holde
+Visa required[6] Chinese citizens who do receive a visa are normally issued "120-month multiple-entry combination B1/B2 visas." However, such B1/B2 visas are limited to "One month single-entry" for Chinese Communist Party members, their spouses and children under 21-year-old.[157] 10-year multiple-entry B visa holde
 
 *签证政策会变化，出行前请核实。*
 

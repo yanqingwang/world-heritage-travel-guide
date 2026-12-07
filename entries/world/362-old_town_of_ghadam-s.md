@@ -14,7 +14,7 @@ year: "1986"
 criteria: "(v)"
 lat: 30.133333333
 lon: 9.5
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:54:51Z"
 ---
 
 # 加达梅斯古镇 / Old Town of Ghadamès
@@ -79,7 +79,7 @@ Ghadamès, known as 'the pearl of the desert', stands in an oasis. It is one of 
 
 **evisa**
 
-eVisa[6][81] nan
+eVisa[6][82] nan
 
 *签证政策会变化，出行前请核实。*
 

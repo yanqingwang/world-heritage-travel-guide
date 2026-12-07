@@ -14,7 +14,7 @@ year: "2012"
 criteria: "(iii)(v)(vi)"
 lat: 12.593333333
 lon: -12.845833333
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:40Z"
 ---
 
 # 巴萨里乡村 / Bassari Country: Bassari, Fula and Bedik Cultural Landscapes
@@ -58,7 +58,7 @@ Situé dans le sud-est du Sénégal, le bien comprend trois régions géographiq
 
 **visa_free** · 90 days
 
-Visa not required[6] Visa not required for less than 3 months stay Chinese ordinary passport holders.[127] Holders of passports for public affairs do not require a visa for 30 days.[18]
+Visa not required[6] Visa not required for less than 3 months stay Chinese ordinary passport holders.[128] Holders of passports for public affairs do not require a visa for 30 days.[18]
 
 *签证政策会变化，出行前请核实。*
 

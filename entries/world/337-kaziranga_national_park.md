@@ -14,7 +14,7 @@ year: "1985"
 criteria: "(ix)(x)"
 lat: 26.666666666
 lon: 93.35
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:54:49Z"
 ---
 
 # 卡齐兰加国家公园 / Kaziranga National Park
@@ -85,7 +85,7 @@ In the heart of Assam, this park is one of the last areas in eastern India undis
 
 **visa_required**
 
-Visa required[6] e-Visa is no longer available due to military tension between China and India.[58]
+Visa required[6] e-Visa is no longer available due to military tension between China and India.[59]
 
 *签证政策会变化，出行前请核实。*
 

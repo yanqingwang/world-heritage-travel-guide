@@ -2,8 +2,8 @@
  "id": "wh-701",
  "unesco_id": "701",
  "dataset": "unesco",
- "tier": "full",
- "popularity_rank": 272,
+ "tier": "basic",
+ "popularity_rank": 1094,
  "popularity_score": 30259,
  "country": "VE",
  "country_zh": "委内瑞拉",
@@ -53,36 +53,12 @@
    "provider": "wikimedia_commons"
   },
   {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/%22Aguas_rojas%22_en_el_Parque_Nacional_Canaima_%28Bol%C3%ADvar%29.jpg/1280px-%22Aguas_rojas%22_en_el_Parque_Nacional_Canaima_%28Bol%C3%ADvar%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "\"Aguas rojas\" en el Parque Nacional Canaima (Bolívar).jpg",
-   "author": "TainaHijadeDios",
-   "license": "CC BY-SA 3.0",
-   "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:%22Aguas_rojas%22_en_el_Parque_Nacional_Canaima_%28Bol%C3%ADvar%29.jpg"
-  },
-  {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/A_snake_in_the_landscape_%2828055218397%29.jpg/1280px-A_snake_in_the_landscape_%2828055218397%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "A snake in the landscape (28055218397).jpg",
-   "author": "Stig Nygaard",
-   "license": "CC BY 2.0",
-   "credit": "A snake in the landscape",
-   "source": "https://commons.wikimedia.org/wiki/File:A_snake_in_the_landscape_%2828055218397%29.jpg"
-  },
-  {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Amanacer_en_Kavanayen_-_Parque_Nacional_Canaima.JPG/1280px-Amanacer_en_Kavanayen_-_Parque_Nacional_Canaima.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "Amanacer en Kavanayen - Parque Nacional Canaima.JPG",
-   "author": "Heribert Dezeo",
-   "license": "CC BY-SA 3.0",
-   "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:Amanacer_en_Kavanayen_-_Parque_Nacional_Canaima.JPG"
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Atravesando_los_rapidos_por_via_alterna.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "title": "Atravesando los rapidos por via alterna.JPG",
-   "author": "Marbe0506",
-   "license": "CC BY-SA 3.0",
-   "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:Atravesando_los_rapidos_por_via_alterna.JPG"
+   "url": "https://whc.unesco.org/uploads/sites/site_701.jpg",
+   "title": "Canaima National Park",
+   "author": "UNESCO World Heritage Centre",
+   "license": "UNESCO / linked thumbnail",
+   "source": "https://whc.unesco.org/en/list/701",
+   "provider": "unesco"
   }
  ],
  "unesco_url": "https://whc.unesco.org/en/list/701",
@@ -134,8 +110,8 @@
   "country_en": "Venezuela",
   "status": "evisa",
   "days": null,
-  "requirement": "eVisa[6][158]",
-  "notes": "Introduction of Electronic Visa System for Tourist and Business Travelers.[159][160] Holders of passports for public affairs do not require a visa.[18]"
+  "requirement": "eVisa[6][159]",
+  "notes": "Introduction of Electronic Visa System for Tourist and Business Travelers.[160][161] Holders of passports for public affairs do not require a visa.[18]"
  },
  "visa_by_country": [
   {
@@ -144,8 +120,8 @@
    "country_en": "Venezuela",
    "status": "evisa",
    "days": null,
-   "requirement": "eVisa[6][158]",
-   "notes": "Introduction of Electronic Visa System for Tourist and Business Travelers.[159][160] Holders of passports for public affairs do not require a visa.[18]"
+   "requirement": "eVisa[6][159]",
+   "notes": "Introduction of Electronic Visa System for Tourist and Business Travelers.[160][161] Holders of passports for public affairs do not require a visa.[18]"
   }
  ],
  "visa_summary": "evisa",
@@ -199,5 +175,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-30T13:57:51Z"
+ "updated_at": "2026-12-07T13:55:22Z"
 }

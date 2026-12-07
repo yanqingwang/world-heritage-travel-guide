@@ -14,7 +14,7 @@ year: "1980"
 criteria: "(i)(iv)"
 lat: 14.116666666
 lon: 38.733333333
-updated_at: "2026-11-30T13:57:48Z"
+updated_at: "2026-12-07T13:54:09Z"
 ---
 
 # 阿克苏姆考古遗址 / Aksum
@@ -80,7 +80,7 @@ The ruins of the ancient city of Aksum are found close to Ethiopia's northern bo
 
 **visa_on_arrival** · 90 days
 
-eVisa / Visa on arrival[6] Visa on arrival is obtainable only at Addis Ababa Bole International Airport.[49] e-Visa holders must arrive via Addis Ababa Bole International Airport. e-Visa is available for 30 or 90 days.[50] Visa free for holders of passports for public affairs.[18]
+eVisa / Visa on arrival[6] Visa on arrival is obtainable only at Addis Ababa Bole International Airport.[50] e-Visa holders must arrive via Addis Ababa Bole International Airport. e-Visa is available for 30 or 90 days.[51] Visa free for holders of passports for public affairs.[18]
 
 *签证政策会变化，出行前请核实。*
 

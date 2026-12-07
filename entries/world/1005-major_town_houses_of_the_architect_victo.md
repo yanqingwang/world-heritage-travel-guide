@@ -8,13 +8,13 @@ country: "BE"
 country_zh: "比利时"
 country_en: "Belgium"
 unesco_id: "1005"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2000"
 criteria: "(i)(ii)(iv)"
 lat: 50.81666667
 lon: 4.35
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:56:24Z"
 ---
 
 # 建筑师维克多•奥尔塔设计的主要城市建筑(布鲁塞尔) / Major Town Houses of the Architect Victor Horta (Brussels)
@@ -53,6 +53,12 @@ Les quatre habitations majeures – l'Hôtel Tassel, l'Hôtel Solvay, l'Hôtel v
 - ✈ **Brussels South Charleroi Airport (CRL)** — 40.2 km
 - ✈ **Antwerp International Airport (Deurne) (ANR)** — 42.3 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7944.9 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

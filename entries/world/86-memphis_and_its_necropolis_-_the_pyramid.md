@@ -14,7 +14,7 @@ year: "1979"
 criteria: "(i)(iii)(vi)"
 lat: 29.976
 lon: 31.1304
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:12Z"
 ---
 
 # 孟菲斯及其墓地金字塔 / Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur
@@ -58,7 +58,7 @@ The capital of the Old Kingdom of Egypt has some extraordinary funerary monument
 
 **visa_on_arrival** · 30 days
 
-eVisa / Visa on arrival[6][47] Chinese citizens are eligible to apply for e-Visa. Per IATA, Chinese citizens are eligible to apply for visa on arrival for a maximum stay of one month with a Letter of Guarantee from a local travel agency.
+eVisa / Visa on arrival[6][48] Chinese citizens are eligible to apply for e-Visa. Per IATA, Chinese citizens are eligible to apply for visa on arrival for a maximum stay of one month with a Letter of Guarantee from a local travel agency.
 
 *签证政策会变化，出行前请核实。*
 

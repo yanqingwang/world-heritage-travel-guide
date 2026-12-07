@@ -14,7 +14,7 @@ year: "2005"
 criteria: "(viii)"
 lat: 29.270833333
 lon: 30.043888888
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:08Z"
 ---
 
 # 鲸鱼峡谷 / Wadi Al-Hitan (Whale Valley)
@@ -79,7 +79,7 @@ Wadi Al-Hitan, Whale Valley, in the Western Desert of Egypt, contains invaluable
 
 **visa_on_arrival** · 30 days
 
-eVisa / Visa on arrival[6][47] Chinese citizens are eligible to apply for e-Visa. Per IATA, Chinese citizens are eligible to apply for visa on arrival for a maximum stay of one month with a Letter of Guarantee from a local travel agency.
+eVisa / Visa on arrival[6][48] Chinese citizens are eligible to apply for e-Visa. Per IATA, Chinese citizens are eligible to apply for visa on arrival for a maximum stay of one month with a Letter of Guarantee from a local travel agency.
 
 *签证政策会变化，出行前请核实。*
 

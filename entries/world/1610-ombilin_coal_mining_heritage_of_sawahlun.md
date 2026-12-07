@@ -8,13 +8,13 @@ country: "ID"
 country_zh: "印度尼西亚"
 country_en: "Indonesia"
 unesco_id: "1610"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2019"
 criteria: "(ii)(iv)"
 lat: -0.683333
 lon: 100.767
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:11Z"
 ---
 
 # 沙哇伦多的翁比林煤矿遗产 / Ombilin Coal Mining Heritage of Sawahlunto
@@ -54,11 +54,17 @@ Tambang Batu Bara Ombilin (dahulu PT Tambang Batubara Ombilin (TBO)) adalah tamb
 - ✈ **Departi Parbo Airport (KRC)** — 175.3 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **4836.1 km**
 
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
+
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_on_arrival** · 30 days
 
-e-VOA / Visa on arrival[6][59] nan
+e-VOA / Visa on arrival[6][60] nan
 
 *签证政策会变化，出行前请核实。*
 

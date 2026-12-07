@@ -13,7 +13,7 @@ province_en: "Zhejiang"
 city_en: "Jinhua City"
 lat: 29.192493
 lon: 119.63307
-updated_at: "2026-11-30T13:57:46Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
 # 金华市双龙风景旅游区 / Shuanglong Tourist Area

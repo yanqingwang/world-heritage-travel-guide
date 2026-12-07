@@ -14,7 +14,7 @@ year: "2015"
 criteria: "(v)"
 lat: 30.168055555
 lon: 55.375555555
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:41Z"
 ---
 
 # 梅满德 / Cultural Landscape of Maymand
@@ -64,7 +64,7 @@ Maymand is a self-contained, semi-arid area at the end of a valley at the southe
 
 **visa_free** · 21 days
 
-Visa not required[6][60] nan
+Visa not required[6][61] nan
 
 *签证政策会变化，出行前请核实。*
 

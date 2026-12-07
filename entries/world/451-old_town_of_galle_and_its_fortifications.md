@@ -14,7 +14,7 @@ year: "1988"
 criteria: "(iv)"
 lat: 6.021388889
 lon: 80.21861111
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:55:00Z"
 ---
 
 # 加勒老城及其堡垒 / Old Town of Galle and its Fortifications
@@ -52,7 +52,7 @@ Founded in the 16th century by the Portuguese, Galle reached the height of its d
 
 **visa_on_arrival** · 30 days
 
-Free ETA / Visa on arrival[6][138] Sri Lanka introduced an ETA valid for 30 days.[139]
+Free ETA / Visa on arrival[6][139] Sri Lanka introduced an ETA valid for 30 days.[140]
 
 *签证政策会变化，出行前请核实。*
 

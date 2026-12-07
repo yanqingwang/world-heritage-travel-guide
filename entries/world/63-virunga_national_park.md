@@ -14,7 +14,7 @@ year: "1979"
 criteria: "(vii)(viii)(x)"
 lat: -0.5
 lon: 29.5
-updated_at: "2026-11-30T13:57:48Z"
+updated_at: "2026-12-07T13:54:11Z"
 ---
 
 # 维龙加国家公园 / Virunga National Park
@@ -80,7 +80,7 @@ S'étendant sur 790 000 ha, le parc des Virunga présente une diversité d'habit
 
 **evisa** · 7 days
 
-eVisa[6][42] nan
+eVisa[6][43] nan
 
 *签证政策会变化，出行前请核实。*
 

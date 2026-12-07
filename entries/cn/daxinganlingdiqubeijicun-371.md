@@ -2,7 +2,7 @@
 id: "cn-371"
 dataset: "china_5a"
 name_zh: "大兴安岭地区北极村旅游景区"
-name_en: "Beijicun Scenic Area"
+name_en: "Daxinganlingdiqubeijicun Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Heilongjiang"
 city_en: "Daxinganling"
 lat: 53.487363
 lon: 122.366127
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:08Z"
 ---
 
-# 大兴安岭地区北极村旅游景区 / Beijicun Scenic Area
+# 大兴安岭地区北极村旅游景区 / Daxinganlingdiqubeijicun Scenic Area
 
 > 黑龙江省 · 大兴安岭 · 自然风光
 
@@ -47,10 +47,10 @@ Whenever the polar day occurs before and after the summer solstice, it is possib
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh, ja
+- 可用语言 / Available: zh
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/北极村)
+- [Wikipedia](https://zh.wikipedia.org/wiki/北极村国家级自然保护区)
 - [OpenStreetMap](https://www.openstreetmap.org/)

@@ -14,7 +14,7 @@ year: "1995"
 criteria: "(iv)(vi)"
 lat: 35.801611111
 lon: 128.098722222
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:28Z"
 ---
 
 # 海印寺及八万大藏经藏经处 / Haeinsa Temple Janggyeong Panjeon, the Depositories for the Tripitaka Koreana Woodblocks
@@ -85,7 +85,7 @@ The Temple of Haeinsa, on Mount Gaya, is home to the Tripitaka Koreana , the mos
 
 **visa_required**
 
-Online Visa required[6] Visa not required for direct or transit visitors to Jeju Island up to 30 days.[73] Visa not required for 30 days as a transit tourist (category B-2) to or from the United States, Canada, Australia, New Zealand, the United Kingdom, Ireland, Cyprus and 29 Schengen member states. They must hold an onwa
+Online Visa required[6] Visa not required for direct or transit visitors to Jeju Island up to 30 days.[74] Visa not required for 30 days as a transit tourist (category B-2) to or from the United States, Canada, Australia, New Zealand, the United Kingdom, Ireland, Cyprus and 29 Schengen member states. They must hold an onwa
 
 *签证政策会变化，出行前请核实。*
 

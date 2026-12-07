@@ -13,7 +13,7 @@ province_en: "Inner Mongolia"
 city_en: "Hulunbuir"
 lat: 47.548408
 lon: 121.409598
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
 # 兴安盟阿尔山-柴河旅游景区 / Aershanlinyeju Scenic Area

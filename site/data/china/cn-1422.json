@@ -10,8 +10,8 @@
  "city_zh": "烟台市",
  "city_en": "Yantai",
  "name_zh": "烟台市南山景区",
- "name_en": "南山",
- "name_en_source": "wikipedia",
+ "name_en": "Yantaishinanshan Scenic Area",
+ "name_en_source": "pinyin",
  "slug": "yantaishinanshan-1422",
  "lat": 37.567253,
  "lon": 120.485953,
@@ -26,8 +26,8 @@
  "admission_source": "",
  "admission_checked_at": "2026-11-19",
  "intro_zh": "景区拥有国际高尔夫球会、星级酒店、游艇俱乐部和国内首席养生谷等旅游业态，配套文化中心、大剧院、购物中心、葡萄酒堡、海水浴场等服务设施，形成了涵盖旅游观光、休闲度假、餐饮购物和工农业旅游等多样化旅游产品体系的综合性旅游度假区。",
- "intro_en": "南山, literally \"south mountain(s)\", may refer to: Nanshan (disambiguation) (pinyin: Nánshān) for Chinese places Nanzan (disambiguation) for Japanese places Namsan (disambiguation) for Korean places Minamiyama, a Japanese surname",
- "intro_en_source": "wikipedia",
+ "intro_en": "The scenic area has tourism formats such as international golf clubs, star hotels, yacht clubs, and the country's leading health valley. It is equipped with cultural centers, grand theaters, shopping malls, wine castles, bathing beaches and other service facilities, forming a comprehensive tourist resort covering a diversified tourism product system including tourism, leisure vacations, catering and shopping, and industrial and agricultural tourism.",
+ "intro_en_source": "machine_translation",
  "images": [],
  "web": "",
  "booking": "",
@@ -148,11 +148,10 @@
  "hotels_nearby_30km": 0,
  "info_languages": {
   "zh": true,
-  "en": true,
-  "ja": true,
+  "en": false,
+  "ja": false,
   "ko": false,
   "source": [
-   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -171,7 +170,7 @@
   "voltage": "220V/50Hz"
  },
  "foreign_visitors": {
-  "status": "likely_open",
+  "status": "unknown",
   "note_zh": "中国 5A 景区通常对境外游客开放；部分景区需护照实名预约，出行前请以官网为准。",
   "note_en": "Most 5A sites admit international visitors; passport-based reservations may be required. Check the official site before travelling."
  },
@@ -181,13 +180,9 @@
    "url": "https://lyfw.mct.gov.cn/site/special/home"
   },
   {
-   "name": "Wikipedia",
-   "url": "https://zh.wikipedia.org/wiki/南山"
-  },
-  {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-11-30T13:57:47Z"
+ "updated_at": "2026-12-07T13:54:07Z"
 }

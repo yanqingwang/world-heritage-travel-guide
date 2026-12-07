@@ -14,7 +14,7 @@ year: "1992"
 criteria: "(i)(ii)(iii)(iv)"
 lat: 13.440881
 lon: 103.859081
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:16Z"
 ---
 
 # 吴哥窟 / Angkor
@@ -52,7 +52,7 @@ Angkor is one of the most important archaeological sites in South-East Asia. Str
 
 **visa_on_arrival** · 30 days
 
-Online Visa / Visa on arrival[6][35] Visas valid for 30 days can be obtained on arrival or online.
+Online Visa / Visa on arrival[6][36] Visas valid for 30 days can be obtained on arrival or online.
 
 *签证政策会变化，出行前请核实。*
 

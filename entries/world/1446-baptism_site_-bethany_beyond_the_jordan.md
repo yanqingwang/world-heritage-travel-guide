@@ -14,7 +14,7 @@ year: "2015"
 criteria: "(iii)(vi)"
 lat: 31.837222222
 lon: 35.550277777
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:57:44Z"
 ---
 
 # 施洗之地 / Baptism Site “Bethany Beyond the Jordan” (Al-Maghtas)
@@ -87,7 +87,7 @@ Situated on the eastern bank of the River Jordan, nine kilometres north of the D
 
 **visa_on_arrival**
 
-eVisa / Visa on arrival[6][69] Visa can be obtained upon arrival, it will cost a total of 40 JOD, obtainable at most international ports of entry and land border crossings. (except King Hussein/Allenby Bridge)
+eVisa / Visa on arrival[6][70] Visa can be obtained upon arrival, it will cost a total of 40 JOD, obtainable at most international ports of entry and land border crossings. (except King Hussein/Allenby Bridge)
 
 *签证政策会变化，出行前请核实。*
 

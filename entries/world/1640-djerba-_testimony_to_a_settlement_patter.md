@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(v)"
 lat: 33.7837
 lon: 10.8833
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:16Z"
 ---
 
 # 杰尔巴：岛屿区域定居模式的见证 / Djerba: Testimony to a settlement pattern in an island territory
@@ -70,7 +70,7 @@ This serial property is a testimony to a settlement pattern that developed on th
 
 **visa_free** · 90 days
 
-Visa not required[6] For tourism purposes only. When entering the country, a paid hotel reservation (Bon-Voucher) and a round-trip flight ticket that matches the duration of the stay in Tunisia is required.[150]
+Visa not required[6] For tourism purposes only. When entering the country, a paid hotel reservation (Bon-Voucher) and a round-trip flight ticket that matches the duration of the stay in Tunisia is required.[151]
 
 *签证政策会变化，出行前请核实。*
 

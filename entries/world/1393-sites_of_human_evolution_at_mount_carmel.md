@@ -14,7 +14,7 @@ year: "2012"
 criteria: "(iii)(v)"
 lat: 32.670833333
 lon: 34.966111111
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:39Z"
 ---
 
 # 梅尔瓦特河原始保留区 / Sites of Human Evolution at Mount Carmel: The Nahal Me’arot / Wadi el-Mughara Caves
@@ -60,7 +60,7 @@ Situated on the western slopes of the Mount Carmel range, the site includes the 
 
 **visa_required**
 
-Visa required[6] As of 2017 visas are issued with a 10-year validity period.[65]
+Visa required[6] As of 2017 visas are issued with a 10-year validity period.[66]
 
 *签证政策会变化，出行前请核实。*
 

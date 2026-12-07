@@ -8,13 +8,13 @@ country: "RW"
 country_zh: "卢旺达"
 country_en: "Rwanda"
 unesco_id: "1697"
-tier: "full"
+tier: "basic"
 category: "Natural"
 year: "2023"
 criteria: "(x)"
 lat: -2.5282157
 lon: 29.2758463
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:34Z"
 ---
 
 # 纽恩威国家公园 / Nyungwe National Park
@@ -27,21 +27,9 @@ updated_at: "2026-11-30T13:57:56Z"
 
 *Sunrisenyungwe.jpg · see Wikimedia Commons file page*
 
-![Ibiti birebire bya Nyungwe.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ibiti_birebire_bya_Nyungwe.jpg/1280px-Ibiti_birebire_bya_Nyungwe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Nyungwe National Park](https://whc.unesco.org/uploads/sites/site_1697.jpg)
 
-*Ibiti birebire bya Nyungwe.jpg · Alain Vick · CC BY-SA 4.0*
-
-![Nyungwe rahvuspark Landsat 19jul86.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Nyungwe_rahvuspark_Landsat_19jul86.jpg/1280px-Nyungwe_rahvuspark_Landsat_19jul86.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Nyungwe rahvuspark Landsat 19jul86.jpg · Earth Observatory · Public domain*
-
-![A cote de la foret de Nyungwe at Cyangugu, cfrt 0783095816.jpg](https://upload.wikimedia.org/wikipedia/commons/b/b4/A_cote_de_la_foret_de_Nyungwe_at_Cyangugu%2C_cfrt_0783095816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
-
-*A cote de la foret de Nyungwe at Cyangugu, cfrt 0783095816.jpg · Umuhozagentille1994 · CC BY-SA 4.0*
-
-![A guide leading a hike through Nyungwe National Park.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/A_guide_leading_a_hike_through_Nyungwe_National_Park.jpg/1280px-A_guide_leading_a_hike_through_Nyungwe_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*A guide leading a hike through Nyungwe National Park.jpg · travelmag.com · CC BY 2.0*
+*Nyungwe National Park · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
 
 ## 简介 / Introduction
 
@@ -57,33 +45,20 @@ This serial property represents an important area for rainforest conservation in
 
 **Parc national de Nyungwe**
 
-Ce bien en série représente un site important pour la conservation des forêts pluviales d’Afrique centrale. Le bien comprend des forêts intactes, des tourbières, des landes, des bosquets et des prairies qui constituent l’habitat d’une flore et d’une faune extrêmement diverses. Le parc contient également les habitats naturels les plus importants pour un certain nombre d’espèces qui ne se trouvent nulle part ailleurs dans le monde, notamment le chimpanzé ( Pan troglodytes schweinfurthii ) et le singe doré ( Cercopithecus mitis ssp. kandti ), menacés au niveau mondial, et le rhinolophe (Rhinolophus hillorum), en danger critique d’extinction. On y trouve 12 espèces de mammifères et 7 espèces d’oiseaux menacées au plan mondial et avec 317 espèces d’oiseaux recensées, le Parc national de Nyungwe est un des sites les plus importants pour la conservation des oiseaux en Afrique.
+Ce bien en série représente un site important pour la conservation des forêts pluviales d’Afrique centrale. Le bien comprend des forêts intactes, des tourbières, des landes, des bosquets et des prairies qui constituent l’habitat d’une flore et d’une faune extrêmement diverses. Le parc contient également les habitats naturels les plus importants pour un certain nombre d’espèces qui ne se trouvent nulle part ailleurs dans le monde, notamment le chimpanzé ( Pan troglodytes schweinfurthii ) et le singe doré ( Cercopithecus mitis ssp. kandti ), menacés au niveau mondial, et le rhinolophe ( Rhinolophus hilli ), en danger critique d’extinction. On y trouve 12 espèces de mammifères et 7 espèces d’oiseaux menacées au plan mondial et avec 317 espèces d’oiseaux recensées, le Parc national de Nyungwe est un des sites les plus importants pour la conservation des oiseaux en Afrique.
 
 ## 交通 / Transport
 
 - ✈ **Kamembe Airport (KME)** — 41.5 km
 - ✈ **Bujumbura Melchior Ndadaye International Airport (BJM)** — 88.6 km
 - ✈ **Kirundo Airport (KRE)** — 91.0 km
-- ⛴ **Port de Lushindi** — 42.1 km
-- ⛴ **Port de Kashofu** — 43.6 km
-- ⛴ **Ihusi Express – speedboat to Goma** — 47.7 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **9986.4 km**
-
-## 附近酒店 / Nearby hotels
-
-- **Hotel Angel** — 46.7 km — star — 1★
-- **Nyungwe Nziza Eco-Lodge** — 14.7 km — hotel
-- **Nyungwe Ecovillage** — 15.4 km — hotel — Nyungwe Eco Village
-- **One&Only Nyungwe House** — 21.1 km — hotel
-- **Gisakura Guesthouse** — 22.6 km — hotel
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_on_arrival** · 30 days
 
-eVisa / Visa on arrival[6][119] nan
+eVisa / Visa on arrival[6][120] nan
 
 *签证政策会变化，出行前请核实。*
 
@@ -96,6 +71,6 @@ eVisa / Visa on arrival[6][119] nan
 ## 来源 / Sources
 
 - [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/1697)
-- [Wikipedia](https://en.wikipedia.org/wiki/Nyungwe%20Forest)
+- [Wikidata](https://www.wikidata.org/wiki/None)
 - [OpenStreetMap](https://www.openstreetmap.org/)
 - [OurAirports](https://ourairports.com/data/)

@@ -14,7 +14,7 @@ year: "2006"
 criteria: "(i)(iii)"
 lat: 13.683333333
 lon: -15.516666666
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:11Z"
 ---
 
 # 塞内冈比亚石圈 / Stone Circles of Senegambia

@@ -2,7 +2,7 @@
 id: "cn-389"
 dataset: "china_5a"
 name_zh: "北海市涠洲岛南湾鳄鱼山景区"
-name_en: "Beihaishiweizhoudaonanwaneyushan Scenic Area"
+name_en: "Wuzhizhoudao Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Guangxi"
 city_en: "Beihai"
 lat: 21.679604
 lon: 109.300715
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:08Z"
 ---
 
-# 北海市涠洲岛南湾鳄鱼山景区 / Beihaishiweizhoudaonanwaneyushan Scenic Area
+# 北海市涠洲岛南湾鳄鱼山景区 / Wuzhizhoudao Scenic Area
 
 > 广西壮族自治区 · 北海市 · 红色旅游
 
@@ -58,4 +58,5 @@ Weizhou Island is an island formed by volcanic eruptions. It is the youngest vol
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
+- [Wikipedia](https://zh.wikipedia.org/wiki/蜈支洲岛)
 - [OpenStreetMap](https://www.openstreetmap.org/)

@@ -14,7 +14,7 @@ year: "2026"
 criteria: "(iii)"
 lat: 48.94749036983333
 lon: 101.633684444
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:50Z"
 ---
 
 # 匈奴贵族墓葬群 / The Cemetery Complexes of the Xiongnu Nobility
@@ -52,7 +52,7 @@ This serial property comprises eight funerary complexes of the Xiongnu nobility.
 
 **evisa** · 30 days
 
-eVisa[6][90] nan
+eVisa[6][91] nan
 
 *签证政策会变化，出行前请核实。*
 

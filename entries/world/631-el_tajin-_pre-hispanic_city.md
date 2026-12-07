@@ -14,7 +14,7 @@ year: "1992"
 criteria: "(iii)(iv)"
 lat: 20.448058333
 lon: -97.378241666
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:09Z"
 ---
 
 # 埃尔塔津古城 / El Tajin, Pre-Hispanic City

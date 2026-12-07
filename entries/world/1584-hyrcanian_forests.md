@@ -14,7 +14,7 @@ year: "2019"
 criteria: "(ix)"
 lat: 37.4215
 lon: 55.7243
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:08Z"
 ---
 
 # 希尔卡尼亚森林 / Hyrcanian Forests

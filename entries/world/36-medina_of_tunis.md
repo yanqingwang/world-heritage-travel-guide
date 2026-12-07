@@ -14,7 +14,7 @@ year: "1979"
 criteria: "(ii)(iii)(v)"
 lat: 36.7990274
 lon: 10.1700595
-updated_at: "2026-11-30T13:57:48Z"
+updated_at: "2026-12-07T13:54:10Z"
 ---
 
 # 突尼斯的阿拉伯人聚居区 / Medina of Tunis
@@ -90,7 +90,7 @@ Under the Almohads and the Hafsids, from the 12th to the 16th century, Tunis was
 
 **visa_free** · 90 days
 
-Visa not required[6] For tourism purposes only. When entering the country, a paid hotel reservation (Bon-Voucher) and a round-trip flight ticket that matches the duration of the stay in Tunisia is required.[150]
+Visa not required[6] For tourism purposes only. When entering the country, a paid hotel reservation (Bon-Voucher) and a round-trip flight ticket that matches the duration of the stay in Tunisia is required.[151]
 
 *签证政策会变化，出行前请核实。*
 

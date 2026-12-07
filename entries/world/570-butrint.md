@@ -8,13 +8,13 @@ country: "AL"
 country_zh: "阿尔巴尼亚"
 country_en: "Albania"
 unesco_id: "570"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "1992"
 criteria: "(iii)"
 lat: 39.757066
 lon: 20.016628
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:05Z"
 ---
 
 # 布特林特 / Butrint
@@ -45,29 +45,14 @@ Inhabited since prehistoric times, Butrint has been the site of a Greek colony, 
 
 **Butrinti**
 
-Butrinti (Greqisht: Βουθρωτόν and Βουθρωτός, romanizuar: Bouthrōtón, Latine: Buthrōtum, shqip: Butrint) ishte një polis i lashtë grek dhe më vonë qytet romak, si edhe selia e një ipeshkvie të hershme të krishterë në Epir. Gjasa janë të ketë qenë i banuar që nga kohërat parahistorike. Butrinti popullohej nga fisi i lashtë grek i kaonët, më vonë një koloni romake dhe një peshkopatë. Butrinti hyri në rënie në Antikitetin e Vonë, para se të braktisej gjatë Mesjetës, pasi një tërmet i madh përmbyti pjesën më të madhe të qytetit. Në kohët moderne është një vend arkeologjik në qarkun e Vlorës, rreth 14 kilometra në jug të Sarandës dhe afër kufirit grek. Ndodhet në një kodër me pamje nga kanali i Vivarit dhe është pjesë e Parkut Kombëtar të Butrintit. Sot, "Bouthrotum" është një titull katolik latin dhe gjithashtu përmban kalanë e Ali Pashës.[[Butrinti|Parku Kombëtar Arkeologjik i Butrintit ka një sipërfaqe prej 15 hektarësh dhe ndodhet në lartësitë 30-50 metra mbi nivelin e detit. Ai është ngritur në këndin juglindor të gadishullit të Ksamilit. Eshte nje vend arkeologjik në qarkun e Vlorës, rreth 14 kilometra në jug të Sarandës dhe afër kufirit grek. Ndodhet në një kodër me pamje nga kanali i Vivarit dhe është pjesë e Parkut Kombëtar të Butrintit. Drurët që arrijnë lartësi deri 12 metra, kanë një diametër 60-80 cetrimetra dhe arrijnë moshë maksimale 200-vjeçare. Shpella e Butrintit nd
+Butrinti ishte një qytet dhe peshkopatë e lashtë epirote dhe më vonë arbërore. Gjasa janë të ketë qenë i banuar që nga kohërat parahistorike. Butrinti popullohej nga kaonët, më vonë një koloni romake dhe një peshkopatë. Butrinti hyri në rënie në Antikitetin e Vonë, para se të braktisej gjatë Mesjetës, pasi një tërmet i madh përmbyti pjesën më të madhe të qytetit. Në kohët moderne është një vend arkeologjik në qarkun e Vlorës, rreth 14 kilometra në jug të Sarandës dhe afër kufirit grek. Ndodhet në një kodër me pamje nga kanali i Vivarit dhe është pjesë e Parkut Kombëtar të Butrintit. Sot, "Bouthrotum" është një titull katolik latin dhe gjithashtu përmban kalanë e Ali Pashës.[[Butrinti|Parku Kombëtar Arkeologjik i Butrintit ka një sipërfaqe prej 15 hektarësh dhe ndodhet në lartësitë 30-50 metra mbi nivelin e detit. Ai është ngritur në këndin juglindor të gadishullit të Ksamilit. Eshte nje vend arkeologjik në qarkun e Vlorës, rreth 14 kilometra në jug të Sarandës dhe afër kufirit grek. Ndodhet në një kodër me pamje nga kanali i Vivarit dhe është pjesë e Parkut Kombëtar të Butrintit. Drurët që arrijnë lartësi deri 12 metra, kanë një diametër 60-80 cetrimetra dhe arrijnë moshë maksimale 200-vjeçare. Shpella e Butrintit ndodhet pranë rrugës automobilistike Sarandë-Butrint, rreth 3 kilometra larg nga qyteza e Ksamilit. Shpella vlerësohet e veçantë për nga natyra dhe për pozicionin e s
 
 ## 交通 / Transport
 
 - ✈ **Corfu Ioannis Kapodistrias International Airport (CFU)** — 19.5 km
 - ✈ **Ioannina King Pyrrhus National Airport (IOA)** — 69.2 km
 - ✈ **Aktion National Airport (PVK)** — 112.7 km
-- ⛴ **Butrint Cable Ferry** — 1.5 km
-- ⛴ **Terminali** — 12.8 km
-- ⛴ **Βίδο** — 15.3 km
-- ⛴ **Ipsos** — 16.7 km
-- ⛴ **Κέρκυρα** — 16.8 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7784.3 km**
-
-## 附近酒店 / Nearby hotels
-
-- **The Queen’s Lion - Premium Hotel** — 11.3 km — star — 5★ · Hotel Resort
-- **Restia Suites** — 16.8 km — star — 5★
-- **Gelina Village Hotel & Resort** — 17.2 km — star — 5★
-- **Corfu Palace** — 17.3 km — star — 5★
-- **Ikos Dassia** — 17.5 km — star — 5★ · Ikos Resorts
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(iii)(iv)"
 lat: 18.253333333
 lon: 53.647591666
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:56:26Z"
 ---
 
 # 乳香之路 / Land of Frankincense
@@ -75,7 +75,7 @@ The frankincense trees of Wadi Dawkah and the remains of the caravan oasis of Sh
 
 **visa_free** · 14 days
 
-Visa not required / eVisa[6][106] Chinese national are also eligible for single / multiple entry e-Visa valid for 30 days.
+Visa not required / eVisa[6][107] Chinese national are also eligible for single / multiple entry e-Visa valid for 30 days.
 
 *签证政策会变化，出行前请核实。*
 

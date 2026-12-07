@@ -14,7 +14,7 @@ year: "1991"
 criteria: "(i)(ii)(vi)"
 lat: -7.60778
 lon: 110.20361
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:07Z"
 ---
 
 # 婆罗浮屠寺庙群 / Borobudur Temple Compounds
@@ -80,7 +80,7 @@ This famous Buddhist temple, dating from the 8th and 9th centuries, is located i
 
 **visa_on_arrival** · 30 days
 
-e-VOA / Visa on arrival[6][59] nan
+e-VOA / Visa on arrival[6][60] nan
 
 *签证政策会变化，出行前请核实。*
 

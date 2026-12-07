@@ -14,7 +14,7 @@ year: "1985"
 criteria: "(iii)"
 lat: 24.833429166
 lon: 10.333319444
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:38Z"
 ---
 
 # 塔德拉尔特•阿卡库斯石窟 / Rock-Art Sites of Tadrart Acacus
@@ -76,7 +76,7 @@ On the borders of Tassili N'Ajjer in Algeria, also a World Heritage site, this r
 
 **evisa**
 
-eVisa[6][81] nan
+eVisa[6][82] nan
 
 *签证政策会变化，出行前请核实。*
 

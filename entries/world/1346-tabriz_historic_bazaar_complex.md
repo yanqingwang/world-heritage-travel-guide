@@ -14,7 +14,7 @@ year: "2010"
 criteria: "(ii)(iii)(iv)"
 lat: 38.080772222
 lon: 46.292286111
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:25Z"
 ---
 
 # 大不里士的集市区 / Tabriz Historic Bazaar Complex
@@ -85,7 +85,7 @@ Tabriz has been a place of cultural exchange since antiquity and its historic ba
 
 **visa_free** · 21 days
 
-Visa not required[6][60] nan
+Visa not required[6][61] nan
 
 *签证政策会变化，出行前请核实。*
 

@@ -13,7 +13,7 @@ province_en: "Yunnan"
 city_en: "Kunming"
 lat: 24.817625
 lon: 103.330054
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
 # 昆明市石林风景区 / Shilin Scenic Area

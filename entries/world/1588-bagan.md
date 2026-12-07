@@ -14,7 +14,7 @@ year: "2019"
 criteria: "(iii)(iv)(vi)"
 lat: 21.1725
 lon: 94.86
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:08Z"
 ---
 
 # 蒲甘 / Bagan
@@ -58,7 +58,7 @@ Lying on a bend of the Ayeyarwady River in the central plain of Myanmar, Bagan i
 
 **visa_on_arrival** · 28 days
 
-eVisa / Visa on arrival[6][94] Visa policy of the Myanmar government does not apply to militia-controlled areas where the central government does not exercise actual control. e-Visa holders must arrive via Yangon, Nay Pyi Taw or Mandalay airports or via land border crossings with Thailand — Tachileik, Myawaddy and Kawthaung or In
+eVisa / Visa on arrival[6][95] Visa policy of the Myanmar government does not apply to militia-controlled areas where the central government does not exercise actual control. e-Visa holders must arrive via Yangon, Nay Pyi Taw or Mandalay airports or via land border crossings with Thailand — Tachileik, Myawaddy and Kawthaung or In
 
 *签证政策会变化，出行前请核实。*
 

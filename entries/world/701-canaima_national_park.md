@@ -8,13 +8,13 @@ country: "VE"
 country_zh: "委内瑞拉"
 country_en: "Venezuela"
 unesco_id: "701"
-tier: "full"
+tier: "basic"
 category: "Natural"
 year: "1994"
 criteria: "(vii)(viii)(ix)(x)"
 lat: 5.3193393
 lon: -61.7953505
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:22Z"
 ---
 
 # 卡奈依马国家公园 / Canaima National Park
@@ -27,21 +27,9 @@ updated_at: "2026-11-30T13:57:51Z"
 
 *Canaima 34.JPG · see Wikimedia Commons file page*
 
-!["Aguas rojas" en el Parque Nacional Canaima (Bolívar).jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/%22Aguas_rojas%22_en_el_Parque_Nacional_Canaima_%28Bol%C3%ADvar%29.jpg/1280px-%22Aguas_rojas%22_en_el_Parque_Nacional_Canaima_%28Bol%C3%ADvar%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Canaima National Park](https://whc.unesco.org/uploads/sites/site_701.jpg)
 
-*"Aguas rojas" en el Parque Nacional Canaima (Bolívar).jpg · TainaHijadeDios · CC BY-SA 3.0*
-
-![A snake in the landscape (28055218397).jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/A_snake_in_the_landscape_%2828055218397%29.jpg/1280px-A_snake_in_the_landscape_%2828055218397%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*A snake in the landscape (28055218397).jpg · Stig Nygaard · CC BY 2.0*
-
-![Amanacer en Kavanayen - Parque Nacional Canaima.JPG](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Amanacer_en_Kavanayen_-_Parque_Nacional_Canaima.JPG/1280px-Amanacer_en_Kavanayen_-_Parque_Nacional_Canaima.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Amanacer en Kavanayen - Parque Nacional Canaima.JPG · Heribert Dezeo · CC BY-SA 3.0*
-
-![Atravesando los rapidos por via alterna.JPG](https://upload.wikimedia.org/wikipedia/commons/d/dc/Atravesando_los_rapidos_por_via_alterna.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
-
-*Atravesando los rapidos por via alterna.JPG · Marbe0506 · CC BY-SA 3.0*
+*Canaima National Park · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
 
 ## 简介 / Introduction
 
@@ -66,17 +54,11 @@ Situado al sudeste de Venezuela, el territorio de este parque, que linda con las
 - ✈ **Kaieteur Airport (KAI)** — 255.9 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **15046.5 km**
 
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
-
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **evisa**
 
-eVisa[6][158] Introduction of Electronic Visa System for Tourist and Business Travelers.[159][160] Holders of passports for public affairs do not require a visa.[18]
+eVisa[6][159] Introduction of Electronic Visa System for Tourist and Business Travelers.[160][161] Holders of passports for public affairs do not require a visa.[18]
 
 *签证政策会变化，出行前请核实。*
 

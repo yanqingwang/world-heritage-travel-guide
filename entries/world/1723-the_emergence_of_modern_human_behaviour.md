@@ -14,7 +14,7 @@ year: "2024"
 criteria: "(iii)(iv)(v)"
 lat: -32.386389
 lon: 18.4525
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:41Z"
 ---
 
 # 现代人的出现：南非更新世人类遗址 / The Emergence of Modern Human Behaviour: The Pleistocene Occupation Sites of South Africa
@@ -50,7 +50,7 @@ This serial property contributes to the understanding of the origin of behaviour
 
 **evisa** · 90 days
 
-Electronic Travel Authorization / eVisa[136] With ETA, Chinese passport holders may enter via O. R. Tambo International Airport or Cape Town Airport for stays up to 90 days. ETA is valid for 1 year, multi-entry, with each stay up to 90 days. ETA issuance is usually within an hour. In addition to ETA, e-Visa is also available.
+Electronic Travel Authorization / eVisa[137] With ETA, Chinese passport holders may enter via O. R. Tambo International Airport or Cape Town Airport for stays up to 90 days. ETA is valid for 1 year, multi-entry, with each stay up to 90 days. ETA issuance is usually within an hour. In addition to ETA, e-Visa is also available.
 
 *签证政策会变化，出行前请核实。*
 

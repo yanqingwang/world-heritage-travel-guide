@@ -8,13 +8,13 @@ country: "CA"
 country_zh: "加拿大"
 country_en: "Canada"
 unesco_id: "1415"
-tier: "basic"
+tier: "full"
 category: "Mixed"
 year: "2018"
 criteria: "(iii)(vi)(ix)"
 lat: 51.0
 lon: -95.0
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:41Z"
 ---
 
 # 皮玛希旺·阿奇 / Pimachiowin Aki
@@ -53,6 +53,12 @@ Paysage forestier de rivières, émaillé de lacs, de zones humides et de forêt
 - ✈ **Pikangikum Airport (YPM)** — 115.7 km
 - ✈ **Poplar Hill Airport (YHP)** — 134.1 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **9458.8 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

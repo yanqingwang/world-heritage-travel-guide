@@ -13,7 +13,7 @@ province_en: "Anhui"
 city_en: "Xuancheng"
 lat: 30.090027
 lon: 118.685058
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:08Z"
 ---
 
 # 宣城市龙川景区 / Longchuanlu Scenic Area

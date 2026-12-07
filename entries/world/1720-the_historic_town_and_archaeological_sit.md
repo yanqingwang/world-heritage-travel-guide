@@ -8,13 +8,13 @@ country: "KE"
 country_zh: "肯尼亚"
 country_en: "Kenya"
 unesco_id: "1720"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "2024"
 criteria: "(ii)(iii)(iv)"
 lat: -3.309166666
 lon: 40.016666666
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:40Z"
 ---
 
 # 格迪古镇和考古遗址 / The Historic Town and Archaeological Site of Gedi
@@ -26,18 +26,6 @@ updated_at: "2026-11-30T13:57:56Z"
 ![Great Mosque of Gede.jpg](https://commons.wikimedia.org/wiki/Special:FilePath/Great%20Mosque%20of%20Gede.jpg?width=1280)
 
 *Great Mosque of Gede.jpg · see Wikimedia Commons file page*
-
-![Lamu Old Town.jpg](https://upload.wikimedia.org/wikipedia/commons/2/29/Lamu_Old_Town.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
-
-*Lamu Old Town.jpg · Almaddy2022 · CC BY-SA 4.0*
-
-![Lamu old Town.jpg](https://upload.wikimedia.org/wikipedia/commons/6/6a/Lamu_old_Town.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
-
-*Lamu old Town.jpg · Almaddy2022 · CC BY-SA 4.0*
-
-![Lamu old town street.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Lamu_old_town_street.jpg/1280px-Lamu_old_town_street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Lamu old town street.jpg · Mzein04 · CC BY-SA 4.0*
 
 ![The Historic Town and Archaeological Site of Gedi](https://whc.unesco.org/uploads/sites/site_1720.jpg)
 
@@ -60,16 +48,6 @@ Surrounded by a remnant coastal forest, away from the coastline, the abandoned c
 - ✈ **Manda Airport (LAU)** — 154.0 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **9098.0 km**
 
-## 附近酒店 / Nearby hotels
-
-- **Hemingway Resort** — 5.9 km — star — 5★
-- **Lion On The Sand** — 13.6 km — star — 5★
-- **Ocean Beach Resort** — 17.5 km — star — 5★
-- **Gede Resort** — 2.6 km — star — 3★
-- **Baobab Safari Hotel** — 39.1 km — star — 3★
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
-
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **unknown** · 90 days
@@ -87,6 +65,6 @@ Electronic Travel Authorisation[6][70] Applications can be submitted up to 90 da
 ## 来源 / Sources
 
 - [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/1720)
-- [Wikipedia](https://en.wikipedia.org/wiki/Ruins%20of%20Gedi)
+- [Wikidata](https://www.wikidata.org/wiki/None)
 - [OpenStreetMap](https://www.openstreetmap.org/)
 - [OurAirports](https://ourairports.com/data/)

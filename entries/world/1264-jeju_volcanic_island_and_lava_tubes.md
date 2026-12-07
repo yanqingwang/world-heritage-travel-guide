@@ -14,7 +14,7 @@ year: "2007"
 criteria: "(vii)(viii)"
 lat: 33.36138889
 lon: 126.5325
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:20Z"
 ---
 
 # 济州火山岛和熔岩洞 / Jeju Volcanic Island and Lava Tubes
@@ -85,7 +85,7 @@ Jeju Volcanic Island and Lava Tubes together comprise three sites that make up 1
 
 **visa_required**
 
-Online Visa required[6] Visa not required for direct or transit visitors to Jeju Island up to 30 days.[73] Visa not required for 30 days as a transit tourist (category B-2) to or from the United States, Canada, Australia, New Zealand, the United Kingdom, Ireland, Cyprus and 29 Schengen member states. They must hold an onwa
+Online Visa required[6] Visa not required for direct or transit visitors to Jeju Island up to 30 days.[74] Visa not required for 30 days as a transit tourist (category B-2) to or from the United States, Canada, Australia, New Zealand, the United Kingdom, Ireland, Cyprus and 29 Schengen member states. They must hold an onwa
 
 *签证政策会变化，出行前请核实。*
 

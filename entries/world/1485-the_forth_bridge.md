@@ -14,7 +14,7 @@ year: "2015"
 criteria: "(i)(iv)"
 lat: 55.9984
 lon: -3.3876
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:57:50Z"
 ---
 
 # 弗斯桥 / The Forth Bridge

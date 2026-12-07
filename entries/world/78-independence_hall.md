@@ -14,7 +14,7 @@ year: "1979"
 criteria: "(vi)"
 lat: 39.948888888
 lon: -75.15
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:12Z"
 ---
 
 # 独立大厅 / Independence Hall
@@ -81,7 +81,7 @@ The Declaration of Independence (1776) and the Constitution of the United States
 
 **visa_required**
 
-Visa required[6] Chinese citizens who do receive a visa are normally issued "120-month multiple-entry combination B1/B2 visas." However, such B1/B2 visas are limited to "One month single-entry" for Chinese Communist Party members, their spouses and children under 21-year-old.[156] 10-year multiple-entry B visa holde
+Visa required[6] Chinese citizens who do receive a visa are normally issued "120-month multiple-entry combination B1/B2 visas." However, such B1/B2 visas are limited to "One month single-entry" for Chinese Communist Party members, their spouses and children under 21-year-old.[157] 10-year multiple-entry B visa holde
 
 *签证政策会变化，出行前请核实。*
 

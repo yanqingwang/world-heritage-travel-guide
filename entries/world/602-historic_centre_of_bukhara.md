@@ -14,7 +14,7 @@ year: "1993"
 criteria: "(ii)(iv)(vi)"
 lat: 39.76666667
 lon: 64.43333333
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:08Z"
 ---
 
 # 布哈拉历史中心 / Historic Centre of Bukhara

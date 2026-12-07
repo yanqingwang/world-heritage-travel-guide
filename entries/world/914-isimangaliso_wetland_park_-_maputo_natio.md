@@ -14,7 +14,7 @@ year: "1999"
 criteria: "(vii)(ix)(x)"
 lat: -28.0
 lon: 32.5
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:56:01Z"
 ---
 
 # 伊西曼格利索湿地公园 / iSimangaliso Wetland Park – Maputo National Park
@@ -83,7 +83,7 @@ O complexo que forma o parque da zona húmida (português europeu) ou úmida (po
 
 **eta** · 30 days
 
-Electronic Travel Authorization[6][92] Visitors must register their ETA on the e-Visa platform at least 48 hours before travel and pay a processing fee of 650 MZN. Can be extendable for another 30 days.[93]
+Electronic Travel Authorization[6][93] Visitors must register their ETA on the e-Visa platform at least 48 hours before travel and pay a processing fee of 650 MZN. Can be extendable for another 30 days.[94]
 
 *签证政策会变化，出行前请核实。*
 

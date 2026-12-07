@@ -14,7 +14,7 @@ year: "1998"
 criteria: "(ii)(iii)(iv)"
 lat: 34.796725
 lon: 33.343719444
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:55:49Z"
 ---
 
 # 乔伊鲁科蒂亚 / Choirokoitia
@@ -58,7 +58,7 @@ The Neolithic settlement of Choirokoitia, occupied from the 7th to the 4th mille
 
 **visa_required**
 
-Visa required[6] Holders of valid double or multiple entry Schengen visa, as well as residence permits issued by Schengen Member States are not required to hold a short-stay visa to enter the Republic of Cyprus for a time period that does not exceed 90 days in any 180 day period.[44]
+Visa required[6] Holders of valid double or multiple entry Schengen visa, as well as residence permits issued by Schengen Member States are not required to hold a short-stay visa to enter the Republic of Cyprus for a time period that does not exceed 90 days in any 180 day period.[45]
 
 *签证政策会变化，出行前请核实。*
 

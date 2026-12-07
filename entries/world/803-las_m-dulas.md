@@ -14,7 +14,7 @@ year: "1997"
 criteria: "(i)(ii)(iii)(iv)"
 lat: 42.458699
 lon: -6.759002
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:55:38Z"
 ---
 
 # 拉斯梅德拉斯 / Las Médulas

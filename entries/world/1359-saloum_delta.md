@@ -14,7 +14,7 @@ year: "2011"
 criteria: "(iii)(iv)(v)"
 lat: 13.835277777
 lon: -16.498611111
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:25Z"
 ---
 
 # 萨卢姆河三角洲 / Saloum Delta
@@ -58,7 +58,7 @@ La pêche et la cueillette ont fourni des ressources vitales aux communautés hu
 
 **visa_free** · 90 days
 
-Visa not required[6] Visa not required for less than 3 months stay Chinese ordinary passport holders.[127] Holders of passports for public affairs do not require a visa for 30 days.[18]
+Visa not required[6] Visa not required for less than 3 months stay Chinese ordinary passport holders.[128] Holders of passports for public affairs do not require a visa for 30 days.[18]
 
 *签证政策会变化，出行前请核实。*
 

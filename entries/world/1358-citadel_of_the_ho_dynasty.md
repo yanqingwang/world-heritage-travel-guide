@@ -14,7 +14,7 @@ year: "2011"
 criteria: "(ii)(iv)"
 lat: 20.078055555
 lon: 105.604722222
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:25Z"
 ---
 
 # 胡朝时期的城堡 / Citadel of the Ho Dynasty
@@ -87,7 +87,7 @@ Thành nhà Hồ (hay còn gọi là thành Tây Đô, thành An Tôn, thành T�
 
 **evisa**
 
-eVisa[6][161] e-Visa is valid for 90 days and multiple entry. Holders of passports for public affairs do not require a visa.[18] Visa not required for 30 days for Phu Quoc island, including transiting through Noi Bai International Airport or Tan Son Nhat International Airport. Visa collection on arrival can be ar
+eVisa[6][162] e-Visa is valid for 90 days and multiple entry. Holders of passports for public affairs do not require a visa.[18] Visa not required for 30 days for Phu Quoc island, including transiting through Noi Bai International Airport or Tan Son Nhat International Airport. Visa collection on arrival can be ar
 
 *签证政策会变化，出行前请核实。*
 

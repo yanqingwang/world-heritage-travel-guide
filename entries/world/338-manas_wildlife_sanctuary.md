@@ -14,7 +14,7 @@ year: "1985"
 criteria: "(vii)(ix)(x)"
 lat: 26.716666666
 lon: 90.933333333
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:54:49Z"
 ---
 
 # 马纳斯野生动植物保护区 / Manas Wildlife Sanctuary
@@ -85,7 +85,7 @@ On a gentle slope in the foothills of the Himalayas, where wooded hills give way
 
 **visa_required**
 
-Visa required[6] e-Visa is no longer available due to military tension between China and India.[58]
+Visa required[6] e-Visa is no longer available due to military tension between China and India.[59]
 
 *签证政策会变化，出行前请核实。*
 

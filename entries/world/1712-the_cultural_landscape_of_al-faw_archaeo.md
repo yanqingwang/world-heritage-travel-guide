@@ -8,13 +8,13 @@ country: "SA"
 country_zh: "沙特阿拉伯"
 country_en: "Saudi Arabia"
 unesco_id: "1712"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "2024"
 criteria: "(ii)(v)"
 lat: 19.7833
 lon: 45.15
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:37Z"
 ---
 
 # 法乌考古区文化景观 / The Cultural Landscape of Al-Faw Archaeological Area
@@ -54,17 +54,11 @@ Lying at a strategic point of the ancient trade routes of the Arabian Peninsula,
 - ✈ **Bisha Airport (BHH)** — 265.4 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7003.1 km**
 
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
-
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_on_arrival** · 90 days
 
-eVisa / Visa on arrival[6][126] nan
+eVisa / Visa on arrival[6][127] nan
 
 *签证政策会变化，出行前请核实。*
 
@@ -77,6 +71,6 @@ eVisa / Visa on arrival[6][126] nan
 ## 来源 / Sources
 
 - [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/1712)
-- [Wikipedia](https://en.wikipedia.org/wiki/Qaryat%20al-Faw)
+- [Wikidata](https://www.wikidata.org/wiki/None)
 - [OpenStreetMap](https://www.openstreetmap.org/)
 - [OurAirports](https://ourairports.com/data/)

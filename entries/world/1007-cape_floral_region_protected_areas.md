@@ -14,7 +14,7 @@ year: "2004"
 criteria: "(ix)(x)"
 lat: -34.166667
 lon: 18.375
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:56:26Z"
 ---
 
 # 开普植物保护区 / Cape Floral Region Protected Areas
@@ -69,7 +69,7 @@ Inscribed on the World Heritage List in 2004, the property is located at the sou
 
 **evisa** · 90 days
 
-Electronic Travel Authorization / eVisa[136] With ETA, Chinese passport holders may enter via O. R. Tambo International Airport or Cape Town Airport for stays up to 90 days. ETA is valid for 1 year, multi-entry, with each stay up to 90 days. ETA issuance is usually within an hour. In addition to ETA, e-Visa is also available.
+Electronic Travel Authorization / eVisa[137] With ETA, Chinese passport holders may enter via O. R. Tambo International Airport or Cape Town Airport for stays up to 90 days. ETA is valid for 1 year, multi-entry, with each stay up to 90 days. ETA issuance is usually within an hour. In addition to ETA, e-Visa is also available.
 
 *签证政策会变化，出行前请核实。*
 

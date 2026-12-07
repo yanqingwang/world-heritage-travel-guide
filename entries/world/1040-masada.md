@@ -14,7 +14,7 @@ year: "2001"
 criteria: "(iii)(iv)(vi)"
 lat: 31.315555555
 lon: 35.353888888
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:56:32Z"
 ---
 
 # 马萨达 / Masada
@@ -81,7 +81,7 @@ Masada is a rugged natural fortress, of majestic beauty, in the Judaean Desert o
 
 **visa_required**
 
-Visa required[6] As of 2017 visas are issued with a 10-year validity period.[65]
+Visa required[6] As of 2017 visas are issued with a 10-year validity period.[66]
 
 *签证政策会变化，出行前请核实。*
 

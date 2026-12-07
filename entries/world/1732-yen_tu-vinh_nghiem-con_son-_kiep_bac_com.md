@@ -14,7 +14,7 @@ year: "2025"
 criteria: "(iii)(vi)"
 lat: 21.1617
 lon: 106.7171
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:45Z"
 ---
 
 # 安子、永严、昆山-劫泊建筑和景观群 / Yen Tu-Vinh Nghiem-Con Son, Kiep Bac Complex of Monuments and Landscapes
@@ -58,7 +58,7 @@ Quần thể di tích và danh thắng Yên Tử – Vĩnh Nghiêm – Côn Sơn
 
 **evisa**
 
-eVisa[6][161] e-Visa is valid for 90 days and multiple entry. Holders of passports for public affairs do not require a visa.[18] Visa not required for 30 days for Phu Quoc island, including transiting through Noi Bai International Airport or Tan Son Nhat International Airport. Visa collection on arrival can be ar
+eVisa[6][162] e-Visa is valid for 90 days and multiple entry. Holders of passports for public affairs do not require a visa.[18] Visa not required for 30 days for Phu Quoc island, including transiting through Noi Bai International Airport or Tan Son Nhat International Airport. Visa collection on arrival can be ar
 
 *签证政策会变化，出行前请核实。*
 

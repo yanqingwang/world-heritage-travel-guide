@@ -8,13 +8,13 @@ country: "JP"
 country_zh: "日本"
 country_en: "Japan"
 unesco_id: "1574"
-tier: "basic"
+tier: "full"
 category: "Natural"
 year: "2021"
 criteria: "(x)"
 lat: 28.279166666
 lon: 129.378333333
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:08Z"
 ---
 
 # 奄美大岛、德之岛、冲绳岛北部及西表岛 / Amami-Oshima Island, Tokunoshima Island, Northern part of Okinawa Island, and Iriomote Island
@@ -26,6 +26,18 @@ updated_at: "2026-11-30T13:57:55Z"
 ![Amami beach.jpg](https://commons.wikimedia.org/wiki/Special:FilePath/Amami%20beach.jpg?width=1280)
 
 *Amami beach.jpg · see Wikimedia Commons file page*
+
+![Amami Oshima ISS019.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Amami_Oshima_ISS019.jpg/1280px-Amami_Oshima_ISS019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Amami Oshima ISS019.jpg · Image Science and Analysis Laboratory, NASA-Johnson Space Center. "The Gateway to Astronaut Photography of Earth." · Public domain*
+
+![Granary in Amami Ōshima Island.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Granary_in_Amami_%C5%8Cshima_Island.jpg/1280px-Granary_in_Amami_%C5%8Cshima_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Granary in Amami Ōshima Island.jpg · ウィキ太郎(Wiki Taro) · Public domain*
+
+![RETURN OF AMAMI OSHIMA TO JAPAN, NAZE CITY, AMAMI OSHIMA, RYUKYU ISLANDS.ogv](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/RETURN_OF_AMAMI_OSHIMA_TO_JAPAN%2C_NAZE_CITY%2C_AMAMI_OSHIMA%2C_RYUKYU_ISLANDS.ogv/500px-RETURN_OF_AMAMI_OSHIMA_TO_JAPAN%2C_NAZE_CITY%2C_AMAMI_OSHIMA%2C_RYUKYU_ISLANDS.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo)
+
+*RETURN OF AMAMI OSHIMA TO JAPAN, NAZE CITY, AMAMI OSHIMA, RYUKYU ISLANDS.ogv · Department of Defense. Department of the Army. Office of the Chief of Communications-Electronics. U.S. Army Audiovisual  · Public domain*
 
 ![Amami-Oshima Island, Tokunoshima Island, Northern part of Okinawa Island, and Iriomote Island](https://whc.unesco.org/uploads/sites/site_1574.jpg)
 
@@ -53,6 +65,12 @@ Encompassing 42,698 hectares of subtropical rainforests on four islands on a cha
 - ✈ **Kikai Airport (KKX)** — 54.0 km
 - ✈ **Tokunoshima Airport (TKN)** — 69.3 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **1766.3 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

@@ -13,7 +13,7 @@ province_en: "Shandong"
 city_en: "Qingdao"
 lat: 36.066251
 lon: 120.39726
-updated_at: "2026-11-30T13:57:46Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
 # 青岛市奥帆海洋文化旅游区 / Qingdaoshiaofanhaiyang Cultural Tourism Area

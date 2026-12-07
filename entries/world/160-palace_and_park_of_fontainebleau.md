@@ -14,7 +14,7 @@ year: "1981"
 criteria: "(ii)(vi)"
 lat: 48.402222222
 lon: 2.700555555
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:24Z"
 ---
 
 # 枫丹白露宫 / Palace and Park of Fontainebleau

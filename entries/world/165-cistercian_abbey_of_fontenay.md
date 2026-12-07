@@ -14,7 +14,7 @@ year: "1981"
 criteria: "(iv)"
 lat: 47.639661
 lon: 4.389327
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:26Z"
 ---
 
 # 丰特莱的西斯特尔教团修道院 / Cistercian Abbey of Fontenay

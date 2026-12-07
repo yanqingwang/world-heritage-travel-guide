@@ -8,13 +8,13 @@ country: "AE"
 country_zh: "阿拉伯联合酋长国"
 country_en: "United Arab Emirates"
 unesco_id: "1724"
-tier: "basic"
+tier: "full"
 category: "Natural"
 year: "2026"
 criteria: "(ix)"
 lat: 25.4226
 lon: 56.36346
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:42Z"
 ---
 
 # 瓦迪乌拉亚 / Wadi Wurayah
@@ -53,6 +53,12 @@ The property is located entirely within the Hajar mountain range in the Emirate 
 - ✈ **Ras Al Khaimah International Airport (RKT)** — 47.6 km
 - ✈ **Khasab Airport (KHS)** — 84.1 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **5771.8 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

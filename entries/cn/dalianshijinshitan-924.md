@@ -13,7 +13,7 @@ province_en: "Liaoning"
 city_en: "Dalian"
 lat: 39.103535
 lon: 122.000404
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
 # 大连市金石滩景区 / Jinshitan Scenic Area

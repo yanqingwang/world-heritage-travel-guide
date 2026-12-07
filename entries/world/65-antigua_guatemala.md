@@ -14,7 +14,7 @@ year: "1979"
 criteria: "(ii)(iii)(iv)"
 lat: 14.556504
 lon: -90.73381
-updated_at: "2026-11-30T13:57:48Z"
+updated_at: "2026-12-07T13:54:11Z"
 ---
 
 # 安提瓜危地马拉 / Antigua Guatemala

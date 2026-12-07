@@ -14,7 +14,7 @@ year: "1982"
 criteria: "(ix)(x)"
 lat: -9.0
 lon: 37.4
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:28Z"
 ---
 
 # 塞卢斯禁猎区 / Selous Game Reserve
@@ -76,7 +76,7 @@ Hifadhi ya Taifa ya Nyerere (awali: Selous, matamshi: "saluu") ni hifadhi ya tai
 
 **visa_on_arrival** · 90 days
 
-eVisa / Visa on arrival[6][146] nan
+eVisa / Visa on arrival[6][147] nan
 
 *签证政策会变化，出行前请核实。*
 

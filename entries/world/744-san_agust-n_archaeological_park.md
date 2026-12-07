@@ -14,7 +14,7 @@ year: "1995"
 criteria: "(iii)"
 lat: 1.884444444
 lon: -76.296111111
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:32Z"
 ---
 
 # 圣奥古斯丁考古公园 / San Agustín Archaeological Park
@@ -80,7 +80,7 @@ En este parque se yergue, en medio de un paisaje natural impresionante, el mayor
 
 **visa_required**
 
-Online Visa[6][40] National visa may be substituted with a visa or residence permit issued by a Schengen Area member state or the United States which is valid for a minimum of 180 days from the arrival date.[41]
+Online Visa[6][41] National visa may be substituted with a visa or residence permit issued by a Schengen Area member state or the United States which is valid for a minimum of 180 days from the arrival date.[42]
 
 *签证政策会变化，出行前请核实。*
 

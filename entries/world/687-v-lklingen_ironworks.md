@@ -14,7 +14,7 @@ year: "1994"
 criteria: "(ii)(iv)"
 lat: 49.248872222
 lon: 6.8438
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:19Z"
 ---
 
 # 弗尔克林根钢铁厂 / Völklingen Ironworks

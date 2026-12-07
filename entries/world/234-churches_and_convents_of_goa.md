@@ -14,7 +14,7 @@ year: "1986"
 criteria: "(ii)(iv)(vi)"
 lat: 15.5024
 lon: 73.9117
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:32Z"
 ---
 
 # 果阿的教堂和修道院 / Churches and Convents of Goa
@@ -90,7 +90,7 @@ The churches and convents of Goa, the former capital of the Portuguese Indies �
 
 **visa_required**
 
-Visa required[6] e-Visa is no longer available due to military tension between China and India.[58]
+Visa required[6] e-Visa is no longer available due to military tension between China and India.[59]
 
 *签证政策会变化，出行前请核实。*
 

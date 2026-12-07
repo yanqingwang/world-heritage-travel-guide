@@ -8,13 +8,13 @@ country: "BR"
 country_zh: "巴西"
 country_en: "Brazil"
 unesco_id: "1035"
-tier: "basic"
+tier: "full"
 category: "Natural"
 year: "2001"
 criteria: "(ix)(x)"
 lat: -15.111111111
 lon: -44.223888888
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:56:30Z"
 ---
 
 # 塞拉多保护区：查帕达－多斯－维阿迪罗斯和艾玛斯国家公园 / Cerrado Protected Areas: Chapada dos Veadeiros and Emas National Parks
@@ -54,11 +54,17 @@ O Parque Nacional Cavernas do Peruaçu é reconhecido como Patrimônio Mundial N
 - ✈ **Glauber de Andrade Rocha Airport (VDC)** — 356.1 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **16802.0 km**
 
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
+
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_free** · 30 days
 
-Visa not required[6] Visa-exemption up to 30 days in 12 months until 31 Dec 2026.[31] As of 19 February 2024, visas are issued with a 10-year validity period for holidays, business and family visit purposes.
+Visa not required[6] Visa-exemption up to 30 days in 12 months until 31 Dec 2028.[31][32] As of 19 February 2024, visas are issued with a 10-year validity period for holidays, business and family visit purposes.
 
 *签证政策会变化，出行前请核实。*
 

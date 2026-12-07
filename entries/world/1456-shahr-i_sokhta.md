@@ -14,7 +14,7 @@ year: "2014"
 criteria: "(ii)(iii)(iv)"
 lat: 30.595277777
 lon: 61.331944444
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:57:46Z"
 ---
 
 # 被焚之城 / Shahr-i Sokhta
@@ -60,7 +60,7 @@ Shahr-i Sokhta, meaning ‘Burnt City’, is located at the junction of Bronze A
 
 **visa_free** · 21 days
 
-Visa not required[6][60] nan
+Visa not required[6][61] nan
 
 *签证政策会变化，出行前请核实。*
 

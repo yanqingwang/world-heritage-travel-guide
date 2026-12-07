@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(iv)"
 lat: 46.192777777
 lon: 9.022222222
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:55:59Z"
 ---
 
 # 贝林佐纳三座要塞及防卫墙和集镇 / Three Castles, Defensive Wall and Ramparts of the Market-Town of Bellinzona
@@ -45,7 +45,7 @@ The Bellinzona site consists of a group of fortifications grouped around the cas
 
 **Burgen von Bellinzona**
 
-Die drei Burgen von Bellinzona (italienisch Castelli di Bellinzona) sind eine Wehranlage in Bellinzona, dem Hauptort des Kantons Tessin in der Schweiz. Die Anlage in ihrer heutigen Gestalt wurde hauptsächlich im 15. Jahrhundert als Talsperre sowie zur Kontrolle der Zugangswege zu den Alpenpässen errichtet. Sie besteht aus den drei Burgen Castelgrande, Castello di Montebello und Castello di Sasso Corbaro sowie aus der Stadtmauer und der Murata-Wehrmauer. Seit 2000 sind die Burgen zusammen mit der Murata unter dem Namen Festung von Bellinzona ein Welterbe der UNESCO.
+Die drei Burgen von Bellinzona (italienisch Castelli di Bellinzona [kaˈstɛlli di bellinˈtsoːna]) sind eine Wehranlage in Bellinzona, dem Hauptort des Kantons Tessin in der Schweiz. Die Anlage in ihrer heutigen Gestalt wurde hauptsächlich im 15. Jahrhundert als Talsperre sowie zur Kontrolle der Zugangswege zu den Alpenpässen errichtet. Sie besteht aus den drei Burgen Castelgrande, Castello di Montebello und Castello di Sasso Corbaro sowie aus der Stadtmauer und der Murata-Wehrmauer. Seit 2000 sind die Burgen zusammen mit der Murata unter dem Namen Festung von Bellinzona ein Welterbe der UNESCO.
 
 ## 交通 / Transport
 

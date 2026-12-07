@@ -14,7 +14,7 @@ year: "1985"
 criteria: "(i)(ii)(iii)(iv)"
 lat: 41.008333333
 lon: 28.98
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:54:51Z"
 ---
 
 # 伊斯坦布尔历史区域 / Historic Areas of Istanbul
@@ -90,7 +90,7 @@ Ayasofya, resmî adıyla Ayasofya-i Kebîr Câmi-i Şerîfi, İstanbul'un Fatih 
 
 **visa_free** · 90 days
 
-Visa not required[6] 90 days within any 180-day period.[151]
+Visa not required[6] 90 days within any 180-day period.[152]
 
 *签证政策会变化，出行前请核实。*
 

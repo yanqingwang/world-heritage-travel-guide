@@ -13,7 +13,7 @@ province_en: "Yunnan"
 city_en: "Kunming"
 lat: 25.080626
 lon: 102.769359
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:08Z"
 ---
 
 # 昆明市昆明世博园景区 / World Horti-Expo Garden

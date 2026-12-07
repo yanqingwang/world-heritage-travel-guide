@@ -14,7 +14,7 @@ year: "1998"
 criteria: "(x)"
 lat: 50.466666666
 lon: 86.0
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:36Z"
 ---
 
 # 金山-阿尔泰山 / Golden Mountains of Altai
@@ -80,7 +80,7 @@ The Altai mountains in southern Siberia form the major mountain range in the wes
 
 **visa_free** · 30 days
 
-Visa not required Visa-free until 31 December 2027.[118] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
+Visa not required Visa-free until 31 December 2027.[119] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
 
 *签证政策会变化，出行前请核实。*
 

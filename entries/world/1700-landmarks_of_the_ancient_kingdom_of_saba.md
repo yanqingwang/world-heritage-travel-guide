@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(iii)(iv)"
 lat: 15.426769444
 lon: 45.335227777
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:35Z"
 ---
 
 # 马里卜示巴古国地标建筑 / Landmarks of the Ancient Kingdom of Saba, Marib
@@ -35,7 +35,7 @@ updated_at: "2026-11-30T13:57:56Z"
 
 ### 中文
 
-马里卜是古代萨巴王国的地标，是由七个考古遗址组成的一系列遗产，见证了从公元前 1 世纪到公元 630 年左右伊斯兰教到来期间丰富的萨巴王国及其建筑、美学和技术成就。它们见证了王国复杂的中央集权管理，当时它控制着横跨阿拉伯半岛的大部分香火路线，在与地中海和东非的贸易促进的更广泛的文化交流网络中发挥着关键作用。该地产坐落在由山谷、山脉和沙漠组成的半干旱景观中，包括大型城市定居点的遗迹，其中有纪念性的寺庙、城墙和其他建筑。古代马里卜的灌溉系统反映了水文工程和农业方面的技术实力，其规模在古代南阿拉伯是无与伦比的，从而创造了最大的古代人造绿洲。
+马里卜是古代萨巴王国的地标，是由七个考古遗址组成的一系列遗产，见证了从公元前 1 世纪到公元 630 年左右伊斯兰教到来期间丰富的萨巴王国及其建筑、美学和技术成就。它们见证了王国复杂的中央集权管理，当时它控制着横跨阿拉伯半岛的大部分香火路线，在与地中海和东非的贸易促进的更广泛的文化交流网络中发挥着关键作用。该地产坐落在由山谷、山脉和沙漠组成的半干旱景观中，包括大型城市定居点的遗迹，其中有纪念性的寺庙、城墙和其他建筑物。古代马里卜的灌溉系统反映了水文工程和农业方面的技术实力，其规模在古代南阿拉伯是无与伦比的，从而创造了最大的古代人造绿洲。
 
 ### English
 
@@ -73,6 +73,6 @@ Visa required[6] nan
 ## 来源 / Sources
 
 - [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/1700)
-- [Wikipedia](https://en.wikipedia.org/wiki/Landmarks%20of%20the%20Ancient%20Kingdom%20of%20Saba%2C%20Marib)
+- [Wikidata](https://www.wikidata.org/wiki/None)
 - [OpenStreetMap](https://www.openstreetmap.org/)
 - [OurAirports](https://ourairports.com/data/)

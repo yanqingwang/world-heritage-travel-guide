@@ -8,13 +8,13 @@ country: "IN"
 country_zh: "印度"
 country_en: "India"
 unesco_id: "335"
-tier: "basic"
+tier: "full"
 category: "Natural"
 year: "1988"
 criteria: "(vii)(x)"
 lat: 30.71667
 lon: 79.66667
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:54:49Z"
 ---
 
 # 楠达戴维山国家公园和花谷国家公园 / Nanda Devi and Valley of Flowers National Parks
@@ -54,11 +54,17 @@ Nestled high in West Himalaya, India’s Valley of Flowers National Park is reno
 - ✈ **Pantnagar Airport (PGH)** — 188.1 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **3630.1 km**
 
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
+
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_required**
 
-Visa required[6] e-Visa is no longer available due to military tension between China and India.[58]
+Visa required[6] e-Visa is no longer available due to military tension between China and India.[59]
 
 *签证政策会变化，出行前请核实。*
 

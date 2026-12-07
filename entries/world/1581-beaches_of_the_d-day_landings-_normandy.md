@@ -14,7 +14,7 @@ year: "2026"
 criteria: "(vi)"
 lat: 49.37085
 lon: -0.87959
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:08Z"
 ---
 
 # 1944年诺曼底登陆海滩 / Beaches of the D-Day Landings, Normandy, 1944
@@ -39,13 +39,13 @@ updated_at: "2026-11-30T13:57:55Z"
 
 ### English
 
-The serial property comprises six component parts along approximately 80 km of the Normandy coastline, encompassing Utah, Omaha, Gold, Juno, and Sword Beaches, as well as Pointe du Hoc. These sites are directly associated with the Allied landings of 6 June 1944, the opening phase of Operation Overlord, which marked the beginning of the liberation of Western Europe from Nazi occupation during the Second World War. The property preserves significant remains of the German Atlantic Wall, including casemates, artillery batteries, fire‑control posts, and resistance nests, alongside battlefield traces, original wartime equipment, and major commemorative landscapes such as the American Cemetery at Colleville‑sur‑Mer. Together, these elements form an exceptional cultural landscape shaped both by the events of 1944 and by their enduring remembrance.
+The serial property consists of six constituent elements, along approximately 80 km of the Normandy Coastline, encompassing the landing sectors Utah Beach, Omaha Beach, Gold Beach, Juno Beach, and Sword Beach, as well as the Pointe du Hoc. These sites are directly and tangibly linked, through the traces in the landscape and the remains still present, to the event known as the “Normandy D-Day Landings,” which took place on June 6, 1944. The serial property commemorates a collective, multinational, and military alliance that marked the beginning of the end of World War II in Western Europe. The Beaches of the D-Day Landings preserve the memory of this historic confrontation. Over the decades and through commemorations, they have become a place for international gathering, for passing on history, and for peaceful reflection, conveying a universal message of peace and reconciliation.
 
 ## 本地语言 / Local language (French)
 
 **Les Plages du Débarquement, Normandie, 1944**
 
-Le bien en série est composé de six éléments constitutifs, s'étendant environ sur quatre-vingts kilomètres de littoral le long de la baie de Seine, et comprend Utah Beach, Omaha Beach, Gold Beach, Juno Beach et Sword Beach, ainsi que le site d'assaut de la Pointe du Hoc. Ces sites sont associés au Débarquement Allié du 6 juin 1944, phase initiale de l'opération Overlord, qui visait à libérer l'Europe occidentale de l'occupation par l'Allemagne nazie pendant la Seconde Guerre mondiale. Le bien conserve des éléments du Mur de l'Atlantique allemand, dont des casemates, des batteries d'artillerie, des postes de direction de tir et des « nids de résistance », ainsi que des vestiges du champ de bataille, des équipements d'origine et d'importants sites et monuments commémoratifs, en particulier le cimetière américain de Colleville-sur-Mer. Ensemble, ces éléments forment une série de sites façonnés par les évènements de 1944 et leur commémoration ultérieure.
+Le bien en série est composé de six éléments constitutifs, s'étendant environ sur quatre-vingts kilomètres de littoral le long de la baie de Seine, et comprend Utah Beach, Omaha Beach, Gold Beach, Juno Beach et Sword Beach, ainsi que le site d'assaut de la Pointe du Hoc. Ces sites de mémoire sont associés directement et matériellement, par les traces dans le paysage et les vestiges encore présents, à l’événement dit « Débarquement de Normandie » qui s’est déroulé le 6 juin 1944. Le bien en série commémore une alliance collective, multinationale et militaire qui marqua le début de la fin de la Seconde Guerre mondiale en Europe occidentale. Les Plages du Débarquement portent la mémoire de cette confrontation historique. Elles sont devenues, au fil des décennies et des commémorations, un lieu de rassemblement international, de transmission et de réflexion apaisée, délivrant un message universel de paix et de réconciliation.
 
 ## 交通 / Transport
 

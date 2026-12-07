@@ -14,7 +14,7 @@ year: "2025"
 criteria: "(ii)(iii)"
 lat: 37.777741666
 lon: 69.556730555
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:16Z"
 ---
 
 # 古骨咄的文化遗产地 / Cultural Heritage Sites of Ancient Khuttal
@@ -60,7 +60,7 @@ Ancient Khuttal was a medieval kingdom located between the Panj and Vakhsh River
 
 **visa_free** · 14 days
 
-Visa not required (conditional) / eVisa[6][144] Holders of passports for public affairs do not require a visa.[18] Holders of passports which are 55 years old and more do not require a visa for 14 days.[145]
+Visa not required (conditional) / eVisa[6][145] Holders of passports for public affairs do not require a visa.[18] Holders of passports which are 55 years old and more do not require a visa for 14 days.[146]
 
 *签证政策会变化，出行前请核实。*
 

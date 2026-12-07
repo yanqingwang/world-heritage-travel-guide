@@ -2,8 +2,8 @@
  "id": "wh-1716",
  "unesco_id": "1716",
  "dataset": "unesco",
- "tier": "full",
- "popularity_rank": 132,
+ "tier": "basic",
+ "popularity_rank": 935,
  "popularity_score": 100843,
  "country": "IR",
  "country_zh": "伊朗",
@@ -53,36 +53,12 @@
    "provider": "wikimedia_commons"
   },
   {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/3200_year-old_skeleton.JPG/1280px-3200_year-old_skeleton.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "3200 year-old skeleton.JPG",
-   "author": "P0lyzoarium",
-   "license": "CC BY-SA 3.0",
-   "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:3200_year-old_skeleton.JPG"
-  },
-  {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/6382.EcbatanaExcavation_%282181903709%29.jpg/1280px-6382.EcbatanaExcavation_%282181903709%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "6382.EcbatanaExcavation (2181903709).jpg",
-   "author": "Ensie & Matthias from San Diego, California, USA",
-   "license": "CC BY-SA 2.0",
-   "credit": "6382.EcbatanaExcavation",
-   "source": "https://commons.wikimedia.org/wiki/File:6382.EcbatanaExcavation_%282181903709%29.jpg"
-  },
-  {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Animal_heads_-_Achaemenid_gold%2C_said_to_have_been_found_at_Hamadan_at_Tepe_Hagmatana%2C_the_site_of_ancient_Ecbatana%2C_550-330_BC_-_Oriental_Institute_Museum%2C_University_of_Chicago_-_DSC07988.JPG/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "Animal heads - Achaemenid gold, said to have been found at Hamadan at Tepe Hagmatana, the site of ancient Ecbatana, 550-330 BC - Oriental Institute Museum, University of Chicago - DSC07988.JPG",
-   "author": "Daderot",
-   "license": "CC0",
-   "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:Animal_heads_-_Achaemenid_gold%2C_said_to_have_been_found_at_Hamadan_at_Tepe_Hagmatana%2C_the_site_of_ancient_Ecbatana%2C_550-330_BC_-_Oriental_Institute_Museum%2C_University_of_Chicago_-_DSC07988.JPG"
-  },
-  {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/August_03%2C_2016_%E5%86%85%E6%B2%99%E5%B8%83%E5%B0%94%2B%E5%8F%A4%E6%98%8C1.jpg/1280px-August_03%2C_2016_%E5%86%85%E6%B2%99%E5%B8%83%E5%B0%94%2B%E5%8F%A4%E6%98%8C1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "August 03, 2016 内沙布尔+古昌1.jpg",
-   "author": "林安长沙窑",
-   "license": "CC BY-SA 4.0",
-   "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:August_03%2C_2016_%E5%86%85%E6%B2%99%E5%B8%83%E5%B0%94%2B%E5%8F%A4%E6%98%8C1.jpg"
+   "url": "https://whc.unesco.org/uploads/sites/site_1716.jpg",
+   "title": "Hegmataneh",
+   "author": "UNESCO World Heritage Centre",
+   "license": "UNESCO / linked thumbnail",
+   "source": "https://whc.unesco.org/en/list/1716",
+   "provider": "unesco"
   }
  ],
  "unesco_url": "https://whc.unesco.org/en/list/1716",
@@ -126,105 +102,16 @@
   "nearest_airport_km": 7.8,
   "distance_beijing_km": 5883.9,
   "ferry_terminals": [],
-  "railway_stations": [
-   {
-    "name": "ایستگاه راه آهن همدان",
-    "name_en": "Hamedan",
-    "lat": 34.8692859,
-    "lon": 48.6199113,
-    "distance_km": 11.8,
-    "operator": null
-   },
-   {
-    "name": "کوریجان",
-    "name_en": "Kurijan",
-    "lat": 35.0233102,
-    "lon": 48.7018993,
-    "distance_km": 29.5,
-    "operator": null
-   },
-   {
-    "name": "Aq Bolagh",
-    "name_en": "Aq Bolagh",
-    "lat": 35.0474079,
-    "lon": 48.1970644,
-    "distance_km": 39.6,
-    "operator": null
-   },
-   {
-    "name": "فامنین",
-    "name_en": "Famenin",
-    "lat": 35.0509106,
-    "lon": 48.9163899,
-    "distance_km": 45.5,
-    "operator": null
-   }
-  ]
+  "railway_stations": []
  },
- "hotels": [
-  {
-   "name": "هتل پارسیان بوعلی",
-   "name_en": "Parsian BuAli Hotel",
-   "stars": 4,
-   "brand": null,
-   "lat": 34.7849112,
-   "lon": 48.5133463,
-   "distance_km": 2.4,
-   "kind": "star",
-   "source": "OpenStreetMap"
-  },
-  {
-   "name": "هتل پارسیان همدان",
-   "name_en": "Parsian Hamedan Hotel",
-   "stars": 4,
-   "brand": null,
-   "lat": 34.7806993,
-   "lon": 48.486722,
-   "distance_km": 3.9,
-   "kind": "star",
-   "source": "OpenStreetMap"
-  },
-  {
-   "name": "هتل هگمتانه",
-   "name_en": null,
-   "stars": null,
-   "brand": null,
-   "lat": 34.8041841,
-   "lon": 48.5201549,
-   "distance_km": 0.4,
-   "kind": "hotel",
-   "source": "OpenStreetMap"
-  },
-  {
-   "name": "هتل باباطاهر",
-   "name_en": null,
-   "stars": null,
-   "brand": null,
-   "lat": 34.8102533,
-   "lon": 48.5106689,
-   "distance_km": 0.7,
-   "kind": "hotel",
-   "source": "OpenStreetMap"
-  },
-  {
-   "name": "هتل یاس",
-   "name_en": "Yas hotel",
-   "stars": null,
-   "brand": null,
-   "lat": 34.7988709,
-   "lon": 48.5158144,
-   "distance_km": 0.8,
-   "kind": "hotel",
-   "source": "OpenStreetMap"
-  }
- ],
+ "hotels": [],
  "visa": {
   "iso2": "IR",
   "country_zh": "伊朗",
   "country_en": "Iran",
   "status": "visa_free",
   "days": 21,
-  "requirement": "Visa not required[6][60]",
+  "requirement": "Visa not required[6][61]",
   "notes": "nan"
  },
  "visa_by_country": [
@@ -234,7 +121,7 @@
    "country_en": "Iran",
    "status": "visa_free",
    "days": 21,
-   "requirement": "Visa not required[6][60]",
+   "requirement": "Visa not required[6][61]",
    "notes": "nan"
   }
  ],
@@ -277,8 +164,8 @@
    "url": "https://whc.unesco.org/en/list/1716"
   },
   {
-   "name": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Ecbatana"
+   "name": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/None"
   },
   {
    "name": "OpenStreetMap",
@@ -289,5 +176,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-30T13:57:56Z"
+ "updated_at": "2026-12-07T13:58:38Z"
 }

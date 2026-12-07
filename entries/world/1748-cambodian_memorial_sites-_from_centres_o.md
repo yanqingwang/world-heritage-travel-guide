@@ -14,7 +14,7 @@ year: "2025"
 criteria: "(vi)"
 lat: 11.484388888
 lon: 104.901969444
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:48Z"
 ---
 
 # 柬埔寨纪念地：从压迫中心到和平与反思之所 / Cambodian Memorial Sites: From centres of repression to places of peace and reflection
@@ -52,7 +52,7 @@ The property consists of three locations that reflect the human rights abuses of
 
 **visa_on_arrival** · 30 days
 
-Online Visa / Visa on arrival[6][35] Visas valid for 30 days can be obtained on arrival or online.
+Online Visa / Visa on arrival[6][36] Visas valid for 30 days can be obtained on arrival or online.
 
 *签证政策会变化，出行前请核实。*
 

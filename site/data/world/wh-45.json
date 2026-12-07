@@ -2,9 +2,9 @@
  "id": "wh-45",
  "unesco_id": "45",
  "dataset": "unesco",
- "tier": "basic",
- "popularity_rank": 627,
- "popularity_score": 6767,
+ "tier": "full",
+ "popularity_rank": 528,
+ "popularity_score": 6364,
  "country": "BG",
  "country_zh": "保加利亚",
  "country_en": "Bulgaria",
@@ -53,12 +53,36 @@
    "provider": "wikimedia_commons"
   },
   {
-   "url": "https://whc.unesco.org/uploads/sites/site_45.jpg",
-   "title": "Rock-Hewn Churches of Ivanovo",
-   "author": "UNESCO World Heritage Centre",
-   "license": "UNESCO / linked thumbnail",
-   "source": "https://whc.unesco.org/en/list/45",
-   "provider": "unesco"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/A_chapel_next_to_the_main_church_in_the_complex_of_Ivanovo_rock_churches_-_autumn_2016.jpg/1280px-A_chapel_next_to_the_main_church_in_the_complex_of_Ivanovo_rock_churches_-_autumn_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "A chapel next to the main church in the complex of Ivanovo rock churches - autumn 2016.jpg",
+   "author": "Delysia v",
+   "license": "CC BY-SA 4.0",
+   "credit": "Own work",
+   "source": "https://commons.wikimedia.org/wiki/File:A_chapel_next_to_the_main_church_in_the_complex_of_Ivanovo_rock_churches_-_autumn_2016.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Entry_of_church.jpg/1280px-Entry_of_church.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Entry of church.jpg",
+   "author": "Izvora",
+   "license": "Public domain",
+   "credit": "Own work",
+   "source": "https://commons.wikimedia.org/wiki/File:Entry_of_church.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Ival-ivanovo-mural.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Ival-ivanovo-mural.jpg",
+   "author": "",
+   "license": "Public domain",
+   "credit": "",
+   "source": "https://commons.wikimedia.org/wiki/File:Ival-ivanovo-mural.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Ivanovo_decke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Ivanovo decke.jpg",
+   "author": "Denis Barthel at German Wikipedia ( Original text: Denis Barthel ( de:Benutzer:Denis Barthel ) )",
+   "license": "CC BY-SA 3.0",
+   "credit": "Self-photographed",
+   "source": "https://commons.wikimedia.org/wiki/File:Ivanovo_decke.jpg"
   }
  ],
  "unesco_url": "https://whc.unesco.org/en/list/45",
@@ -177,5 +201,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-30T13:57:48Z"
+ "updated_at": "2026-12-07T13:54:11Z"
 }

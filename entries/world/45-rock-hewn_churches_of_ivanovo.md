@@ -8,13 +8,13 @@ country: "BG"
 country_zh: "保加利亚"
 country_en: "Bulgaria"
 unesco_id: "45"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "1979"
 criteria: "(ii)(iii)"
 lat: 43.695555555
 lon: 25.988055555
-updated_at: "2026-11-30T13:57:48Z"
+updated_at: "2026-12-07T13:54:11Z"
 ---
 
 # 伊凡诺沃岩洞教堂 / Rock-Hewn Churches of Ivanovo
@@ -27,9 +27,21 @@ updated_at: "2026-11-30T13:57:48Z"
 
 *Ivanovski skalni tsarkvi 20110714-05.JPG · see Wikimedia Commons file page*
 
-![Rock-Hewn Churches of Ivanovo](https://whc.unesco.org/uploads/sites/site_45.jpg)
+![A chapel next to the main church in the complex of Ivanovo rock churches - autumn 2016.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/A_chapel_next_to_the_main_church_in_the_complex_of_Ivanovo_rock_churches_-_autumn_2016.jpg/1280px-A_chapel_next_to_the_main_church_in_the_complex_of_Ivanovo_rock_churches_-_autumn_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Rock-Hewn Churches of Ivanovo · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
+*A chapel next to the main church in the complex of Ivanovo rock churches - autumn 2016.jpg · Delysia v · CC BY-SA 4.0*
+
+![Entry of church.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Entry_of_church.jpg/1280px-Entry_of_church.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Entry of church.jpg · Izvora · Public domain*
+
+![Ival-ivanovo-mural.jpg](https://upload.wikimedia.org/wikipedia/commons/a/ac/Ival-ivanovo-mural.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+
+*Ival-ivanovo-mural.jpg · Public domain*
+
+![Ivanovo decke.jpg](https://upload.wikimedia.org/wikipedia/commons/5/59/Ivanovo_decke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+
+*Ivanovo decke.jpg · Denis Barthel at German Wikipedia ( Original text: Denis Barthel ( de:Benutzer:Denis Barthel ) ) · CC BY-SA 3.0*
 
 ## 简介 / Introduction
 
@@ -53,6 +65,12 @@ In the valley of the Roussenski Lom River, in north east Bulgaria, a complex of 
 - ✈ **Bucharest Henri Coandă International Airport (OTP)** — 97.9 km
 - ✈ **Varna Airport (VAR)** — 157.0 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7057.2 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

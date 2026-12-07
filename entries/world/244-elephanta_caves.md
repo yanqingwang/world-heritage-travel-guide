@@ -14,7 +14,7 @@ year: "1987"
 criteria: "(i)(iii)"
 lat: 18.963333333
 lon: 72.931388888
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:32Z"
 ---
 
 # 埃勒凡塔石窟（象岛石窟） / Elephanta Caves
@@ -90,7 +90,7 @@ The 'City of Caves', on an island in the Sea of Oman close to Mumbai, contains a
 
 **visa_required**
 
-Visa required[6] e-Visa is no longer available due to military tension between China and India.[58]
+Visa required[6] e-Visa is no longer available due to military tension between China and India.[59]
 
 *签证政策会变化，出行前请核实。*
 

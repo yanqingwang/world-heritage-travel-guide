@@ -14,7 +14,7 @@ year: "1987"
 criteria: "(viii)"
 lat: 19.40083
 lon: -155.12361
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:54:56Z"
 ---
 
 # 夏威夷火山国家公园 / Hawaii Volcanoes National Park
@@ -74,7 +74,7 @@ This site contains two of the most active volcanoes in the world, Mauna Loa (4,1
 
 **visa_required**
 
-Visa required[6] Chinese citizens who do receive a visa are normally issued "120-month multiple-entry combination B1/B2 visas." However, such B1/B2 visas are limited to "One month single-entry" for Chinese Communist Party members, their spouses and children under 21-year-old.[156] 10-year multiple-entry B visa holde
+Visa required[6] Chinese citizens who do receive a visa are normally issued "120-month multiple-entry combination B1/B2 visas." However, such B1/B2 visas are limited to "One month single-entry" for Chinese Communist Party members, their spouses and children under 21-year-old.[157] 10-year multiple-entry B visa holde
 
 *签证政策会变化，出行前请核实。*
 

@@ -14,7 +14,7 @@ year: "1987"
 criteria: "(ix)(x)"
 lat: 3.0167
 lon: 12.9833
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:54:56Z"
 ---
 
 # 德贾动物保护区 / Dja Faunal Reserve
@@ -58,7 +58,7 @@ C’est l’une des forêts humides d’Afrique les plus vastes et les mieux pro
 
 **evisa**
 
-eVisa[6][36] nan
+eVisa[6][37] nan
 
 *签证政策会变化，出行前请核实。*
 

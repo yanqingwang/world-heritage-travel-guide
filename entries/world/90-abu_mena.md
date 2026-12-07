@@ -14,7 +14,7 @@ year: "1979"
 criteria: "(iv)"
 lat: 30.84105
 lon: 29.66349
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:12Z"
 ---
 
 # 阿布米那基督教遗址 / Abu Mena
@@ -86,7 +86,7 @@ The church, baptistry, basilicas, public buildings, streets, monasteries, houses
 
 **visa_on_arrival** · 30 days
 
-eVisa / Visa on arrival[6][47] Chinese citizens are eligible to apply for e-Visa. Per IATA, Chinese citizens are eligible to apply for visa on arrival for a maximum stay of one month with a Letter of Guarantee from a local travel agency.
+eVisa / Visa on arrival[6][48] Chinese citizens are eligible to apply for e-Visa. Per IATA, Chinese citizens are eligible to apply for visa on arrival for a maximum stay of one month with a Letter of Guarantee from a local travel agency.
 
 *签证政策会变化，出行前请核实。*
 

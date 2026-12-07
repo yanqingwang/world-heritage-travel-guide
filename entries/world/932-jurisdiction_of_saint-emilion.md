@@ -14,7 +14,7 @@ year: "1999"
 criteria: "(iii)(iv)"
 lat: 44.894722222
 lon: 0.155277777
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:56:03Z"
 ---
 
 # 圣艾米伦区 / Jurisdiction of Saint-Emilion

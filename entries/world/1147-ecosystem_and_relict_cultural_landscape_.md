@@ -14,7 +14,7 @@ year: "2007"
 criteria: "(iii)(iv)(ix)(x)"
 lat: -0.5
 lon: 11.5
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:03Z"
 ---
 
 # 洛佩──奥坎德生态系统与文化遗迹景观 / Ecosystem and Relict Cultural Landscape of Lopé-Okanda
@@ -58,7 +58,7 @@ Le bien présente une interface inhabituelle entre une forêt tropicale ombrophi
 
 **evisa** · 90 days
 
-eVisa[6][51] e-Visa holders must arrive via Libreville International Airport. Holders of passports for public affairs do not require a visa.[18]
+eVisa[6][52] e-Visa holders must arrive via Libreville International Airport. Holders of passports for public affairs do not require a visa.[18]
 
 *签证政策会变化，出行前请核实。*
 

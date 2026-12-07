@@ -14,7 +14,7 @@ year: "2003"
 criteria: "(iii)(v)"
 lat: 22.93863333
 lon: 77.61438056
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:56:03Z"
 ---
 
 # 温迪亚山脉的比莫贝卡特石窟 / Rock Shelters of Bhimbetka
@@ -86,7 +86,7 @@ The Rock Shelters of Bhimbetka are in the foothills of the Vindhyan Mountains on
 
 **visa_required**
 
-Visa required[6] e-Visa is no longer available due to military tension between China and India.[58]
+Visa required[6] e-Visa is no longer available due to military tension between China and India.[59]
 
 *签证政策会变化，出行前请核实。*
 

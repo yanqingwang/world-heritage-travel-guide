@@ -8,13 +8,13 @@ country: "IT"
 country_zh: "意大利"
 country_en: "Italy"
 unesco_id: "1390"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2014"
 criteria: "(iii)(v)"
 lat: 44.651944444
 lon: 7.994166666
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:39Z"
 ---
 
 # 朗格—洛埃洛和蒙菲拉托的皮埃蒙特葡萄园景观 / Vineyard Landscape of Piedmont: Langhe-Roero and Monferrato
@@ -53,6 +53,12 @@ Il paesaggio vitivinicolo del Piemonte: Langhe-Roero e Monferrato è un sito pat
 - ✈ **Turin Airport (TRN)** — 66.8 km
 - ✈ **Genoa Cristoforo Colombo Airport (GOA)** — 72.2 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **8236.1 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

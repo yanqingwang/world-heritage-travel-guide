@@ -8,13 +8,13 @@ country: "ET"
 country_zh: "埃塞俄比亚"
 country_en: "Ethiopia"
 unesco_id: "111"
-tier: "full"
+tier: "basic"
 category: "Natural"
 year: "2023"
 criteria: "(vii)(x)"
 lat: 6.75
 lon: 39.75
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:14Z"
 ---
 
 # 巴莱山国家公园 / Bale Mountains National Park
@@ -60,21 +60,11 @@ This property protects a landscape mosaic of extraordinary beauty that is shaped
 - ✈ **Addis Ababa Bole International Airport (ADD)** — 269.0 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **8496.2 km**
 
-## 附近酒店 / Nearby hotels
-
-- **Bale Mountain Lodge** — 4.9 km — hotel
-- **ሆቴል** — 38.3 km — hotel
-- **ጎባ ዋቤ ሸበሌ ሆቴል** — 39.7 km — hotel — Goba Wabe Shebele Hotel
-- **Tokuma International Hotel** — 47.9 km — hotel
-- **Waan Gaarii Guesthouse** — 49.3 km — hotel — Waan Gaarii Guesthouse
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
-
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_on_arrival** · 90 days
 
-eVisa / Visa on arrival[6] Visa on arrival is obtainable only at Addis Ababa Bole International Airport.[49] e-Visa holders must arrive via Addis Ababa Bole International Airport. e-Visa is available for 30 or 90 days.[50] Visa free for holders of passports for public affairs.[18]
+eVisa / Visa on arrival[6] Visa on arrival is obtainable only at Addis Ababa Bole International Airport.[50] e-Visa holders must arrive via Addis Ababa Bole International Airport. e-Visa is available for 30 or 90 days.[51] Visa free for holders of passports for public affairs.[18]
 
 *签证政策会变化，出行前请核实。*
 

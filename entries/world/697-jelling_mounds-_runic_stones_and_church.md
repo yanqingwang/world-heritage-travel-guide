@@ -14,7 +14,7 @@ year: "1994"
 criteria: "(iii)"
 lat: 55.75651427
 lon: 9.419743429
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:20Z"
 ---
 
 # 耶灵墓地、古北欧石刻和教堂 / Jelling Mounds, Runic Stones and Church

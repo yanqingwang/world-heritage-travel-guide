@@ -14,7 +14,7 @@ year: "2005"
 criteria: "(ii)(iii)(iv)(vi)"
 lat: 32.59722
 lon: 35.18222
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:56:56Z"
 ---
 
 # 米吉多、夏琐和基色圣地 / Biblical Tels - Megiddo, Hazor, Beer Sheba
@@ -60,7 +60,7 @@ Tels (prehistoric settlement mounds), are characteristic of the flatter lands of
 
 **visa_required**
 
-Visa required[6] As of 2017 visas are issued with a 10-year validity period.[65]
+Visa required[6] As of 2017 visas are issued with a 10-year validity period.[66]
 
 *签证政策会变化，出行前请核实。*
 

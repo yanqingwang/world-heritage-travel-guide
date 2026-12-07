@@ -14,7 +14,7 @@ year: "2001"
 criteria: "(vii)(ix)(x)"
 lat: -3.866388888
 lon: -33.801944444
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:56:22Z"
 ---
 
 # 巴西大西洋群岛：费尔南多－迪诺罗尼亚群岛和罗卡斯岛保护区 / Brazilian Atlantic Islands: Fernando de Noronha and Atol das Rocas Reserves
@@ -76,7 +76,7 @@ Reserva Biológica Atol das Rocas é uma unidade de conservação de proteção 
 
 **visa_free** · 30 days
 
-Visa not required[6] Visa-exemption up to 30 days in 12 months until 31 Dec 2026.[31] As of 19 February 2024, visas are issued with a 10-year validity period for holidays, business and family visit purposes.
+Visa not required[6] Visa-exemption up to 30 days in 12 months until 31 Dec 2028.[31][32] As of 19 February 2024, visas are issued with a 10-year validity period for holidays, business and family visit purposes.
 
 *签证政策会变化，出行前请核实。*
 

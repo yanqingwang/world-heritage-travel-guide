@@ -13,7 +13,7 @@ province_en: "Guangdong"
 city_en: "Meizhou"
 lat: 24.388232
 lon: 116.381966
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
 # 梅州市梅县区雁南飞茶田景区 / Meizhoushimeixianquyannanfeichatian Scenic Area

@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(i)(iii)"
 lat: 47.742777777
 lon: 101.225833333
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:15Z"
 ---
 
 # 鹿石遗迹以及相关青铜时代遗址 / Deer Stone Monuments and Related Bronze Age Sites
@@ -64,7 +64,7 @@ Located on the slopes of the Khangai Ridge in central Mongolia, these deer stone
 
 **evisa** · 30 days
 
-eVisa[6][90] nan
+eVisa[6][91] nan
 
 *签证政策会变化，出行前请核实。*
 

@@ -14,7 +14,7 @@ year: "2015"
 criteria: "(ii)(iii)"
 lat: 36.461944444
 lon: 127.127222222
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:57:50Z"
 ---
 
 # 百济遗址区 / Baekje Historic Areas
@@ -77,7 +77,7 @@ Located in the mountainous mid-western region of the Republic of Korea, this pro
 
 **visa_required**
 
-Online Visa required[6] Visa not required for direct or transit visitors to Jeju Island up to 30 days.[73] Visa not required for 30 days as a transit tourist (category B-2) to or from the United States, Canada, Australia, New Zealand, the United Kingdom, Ireland, Cyprus and 29 Schengen member states. They must hold an onwa
+Online Visa required[6] Visa not required for direct or transit visitors to Jeju Island up to 30 days.[74] Visa not required for 30 days as a transit tourist (category B-2) to or from the United States, Canada, Australia, New Zealand, the United Kingdom, Ireland, Cyprus and 29 Schengen member states. They must hold an onwa
 
 *签证政策会变化，出行前请核实。*
 

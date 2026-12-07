@@ -14,7 +14,7 @@ year: "2010"
 criteria: "(iii)(iv)"
 lat: 36.53916667
 lon: 128.5166667
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:25Z"
 ---
 
 # 韩国历史村落：河回村和良洞村 / Historic Villages of Korea: Hahoe and Yangdong
@@ -52,7 +52,7 @@ Founded in the 14th-15th centuries, Hahoe and Yangdong are seen as the two most 
 
 **visa_required**
 
-Online Visa required[6] Visa not required for direct or transit visitors to Jeju Island up to 30 days.[73] Visa not required for 30 days as a transit tourist (category B-2) to or from the United States, Canada, Australia, New Zealand, the United Kingdom, Ireland, Cyprus and 29 Schengen member states. They must hold an onwa
+Online Visa required[6] Visa not required for direct or transit visitors to Jeju Island up to 30 days.[74] Visa not required for 30 days as a transit tourist (category B-2) to or from the United States, Canada, Australia, New Zealand, the United Kingdom, Ireland, Cyprus and 29 Schengen member states. They must hold an onwa
 
 *签证政策会变化，出行前请核实。*
 

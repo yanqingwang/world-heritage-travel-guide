@@ -14,7 +14,7 @@ year: "2025"
 criteria: "(iii)(vii)"
 lat: 38.656763888
 lon: 128.104902777
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:16Z"
 ---
 
 # 金刚山——海上钻石山 / Mount Kumgang – Diamond Mountain from the Sea
@@ -58,7 +58,7 @@ Mount Kumgang is a long-celebrated place of exceptional natural beauty, renowned
 
 **visa_required**
 
-Visa required[6] Chinese tourists may visit Tongnim County without a visa for 2 days.[71] They may also visit Sinuiju for a day trip without a visa.[72] Holders of passports for public affairs do not require a visa.[18]
+Visa required[6] Chinese tourists may visit Tongnim County without a visa for 2 days.[72] They may also visit Sinuiju for a day trip without a visa.[73] Holders of passports for public affairs do not require a visa.[18]
 
 *签证政策会变化，出行前请核实。*
 

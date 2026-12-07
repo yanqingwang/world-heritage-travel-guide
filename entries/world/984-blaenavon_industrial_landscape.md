@@ -8,13 +8,13 @@ country: "GB"
 country_zh: "英国"
 country_en: "United Kingdom"
 unesco_id: "984"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2000"
 criteria: "(iii)(iv)"
 lat: 51.770277777
 lon: -3.092222222
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:56:15Z"
 ---
 
 # 卡莱纳冯工业区景观 / Blaenavon Industrial Landscape
@@ -47,6 +47,12 @@ The area around Blaenavon is evidence of the pre-eminence of South Wales as the 
 - ✈ **Bristol Airport (BRS)** — 50.4 km
 - ✈ **Exeter International Airport (EXT)** — 117.4 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **8298.9 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

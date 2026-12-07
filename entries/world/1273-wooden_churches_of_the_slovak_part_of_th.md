@@ -8,13 +8,13 @@ country: "SK"
 country_zh: "斯洛伐克"
 country_en: "Slovakia"
 unesco_id: "1273"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2008"
 criteria: "(iii)(iv)"
 lat: 49.336111
 lon: 19.558333
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:22Z"
 ---
 
 # 斯洛伐克喀尔巴阡山区木教堂 / Wooden Churches of the Slovak part of the Carpathian Mountain Area
@@ -53,6 +53,12 @@ Drevené chrámy v slovenskej časti Karpát (angl. Wooden Churches of the Slova
 - ✈ **Sliač Airport (SLD)** — 83.6 km
 - ✈ **Kraków John Paul II International Airport (KRK)** — 84.1 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7168.2 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

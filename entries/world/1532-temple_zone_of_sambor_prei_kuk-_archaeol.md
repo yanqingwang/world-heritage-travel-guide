@@ -14,7 +14,7 @@ year: "2017"
 criteria: "(ii)(iii)(vi)"
 lat: 12.867283
 lon: 105.040025
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:01Z"
 ---
 
 # 三博波雷古寺 / Temple Zone of Sambor Prei Kuk, Archaeological Site of Ancient Ishanapura
@@ -80,7 +80,7 @@ The archaeological site of Sambor Prei Kuk, “the temple in the richness of the
 
 **visa_on_arrival** · 30 days
 
-Online Visa / Visa on arrival[6][35] Visas valid for 30 days can be obtained on arrival or online.
+Online Visa / Visa on arrival[6][36] Visas valid for 30 days can be obtained on arrival or online.
 
 *签证政策会变化，出行前请核实。*
 

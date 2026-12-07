@@ -3,18 +3,18 @@ id: "wh-886"
 dataset: "unesco"
 name_zh: "梅尔夫历史与文化公园"
 name_en: "State Historical and Cultural Park “Ancient Merv”"
-name_local: ""
+name_local: "Merw"
 country: "TM"
 country_zh: "土库曼斯坦"
 country_en: "Turkmenistan"
 unesco_id: "886"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "1999"
 criteria: "(ii)(iii)"
 lat: 37.662777777
 lon: 62.1925
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:55:59Z"
 ---
 
 # 梅尔夫历史与文化公园 / State Historical and Cultural Park “Ancient Merv”
@@ -53,12 +53,33 @@ updated_at: "2026-11-30T13:57:52Z"
 
 Merv is the oldest and best-preserved of the oasis-cities along the Silk Route in Central Asia. The remains in this vast oasis span 4,000 years of human history. A number of monuments are still visible, particularly from the last two millennia.
 
+## 本地语言 / Local language (Turkmen)
+
+**Merw**
+
+Bu makala Gadymy Merw ady bilen tanalýan, Baýramaly şaheriniň golaýyndaky Gadymy Merwiň şäherlerine degişli. Marguş we Goňur Depe, Ajyguýy, Kelleli we Murgab oazisiniň çäginde ýerleşýän beýleki köpsanly ýädygärlikler üçin olaryň degişli sahypalaryna serediň.
+
 ## 交通 / Transport
 
 - ✈ **Mary International Airport (MYP)** — 26.5 km
 - ✈ **Türkmenabat International Airport (CRZ)** — 184.9 km
 - ✈ **Mashhad International Airport (MHD)** — 276.6 km
+- 🚉 **Gurbangala** — 14.3 km
+- 🚉 **Rzd. No 64** — 15.1 km
+- 🚉 **Mollanepes** — 23.5 km
+- 🚉 **Semenik** — 27.3 km
+- 🚉 **Talhatanbaba** — 29.2 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **4668.3 km**
+
+## 附近酒店 / Nearby hotels
+
+- **Hotel Sanjar** — 32.3 km — star — Hotel Sanjar · 2★
+- **Marguş Oteli** — 31.0 km — hotel — Margush Hotel
+- **Mary Oteli** — 31.5 km — hotel — Hotel Mary
+- **Myhmanhana** — 32.3 km — hotel
+- **Yrsgal** — 32.4 km — hotel
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 
@@ -70,13 +91,13 @@ eVisa[6] Holders of passports for public affairs do not require a visa.[18]
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh, en, ja, ko
+- 可用语言 / Available: zh, en, ja, ko, local
 
 - UNESCO 官方文本 / official editions: en, zh, fr, es, ru, ar
 
 ## 来源 / Sources
 
 - [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/886)
-- [Wikidata](https://www.wikidata.org/wiki/None)
+- [Wikipedia](https://en.wikipedia.org/wiki/Merv)
 - [OpenStreetMap](https://www.openstreetmap.org/)
 - [OurAirports](https://ourairports.com/data/)

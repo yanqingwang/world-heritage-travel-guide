@@ -14,7 +14,7 @@ year: "1991"
 criteria: "(vii)(ix)(x)"
 lat: 18.0
 lon: 9.0
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:05Z"
 ---
 
 # 阿德尔和泰内雷自然保护区 / Air and Ténéré Natural Reserves

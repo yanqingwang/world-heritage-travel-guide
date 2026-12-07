@@ -14,7 +14,7 @@ year: "2006"
 criteria: "(iii)(vi)"
 lat: -14.293333333
 lon: 34.279166666
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:55:00Z"
 ---
 
 # 琼戈尼岩石艺术区 / Chongoni Rock-Art Area
@@ -64,7 +64,7 @@ Situated within a cluster of forested granite hills and covering an area of 126.
 
 **evisa** · 30 days
 
-eVisa[6][83] nan
+eVisa[6][84] nan
 
 *签证政策会变化，出行前请核实。*
 

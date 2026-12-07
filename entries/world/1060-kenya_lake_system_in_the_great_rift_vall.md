@@ -14,7 +14,7 @@ year: "2011"
 criteria: "(vii)(ix)(x)"
 lat: 0.4425
 lon: 36.24
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:56:37Z"
 ---
 
 # 肯尼亚裂谷湖泊系统 / Kenya Lake System in the Great Rift Valley

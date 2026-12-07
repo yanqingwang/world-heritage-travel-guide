@@ -12,9 +12,9 @@ tier: "basic"
 category: "Cultural"
 year: "1998"
 criteria: "(ii)(iv)"
-lat: 48.966666666
-lon: 14.266666666
-updated_at: "2026-11-30T13:57:52Z"
+lat: 48.9695
+lon: 14.2727
+updated_at: "2026-12-07T13:55:49Z"
 ---
 
 # 霍拉索维采古村保护区 / Holašovice Historic Village
@@ -49,9 +49,9 @@ Holašovice (doudlebským nářečím Holašojce; německy Hollschowitz) jsou ve
 
 ## 交通 / Transport
 
-- ✈ **České Budějovice South Bohemian Airport (JCL)** — 12.0 km
-- ✈ **Linz-Hörsching Airport (LNZ)** — 81.5 km
-- ✈ **Václav Havel Airport Prague (PRG)** — 126.1 km
+- ✈ **České Budějovice South Bohemian Airport (JCL)** — 11.6 km
+- ✈ **Linz-Hörsching Airport (LNZ)** — 81.9 km
+- ✈ **Václav Havel Airport Prague (PRG)** — 125.8 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7526.1 km**
 
 ## 签证（中国护照） / Visa (Chinese passport)

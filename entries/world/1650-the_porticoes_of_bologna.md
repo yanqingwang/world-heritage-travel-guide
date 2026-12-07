@@ -14,7 +14,7 @@ year: "2021"
 criteria: "(iv)"
 lat: 44.491388888
 lon: 11.332777777
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:18Z"
 ---
 
 # 博洛尼亚的拱廊 / The Porticoes of Bologna

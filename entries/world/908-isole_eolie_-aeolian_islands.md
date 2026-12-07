@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(viii)"
 lat: 38.496666666
 lon: 14.935833333
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:56:01Z"
 ---
 
 # 伊索莱约里（伊奥利亚群岛） / Isole Eolie (Aeolian Islands)
@@ -57,7 +57,7 @@ The Aeolian Islands provide an outstanding record of volcanic island-building an
 
 **Isole Eolie**
 
-Le isole Eolie (ìsuli Eoli in siciliano), dette anche isole Lipari, ma in ampio disuso, sono un arcipelago appartenente all'arco Eoliano situato nel mar Tirreno meridionale, a nord della costa siciliana, fanno parte della città metropolitana di Messina. Dal 2000 fanno parte dei siti dichiarati patrimonio dell'umanità dall'UNESCO. Di origine vulcanica, l'arcipelago comprende i due vulcani attivi di Stromboli e Vulcano e vari fenomeni di vulcanismo secondario. L'arcipelago è una destinazione turistica molto popolare: attrae infatti fino a 600.000 visitatori annuali.
+Le isole Eolie (ìsuli Eoli in siciliano), dette anche isole Lipari, sono un arcipelago appartenente all'arco Eoliano situato nel mar Tirreno meridionale, a nord della costa siciliana, fanno parte della città metropolitana di Messina. Dal 2000 fanno parte dei siti dichiarati patrimonio dell'umanità dall'UNESCO. Di origine vulcanica, l'arcipelago comprende i due vulcani attivi di Stromboli e Vulcano e vari fenomeni di vulcanismo secondario. L'arcipelago è una destinazione turistica molto popolare: attrae infatti fino a 600.000 visitatori annuali.
 
 ## 交通 / Transport
 

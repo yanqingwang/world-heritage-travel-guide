@@ -8,13 +8,13 @@ country: "PL"
 country_zh: "波兰"
 country_en: "Poland"
 unesco_id: "1054"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2001"
 criteria: "(iii)(iv)(vi)"
 lat: 51.053914
 lon: 16.189041
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:56:37Z"
 ---
 
 # 扎沃尔和思维得尼加的和平教堂 / Churches of Peace in Jawor and Świdnica
@@ -53,6 +53,12 @@ Kościoły Pokoju (niem. Friedenskirche) – trzy kościoły luterańskie wybudo
 - ✈ **Pardubice Airport (PED)** — 119.8 km
 - ✈ **Zielona Góra-Babimost Airport (IEG)** — 123.6 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7245.2 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

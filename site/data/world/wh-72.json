@@ -2,9 +2,9 @@
  "id": "wh-72",
  "unesco_id": "72",
  "dataset": "unesco",
- "tier": "basic",
- "popularity_rank": 622,
- "popularity_score": 6927,
+ "tier": "full",
+ "popularity_rank": 524,
+ "popularity_score": 6504,
  "country": "CA",
  "country_zh": "加拿大",
  "country_en": "Canada",
@@ -58,12 +58,36 @@
    "provider": "wikimedia_commons"
   },
   {
-   "url": "https://whc.unesco.org/uploads/sites/site_72.jpg",
-   "title": "Kluane / Wrangell-St. Elias / Glacier Bay / Tatshenshini-Alsek",
-   "author": "UNESCO World Heritage Centre",
-   "license": "UNESCO / linked thumbnail",
-   "source": "https://whc.unesco.org/en/list/72",
-   "provider": "unesco"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Adler_Baum.jpg/1280px-Adler_Baum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Adler Baum.jpg",
+   "author": "AWWE83",
+   "license": "CC BY-SA 3.0",
+   "credit": "Own work",
+   "source": "https://commons.wikimedia.org/wiki/File:Adler_Baum.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/DSC_5268-1.jpg/1280px-DSC_5268-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "DSC 5268-1.jpg",
+   "author": "Kantokano",
+   "license": "CC BY-SA 4.0",
+   "credit": "Own work",
+   "source": "https://commons.wikimedia.org/wiki/File:DSC_5268-1.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Elch_Wasser.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Elch Wasser.jpg",
+   "author": "AWWE83",
+   "license": "CC BY-SA 3.0",
+   "credit": "Own work",
+   "source": "https://commons.wikimedia.org/wiki/File:Elch_Wasser.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Eliascamp.jpg/1280px-Eliascamp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Eliascamp.jpg",
+   "author": "AWWE83",
+   "license": "CC BY-SA 3.0",
+   "credit": "Own work",
+   "source": "https://commons.wikimedia.org/wiki/File:Eliascamp.jpg"
   }
  ],
  "unesco_url": "https://whc.unesco.org/en/list/72",
@@ -136,7 +160,7 @@
    "status": "visa_required",
    "days": null,
    "requirement": "Visa required[6]",
-   "notes": "Chinese citizens who do receive a visa are normally issued \"120-month multiple-entry combination B1/B2 visas.\" However, such B1/B2 visas are limited to \"One month single-entry\" for Chinese Communist Party members, their spouses and children under 21-year-old.[156] 10-year multiple-entry B visa holde"
+   "notes": "Chinese citizens who do receive a visa are normally issued \"120-month multiple-entry combination B1/B2 visas.\" However, such B1/B2 visas are limited to \"One month single-entry\" for Chinese Communist Party members, their spouses and children under 21-year-old.[157] 10-year multiple-entry B visa holde"
   }
  ],
  "visa_summary": "visa_required",
@@ -171,7 +195,7 @@
    "ru",
    "ar"
   ],
-  "wikipedia_editions": 37
+  "wikipedia_editions": 38
  },
  "sources": [
   {
@@ -191,5 +215,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-30T13:57:48Z"
+ "updated_at": "2026-12-07T13:54:12Z"
 }

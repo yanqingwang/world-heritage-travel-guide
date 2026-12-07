@@ -13,7 +13,7 @@ province_en: "Yunnan"
 city_en: "Lijiang"
 lat: 26.871365
 lon: 100.248143
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:08Z"
 ---
 
 # 丽江市丽江古城景区 / Old Town of Lijiang

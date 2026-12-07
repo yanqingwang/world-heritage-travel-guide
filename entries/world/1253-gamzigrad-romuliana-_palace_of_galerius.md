@@ -14,7 +14,7 @@ year: "2007"
 criteria: "(iii)(iv)"
 lat: 43.899305555
 lon: 22.186166666
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:18Z"
 ---
 
 # 贾姆济格勒－罗慕利亚纳的加莱里乌斯宫 / Gamzigrad-Romuliana, Palace of Galerius
@@ -85,7 +85,7 @@ The Late Roman fortified palace compound and memorial complex of Gamzigrad-Romul
 
 **visa_free** · 30 days
 
-Visa not required[6] Holders of passports for public affairs do not require a visa up to 90 days within a 6-month period. Long stay (up to 180 days) visas are issued free of charge.[128]
+Visa not required[6] Holders of passports for public affairs do not require a visa up to 90 days within a 6-month period. Long stay (up to 180 days) visas are issued free of charge.[129]
 
 *签证政策会变化，出行前请核实。*
 

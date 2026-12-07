@@ -8,13 +8,13 @@ country: "CA"
 country_zh: "加拿大"
 country_en: "Canada"
 unesco_id: "72"
-tier: "basic"
+tier: "full"
 category: "Natural"
 year: "1979"
 criteria: "(vii)(viii)(ix)(x)"
 lat: 61.1975
 lon: -140.992
-updated_at: "2026-11-30T13:57:48Z"
+updated_at: "2026-12-07T13:54:12Z"
 ---
 
 # 克卢恩/兰格尔-圣伊莱亚斯/冰川湾/塔琴希尼-阿尔塞克 / Kluane / Wrangell-St. Elias / Glacier Bay / Tatshenshini-Alsek
@@ -27,9 +27,21 @@ updated_at: "2026-11-30T13:57:48Z"
 
 *Kathleen Lake Yukon.jpg · see Wikimedia Commons file page*
 
-![Kluane / Wrangell-St. Elias / Glacier Bay / Tatshenshini-Alsek](https://whc.unesco.org/uploads/sites/site_72.jpg)
+![Adler Baum.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Adler_Baum.jpg/1280px-Adler_Baum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Kluane / Wrangell-St. Elias / Glacier Bay / Tatshenshini-Alsek · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
+*Adler Baum.jpg · AWWE83 · CC BY-SA 3.0*
+
+![DSC 5268-1.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/DSC_5268-1.jpg/1280px-DSC_5268-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*DSC 5268-1.jpg · Kantokano · CC BY-SA 4.0*
+
+![Elch Wasser.jpg](https://upload.wikimedia.org/wikipedia/commons/1/16/Elch_Wasser.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+
+*Elch Wasser.jpg · AWWE83 · CC BY-SA 3.0*
+
+![Eliascamp.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Eliascamp.jpg/1280px-Eliascamp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Eliascamp.jpg · AWWE83 · CC BY-SA 3.0*
 
 ## 简介 / Introduction
 
@@ -53,6 +65,12 @@ Cet ensemble impressionnant de glaciers et de hauts sommets, situé de part et d
 - ✈ **Yakataga Airport (CYT)** — 148.7 km
 - ✈ **Yakutat Airport (YAK)** — 201.6 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **6696.5 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

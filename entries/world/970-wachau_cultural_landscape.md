@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(ii)(iv)"
 lat: 48.36444
 lon: 15.43417
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:56:05Z"
 ---
 
 # 瓦豪文化景观 / Wachau Cultural Landscape

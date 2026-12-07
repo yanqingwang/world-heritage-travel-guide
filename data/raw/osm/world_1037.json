@@ -1,0 +1,169 @@
+{
+ "hotels": [
+  {
+   "name": "Victoria Jungfrau",
+   "name_en": null,
+   "stars": 5,
+   "brand": null,
+   "lat": 46.686602,
+   "lon": 7.8574679,
+   "distance_km": 24.7,
+   "kind": "star",
+   "source": "OpenStreetMap"
+  },
+  {
+   "name": "BEATUS Wellness- & Spa Hotel",
+   "name_en": null,
+   "stars": 5,
+   "brand": "HLS Hotels & Spa AG",
+   "lat": 46.6963047,
+   "lon": 7.7376523,
+   "distance_km": 31.4,
+   "kind": "star",
+   "source": "OpenStreetMap"
+  },
+  {
+   "name": "The Capra",
+   "name_en": null,
+   "stars": 5,
+   "brand": null,
+   "lat": 46.1107991,
+   "lon": 7.9291861,
+   "distance_km": 44.0,
+   "kind": "star",
+   "source": "OpenStreetMap"
+  },
+  {
+   "name": "Walliserhof Grand-Hotel & Spa",
+   "name_en": null,
+   "stars": 5,
+   "brand": null,
+   "lat": 46.1085676,
+   "lon": 7.9269554,
+   "distance_km": 44.3,
+   "kind": "star",
+   "source": "OpenStreetMap"
+  },
+  {
+   "name": "ONYA",
+   "name_en": null,
+   "stars": 4,
+   "brand": null,
+   "lat": 46.4280815,
+   "lon": 8.1618719,
+   "distance_km": 12.7,
+   "kind": "star",
+   "source": "OpenStreetMap"
+  }
+ ],
+ "hotels_nearby_50km": 696,
+ "stations": [
+  {
+   "name": "Jungfraujoch",
+   "name_en": "Jungfraujoch",
+   "lat": 46.5474958,
+   "lon": 7.9827094,
+   "distance_km": 6.5,
+   "operator": "JB"
+  },
+  {
+   "name": "Eigerwand",
+   "name_en": null,
+   "lat": 46.5811539,
+   "lon": 8.0035685,
+   "distance_km": 9.3,
+   "operator": "JB"
+  },
+  {
+   "name": "Eigergletscher",
+   "name_en": null,
+   "lat": 46.574801,
+   "lon": 7.9748643,
+   "distance_km": 9.4,
+   "operator": "JB"
+  },
+  {
+   "name": "Kleine Scheidegg",
+   "name_en": "Kleine Scheidegg",
+   "lat": 46.5850987,
+   "lon": 7.9608968,
+   "distance_km": 11.0,
+   "operator": "WAB;JB"
+  },
+  {
+   "name": "Wengernalp",
+   "name_en": null,
+   "lat": 46.5756768,
+   "lon": 7.939032,
+   "distance_km": 11.1,
+   "operator": "WAB"
+  },
+  {
+   "name": "Alpiglen",
+   "name_en": null,
+   "lat": 46.6000697,
+   "lon": 8.0019524,
+   "distance_km": 11.4,
+   "operator": "WAB"
+  },
+  {
+   "name": "Brandegg",
+   "name_en": null,
+   "lat": 46.6088998,
+   "lon": 8.0112153,
+   "distance_km": 12.2,
+   "operator": "WAB"
+  },
+  {
+   "name": "Mürren",
+   "name_en": null,
+   "lat": 46.5636889,
+   "lon": 7.8971188,
+   "distance_km": 12.6,
+   "operator": "BLM"
+  }
+ ],
+ "ferry_terminals": [
+  {
+   "name": "Bönigen",
+   "name_en": null,
+   "lat": 46.6893315,
+   "lon": 7.8980296,
+   "distance_km": 23.5,
+   "operator": "BLS-brs"
+  },
+  {
+   "name": "Iseltwald (See)",
+   "name_en": null,
+   "lat": 46.7118226,
+   "lon": 7.9625345,
+   "distance_km": 24.2,
+   "operator": "BLS-brs"
+  },
+  {
+   "name": "Goldswil (See)",
+   "name_en": null,
+   "lat": 46.6937779,
+   "lon": 7.8792341,
+   "distance_km": 24.6,
+   "operator": "BLS-brs"
+  },
+  {
+   "name": "Ringgenberg (See)",
+   "name_en": null,
+   "lat": 46.7013738,
+   "lon": 7.8984136,
+   "distance_km": 24.7,
+   "operator": "BLS-brs"
+  },
+  {
+   "name": "Interlaken West (See)",
+   "name_en": null,
+   "lat": 46.6828369,
+   "lon": 7.8507925,
+   "distance_km": 24.7,
+   "operator": "BLS-ths"
+  }
+ ],
+ "fetched_at": "2026-12-07T13:54:00Z"
+}

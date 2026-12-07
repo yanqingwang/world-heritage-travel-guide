@@ -8,13 +8,13 @@ country: "CL"
 country_zh: "智利"
 country_en: "Chile"
 unesco_id: "1214"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2006"
 criteria: "(ii)"
 lat: -34.085
 lon: -70.3825
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:10Z"
 ---
 
 # 塞维尔铜矿城 / Sewell Mining Town
@@ -27,9 +27,21 @@ updated_at: "2026-11-30T13:57:53Z"
 
 *Chile, Sewell en nieve (2959968911).jpg · see Wikimedia Commons file page*
 
-![Sewell Mining Town](https://whc.unesco.org/uploads/sites/site_1214.jpg)
+![Aviso con renombre de Sewell.jpg](https://upload.wikimedia.org/wikipedia/commons/8/86/Aviso_con_renombre_de_Sewell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
-*Sewell Mining Town · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
+*Aviso con renombre de Sewell.jpg · Unknown author Unknown author · Public domain*
+
+![Camarotes campamento Sewell.JPG](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Camarotes_campamento_Sewell.JPG/1280px-Camarotes_campamento_Sewell.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Camarotes campamento Sewell.JPG · Miguel De Pablo · CC BY-SA 3.0*
+
+![Campamento Minero de Sewell (1).jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Campamento_Minero_de_Sewell_%281%29.jpg/1280px-Campamento_Minero_de_Sewell_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Campamento Minero de Sewell (1).jpg · Lorna-Lorna · CC BY-SA 3.0*
+
+![Campamento Minero de Sewell (2).jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Campamento_Minero_de_Sewell_%282%29.jpg/1280px-Campamento_Minero_de_Sewell_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Campamento Minero de Sewell (2).jpg · Lorna-Lorna · CC BY-SA 3.0*
 
 ## 简介 / Introduction
 
@@ -54,11 +66,17 @@ Situada a 60 km al este de Rancagua, a mí¡s de 2.000 metros de altitud, en la 
 - ✈ **Governor Francisco Gabrielli International Airport (MDZ)** — 202.9 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **19023.0 km**
 
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
+
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_required**
 
-Visa required[6][39] National visa may be substituted with a visa issued by Canada or the United States which is valid for a minimum of 6 months from the arrival date, or PR Card (green card).
+Visa required[6][40] National visa may be substituted with a visa issued by Canada or the United States which is valid for a minimum of 6 months from the arrival date, or PR Card (green card).
 
 *签证政策会变化，出行前请核实。*
 

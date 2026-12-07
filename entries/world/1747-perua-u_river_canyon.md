@@ -14,7 +14,7 @@ year: "2025"
 criteria: "(vii)(viii)"
 lat: -14.9
 lon: -44.05
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:48Z"
 ---
 
 # 佩鲁瓦苏河峡谷 / Peruaçu River Canyon
@@ -58,7 +58,7 @@ A Área de Proteção Ambiental Cavernas do Peruaçu está localizada no estado 
 
 **visa_free** · 30 days
 
-Visa not required[6] Visa-exemption up to 30 days in 12 months until 31 Dec 2026.[31] As of 19 February 2024, visas are issued with a 10-year validity period for holidays, business and family visit purposes.
+Visa not required[6] Visa-exemption up to 30 days in 12 months until 31 Dec 2028.[31][32] As of 19 February 2024, visas are issued with a 10-year validity period for holidays, business and family visit purposes.
 
 *签证政策会变化，出行前请核实。*
 

@@ -3,8 +3,8 @@
  "unesco_id": "190",
  "dataset": "unesco",
  "tier": "full",
- "popularity_rank": 98,
- "popularity_score": 139089,
+ "popularity_rank": 90,
+ "popularity_score": 134110,
  "country": "LY",
  "country_zh": "利比亚",
  "country_en": "Libya",
@@ -192,7 +192,7 @@
   "country_en": "Libya",
   "status": "evisa",
   "days": null,
-  "requirement": "eVisa[6][81]",
+  "requirement": "eVisa[6][82]",
   "notes": "nan"
  },
  "visa_by_country": [
@@ -202,7 +202,7 @@
    "country_en": "Libya",
    "status": "evisa",
    "days": null,
-   "requirement": "eVisa[6][81]",
+   "requirement": "eVisa[6][82]",
    "notes": "nan"
   }
  ],
@@ -257,5 +257,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-30T13:57:49Z"
+ "updated_at": "2026-12-07T13:54:26Z"
 }

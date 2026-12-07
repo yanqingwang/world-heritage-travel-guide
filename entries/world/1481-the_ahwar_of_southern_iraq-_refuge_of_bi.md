@@ -14,7 +14,7 @@ year: "2016"
 criteria: "(iii)(v)(ix)(x)"
 lat: 31.562222
 lon: 47.657778
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:57:50Z"
 ---
 
 # 伊拉克南部Ahwar：生态多样性避难所和美索不达米亚城市遗迹景观 / The Ahwar of Southern Iraq: Refuge of Biodiversity and the Relict Landscape of the Mesopotamian Cities
@@ -58,7 +58,7 @@ The Ahwar is made up of seven components: three archaeological sites and four we
 
 **evisa** · 30 days
 
-eVisa[6][61] Effective 1 March 2025, citizens of the countries that used have a visa on arrival facility are advised to apply for an e-visa before traveling to Iraq via the link.[62]
+eVisa[6][62] Effective 1 March 2025, citizens of the countries that used have a visa on arrival facility are advised to apply for an e-visa before traveling to Iraq via the link.[63]
 
 *签证政策会变化，出行前请核实。*
 

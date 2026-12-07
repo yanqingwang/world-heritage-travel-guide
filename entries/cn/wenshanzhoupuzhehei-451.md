@@ -13,7 +13,7 @@ province_en: "Yunnan"
 city_en: "Wenshan Zhuang and Miao Autonomous Prefecture"
 lat: 24.12162
 lon: 104.138715
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:08Z"
 ---
 
 # 文山州普者黑旅游景区 / Puzheheihu Scenic Area

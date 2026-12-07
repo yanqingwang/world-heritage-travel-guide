@@ -14,7 +14,7 @@ year: "1990"
 criteria: "(i)(iv)(v)"
 lat: 62.06767
 lon: 35.22345
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:55:00Z"
 ---
 
 # 基日岛的木结构教堂 / Kizhi Pogost
@@ -84,7 +84,7 @@ The pogost of Kizhi (i.e. the Kizhi enclosure) is located on one of the many isl
 
 **visa_free** · 30 days
 
-Visa not required Visa-free until 31 December 2027.[118] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
+Visa not required Visa-free until 31 December 2027.[119] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
 
 *签证政策会变化，出行前请核实。*
 

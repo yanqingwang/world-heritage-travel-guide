@@ -8,13 +8,13 @@ country: "PL"
 country_zh: "波兰"
 country_en: "Poland"
 unesco_id: "1424"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2013"
 criteria: "(iii)(iv)"
 lat: 49.5339
 lon: 21.0322
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:44Z"
 ---
 
 # 喀尔巴阡地区木教堂（波兰和乌克兰） / Wooden Tserkvas of the Carpathian Region in Poland and Ukraine
@@ -53,6 +53,12 @@ Drewniane cerkwie w polskim i ukraińskim regionie Karpat – grupa cennych hist
 - ✈ **Rzeszów-Jasionka Airport (RZE)** — 95.7 km
 - ✈ **Košice International Airport (KSC)** — 98.0 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7168.2 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

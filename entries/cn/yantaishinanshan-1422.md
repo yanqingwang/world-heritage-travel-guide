@@ -2,7 +2,7 @@
 id: "cn-1422"
 dataset: "china_5a"
 name_zh: "烟台市南山景区"
-name_en: "南山"
+name_en: "Yantaishinanshan Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Shandong"
 city_en: "Yantai"
 lat: 37.567253
 lon: 120.485953
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
-# 烟台市南山景区 / 南山
+# 烟台市南山景区 / Yantaishinanshan Scenic Area
 
 > 山东省 · 烟台市 · 度假休闲
 
@@ -28,7 +28,9 @@ updated_at: "2026-11-30T13:57:47Z"
 
 ### English
 
-南山, literally "south mountain(s)", may refer to: Nanshan (disambiguation) (pinyin: Nánshān) for Chinese places Nanzan (disambiguation) for Japanese places Namsan (disambiguation) for Korean places Minamiyama, a Japanese surname
+The scenic area has tourism formats such as international golf clubs, star hotels, yacht clubs, and the country's leading health valley. It is equipped with cultural centers, grand theaters, shopping malls, wine castles, bathing beaches and other service facilities, forming a comprehensive tourist resort covering a diversified tourism product system including tourism, leisure vacations, catering and shopping, and industrial and agricultural tourism.
+
+*English introduction: machine translation.*
 
 ## 交通 / Transport
 
@@ -50,10 +52,9 @@ updated_at: "2026-11-30T13:57:47Z"
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh, en, ja
+- 可用语言 / Available: zh
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/南山)
 - [OpenStreetMap](https://www.openstreetmap.org/)

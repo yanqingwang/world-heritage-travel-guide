@@ -14,7 +14,7 @@ year: "2007"
 criteria: "(ix)(x)"
 lat: -14.459722
 lon: 49.7025
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:18Z"
 ---
 
 # 阿钦安阿纳雨林 / Rainforests of the Atsinanana
@@ -58,7 +58,7 @@ Les forêts humides de l’Atsinanana comprennent six parcs nationaux répartis 
 
 **visa_on_arrival** · 60 days
 
-Online Visa / Visa on arrival[6][82] nan
+Online Visa / Visa on arrival[6][83] nan
 
 *签证政策会变化，出行前请核实。*
 

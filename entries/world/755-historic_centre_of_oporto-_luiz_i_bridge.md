@@ -14,7 +14,7 @@ year: "1996"
 criteria: "(iv)"
 lat: 41.143191
 lon: -8.612974
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:34Z"
 ---
 
 # 波尔图历史中心 / Historic Centre of Oporto, Luiz I Bridge and Monastery of Serra do Pilar

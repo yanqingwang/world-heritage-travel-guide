@@ -14,7 +14,7 @@ year: "2026"
 criteria: "(iv)"
 lat: 43.2133
 lon: 2.3508
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:50Z"
 ---
 
 # 朗格多克的卡佩王朝皇家堡垒群 / Royal Capetian Fortresses of Languedoc
@@ -57,7 +57,7 @@ The serial property comprises eight fortified sites – Castle and ramparts of C
 
 **Forteresses royales capétiennes du Languedoc**
 
-Le bien en série comprend huit sites fortifiés : le château et les remparts de Carcassonne ainsi que les forteresses d’Aguilar, de Lastours, de Montségur, de Peyrepertuse, de Puilaurens, de Quéribus et de Termes. Ensemble, ils représentent une composante essentielle du système défensif capétien mis en place aux XIIIe et XIVe siècles à la suite de la croisade des Albigeois. Édifiées sur des crêtes rocheuses escarpées à des emplacements stratégiques, ces fortifications constituaient l’épine dorsale de la nouvelle sénéchaussée de Carcassonne et affirmaient l’autorité du sénéchal sur les anciens territoires de lignages féodaux indépendants. Dans leur ensemble, elles illustrent la consolidation politique, militaire et territoriale de la Couronne capétienne en Languedoc à travers une architecture monumentale et ostentatoire adaptée à une topographie spectaculaire.
+Le bien en série comprend huit sites fortifiés : le château et les remparts de Carcassonne ainsi que les forteresses d’Aguilar, de Lastours, de Montségur, de Peyrepertuse, de Puilaurens, de Quéribus et de Termes. Ensemble, ils représentent une composante essentielle du système défensif capétien mis en place aux XIIIe et XIVe siècles à la suite de la croisade contre les Albigeois. Édifiées sur des crêtes rocheuses escarpées à des emplacements stratégiques, ces fortifications constituaient l’épine dorsale de la nouvelle sénéchaussée de Carcassonne et affirmaient l’autorité du sénéchal sur les anciens territoires de lignages féodaux indépendants. Dans leur ensemble, elles illustrent la consolidation politique, militaire et territoriale de la Couronne capétienne en Languedoc à travers une architecture monumentale et ostentatoire adaptée à une topographie spectaculaire.
 
 ## 交通 / Transport
 
@@ -83,6 +83,6 @@ Visa required[6] nan
 ## 来源 / Sources
 
 - [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/1755)
-- [Wikipedia](https://en.wikipedia.org/wiki/Royal%20Capetian%20Fortresses%20of%20Languedoc)
+- [Wikidata](https://www.wikidata.org/wiki/None)
 - [OpenStreetMap](https://www.openstreetmap.org/)
 - [OurAirports](https://ourairports.com/data/)

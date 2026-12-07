@@ -14,7 +14,7 @@ year: "1991"
 criteria: "(vii)(x)"
 lat: -8.651625
 lon: 119.576569
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:08Z"
 ---
 
 # 科莫多国家公园 / Komodo National Park
@@ -57,7 +57,7 @@ These volcanic islands are inhabited by a population of around 5,700 giant lizar
 
 **Taman Nasional Komodo**
 
-Taman Nasional Komodo adalah kawasan konservasi yang terletak di daerah administrasi Provinsi Nusa Tenggara Timur, Indonesia. Taman nasional ini dapat diakses melalui Labuan Bajo yang merupakan pintu gerbang utama menuju kawasan ini. Taman nasional ini terdiri atas tiga pulau besar Pulau Komodo, Pulau Rinca, dan Pulau Padar serta beberapa pulau kecil lainnya. Wilayah darat taman nasional ini 603 km² dan wilayah total adalah 1817 km². Pada tahun 1980, taman nasional ini didirikan untuk melindungi komodo dan habitatnya. Di taman nasional ini terdapat 277 spesies hewan yang merupakan perpaduan hewan yang berasal dari Asia dan Australia, yang terdiri dari 32 spesies mamalia, 128 spesies burung, dan 37 spesies reptilia. Bersama dengan komodo, setidaknya 25 spesies hewan darat dan burung termasuk hewan yang dilindungi, karena jumlahnya yang terbatas atau terbatasnya penyebaran mereka. Selain itu, di kawasan ini terdapat pula terumbu karang. Setidaknya terdapat 253 spesies karang pembentuk terumbu yang ditemukan di sana, dengan sekitar 1.000 spesies ikan. Keindahan terumbu ini menarik minat wisatawan asing untuk berenang atau menyelam di perairan ini. Pulau-pulau ini aslinya adalah pulau vulkanis. Jumlah penduduk di wilayah ini kurang lebih adalah 4.000 jiwa. Pada tahun 1991 taman nasional ini diterima sebagai Situs Warisan Dunia UNESCO. Pada tanggal 11 November 2011, New 7 Wonders te
+Taman Nasional Komodo adalah sebuah taman nasional di Indonesia yang terletak di Kepulauan Nusa Tenggara di wilayah perbatasan antara provinsi Nusa Tenggara Timur dan Nusa Tenggara Barat. Taman ini mencakup tiga pulau besar—Komodo, Padar, dan Rinca—serta 26 pulau yang lebih kecil, dengan total luas 1.733 km2 (669 sq mi), di mana 603 km2 (233 sq mi) di antaranya merupakan daratan. Taman ini didirikan pada tahun 1980 untuk melindungi komodo, kadal terbesar di dunia. Kemudian, cakupan perlindungannya diperluas untuk mencakup spesies lain, termasuk berbagai spesies biota laut. Pada tahun 1991, taman ini ditetapkan sebagai Situs Warisan Dunia UNESCO serta Cagar Biosfer Manusia dan Alam. Kawasan ini juga dianggap sebagai salah satu dari 25 titik panas keanekaragaman hayati di dunia. Taman Nasional Komodo telah terpilih sebagai salah satu dari Tujuh Keajaiban Alam Baru. Perairan di sekitar Pulau Komodo kaya akan keanekaragaman hayati laut. Pulau Komodo juga merupakan bagian dari Segitiga Terumbu Karang, yang mencakup salah satu keanekaragaman hayati laut terkaya di Bumi. Selain itu, kawasan ini juga merupakan Ekoregion Kelautan Global WWF 200, Pusat Keanekaragaman Tumbuhan WWF/IUCN, salah satu Kawasan Burung Endemik di dunia, dan Taman Warisan ASEAN.
 
 ## 交通 / Transport
 
@@ -84,7 +84,7 @@ Taman Nasional Komodo adalah kawasan konservasi yang terletak di daerah administ
 
 **visa_on_arrival** · 30 days
 
-e-VOA / Visa on arrival[6][59] nan
+e-VOA / Visa on arrival[6][60] nan
 
 *签证政策会变化，出行前请核实。*
 

@@ -8,13 +8,13 @@ country: "NL"
 country_zh: "荷兰王国"
 country_en: "Kingdom of the Netherlands"
 unesco_id: "739"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "1995"
 criteria: "(iii)(v)"
 lat: 52.638611111
 lon: 5.771666666
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:30Z"
 ---
 
 # 斯霍克兰及其周围地区 / Schokland and Surroundings
@@ -23,25 +23,9 @@ updated_at: "2026-11-30T13:57:51Z"
 
 ## 图片 / Images
 
-![8319 Schokland, Netherlands - panoramio.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/8319_Schokland%2C_Netherlands_-_panoramio.jpg/1280px-8319_Schokland%2C_Netherlands_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Schokland and Surroundings](https://whc.unesco.org/uploads/sites/site_739.jpg)
 
-*8319 Schokland, Netherlands - panoramio.jpg · Ben Bender · CC BY-SA 3.0*
-
-![Binnenvaartmonument bij Emmeloord, Schokland.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Binnenvaartmonument_bij_Emmeloord%2C_Schokland.jpg/1280px-Binnenvaartmonument_bij_Emmeloord%2C_Schokland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Binnenvaartmonument bij Emmeloord, Schokland.jpg · B.visscher · CC BY 4.0*
-
-![Enserkerk, Middelbuurt, Schokland.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Enserkerk%2C_Middelbuurt%2C_Schokland.jpg/1280px-Enserkerk%2C_Middelbuurt%2C_Schokland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Enserkerk, Middelbuurt, Schokland.jpg · B.visscher · CC BY 4.0*
-
-![Jacobus Frederik Sterre de Jong - Interieur met personen in de dracht van Schokland, 1881–1820 - PR.14558 - Netherlands Open Air Museum.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Jacobus_Frederik_Sterre_de_Jong_-_Interieur_met_personen_in_de_dracht_van_Schokland%2C_1881%E2%80%931820_-_PR.14558_-_Netherlands_Open_Air_Museum.jpg/1280px-Jacobus_Frederik_Sterre_de_Jong_-_Interieur_met_personen_in_de_dracht_van_Schokland%2C_1881%E2%80%931820_-_PR.14558_-_Netherlands_Open_Air_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Jacobus Frederik Sterre de Jong - Interieur met personen in de dracht van Schokland, 1881–1820 - PR.14558 - Netherlands Open Air Museum.jpg · Jacobus Frederik Sterre de Jong · Public domain*
-
-![Kampen, het Schokkermonument foto3 2016-02-17 13.26.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Kampen%2C_het_Schokkermonument_foto3_2016-02-17_13.26.jpg/1280px-Kampen%2C_het_Schokkermonument_foto3_2016-02-17_13.26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Kampen, het Schokkermonument foto3 2016-02-17 13.26.jpg · Michielverbeek · CC BY-SA 4.0*
+*Schokland and Surroundings · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
 
 ## 简介 / Introduction
 
@@ -64,27 +48,7 @@ Schokland (Nedersaksisch: Skokkelaand) was een eiland in de Zuiderzee. Na de dro
 - ✈ **Groningen Airport Eelde (GRQ)** — 76.0 km
 - ✈ **Amsterdam Airport Schiphol (AMS)** — 77.5 km
 - ✈ **Weeze (Niederrhein) Airport (NRN)** — 118.1 km
-- 🚉 **Dronten** — 12.1 km
-- 🚉 **Kampen** — 13.4 km
-- 🚉 **Kampen Zuid** — 15.1 km
-- 🚉 **Walibi Express Station 2** — 21.9 km
-- 🚉 **Walibi Express Station 1** — 22.1 km
-- ⛴ **Zuiderzeehaven** — 9.5 km
-- ⛴ **Terminal Veerdienst Urk - Enkhuizen** — 12.0 km
-- ⛴ **Passantenhaven Vollenhove** — 12.8 km
-- ⛴ **De Meerkoet** — 14.1 km
-- ⛴ **De Belt** — 16.2 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7675.7 km**
-
-## 附近酒店 / Nearby hotels
-
-- **Hotel Zwartewater** — 20.3 km — star — 4★
-- **Apollo De Beyaerd** — 31.6 km — star — 4★
-- **Van der Valk Hotel Harderwijk** — 35.2 km — star — 4★ · Van der Valk
-- **Mooirivier Hotel & Congres** — 39.9 km — star — 4★
-- **Hof van Putten** — 43.1 km — star — 4★
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 
@@ -103,6 +67,6 @@ Schokland (Nedersaksisch: Skokkelaand) was een eiland in de Zuiderzee. Na de dro
 ## 来源 / Sources
 
 - [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/739)
-- [Wikipedia](https://en.wikipedia.org/wiki/Schokland)
+- [Wikidata](https://www.wikidata.org/wiki/None)
 - [OpenStreetMap](https://www.openstreetmap.org/)
 - [OurAirports](https://ourairports.com/data/)

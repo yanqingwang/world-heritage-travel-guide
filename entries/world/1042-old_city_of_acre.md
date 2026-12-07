@@ -14,7 +14,7 @@ year: "2001"
 criteria: "(ii)(iii)(v)"
 lat: 32.926111111
 lon: 35.083888888
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:56:32Z"
 ---
 
 # 阿克古城 / Old City of Acre
@@ -75,7 +75,7 @@ Acre is a historic walled port-city with continuous settlement from the Phoenici
 
 **visa_required**
 
-Visa required[6] As of 2017 visas are issued with a 10-year validity period.[65]
+Visa required[6] As of 2017 visas are issued with a 10-year validity period.[66]
 
 *签证政策会变化，出行前请核实。*
 

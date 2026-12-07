@@ -14,7 +14,7 @@ year: "1988"
 criteria: "(iv)"
 lat: -12.05138889
 lon: -77.04305556
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:55:00Z"
 ---
 
 # 利马的历史中心 / Historic Centre of Lima
@@ -83,7 +83,7 @@ Lima, la “Ciudad de los Reyes”, fue la urbe y capital más importante de los
 
 **visa_required**
 
-Visa required[6] Nationals of China who have a valid US, Canada, Australia, Schengen Area, or UK visa or permanent resident permit can stay a visa-free up to 180 days for tourist or business purposes. The visa must be valid for a minimum of 6 months from the arrival date.[112][113]
+Visa required[6] Nationals of China who have a valid US, Canada, Australia, Schengen Area, or UK visa or permanent resident permit can stay a visa-free up to 180 days for tourist or business purposes. The visa must be valid for a minimum of 6 months from the arrival date.[113][114]
 
 *签证政策会变化，出行前请核实。*
 

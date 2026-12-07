@@ -8,13 +8,13 @@ country: "BR"
 country_zh: "巴西"
 country_en: "Brazil"
 unesco_id: "1611"
-tier: "full"
+tier: "basic"
 category: "Natural"
 year: "2024"
 criteria: "(vii)(viii)"
 lat: -2.483333333
 lon: -43.133333333
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:13Z"
 ---
 
 # 伦索伊斯-马拉年塞斯国家公园 / Lençóis Maranhenses National Park
@@ -27,21 +27,9 @@ updated_at: "2026-11-30T13:57:55Z"
 
 *Lençóis Maranhenses 2018.jpg · see Wikimedia Commons file page*
 
-![-Maranhão-19-06-21-5.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/-Maranh%C3%A3o-19-06-21-5.jpg/1280px--Maranh%C3%A3o-19-06-21-5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Lençóis Maranhenses National Park](https://whc.unesco.org/uploads/sites/site_1611.jpg)
 
-*-Maranhão-19-06-21-5.jpg · andresumida · CC BY 2.0*
-
-![-Maranhão-19-06-22-23.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/-Maranh%C3%A3o-19-06-22-23.jpg/1280px--Maranh%C3%A3o-19-06-22-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*-Maranhão-19-06-22-23.jpg · andresumida · CC BY 2.0*
-
-![-Maranhão-19-06-23-35.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/-Maranh%C3%A3o-19-06-23-35.jpg/1280px--Maranh%C3%A3o-19-06-23-35.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*-Maranhão-19-06-23-35.jpg · andresumida · CC BY 2.0*
-
-![-Maranhão-19-06-23-39.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/-Maranh%C3%A3o-19-06-23-39.jpg/1280px--Maranh%C3%A3o-19-06-23-39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*-Maranhão-19-06-23-39.jpg · andresumida · CC BY 2.0*
+*Lençóis Maranhenses National Park · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
 
 ## 简介 / Introduction
 
@@ -64,26 +52,13 @@ O Parque Nacional dos Lençóis Maranhenses é uma unidade de conservação bras
 - ✈ **Marechal Cunha Machado International Airport (SLZ)** — 122.9 km
 - ✈ **Parnaíba - Prefeito Doutor João Silva Filho International Airport (PHB)** — 162.2 km
 - ✈ **Senador Petrônio Portela Airport (THE)** — 288.6 km
-- ⛴ **Balsa do Santo Antonio** — 42.3 km
-- ⛴ **Balsa da Daiana - Cantinho** — 43.8 km
-- ⛴ **Balsa** — 44.4 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **15420.1 km**
-
-## 附近酒店 / Nearby hotels
-
-- **Hotel e Pousada do Buriti** — 45.3 km — star — 3★
-- **Rancho das Dunas** — 13.1 km — hotel
-- **Pousada Água Doce** — 13.7 km — hotel
-- **Baixa Grande** — 17.1 km — hotel — Baixa Grande
-- **Green Village Pousada Atins** — 43.3 km — hotel
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_free** · 30 days
 
-Visa not required[6] Visa-exemption up to 30 days in 12 months until 31 Dec 2026.[31] As of 19 February 2024, visas are issued with a 10-year validity period for holidays, business and family visit purposes.
+Visa not required[6] Visa-exemption up to 30 days in 12 months until 31 Dec 2028.[31][32] As of 19 February 2024, visas are issued with a 10-year validity period for holidays, business and family visit purposes.
 
 *签证政策会变化，出行前请核实。*
 
@@ -96,6 +71,6 @@ Visa not required[6] Visa-exemption up to 30 days in 12 months until 31 Dec 2026
 ## 来源 / Sources
 
 - [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/1611)
-- [Wikipedia](https://en.wikipedia.org/wiki/Len%C3%A7%C3%B3is%20Maranhenses%20National%20Park)
+- [Wikidata](https://www.wikidata.org/wiki/None)
 - [OpenStreetMap](https://www.openstreetmap.org/)
 - [OurAirports](https://ourairports.com/data/)

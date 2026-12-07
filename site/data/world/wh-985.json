@@ -2,9 +2,9 @@
  "id": "wh-985",
  "unesco_id": "985",
  "dataset": "unesco",
- "tier": "basic",
- "popularity_rank": 700,
- "popularity_score": 4671,
+ "tier": "full",
+ "popularity_rank": 580,
+ "popularity_score": 4461,
  "country": "LS",
  "country_zh": "莱索托",
  "country_en": "Lesotho",
@@ -117,7 +117,7 @@
   "country_en": "Lesotho",
   "status": "evisa",
   "days": null,
-  "requirement": "eVisa[6][80]",
+  "requirement": "eVisa[6][81]",
   "notes": "nan"
  },
  "visa_by_country": [
@@ -127,7 +127,7 @@
    "country_en": "Lesotho",
    "status": "evisa",
    "days": null,
-   "requirement": "eVisa[6][80]",
+   "requirement": "eVisa[6][81]",
    "notes": "nan"
   },
   {
@@ -136,7 +136,7 @@
    "country_en": "South Africa",
    "status": "evisa",
    "days": 90,
-   "requirement": "Electronic Travel Authorization / eVisa[136]",
+   "requirement": "Electronic Travel Authorization / eVisa[137]",
    "notes": "With ETA, Chinese passport holders may enter via O. R. Tambo International Airport or Cape Town Airport for stays up to 90 days. ETA is valid for 1 year, multi-entry, with each stay up to 90 days. ETA issuance is usually within an hour. In addition to ETA, e-Visa is also available."
   }
  ],
@@ -188,5 +188,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-30T13:57:52Z"
+ "updated_at": "2026-12-07T13:56:16Z"
 }

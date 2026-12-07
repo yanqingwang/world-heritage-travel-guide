@@ -8,13 +8,13 @@ country: "DE"
 country_zh: "德国"
 country_en: "Germany"
 unesco_id: "367"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "1986"
 criteria: "(i)(iii)(iv)(vi)"
 lat: 49.75
 lon: 6.63306
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:54:54Z"
 ---
 
 # 特里尔的古罗马建筑、圣彼得大教堂和圣玛利亚教堂 / Roman Monuments, Cathedral of St Peter and Church of Our Lady in Trier
@@ -53,6 +53,12 @@ Römische Denkmale, Dom St. Peter und Liebfrauenkirche in Trier sind eine Gruppe
 - ✈ **Frankfurt-Hahn Airport (HHN)** — 50.1 km
 - ✈ **Saarbrücken Airport (SCN)** — 68.8 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7945.9 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

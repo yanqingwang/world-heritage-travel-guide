@@ -8,13 +8,13 @@ country: "SC"
 country_zh: "塞舌尔"
 country_en: "Seychelles"
 unesco_id: "261"
-tier: "basic"
+tier: "full"
 category: "Natural"
 year: "1983"
 criteria: "(vii)(viii)(ix)(x)"
 lat: -4.329166666
 lon: 55.7375
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:34Z"
 ---
 
 # 马埃谷地自然保护区 / Vallée de Mai Nature Reserve
@@ -53,11 +53,17 @@ Au cœur de la petite île de Praslin, la réserve abrite les vestiges d'une for
 - ✈ **Seychelles International Airport (SEZ)** — 45.2 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7914.5 km**
 
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
+
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_free** · 90 days
 
-Visa not required[6][129] nan
+Visa not required[6][130] nan
 
 *签证政策会变化，出行前请核实。*
 

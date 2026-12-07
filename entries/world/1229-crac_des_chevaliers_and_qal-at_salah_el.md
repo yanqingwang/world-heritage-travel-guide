@@ -14,7 +14,7 @@ year: "2006"
 criteria: "(ii)(iv)"
 lat: 34.78166667
 lon: 36.26305556
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:11Z"
 ---
 
 # 武士堡和萨拉丁堡 / Crac des Chevaliers and Qal’at Salah El-Din
@@ -58,7 +58,7 @@ These two castles represent the most significant examples illustrating the excha
 
 **evisa**
 
-eVisa[6][143] nan
+eVisa[6][144] nan
 
 *签证政策会变化，出行前请核实。*
 

@@ -2,7 +2,7 @@
 id: "cn-1033"
 dataset: "china_5a"
 name_zh: "杭州市杭州西湖风景区"
-name_en: "West Lake"
+name_en: "Management Committee of West Lake and Xixi"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Zhejiang"
 city_en: "Hangzhou"
 lat: 30.228932
 lon: 120.12792
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
-# 杭州市杭州西湖风景区 / West Lake
+# 杭州市杭州西湖风景区 / Management Committee of West Lake and Xixi
 
 > 浙江省 · 杭州市 · 山地风光
 
@@ -28,7 +28,7 @@ updated_at: "2026-11-30T13:57:47Z"
 
 ### English
 
-West Lake, also known as Xihu and by other names, is a freshwater lake in Hangzhou, China. Situated to the west of Hangzhou's former walled city, the lake has a surface area of 6.39 km2 (2.47 sq mi), stretching 3.2 km (2.0 mi) from north to south and 2.8 km (1.7 mi) from east to west. In the lake are four causeways, three artificial islands, and Gushan, the only natural island. Gentle hills surround the lake on its north, west, and south sides, with the Leifeng and Baochu pagodas standing in pair on the south and north banks. Several famous temples are nestled in the mountains west of the lake, including Lingyin and Jingci Temples. A tourist attraction since the Tang dynasty (618–907), the lake has influenced poets and painters throughout Chinese history for its natural beauty and historic relics. By the Song dynasty (960–1279), during which the dynastic capital moved to Hangzhou, it had become a cultural landmark and one of the most visited tourist destinations of China. Introduced to Europeans by Marco Polo, the lake was once a symbol of Chinese urban culture. It has been featured on Chinese currency, including the one-yuan banknote in the 1979 Bank of China Foreign Exchange Cert
+The Management Committee of West Lake and Xixi (simplified Chinese: 西湖西溪管委会; traditional Chinese: 西湖西溪管委會; pinyin: Xīhú Xīxī Guǎnwěihuì), officially the Management Committee of Hangzhou West Lake Scenic Area with the additional title of the Management Committee of Hangzhou Xixi National Wetland Park, is an administrative unit directly under the municipal government of Hangzhou, China. It administers Xihu Subdistrict of Xihu District, along with certain tourist attractions in Shangcheng, Gongshu, Xihu and Yuhang districts. Within its administrative domain, the committee has the same authority as county or district governments. The committee is commonly referred to as West Lake and Xixi Scenic Area, West Lake Scenic Area or simply the Scenic Area.
 
 ## 交通 / Transport
 
@@ -52,10 +52,10 @@ West Lake, also known as Xihu and by other names, is a freshwater lake in Hangzh
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh, en, ja, ko
+- 可用语言 / Available: zh, en
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/西湖)
+- [Wikipedia](https://zh.wikipedia.org/wiki/杭州西湖风景名胜区管理委员会)
 - [OpenStreetMap](https://www.openstreetmap.org/)

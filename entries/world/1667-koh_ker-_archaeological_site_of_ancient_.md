@@ -8,13 +8,13 @@ country: "KH"
 country_zh: "柬埔寨"
 country_en: "Cambodia"
 unesco_id: "1667"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "2023"
 criteria: "(ii)(iv)"
 lat: 13.74992
 lon: 104.54727
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:20Z"
 ---
 
 # 贡开：林迦之城（荣耀之城）考古遗址 / Koh Ker: Archaeological Site of Ancient Lingapura or Chok Gargyar
@@ -54,21 +54,11 @@ The archaeological site of Koh Ker is a sacred urban ensemble of numerous temple
 - ✈ **Surin Airport (PXR)** — 168.1 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **3206.0 km**
 
-## 附近酒店 / Nearby hotels
-
-- **I AM Koh Ker** — 5.1 km — hotel
-- **Ly Hout Guest House** — 46.8 km — hotel
-- **Green Palace Hotel Preah Vihear** — 47.0 km — hotel
-- **Heng Heng Hotel** — 47.3 km — hotel
-- **សុភមង្គល** — 47.4 km — hotel — Sopheak Meangkol
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
-
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_on_arrival** · 30 days
 
-Online Visa / Visa on arrival[6][35] Visas valid for 30 days can be obtained on arrival or online.
+Online Visa / Visa on arrival[6][36] Visas valid for 30 days can be obtained on arrival or online.
 
 *签证政策会变化，出行前请核实。*
 
@@ -81,6 +71,6 @@ Online Visa / Visa on arrival[6][35] Visas valid for 30 days can be obtained on 
 ## 来源 / Sources
 
 - [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/1667)
-- [Wikipedia](https://en.wikipedia.org/wiki/Koh%20Ker)
+- [Wikidata](https://www.wikidata.org/wiki/None)
 - [OpenStreetMap](https://www.openstreetmap.org/)
 - [OurAirports](https://ourairports.com/data/)

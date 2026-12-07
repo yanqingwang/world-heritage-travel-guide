@@ -14,7 +14,7 @@ year: "1985"
 criteria: "(i)(iv)"
 lat: 39.371222222
 lon: 38.121583333
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:54:51Z"
 ---
 
 # 迪夫里伊的大清真寺和医院 / Great Mosque and Hospital of Divriği
@@ -85,7 +85,7 @@ Divriği Ulu Cami ve Darüşşifası, Sivas'ın Divriği ilçesinde bulunan tari
 
 **visa_free** · 90 days
 
-Visa not required[6] 90 days within any 180-day period.[151]
+Visa not required[6] 90 days within any 180-day period.[152]
 
 *签证政策会变化，出行前请核实。*
 

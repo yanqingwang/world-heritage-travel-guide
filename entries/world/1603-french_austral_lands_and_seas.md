@@ -14,7 +14,7 @@ year: "2019"
 criteria: "(vii)(ix)(x)"
 lat: -49.1397
 lon: 69.5811
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:08Z"
 ---
 
 # 法属南部领地和领海 / French Austral Lands and Seas

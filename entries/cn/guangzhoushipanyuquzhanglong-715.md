@@ -2,7 +2,7 @@
 id: "cn-715"
 dataset: "china_5a"
 name_zh: "广州市番禺区长隆旅游度假区"
-name_en: "Dashi station"
+name_en: "List of administrative divisions of Guangzhou"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Guangdong"
 city_en: "Guangzhou"
 lat: 23.005809
 lon: 113.331839
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
-# 广州市番禺区长隆旅游度假区 / Dashi station
+# 广州市番禺区长隆旅游度假区 / List of administrative divisions of Guangzhou
 
 > 广东省 · 广州市 · 主题乐园
 
@@ -28,7 +28,7 @@ updated_at: "2026-11-30T13:57:47Z"
 
 ### English
 
-Dashi Station (Chinese: 大石站; Cantonese Yale: Daaihsehk Jaahm; lit. 'Big Rock Station') is a station of Line 3 of the Guangzhou Metro that started operation on 28 December 2006. It is located under the New Moon Pearl Garden (新月明珠花园) in the Dashi Subdistrict, Panyu District, which is near where the Xinguang Expressway (新光快速公路) passes over Qunxian Road (群贤路). The station has reservations to interchange with Line 7. The northern end of the concourse has structures reserved for the two side platforms for Line 7. However, Line 7 was adjusted and changed to Hanxi Changlong station and the reserved structure of this station has been left unused and covered with enamel panels.
+Guangzhou a sub-provincial city, the second most populated prefectural-level division of People's Republic of China and it is divided into 11 districts. Guangzhou is further divided into 135 Subdistricts and 35 Towns.
 
 ## 交通 / Transport
 
@@ -52,10 +52,10 @@ Dashi Station (Chinese: 大石站; Cantonese Yale: Daaihsehk Jaahm; lit. 'Big Ro
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh, en, ja
+- 可用语言 / Available: zh, en
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/大石站 (广州市))
+- [Wikipedia](https://zh.wikipedia.org/wiki/广州市行政区划)
 - [OpenStreetMap](https://www.openstreetmap.org/)

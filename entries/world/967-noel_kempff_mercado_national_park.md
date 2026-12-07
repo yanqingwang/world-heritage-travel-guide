@@ -8,13 +8,13 @@ country: "BO"
 country_zh: "玻利维亚"
 country_en: "Bolivia"
 unesco_id: "967"
-tier: "basic"
+tier: "full"
 category: "Natural"
 year: "2000"
 criteria: "(ix)(x)"
 lat: -14.23028
 lon: -60.84667
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:56:05Z"
 ---
 
 # 挪尔•肯普夫墨卡多国家公园 / Noel Kempff Mercado National Park
@@ -27,9 +27,21 @@ updated_at: "2026-11-30T13:57:52Z"
 
 *Cataratas Arcoiris Bolivia.png · see Wikimedia Commons file page*
 
-![Noel Kempff Mercado National Park](https://whc.unesco.org/uploads/sites/site_967.jpg)
+![Bolivia - Noel Kempff Mercado National Park.png](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Bolivia_-_Noel_Kempff_Mercado_National_Park.png/1280px-Bolivia_-_Noel_Kempff_Mercado_National_Park.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Noel Kempff Mercado National Park · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
+*Bolivia - Noel Kempff Mercado National Park.png · Andrew Z. Colvin · CC BY-SA 4.0*
+
+![Bolivia - Noel Kempff Mercado National Park (forest isolate).png](https://upload.wikimedia.org/wikipedia/commons/5/5d/Bolivia_-_Noel_Kempff_Mercado_National_Park_%28forest_isolate%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+
+*Bolivia - Noel Kempff Mercado National Park (forest isolate).png · Andrew Z. Colvin · CC BY-SA 4.0*
+
+![Chrysocyon brachyurus en Parque Nacional Noel Kempff Mercado, provincia de Velasco, Santa Cruz, Bolivia.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Chrysocyon_brachyurus_en_Parque_Nacional_Noel_Kempff_Mercado%2C_provincia_de_Velasco%2C_Santa_Cruz%2C_Bolivia.jpg/1280px-Chrysocyon_brachyurus_en_Parque_Nacional_Noel_Kempff_Mercado%2C_provincia_de_Velasco%2C_Santa_Cruz%2C_Bolivia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Chrysocyon brachyurus en Parque Nacional Noel Kempff Mercado, provincia de Velasco, Santa Cruz, Bolivia.jpg · (c) Matt Muir, some rights reserved (CC BY) · CC BY 4.0*
+
+![Guarda parque entrada al parque Noel Kempf Mercado.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Guarda_parque_entrada_al_parque_Noel_Kempf_Mercado.jpg/1280px-Guarda_parque_entrada_al_parque_Noel_Kempf_Mercado.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Guarda parque entrada al parque Noel Kempf Mercado.jpg · Javierhurtadovaca · CC BY-SA 4.0*
 
 ## 简介 / Introduction
 
@@ -53,6 +65,12 @@ El Parque Nacional Noel Kempff Mercado es uno de los más grandes (1.523.000 hec
 - ✈ **Cacoal Airport (OAL)** — 311.0 km
 - ✈ **Tangará da Serra Airport (TGQ)** — 369.6 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **16952.7 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

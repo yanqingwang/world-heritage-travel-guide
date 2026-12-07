@@ -14,7 +14,7 @@ year: "2011"
 criteria: "(iii)(v)"
 lat: 5.25
 lon: 37.48306
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:25Z"
 ---
 
 # 孔索文化景观 / Konso Cultural Landscape
@@ -52,7 +52,7 @@ Konso Cultural Landscape is an arid property of stone walled terraces and fortif
 
 **visa_on_arrival** · 90 days
 
-eVisa / Visa on arrival[6] Visa on arrival is obtainable only at Addis Ababa Bole International Airport.[49] e-Visa holders must arrive via Addis Ababa Bole International Airport. e-Visa is available for 30 or 90 days.[50] Visa free for holders of passports for public affairs.[18]
+eVisa / Visa on arrival[6] Visa on arrival is obtainable only at Addis Ababa Bole International Airport.[50] e-Visa holders must arrive via Addis Ababa Bole International Airport. e-Visa is available for 30 or 90 days.[51] Visa free for holders of passports for public affairs.[18]
 
 *签证政策会变化，出行前请核实。*
 

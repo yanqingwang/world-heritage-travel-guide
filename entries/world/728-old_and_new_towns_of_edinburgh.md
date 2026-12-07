@@ -14,7 +14,7 @@ year: "1995"
 criteria: "(ii)(iv)"
 lat: 55.95
 lon: -3.216666667
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:28Z"
 ---
 
 # 爱丁堡的新镇、老镇 / Old and New Towns of Edinburgh

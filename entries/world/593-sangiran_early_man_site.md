@@ -14,7 +14,7 @@ year: "1996"
 criteria: "(iii)(vi)"
 lat: -7.45
 lon: 110.85
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:07Z"
 ---
 
 # 桑义兰早期人类遗址 / Sangiran Early Man Site
@@ -85,7 +85,7 @@ Sangiran adalah situs arkeologi di Jawa, Indonesia. Menurut laporan UNESCO (1995
 
 **visa_on_arrival** · 30 days
 
-e-VOA / Visa on arrival[6][59] nan
+e-VOA / Visa on arrival[6][60] nan
 
 *签证政策会变化，出行前请核实。*
 

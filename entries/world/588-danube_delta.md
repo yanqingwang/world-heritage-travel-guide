@@ -14,7 +14,7 @@ year: "1991"
 criteria: "(vii)(x)"
 lat: 45.2
 lon: 29.5
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:07Z"
 ---
 
 # 多瑙河三角洲 / Danube Delta
@@ -57,7 +57,7 @@ The waters of the Danube, which flow into the Black Sea, form the largest and be
 
 **Delta Dunării**
 
-Delta Dunării, aflată în mare parte în Dobrogea, România și parțial în Ucraina, este a doua ca mărime și cea mai bine conservată dintre deltele europene. Delta Dunării a intrat în patrimoniul mondial al UNESCO în 1991, fiind clasificată ca rezervație a biosferei la nivel național în România și ca parc național în taxonomia internațională a IUCN. Aceasta se suprapune atât siturilor de importanță comunitară Delta Dunării (sit SCI) și Delta Dunării - zona marină, cât și ariilor de protecție specială avifaunistică Beștepe - Mahmudia și Delta Dunării și Complexul Razim - Sinoie. Situl Delta Dunării (începând din 21 mai 1991) este protejat prin Convenția Ramsar (The Ramsar Convention on Wetlands) ca zonă umedă de importanță internațională. Parcul național include rezervațiile naturale: Capul Doloșman, Cetatea Histria, Complexul Vătafu - Lunghuleț, Complexul Sacalin Zătoane, Grindul și Lacul Răducu, Grindul Chituc, Grindul Lupilor, Insula Popina, Lacul Potcoava, Pădurea Caraorman, Pădurea Letea, Roșca - Buhaiova, Corbu-Nuntași - Histria, Lacul Belciug, Lacul Rotundu, Arinișul Erenciuc, Complexul Periteașca - Leahova, Lacul Nebunu, Pădurea Babadag - Codru, Dealul Ghiunghiurmez și Sărăturile Murighiol.
+Delta Dunării, aflată în mare parte în Dobrogea, România și parțial în Ucraina, este a doua ca mărime și cea mai bine conservată dintre deltele europene. Delta Dunării a intrat în patrimoniul mondial al UNESCO în 1991, fiind clasificată ca rezervație a biosferei la nivel național în România și ca parc național în taxonomia internațională a IUCN. Aceasta se suprapune atât siturilor de importanță comunitară Delta Dunării (sit SCI) și Delta Dunării - zona marină, cât și ariilor de protecție specială avifaunistică Beștepe - Mahmudia și Delta Dunării și Complexul Razim - Sinoie. Situl Delta Dunării (începând din 21 mai 1991) este protejat prin Convenția Ramsar (The Ramsar Convention on Wetlands) ca zonă umedă de importanță internațională. Parcul național include rezervațiile naturale: Capul Doloșman, Cetatea Histria, Complexul Vătafu - Lunguleț, Complexul Sacalin Zătoane, Grindul și Lacul Răducu, Grindul Chituc, Grindul Lupilor, Insula Popina, Lacul Potcoava, Pădurea Caraorman, Pădurea Letea, Roșca - Buhaiova, Corbu-Nuntași - Histria, Lacul Belciug, Lacul Rotundu, Arinișul Erenciuc, Complexul Periteașca - Leahova, Lacul Nebunu, Pădurea Babadag - Codru, Dealul Ghiunghiurmez și Sărăturile Murighiol.
 
 ## 交通 / Transport
 

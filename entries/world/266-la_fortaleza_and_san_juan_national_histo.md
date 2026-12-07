@@ -8,13 +8,13 @@ country: "US"
 country_zh: "美国"
 country_en: "United States"
 unesco_id: "266"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "1983"
 criteria: "(vi)"
 lat: 18.46388889
 lon: -66.11916667
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:36Z"
 ---
 
 # 波多黎各的古堡与圣胡安历史遗址 / La Fortaleza and San Juan National Historic Site in Puerto Rico
@@ -48,11 +48,17 @@ Between the 16th and 20th centuries, a series of defensive structures was built 
 - ✈ **José Aponte de la Torre Airport (NRR)** — 56.0 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **13500.2 km**
 
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
+
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_required**
 
-Visa required[6] Chinese citizens who do receive a visa are normally issued "120-month multiple-entry combination B1/B2 visas." However, such B1/B2 visas are limited to "One month single-entry" for Chinese Communist Party members, their spouses and children under 21-year-old.[156] 10-year multiple-entry B visa holde
+Visa required[6] Chinese citizens who do receive a visa are normally issued "120-month multiple-entry combination B1/B2 visas." However, such B1/B2 visas are limited to "One month single-entry" for Chinese Communist Party members, their spouses and children under 21-year-old.[157] 10-year multiple-entry B visa holde
 
 *签证政策会变化，出行前请核实。*
 

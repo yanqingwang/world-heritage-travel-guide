@@ -8,13 +8,13 @@ country: "ET"
 country_zh: "埃塞俄比亚"
 country_en: "Ethiopia"
 unesco_id: "12"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "1980"
 criteria: "(i)(iv)"
 lat: 8.43491667
 lon: 38.61211111
-updated_at: "2026-11-30T13:57:48Z"
+updated_at: "2026-12-07T13:54:09Z"
 ---
 
 # 蒂亚 / Tiya
@@ -27,9 +27,21 @@ updated_at: "2026-11-30T13:57:48Z"
 
 *Tiya vue d'ensemble.JPG · see Wikimedia Commons file page*
 
-![Tiya](https://whc.unesco.org/uploads/sites/site_12.jpg)
+![19-028 26 - Tiya Stele Field.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/19-028_26_-_Tiya_Stele_Field.jpg/1280px-19-028_26_-_Tiya_Stele_Field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Tiya · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
+*19-028 26 - Tiya Stele Field.jpg · Philip Kromer from Austin, TX · CC BY-SA 2.0*
+
+![20-022 20 - Tiya Stele Field.jpg](https://upload.wikimedia.org/wikipedia/commons/b/bb/20-022_20_-_Tiya_Stele_Field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+
+*20-022 20 - Tiya Stele Field.jpg · Philip Kromer from Austin, TX · CC BY-SA 2.0*
+
+![At Tiya World Heritage Site.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/At_Tiya_World_Heritage_Site.jpg/1280px-At_Tiya_World_Heritage_Site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*At Tiya World Heritage Site.jpg · Asfaw Seyoum Biratu · CC BY-SA 4.0*
+
+![Bos taurus DT -ET Tiya- 0204 (1) (21251821264).jpg](https://upload.wikimedia.org/wikipedia/commons/6/68/Bos_taurus_DT_-ET_Tiya-_0204_%281%29_%2821251821264%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+
+*Bos taurus DT -ET Tiya- 0204 (1) (21251821264).jpg · Diego Tirira from Quito, Ecuador · CC BY-SA 2.0*
 
 ## 简介 / Introduction
 
@@ -54,11 +66,17 @@ Tiya is among the most important of the roughly 160 archaeological sites discove
 - ✈ **Jimma Airport (JIM)** — 215.4 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **8329.4 km**
 
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
+
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_on_arrival** · 90 days
 
-eVisa / Visa on arrival[6] Visa on arrival is obtainable only at Addis Ababa Bole International Airport.[49] e-Visa holders must arrive via Addis Ababa Bole International Airport. e-Visa is available for 30 or 90 days.[50] Visa free for holders of passports for public affairs.[18]
+eVisa / Visa on arrival[6] Visa on arrival is obtainable only at Addis Ababa Bole International Airport.[50] e-Visa holders must arrive via Addis Ababa Bole International Airport. e-Visa is available for 30 or 90 days.[51] Visa free for holders of passports for public affairs.[18]
 
 *签证政策会变化，出行前请核实。*
 

@@ -14,7 +14,7 @@ year: "2004"
 criteria: "(ii)(iii)(iv)(v)"
 lat: 29.106111111
 lon: 58.356944444
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:09Z"
 ---
 
 # 巴姆城及其文化景观 / Bam and its Cultural Landscape
@@ -80,7 +80,7 @@ Bam is situated in a desert environment on the southern edge of the Iranian high
 
 **visa_free** · 21 days
 
-Visa not required[6][60] nan
+Visa not required[6][61] nan
 
 *签证政策会变化，出行前请核实。*
 

@@ -14,7 +14,7 @@ year: "2005"
 criteria: "(ii)(iii)(iv)(vi)"
 lat: 51.218294444
 lon: 4.398163888
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:08Z"
 ---
 
 # 帕拉丁莫瑞图斯工场－博物馆建筑群 / Plantin-Moretus House-Workshops-Museum Complex

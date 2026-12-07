@@ -8,13 +8,13 @@ country: "RO"
 country_zh: "罗马尼亚"
 country_en: "Romania"
 unesco_id: "597"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "1993"
 criteria: "(ii)"
 lat: 45.1686
 lon: 24.0069
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:08Z"
 ---
 
 # 霍雷祖修道院 / Hurezi Monastery
@@ -27,9 +27,21 @@ updated_at: "2026-11-30T13:57:51Z"
 
 *Horezu church.jpg · see Wikimedia Commons file page*
 
-![Hurezi Monastery](https://whc.unesco.org/uploads/sites/site_597.jpg)
+![000 025 814 - 23-05-2010 - Manastirea Horezu.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/000_025_814_-_23-05-2010_-_Manastirea_Horezu.jpg/1280px-000_025_814_-_23-05-2010_-_Manastirea_Horezu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Hurezi Monastery · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
+*000 025 814 - 23-05-2010 - Manastirea Horezu.jpg · ViperDex · CC BY-SA 3.0 ro*
+
+![000 025 815 - 23-05-2010 - Manastirea Horezu.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/000_025_815_-_23-05-2010_-_Manastirea_Horezu.jpg/1280px-000_025_815_-_23-05-2010_-_Manastirea_Horezu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*000 025 815 - 23-05-2010 - Manastirea Horezu.jpg · ViperDex · CC BY-SA 3.0 ro*
+
+![000 025 816 - 23-05-2010 - Manastirea Horezu.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/000_025_816_-_23-05-2010_-_Manastirea_Horezu.jpg/1280px-000_025_816_-_23-05-2010_-_Manastirea_Horezu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*000 025 816 - 23-05-2010 - Manastirea Horezu.jpg · ViperDex · CC BY-SA 3.0 ro*
+
+![000 025 828 - 23-05-2010 - Manastirea Horezu.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/000_025_828_-_23-05-2010_-_Manastirea_Horezu.jpg/1280px-000_025_828_-_23-05-2010_-_Manastirea_Horezu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*000 025 828 - 23-05-2010 - Manastirea Horezu.jpg · ViperDex · CC BY-SA 3.0 ro*
 
 ## 简介 / Introduction
 
@@ -53,6 +65,12 @@ Mănăstirea Hurezi (numele istoric și oficial) sau Mănăstirea Horezu (varian
 - ✈ **Craiova International Airport (CRA)** — 95.0 km
 - ✈ **Brașov-Ghimbav International Airport (GHV)** — 132.5 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7117.6 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

@@ -14,7 +14,7 @@ year: "2024"
 criteria: "(iii)(v)"
 lat: 3.813889
 lon: 113.781389
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:56:26Z"
 ---
 
 # 尼亚国家公园洞穴考古遗产 / The Archaeological Heritage of Niah National Park’s Caves Complex
@@ -78,7 +78,7 @@ Gua Niah (Jawi:ڬوا نياه)ialah sebuah gua terletak di pedalaman bandar Mir
 
 **visa_free** · 30 days
 
-Visa not required[6][84] 90 days within any 180-day period.
+Visa not required[6][85] 90 days within any 180-day period.
 
 *签证政策会变化，出行前请核实。*
 

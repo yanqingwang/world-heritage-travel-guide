@@ -3,8 +3,8 @@
  "unesco_id": "769",
  "dataset": "unesco",
  "tier": "full",
- "popularity_rank": 479,
- "popularity_score": 12433,
+ "popularity_rank": 391,
+ "popularity_score": 12106,
  "country": "MN",
  "country_zh": "蒙古国",
  "country_en": "Mongolia",
@@ -141,7 +141,7 @@
   "country_en": "Mongolia",
   "status": "evisa",
   "days": 30,
-  "requirement": "eVisa[6][90]",
+  "requirement": "eVisa[6][91]",
   "notes": "nan"
  },
  "visa_by_country": [
@@ -151,7 +151,7 @@
    "country_en": "Mongolia",
    "status": "evisa",
    "days": 30,
-   "requirement": "eVisa[6][90]",
+   "requirement": "eVisa[6][91]",
    "notes": "nan"
   },
   {
@@ -161,7 +161,7 @@
    "status": "visa_free",
    "days": 30,
    "requirement": "Visa not required",
-   "notes": "Visa-free until 31 December 2027.[118] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies."
+   "notes": "Visa-free until 31 December 2027.[119] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies."
   }
  ],
  "visa_summary": "mixed",
@@ -195,7 +195,7 @@
    "ru",
    "ar"
   ],
-  "wikipedia_editions": 34
+  "wikipedia_editions": 35
  },
  "sources": [
   {
@@ -215,5 +215,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-30T13:57:51Z"
+ "updated_at": "2026-12-07T13:55:36Z"
 }

@@ -14,7 +14,7 @@ year: "2024"
 criteria: "(iii)(iv)"
 lat: 26.943611111
 lon: 94.875
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:35Z"
 ---
 
 # 阿洪姆王朝的土丘墓葬系统（印度） / Moidams – the Mound-Burial System of the Ahom Dynasty
@@ -85,7 +85,7 @@ Set in the foothills of the Patkai Ranges in eastern Assam, the property contain
 
 **visa_required**
 
-Visa required[6] e-Visa is no longer available due to military tension between China and India.[58]
+Visa required[6] e-Visa is no longer available due to military tension between China and India.[59]
 
 *签证政策会变化，出行前请核实。*
 

@@ -1,0 +1,169 @@
+{
+ "hotels": [
+  {
+   "name": "Grandhotel Waldhaus",
+   "name_en": null,
+   "stars": 5,
+   "brand": null,
+   "lat": 46.8265445,
+   "lon": 9.2861183,
+   "distance_km": 10.4,
+   "kind": "star",
+   "source": "OpenStreetMap"
+  },
+  {
+   "name": "Grand Hotel Quellenhof",
+   "name_en": null,
+   "stars": 5,
+   "brand": "Resort Ragaz",
+   "lat": 47.0004508,
+   "lon": 9.5039164,
+   "distance_km": 21.4,
+   "kind": "star",
+   "source": "OpenStreetMap"
+  },
+  {
+   "name": "7132 Hotel",
+   "name_en": null,
+   "stars": 5,
+   "brand": null,
+   "lat": 46.6224284,
+   "lon": 9.1818656,
+   "distance_km": 33.1,
+   "kind": "star",
+   "source": "OpenStreetMap"
+  },
+  {
+   "name": "Arosa Kulm Hotel",
+   "name_en": null,
+   "stars": 5,
+   "brand": null,
+   "lat": 46.7748547,
+   "lon": 9.6650356,
+   "distance_km": 35.3,
+   "kind": "star",
+   "source": "OpenStreetMap"
+  },
+  {
+   "name": "Grandhotel Belvédère",
+   "name_en": null,
+   "stars": 5,
+   "brand": null,
+   "lat": 46.8005341,
+   "lon": 9.8261939,
+   "distance_km": 45.7,
+   "kind": "star",
+   "source": "OpenStreetMap"
+  }
+ ],
+ "hotels_nearby_50km": 591,
+ "stations": [
+  {
+   "name": "Versam-Safien",
+   "name_en": null,
+   "lat": 46.8072915,
+   "lon": 9.3103409,
+   "distance_km": 13.0,
+   "operator": "RhB"
+  },
+  {
+   "name": "Trin",
+   "name_en": null,
+   "lat": 46.8166075,
+   "lon": 9.3593937,
+   "distance_km": 13.9,
+   "operator": "RhB"
+  },
+  {
+   "name": "Valendas-Sagogn",
+   "name_en": null,
+   "lat": 46.7916727,
+   "lon": 9.2754924,
+   "distance_km": 14.0,
+   "operator": "RhB"
+  },
+  {
+   "name": "Castrisch",
+   "name_en": null,
+   "lat": 46.7783921,
+   "lon": 9.2328803,
+   "distance_km": 15.4,
+   "operator": "RhB"
+  },
+  {
+   "name": "Schwanden GL",
+   "name_en": null,
+   "lat": 46.9968537,
+   "lon": 9.0775166,
+   "distance_km": 15.8,
+   "operator": "SBB"
+  },
+  {
+   "name": "Ilanz/Glion",
+   "name_en": null,
+   "lat": 46.7752509,
+   "lon": 9.2076906,
+   "distance_km": 16.1,
+   "operator": "RhB"
+  },
+  {
+   "name": "Reichenau-Tamins",
+   "name_en": null,
+   "lat": 46.8240714,
+   "lon": 9.413344,
+   "distance_km": 16.1,
+   "operator": "RhB"
+  },
+  {
+   "name": "Bonaduz",
+   "name_en": null,
+   "lat": 46.8103405,
+   "lon": 9.3979824,
+   "distance_km": 16.3,
+   "operator": "RhB"
+  }
+ ],
+ "ferry_terminals": [
+  {
+   "name": "Mols (See)",
+   "name_en": null,
+   "lat": 47.1130139,
+   "lon": 9.2781549,
+   "distance_km": 21.9,
+   "operator": "SW"
+  },
+  {
+   "name": "Unterterzen (See)",
+   "name_en": null,
+   "lat": 47.1149212,
+   "lon": 9.2532921,
+   "distance_km": 22.0,
+   "operator": "SW"
+  },
+  {
+   "name": "Murg West (See)",
+   "name_en": null,
+   "lat": 47.1132277,
+   "lon": 9.2112148,
+   "distance_km": 22.1,
+   "operator": "SW"
+  },
+  {
+   "name": "Murg Ost (See)",
+   "name_en": null,
+   "lat": 47.1147715,
+   "lon": 9.2179417,
+   "distance_km": 22.2,
+   "operator": "SW"
+  },
+  {
+   "name": "Mühlehorn (See)",
+   "name_en": null,
+   "lat": 47.118321,
+   "lon": 9.1744264,
+   "distance_km": 23.1,
+   "operator": "SW"
+  }
+ ],
+ "fetched_at": "2026-12-07T13:54:04Z"
+}

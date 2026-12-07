@@ -13,7 +13,7 @@ province_en: "Guangdong"
 city_en: "Qingyuan"
 lat: 25.010584
 lon: 112.330161
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
 # 清远市连州市地下河旅游景区 / Qingyuanshilianzhoushidixiahe Scenic Area
@@ -54,4 +54,5 @@ Lianzhou Underground River is located in Lianzhou City in northwest Guangdong. I
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
+- [Wikipedia](https://zh.wikipedia.org/wiki/连州市各级文物保护单位列表)
 - [OpenStreetMap](https://www.openstreetmap.org/)

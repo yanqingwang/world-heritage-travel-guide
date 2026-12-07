@@ -14,7 +14,7 @@ year: "1999"
 criteria: "(vii)(viii)"
 lat: 19.883333
 lon: -77.633333
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:55:59Z"
 ---
 
 # 格朗玛的德桑巴尔科国家公园 / Desembarco del Granma National Park

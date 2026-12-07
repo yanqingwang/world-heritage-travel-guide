@@ -14,7 +14,7 @@ year: "2003"
 criteria: "(ii)(iii)(iv)(v)"
 lat: -22.211667
 lon: 29.387889
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:56:49Z"
 ---
 
 # 马蓬古布韦文化景观 / Mapungubwe Cultural Landscape
@@ -52,7 +52,7 @@ Mapungubwe is set hard against the northern border of South Africa, joining Zimb
 
 **evisa** · 90 days
 
-Electronic Travel Authorization / eVisa[136] With ETA, Chinese passport holders may enter via O. R. Tambo International Airport or Cape Town Airport for stays up to 90 days. ETA is valid for 1 year, multi-entry, with each stay up to 90 days. ETA issuance is usually within an hour. In addition to ETA, e-Visa is also available.
+Electronic Travel Authorization / eVisa[137] With ETA, Chinese passport holders may enter via O. R. Tambo International Airport or Cape Town Airport for stays up to 90 days. ETA is valid for 1 year, multi-entry, with each stay up to 90 days. ETA issuance is usually within an hour. In addition to ETA, e-Visa is also available.
 
 *签证政策会变化，出行前请核实。*
 

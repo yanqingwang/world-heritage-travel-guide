@@ -8,13 +8,13 @@ country: "OM"
 country_zh: "阿曼"
 country_en: "Oman"
 unesco_id: "1537"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2018"
 criteria: "(ii)(iii)"
 lat: 22.699996
 lon: 59.369896
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:05Z"
 ---
 
 # 卡尔哈特古城 / Ancient City of Qalhat
@@ -27,9 +27,21 @@ updated_at: "2026-11-30T13:57:55Z"
 
 *Qalhat, mausoleo di Bibi Maryam, xiv secolo, 07.jpg · see Wikimedia Commons file page*
 
-![Ancient City of Qalhat](https://whc.unesco.org/uploads/sites/site_1537.jpg)
+![BdfDSC 23488.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/BdfDSC_23488.jpg/1280px-BdfDSC_23488.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Ancient City of Qalhat · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
+*BdfDSC 23488.jpg · Mohammed90m · CC BY-SA 4.0*
+
+![Bibi Maryam Mausoleum 07.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Bibi_Maryam_Mausoleum_07.jpg/1280px-Bibi_Maryam_Mausoleum_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Bibi Maryam Mausoleum 07.jpg · Davide Mauro · CC BY-SA 4.0*
+
+![Gas Terminal, Qalhat (1) (26281531977).jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Gas_Terminal%2C_Qalhat_%281%29_%2826281531977%29.jpg/1280px-Gas_Terminal%2C_Qalhat_%281%29_%2826281531977%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Gas Terminal, Qalhat (1) (26281531977).jpg · Hans Birger Nilsen · CC BY-SA 2.0*
+
+![Gas Terminal, Qalhat (2) (26281531497).jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Gas_Terminal%2C_Qalhat_%282%29_%2826281531497%29.jpg/1280px-Gas_Terminal%2C_Qalhat_%282%29_%2826281531497%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Gas Terminal, Qalhat (2) (26281531497).jpg · Hans Birger Nilsen · CC BY-SA 2.0*
 
 ## 简介 / Introduction
 
@@ -54,11 +66,17 @@ The property, which is located on the east coast of the Sultanate of Oman, inclu
 - ✈ **Suhar International Airport (OHS)** — 336.8 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **5696.4 km**
 
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
+
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_free** · 14 days
 
-Visa not required / eVisa[6][106] Chinese national are also eligible for single / multiple entry e-Visa valid for 30 days.
+Visa not required / eVisa[6][107] Chinese national are also eligible for single / multiple entry e-Visa valid for 30 days.
 
 *签证政策会变化，出行前请核实。*
 

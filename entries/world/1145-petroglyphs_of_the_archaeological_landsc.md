@@ -8,13 +8,13 @@ country: "KZ"
 country_zh: "哈萨克斯坦"
 country_en: "Kazakhstan"
 unesco_id: "1145"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2004"
 criteria: "(iii)"
 lat: 43.803333333
 lon: 75.535
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:03Z"
 ---
 
 # 泰姆格里考古景观岩刻 / Petroglyphs of the Archaeological Landscape of Tanbaly
@@ -26,6 +26,18 @@ updated_at: "2026-11-30T13:57:53Z"
 ![Tanbaly.jpg](https://commons.wikimedia.org/wiki/Special:FilePath/Tanbaly.jpg?width=1280)
 
 *Tanbaly.jpg · see Wikimedia Commons file page*
+
+![Oirat and Tibetan script petroglyphs, Kazakhstan, 2009.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Oirat_and_Tibetan_script_petroglyphs%2C_Kazakhstan%2C_2009.jpg/1280px-Oirat_and_Tibetan_script_petroglyphs%2C_Kazakhstan%2C_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Oirat and Tibetan script petroglyphs, Kazakhstan, 2009.jpg · Alexander Rudik · CC BY-SA 3.0*
+
+![Petroglyphs in Tamgaly, Kazakhstan 01.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Petroglyphs_in_Tamgaly%2C_Kazakhstan_01.jpg/1280px-Petroglyphs_in_Tamgaly%2C_Kazakhstan_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Petroglyphs in Tamgaly, Kazakhstan 01.jpg · Ninaras · CC BY-SA 4.0*
+
+![Tamgaly Petroglyphs Deer and Circle signs.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Tamgaly_Petroglyphs_Deer_and_Circle_signs.jpg/1280px-Tamgaly_Petroglyphs_Deer_and_Circle_signs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Tamgaly Petroglyphs Deer and Circle signs.jpg · Tokatosha · CC BY-SA 4.0*
 
 ![Petroglyphs of the Archaeological Landscape of Tanbaly](https://whc.unesco.org/uploads/sites/site_1145.jpg)
 
@@ -53,6 +65,12 @@ Set around the lush Tanbaly Gorge, amidst the vast, arid Chu-Ili mountains, is a
 - ✈ **Almaty International Airport (ALA)** — 131.3 km
 - ✈ **Issyk-Kul International Airport (IKU)** — 165.1 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **3481.7 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

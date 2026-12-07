@@ -2,8 +2,8 @@
  "id": "wh-1518",
  "unesco_id": "1518",
  "dataset": "unesco",
- "tier": "full",
- "popularity_rank": 75,
+ "tier": "basic",
+ "popularity_rank": 848,
  "popularity_score": 169569,
  "country": "TR",
  "country_zh": "土耳其",
@@ -53,36 +53,36 @@
    "provider": "wikimedia_commons"
   },
   {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Ani_Fallen_minaret_of_Abu%27l_Muamran_3567.jpg/1280px-Ani_Fallen_minaret_of_Abu%27l_Muamran_3567.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "Ani Fallen minaret of Abu'l Muamran 3567.jpg",
-   "author": "Dosseman",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Karahantepe7.jpg/1280px-Karahantepe7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Karahantepe7.jpg",
+   "author": "Vincent Vega",
    "license": "CC BY-SA 4.0",
    "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:Ani_Fallen_minaret_of_Abu%27l_Muamran_3567.jpg"
+   "source": "https://commons.wikimedia.org/wiki/File:Karahantepe7.jpg"
   },
   {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Ani_harabeleri_2023.jpg/1280px-Ani_harabeleri_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "Ani harabeleri 2023.jpg",
-   "author": "Vl1net",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/KarahantepeHumanHead.jpg/1280px-KarahantepeHumanHead.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "KarahantepeHumanHead.jpg",
+   "author": "Vincent Vega",
    "license": "CC BY-SA 4.0",
    "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:Ani_harabeleri_2023.jpg"
+   "source": "https://commons.wikimedia.org/wiki/File:KarahantepeHumanHead.jpg"
   },
   {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Ani_lion.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "title": "Ani lion.png",
-   "author": "Toros Toramanian (d. 1934)",
-   "license": "Public domain",
-   "credit": "Another Genocide After the Genocide , ISBN 978-9939-843-28-5 , 2016, pp. 14-15",
-   "source": "https://commons.wikimedia.org/wiki/File:Ani_lion.png"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Troy_archaeological_site_-_Turkey_%283%29.jpg/1280px-Troy_archaeological_site_-_Turkey_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Troy archaeological site - Turkey (3).jpg",
+   "author": "Radosław Botev",
+   "license": "CC BY 3.0 pl",
+   "credit": "own archive",
+   "source": "https://commons.wikimedia.org/wiki/File:Troy_archaeological_site_-_Turkey_%283%29.jpg"
   },
   {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Ani_xarabal%C4%B1qlar%C4%B1_2022_%2810%29.jpg/1280px-Ani_xarabal%C4%B1qlar%C4%B1_2022_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "Ani xarabalıqları 2022 (10).jpg",
-   "author": "Rəcəb Yaxşı",
-   "license": "CC BY-SA 4.0",
-   "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:Ani_xarabal%C4%B1qlar%C4%B1_2022_%2810%29.jpg"
+   "url": "https://whc.unesco.org/uploads/sites/site_1518.jpg",
+   "title": "Archaeological Site of Ani",
+   "author": "UNESCO World Heritage Centre",
+   "license": "UNESCO / linked thumbnail",
+   "source": "https://whc.unesco.org/en/list/1518",
+   "provider": "unesco"
   }
  ],
  "unesco_url": "https://whc.unesco.org/en/list/1518",
@@ -127,106 +127,9 @@
   "nearest_airport_km": 36.3,
   "distance_beijing_km": 5968.0,
   "ferry_terminals": [],
-  "railway_stations": [
-   {
-    "name": "Անի",
-    "name_en": "Ani",
-    "lat": 40.465267,
-    "lon": 43.6434945,
-    "distance_km": 7.6,
-    "operator": "Հարավկովկասյան երկաթուղի"
-   },
-   {
-    "name": "Աղին",
-    "name_en": "Aghin",
-    "lat": 40.6074302,
-    "lon": 43.7145073,
-    "distance_km": 16.3,
-    "operator": "Հարավկովկասյան երկաթուղի"
-   },
-   {
-    "name": "Արագած",
-    "name_en": "Aragats",
-    "lat": 40.3256282,
-    "lon": 43.6648211,
-    "distance_km": 21.7,
-    "operator": "Հարավկովկասյան երկաթուղի"
-   },
-   {
-    "name": "Akyaka",
-    "name_en": null,
-    "lat": 40.7398464,
-    "lon": 43.6234121,
-    "distance_km": 26.2,
-    "operator": "TCDD Taşımacılık"
-   },
-   {
-    "name": "Բայանդուր",
-    "name_en": "Bayandur",
-    "lat": 40.693976,
-    "lon": 43.7720739,
-    "distance_km": 26.7,
-    "operator": "Հարավկովկասյան երկաթուղի"
-   }
-  ]
+  "railway_stations": []
  },
- "hotels": [
-  {
-   "name": "Թոմուս",
-   "name_en": "Tomu’s Hotel",
-   "stars": 3,
-   "brand": null,
-   "lat": 40.7870021,
-   "lon": 43.8471798,
-   "distance_km": 38.8,
-   "kind": "star",
-   "source": "OpenStreetMap"
-  },
-  {
-   "name": "Գյումրի հյուրանոց",
-   "name_en": "\"Gyumri\" Hotel",
-   "stars": 3,
-   "brand": null,
-   "lat": 40.801058,
-   "lon": 43.8478846,
-   "distance_km": 40.1,
-   "kind": "star",
-   "source": "OpenStreetMap"
-  },
-  {
-   "name": "Cheltikov Hotel",
-   "name_en": null,
-   "stars": 3,
-   "brand": null,
-   "lat": 40.6070261,
-   "lon": 43.0897014,
-   "distance_km": 42.3,
-   "kind": "star",
-   "source": "OpenStreetMap"
-  },
-  {
-   "name": "Radisson Hotel & Spa",
-   "name_en": "Radisson Hotel & Spa",
-   "stars": null,
-   "brand": "Radisson Hotels",
-   "lat": 40.7867371,
-   "lon": 43.8428679,
-   "distance_km": 38.5,
-   "kind": "chain",
-   "source": "OpenStreetMap"
-  },
-  {
-   "name": "Արթիկ",
-   "name_en": "Artik",
-   "stars": null,
-   "brand": null,
-   "lat": 40.6219509,
-   "lon": 43.9699242,
-   "distance_km": 35.9,
-   "kind": "hotel",
-   "source": "OpenStreetMap"
-  }
- ],
+ "hotels": [],
  "visa": {
   "iso2": "TR",
   "country_zh": "土耳其",
@@ -234,7 +137,7 @@
   "status": "visa_free",
   "days": 90,
   "requirement": "Visa not required[6]",
-  "notes": "90 days within any 180-day period.[151]"
+  "notes": "90 days within any 180-day period.[152]"
  },
  "visa_by_country": [
   {
@@ -244,7 +147,7 @@
    "status": "visa_free",
    "days": 90,
    "requirement": "Visa not required[6]",
-   "notes": "90 days within any 180-day period.[151]"
+   "notes": "90 days within any 180-day period.[152]"
   }
  ],
  "visa_summary": "visa_free",
@@ -297,5 +200,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-30T13:57:55Z"
+ "updated_at": "2026-12-07T13:58:00Z"
 }

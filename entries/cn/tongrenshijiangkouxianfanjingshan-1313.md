@@ -13,7 +13,7 @@ province_en: "Guizhou"
 city_en: "Tongren Prefecture"
 lat: 27.846663
 lon: 108.780961
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
 # 铜仁市江口县梵净山旅游区 / Fanjingshan

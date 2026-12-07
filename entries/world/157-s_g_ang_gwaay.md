@@ -8,13 +8,13 @@ country: "CA"
 country_zh: "加拿大"
 country_en: "Canada"
 unesco_id: "157"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "1981"
 criteria: "(iii)"
 lat: 52.098888888
 lon: -131.2175
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:24Z"
 ---
 
 # 安东尼岛 / S G ang Gwaay
@@ -53,6 +53,12 @@ Le village de Ninstints (Nans Dins) est situé sur une petite île sur la côte 
 - ✈ **Bella Bella (Campbell Island) Airport (ZEL)** — 209.1 km
 - ✈ **Masset Airport (ZMT)** — 222.9 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7747.1 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

@@ -14,7 +14,7 @@ year: "2026"
 criteria: "(iv)"
 lat: 41.3086
 lon: 69.2417
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:53Z"
 ---
 
 # 塔什干现代主义建筑：中亚的现代性和传统 / Tashkent Modernist Architecture. Modernity and Tradition in Central Asia
@@ -39,7 +39,7 @@ updated_at: "2026-11-30T13:57:56Z"
 
 ### English
 
-The property embodies a representative ensemble of ten modernist buildings and urban complexes constructed between the 1960s and early 1990s, a formative period in the reconstruction and transformation of Tashkent following the 1966 earthquake. The series includes museums, exhibition halls, residential ensembles, cultural institutions, and scientific or infrastructural facilities, reflecting the broad functional spectrum of late‑Soviet architectural production. Nine out of ten component parts are situated along the newly planned urban axes of the reconstructed city centre, as defined in successive masterplans that reshaped Tashkent into a modern socialist metropolis. Together, they articulate the city’s principal public spaces and demonstrate the integration of modernist planning principles with local climatic, seismic, and cultural conditions. Collectively, the serial property illustrates a distinct phase of architectural modernism characterised by industrialised construction, seismic‑resilient engineering, and the adaptation of standardised systems to regional materials, traditions, and environmental constraints.
+The property embodies a representative ensemble of ten modernist buildings and urban complexes constructed between the 1960s and early 1990s, a formative period in the reconstruction and transformation of Tashkent following the 1966 earthquake. The series includes museums, exhibition halls, residential ensembles, cultural institutions, and scientific or infrastructural facilities, reflecting the broad functional spectrum of late‑Soviet architectural production. Nine out of ten component parts are situated along the main urban axes of the reconstructed city centre, as defined in successive masterplans that reshaped Tashkent into a modern socialist metropolis. Together, they articulate the city’s principal public spaces and demonstrate the integration of modernist planning principles with local climatic, seismic, and cultural conditions. Collectively, the serial property illustrates a distinct phase of architectural modernism characterised by industrialised construction, seismic‑resilient engineering, and the adaptation of standardised systems to regional materials, traditions, and environmental constraints.
 
 ## 交通 / Transport
 

@@ -14,7 +14,7 @@ year: "2006"
 criteria: "(vi)"
 lat: -20.158611
 lon: 57.503056
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:11Z"
 ---
 
 # 阿普拉瓦西•加特地区 / Aapravasi Ghat

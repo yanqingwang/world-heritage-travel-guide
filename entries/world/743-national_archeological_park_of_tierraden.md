@@ -8,13 +8,13 @@ country: "CO"
 country_zh: "哥伦比亚"
 country_en: "Colombia"
 unesco_id: "743"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "1995"
 criteria: "(iii)"
 lat: 2.583
 lon: -76.033
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:32Z"
 ---
 
 # 铁拉登特罗国家考古公园 / National Archeological Park of Tierradentro
@@ -54,11 +54,17 @@ Este parque agrupa estatuas monumentales prehispí¡nicas de personajes humanos 
 - ✈ **Alfonso Bonilla Aragon International Airport (CLO)** — 113.5 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **15098.3 km**
 
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
+
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_required**
 
-Online Visa[6][40] National visa may be substituted with a visa or residence permit issued by a Schengen Area member state or the United States which is valid for a minimum of 180 days from the arrival date.[41]
+Online Visa[6][41] National visa may be substituted with a visa or residence permit issued by a Schengen Area member state or the United States which is valid for a minimum of 180 days from the arrival date.[42]
 
 *签证政策会变化，出行前请核实。*
 

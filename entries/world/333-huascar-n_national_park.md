@@ -14,7 +14,7 @@ year: "1985"
 criteria: "(vii)(viii)"
 lat: -9.4
 lon: -77.4
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:54:47Z"
 ---
 
 # 瓦斯卡兰国家公园 / Huascarán National Park
@@ -80,7 +80,7 @@ En la Cordillera Blanca, la cadena montañosa tropical más alta del mundo, se a
 
 **visa_required**
 
-Visa required[6] Nationals of China who have a valid US, Canada, Australia, Schengen Area, or UK visa or permanent resident permit can stay a visa-free up to 180 days for tourist or business purposes. The visa must be valid for a minimum of 6 months from the arrival date.[112][113]
+Visa required[6] Nationals of China who have a valid US, Canada, Australia, Schengen Area, or UK visa or permanent resident permit can stay a visa-free up to 180 days for tourist or business purposes. The visa must be valid for a minimum of 6 months from the arrival date.[113][114]
 
 *签证政策会变化，出行前请核实。*
 

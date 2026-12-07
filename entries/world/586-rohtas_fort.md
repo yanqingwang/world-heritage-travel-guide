@@ -14,7 +14,7 @@ year: "1997"
 criteria: "(ii)(iv)"
 lat: 32.965277777
 lon: 73.576416666
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:07Z"
 ---
 
 # 罗赫达斯要塞 / Rohtas Fort
@@ -87,7 +87,7 @@ Following his defeat of the Mughal emperor Humayun in 1541, Sher Shah Suri built
 
 **evisa** · 90 days
 
-Free eVisa[107][108] Online Visa eligible.[109] Issued in 7-10 business days.
+Free eVisa[108][109] Online Visa eligible.[110] Issued in 7-10 business days.
 
 *签证政策会变化，出行前请核实。*
 

@@ -13,7 +13,7 @@ province_en: "Henan"
 city_en: "Xinxiang"
 lat: 35.449525
 lon: 113.518278
-updated_at: "2026-11-30T13:57:46Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
 # 新乡市宝泉旅游区 / Baoquan Tourist Area
@@ -53,7 +53,7 @@ The Baoquan Grand Canyon, with its water crown Taihang, high gorges, flat lakes,
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh
+- 可用语言 / Available: zh, en, ja, ko
 
 ## 来源 / Sources
 

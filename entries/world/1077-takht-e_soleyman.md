@@ -14,7 +14,7 @@ year: "2003"
 criteria: "(i)(ii)(iii)(iv)(vi)"
 lat: 36.604722222
 lon: 47.234166666
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:56:39Z"
 ---
 
 # 塔赫特苏莱曼 / Takht-e Soleyman
@@ -78,7 +78,7 @@ The archaeological site of Takht-e Soleyman, in north-western Iran, is situated 
 
 **visa_free** · 21 days
 
-Visa not required[6][60] nan
+Visa not required[6][61] nan
 
 *签证政策会变化，出行前请核实。*
 

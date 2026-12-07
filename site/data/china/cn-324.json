@@ -10,8 +10,8 @@
  "city_zh": "喀什地区",
  "city_en": "Kashgar Prefecture",
  "name_zh": "喀什地区帕米尔旅游区",
- "name_en": "Pamieryanzicai Tourist Area",
- "name_en_source": "pinyin",
+ "name_en": "Pamiris",
+ "name_en_source": "wikipedia",
  "slug": "kashidiqupamier-324",
  "lat": 37.787016,
  "lon": 75.230587,
@@ -26,8 +26,8 @@
  "admission_source": "",
  "admission_checked_at": "2026-11-19",
  "intro_zh": "喀什地区帕米尔旅游区总面积3.1平方公里，由石头城景区、金草滩，塔吉克民俗村、综合服务中心、旅游购物中心五大区域组成，是古代丝绸之路南道、中道通往西亚、南亚及欧洲的必经之地。2014年被国家旅游局授予全国“国际高原风情旅游目的地”的称号。",
- "intro_en": "The Pamir Tourist Area in Kashgar Prefecture has a total area of ​​3.1 square kilometers and consists of five major areas: Stone City Scenic Area, Golden Grass Beach, Tajik Folk Village, Comprehensive Service Center, and Tourist Shopping Center. It is the only place that the ancient Silk Road's southern and middle routes lead to West Asia, South Asia and Europe. In 2014, it was awarded the title of National \"International Plateau Style Tourism Destination\" by the National Tourism Administration.",
- "intro_en_source": "machine_translation",
+ "intro_en": "The Pamiris, also known as Badakhshanis are an Eastern Iranian ethnic group, native to Central Asia, living primarily in Tajikistan (Gorno-Badakhshan), Afghanistan (Badakhshan), Siachen, Pakistan (Gilgit-Baltistan, Chitral) and China (Taxkorgan Tajik Autonomous County). They speak a variety of different languages, amongst which languages of the Eastern Iranian Pamir language group stand out. The languages of the Shughni-Rushani group, alongside Wakhi, are the most widely spoken Pamiri languages.",
+ "intro_en_source": "wikipedia",
  "images": [],
  "web": "http://www.pmrjq.com/",
  "booking": "http://www.pmrjq.com/",
@@ -135,6 +135,7 @@
   "ja": true,
   "ko": true,
   "source": [
+   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -164,12 +165,12 @@
   },
   {
    "name": "Wikipedia",
-   "url": "https://zh.wikipedia.org/wiki/帕米尔眼子菜"
+   "url": "https://zh.wikipedia.org/wiki/帕米尔人"
   },
   {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-11-30T13:57:47Z"
+ "updated_at": "2026-12-07T13:54:08Z"
 }

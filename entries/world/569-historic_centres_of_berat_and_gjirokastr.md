@@ -8,13 +8,13 @@ country: "AL"
 country_zh: "阿尔巴尼亚"
 country_en: "Albania"
 unesco_id: "569"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "2005"
 criteria: "(iii)(iv)"
 lat: 40.07416667
 lon: 20.14083333
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:05Z"
 ---
 
 # 吉诺卡斯特和培拉特历史中心 / Historic Centres of Berat and Gjirokastra
@@ -64,21 +64,7 @@ Qendrat historike të Beratit dhe Gjirokastrës në qytetet e Beratit dhe Gjirok
 - ✈ **Corfu Ioannis Kapodistrias International Airport (CFU)** — 56.1 km
 - ✈ **Ioannina King Pyrrhus National Airport (IOA)** — 71.7 km
 - ✈ **Kastoria National Airport Aristotle (KSO)** — 105.3 km
-- ⛴ **Terminali** — 25.4 km
-- ⛴ **Butrint Cable Ferry** — 38.2 km
-- ⛴ **Σιδάρι** — 48.3 km
-- ⛴ **Ipsos** — 49.4 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7784.3 km**
-
-## 附近酒店 / Nearby hotels
-
-- **The Queen’s Lion - Premium Hotel** — 26.0 km — star — 5★ · Hotel Resort
-- **Miamar Hotel** — 35.4 km — star — 5★
-- **Restia Suites** — 40.0 km — star — 5★
-- **Gelina Village Hotel & Resort** — 41.0 km — star — 5★
-- **Elysium Hotel** — 44.2 km — star — 5★
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

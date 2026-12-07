@@ -14,7 +14,7 @@ year: "2019"
 criteria: "(ii)(v)"
 lat: 41.191944444
 lon: 47.170555555
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:05Z"
 ---
 
 # 舍基历史中心及汗王宫殿 / Historic Centre of Sheki with the Khan’s Palace
@@ -57,7 +57,7 @@ The historic city of Sheki is located at the foot of the Greater Caucasus Mounta
 
 **Şəki**
 
-Şəki — Azərbaycan Respublikasında şəhər, Şəki rayonunun inzibati mərkəzi. 4 yanvar 1963-cü ildən respublika tabeli şəhərdir. 1846-cı ildən 1968-ci ilə qədər "Nuxa" adlandırılmışdır. Şəki rayonunun inzibati mərkəzidir. Sovet zamanında respublika tebeliyində olan şəhər statusuna malik idi. Hazırda da Şəki rayonu tərkibində deyil, birbaşa respublika tabeliyindədir. Amma Şəki şəhər icra hakimiyyəti başçısının səlahiyyətləri həm də Şəki rayonuna şamildir. Şəki şəhəri respublikanın şimal-qərbində, Kiş çayının sol sahilində, dəniz səviyyəsindən 700 metr yüksəklikdə, paytaxt Bakı şəhərindən 370 km aralıda, Böyük Qafqaz sıra dağlarının cənub ətəklərində, mərkəzi regionlardan uzaqda – təcrid olunmuş bir məkanda yerləşir. Şəhəri əhatə edən təbiət, meşələrlə örtülmüş dağlar öz gözəlliyi ilə insanı valeh edir. Xan yaylağının sıldırım yollarıyla şimal tərəfdən şəhərə yaxınlaşacaq olursaq qarşımıza nəticəsində iki yarğanın əmələ gəldiyi iki böyük uçuruma — Çaqqaldar və Ottal uçurumlarına rast gələrik. Şəki şəhərinin qəribə quruluşu vardır. Şərqdən Qərbə axan Qurcanaçay çayı şəhəri iki hissəyə, daha yüksəkdə yerləşən Cənub, digəri isə vadidə yerləşən Şimal hissələrinə bölür.
+Şəki — Azərbaycan Respublikasında Şəki şəhər ərazi vahidi. Şəki rayonunun inzibati mərkəzi. 4 yanvar 1963-cü ildən respublika tabeli şəhərdir. 1846-cı ildən 1968-ci ilə qədər "Nuxa" adlandırılmışdır. Şəki rayonunun inzibati mərkəzidir. Sovet zamanında respublika tebeliyində olan şəhər statusuna malik idi. Hazırda da Şəki rayonu tərkibində deyil, birbaşa respublika tabeliyindədir. Amma Şəki şəhər icra hakimiyyəti başçısının səlahiyyətləri həm də Şəki rayonuna şamildir. Şəki şəhəri respublikanın şimal–qərbində, Kiş çayının sol sahilində, dəniz səviyyəsindən 700 metr yüksəklikdə, paytaxt Bakı şəhərindən 370 km aralıda, Böyük Qafqaz sıra dağlarının cənub ətəklərində, mərkəzi regionlardan uzaqda — təcrid olunmuş bir məkanda yerləşir. Şəhəri əhatə edən təbiət, meşələrlə örtülmüş dağlar öz gözəlliyi ilə insanı valeh edir. Xan yaylağının sıldırım yollarıyla şimal tərəfdən şəhərə yaxınlaşacaq olursaq qarşımıza nəticəsində iki yarğanın əmələ gəldiyi iki böyük uçuruma — Çaqqaldar və Ottal uçurumlarına rast gələrik. Şəki şəhərinin qəribə quruluşu vardır. Şərqdən Qərbə axan Qurcanaçay çayı şəhəri iki hissəyə, daha yüksəkdə yerləşən Cənub, digəri isə vadidə yerləşən Şimal hissələrinə bölür.
 
 ## 交通 / Transport
 

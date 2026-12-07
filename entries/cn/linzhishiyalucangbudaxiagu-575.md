@@ -2,7 +2,7 @@
 id: "cn-575"
 dataset: "china_5a"
 name_zh: "林芝市雅鲁藏布大峡谷景区"
-name_en: "Yarlung Tsangpo Grand Canyon"
+name_en: "Linzhishiyalucangbudaxiagu Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Tibet"
 city_en: "Linzhi Prefecture"
 lat: 29.619023
 lon: 94.944433
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
-# 林芝市雅鲁藏布大峡谷景区 / Yarlung Tsangpo Grand Canyon
+# 林芝市雅鲁藏布大峡谷景区 / Linzhishiyalucangbudaxiagu Scenic Area
 
 > 西藏自治区 · 林芝地区 · 古镇村落
 
@@ -28,7 +28,9 @@ updated_at: "2026-11-30T13:57:47Z"
 
 ### English
 
-The Yarlung Tsangpo Grand Canyon, also known as the Yarlung Zangbo Grand Canyon, the Tsangpo Canyon, the Brahmaputra Canyon or the Tsangpo Gorge (simplified Chinese: 雅鲁藏布大峡谷; traditional Chinese: 雅魯藏布大峽谷; pinyin: Yǎlǔzàngbù Dàxiágǔ), is a canyon along the Yarlung Tsangpo River in Tibet Autonomous Region, China. It is the deepest canyon in the world, and at 504.6 kilometres (313.5 mi) is slightly longer than the Grand Canyon in the United States, making it one of the world's largest. The Yarlung Tsangpo (Tibetan name for the upper course of the Brahmaputra) originates near Mount Kailash and runs east for about 1,700 kilometres (1,100 mi), draining a northern section of the Himalayas before it enters the gorge just downstream of Pei, Tibet, near the settlement of Zhibe. The canyon has a length of about 240 kilometres (150 mi) as the gorge bends around Mount Namcha Barwa (7,782 metres or 25,531 feet) and cuts its way through the eastern Himalayas. Its waters drop from about 2,900 metres (9,500 ft) near Pei to about 1,500 metres (4,900 ft) at the end of the Upper Gorge where the Po Tsangpo River enters. The river continues through the Lower Gorge to the Indian border at an elevation of
+The scenic area has tourist attractions such as the Yarlung Zangbo Grand Canyon, Namjagbarwa Peak, thousand-year-old mulberry trees, the Grand Canyon Waterfront Platform, the Zhibai Village at the foot of the west wall of Namjagbarwa, and the Zhibai Big Bend. It has the ultimate beauty of the plateau, and the famous Medog Hiking Route is scattered in the canyon with resources such as the original villages of the Gongbu Tibetans and the minority Loba and Monba ethnic groups. It is a national 5A-level scenic spot that integrates nature, religion, and history for thousands of years.
+
+*English introduction: machine translation.*
 
 ## 交通 / Transport
 
@@ -51,10 +53,9 @@ The Yarlung Tsangpo Grand Canyon, also known as the Yarlung Zangbo Grand Canyon,
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh, en, ja
+- 可用语言 / Available: zh
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/雅鲁藏布大峡谷)
 - [OpenStreetMap](https://www.openstreetmap.org/)

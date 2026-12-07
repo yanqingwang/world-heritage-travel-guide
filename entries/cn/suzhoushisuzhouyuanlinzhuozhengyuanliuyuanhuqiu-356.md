@@ -2,7 +2,7 @@
 id: "cn-356"
 dataset: "china_5a"
 name_zh: "苏州市苏州园林（拙政园-留园-虎丘）"
-name_en: "Suzhoushisuzhouyuanlin（zhuozhengyuan-liuyuan-huqiu）"
+name_en: "Tiger Hill, Suzhou"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Jiangsu"
 city_en: "Suzhou"
 lat: 31.330209
 lon: 120.635512
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:08Z"
 ---
 
-# 苏州市苏州园林（拙政园-留园-虎丘） / Suzhoushisuzhouyuanlin（zhuozhengyuan-liuyuan-huqiu）
+# 苏州市苏州园林（拙政园-留园-虎丘） / Tiger Hill, Suzhou
 
 > 江苏省 · 苏州市 · 皇家园林
 
@@ -28,9 +28,7 @@ updated_at: "2026-11-30T13:57:47Z"
 
 ### English
 
-The Humble Administrator's Garden is a representative work of Jiangnan classical gardens. The garden is divided into three parts: east, middle and west, each with its own characteristics. Huqiu Mountain Scenic Area has a long history of more than 2,500 years and is known as "the first scenic spot in Wuzhong" and "the first mountain in Wuzhong". The Lingering Garden is one of the four famous gardens in China and is famous for its exquisite architectural art.
-
-*English introduction: machine translation.*
+Tiger Hill or Huqiu (Chinese: 虎丘; pinyin: Hǔ Qiū; Suzhou Wu: Hou chieu, Wu Chinese pronunciation: [hou tɕʰʏ]) is a hill in Suzhou, China. It is a tourist destination that is known for its natural environment and historic sites. The hill's name is said to come from the fact it looks like a crouching tiger. Another legend states that a white tiger appeared on the hill to guard it following the burial of King Helü. The hill is also sometimes referred to in parallel with Shizishan (Chinese: 狮子山; pinyin: Shīzǐshān), another mountain in Suzhou which resembles a sitting lion.
 
 ## 交通 / Transport
 
@@ -56,9 +54,10 @@ The Humble Administrator's Garden is a representative work of Jiangnan classical
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh
+- 可用语言 / Available: zh, en, ko
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
+- [Wikipedia](https://zh.wikipedia.org/wiki/虎丘)
 - [OpenStreetMap](https://www.openstreetmap.org/)

@@ -14,7 +14,7 @@ year: "1983"
 criteria: "(i)"
 lat: 27.175
 lon: 78.041944444
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:32Z"
 ---
 
 # 泰姬陵 / Taj Mahal
@@ -47,7 +47,7 @@ updated_at: "2026-11-30T13:57:49Z"
 
 ### 中文
 
-泰姬陵是一座由白色大理石建成的巨大陵墓清真寺，是莫卧儿皇帝沙贾汗(Shah Jahan)为纪念他心爱的妃子于1631年至1648年在阿格拉修建的。泰姬陵是印度穆斯林艺术的瑰宝奇葩，是世界遗产中令世人赞叹的经典杰作之一。
+泰姬陵是一座由白色大理石建成的巨大陵墓清真寺，是莫卧儿皇帝沙贾汗（Shah Jahan）为纪念他心爱的妃子于1631年至1648年在阿格拉修建的。泰姬陵是印度伊斯兰艺术和莫卧儿艺术的瑰宝，也是世界遗产中最令人赞叹的经典杰作之一。
 
 ### English
 
@@ -85,7 +85,7 @@ An immense mausoleum of white marble, built in Agra between 1631 and 1648 by ord
 
 **visa_required**
 
-Visa required[6] e-Visa is no longer available due to military tension between China and India.[58]
+Visa required[6] e-Visa is no longer available due to military tension between China and India.[59]
 
 *签证政策会变化，出行前请核实。*
 

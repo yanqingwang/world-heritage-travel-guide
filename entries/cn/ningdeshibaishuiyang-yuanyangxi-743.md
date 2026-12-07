@@ -13,7 +13,7 @@ province_en: "Fujian"
 city_en: "Ningde"
 lat: 27.058977
 lon: 119.118059
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
 # 宁德市（白水洋•鸳鸯溪）旅游景区 / Baishuiyang Scenic Area

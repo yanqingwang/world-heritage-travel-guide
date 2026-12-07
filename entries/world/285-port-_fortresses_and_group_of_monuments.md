@@ -14,7 +14,7 @@ year: "1984"
 criteria: "(iv)(vi)"
 lat: 10.41666667
 lon: -75.53333333
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:38Z"
 ---
 
 # 卡塔赫纳港口、要塞和古迹群 / Port, Fortresses and Group of Monuments, Cartagena
@@ -58,7 +58,7 @@ Resguardado en una bahía del mar Caribe, el puerto de Cartagena posee el conjun
 
 **visa_required**
 
-Online Visa[6][40] National visa may be substituted with a visa or residence permit issued by a Schengen Area member state or the United States which is valid for a minimum of 180 days from the arrival date.[41]
+Online Visa[6][41] National visa may be substituted with a visa or residence permit issued by a Schengen Area member state or the United States which is valid for a minimum of 180 days from the arrival date.[42]
 
 *签证政策会变化，出行前请核实。*
 

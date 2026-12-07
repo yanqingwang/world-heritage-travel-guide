@@ -14,7 +14,7 @@ year: "2008"
 criteria: "(i)"
 lat: 14.390555555
 lon: 104.680277777
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:10Z"
 ---
 
 # 柏威夏寺 / Temple of Preah Vihear
@@ -74,7 +74,7 @@ Situated on the edge of a plateau that dominates the plain of Cambodia, the Temp
 
 **visa_on_arrival** · 30 days
 
-Online Visa / Visa on arrival[6][35] Visas valid for 30 days can be obtained on arrival or online.
+Online Visa / Visa on arrival[6][36] Visas valid for 30 days can be obtained on arrival or online.
 
 *签证政策会变化，出行前请核实。*
 

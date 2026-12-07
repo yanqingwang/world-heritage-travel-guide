@@ -13,7 +13,7 @@ province_en: "Inner Mongolia"
 city_en: "Hulunbuir"
 lat: 49.467238
 lon: 119.716673
-updated_at: "2026-11-30T13:57:46Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
 # 呼伦贝尔市呼伦贝尔大草原·莫尔格勒河景区 / Hulunbeiershihulunbeierdacaoyuan·moergeleihe Scenic Area

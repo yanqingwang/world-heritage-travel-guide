@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(ii)(iv)"
 lat: 46.485
 lon: 30.741
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:35Z"
 ---
 
 # 敖德萨历史中心 / The Historic Centre of Odesa
@@ -86,7 +86,7 @@ The Historic Center of Odesa, part of the Black Sea port city developed on the s
 
 **evisa** · 30 days
 
-eVisa[6] Ukraine resumed its eVisa service in February 2025.[154]
+eVisa[6] Ukraine resumed its eVisa service in February 2025.[155]
 
 *签证政策会变化，出行前请核实。*
 

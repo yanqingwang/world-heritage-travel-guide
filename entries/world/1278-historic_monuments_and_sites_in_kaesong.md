@@ -14,7 +14,7 @@ year: "2013"
 criteria: "(ii)(iii)"
 lat: 37.981666666
 lon: 126.508055555
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:22Z"
 ---
 
 # 开城历史古迹 / Historic Monuments and Sites in Kaesong
@@ -86,7 +86,7 @@ Situated in Kaesong city, in the south of the country, the site consists of 12 s
 
 **visa_required**
 
-Visa required[6] Chinese tourists may visit Tongnim County without a visa for 2 days.[71] They may also visit Sinuiju for a day trip without a visa.[72] Holders of passports for public affairs do not require a visa.[18]
+Visa required[6] Chinese tourists may visit Tongnim County without a visa for 2 days.[72] They may also visit Sinuiju for a day trip without a visa.[73] Holders of passports for public affairs do not require a visa.[18]
 
 *签证政策会变化，出行前请核实。*
 

@@ -2,9 +2,9 @@
  "id": "wh-613",
  "unesco_id": "613",
  "dataset": "unesco",
- "tier": "basic",
- "popularity_rank": 651,
- "popularity_score": 6032,
+ "tier": "full",
+ "popularity_rank": 551,
+ "popularity_score": 5454,
  "country": "NI",
  "country_zh": "尼加拉瓜",
  "country_en": "Nicaragua",
@@ -53,12 +53,36 @@
    "provider": "wikimedia_commons"
   },
   {
-   "url": "https://whc.unesco.org/uploads/sites/site_613.jpg",
-   "title": "Ruins of León Viejo",
-   "author": "UNESCO World Heritage Centre",
-   "license": "UNESCO / linked thumbnail",
-   "source": "https://whc.unesco.org/en/list/613",
-   "provider": "unesco"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Cordoba_2500.jpg/1280px-Cordoba_2500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Cordoba 2500.jpg",
+   "author": "Nolabob",
+   "license": "CC BY-SA 4.0",
+   "credit": "Own work",
+   "source": "https://commons.wikimedia.org/wiki/File:Cordoba_2500.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Leon_Viejo_-_panoramio.jpg/1280px-Leon_Viejo_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Leon Viejo - panoramio.jpg",
+   "author": "pr47",
+   "license": "CC BY-SA 3.0",
+   "credit": "https://web.archive.org/web/20161102081825/http://www.panoramio.com/photo/127275500",
+   "source": "https://commons.wikimedia.org/wiki/File:Leon_Viejo_-_panoramio.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/NI_Leon_Viejo_0411_001_%2817072460929%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "NI Leon Viejo 0411 001 (17072460929).jpg",
+   "author": "Diego Tirira from Quito, Ecuador",
+   "license": "CC BY-SA 2.0",
+   "credit": "NI Leon Viejo 0411 001",
+   "source": "https://commons.wikimedia.org/wiki/File:NI_Leon_Viejo_0411_001_%2817072460929%29.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/NI_Leon_Viejo_0411_006_%2817232695176%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "NI Leon Viejo 0411 006 (17232695176).jpg",
+   "author": "Diego Tirira from Quito, Ecuador",
+   "license": "CC BY-SA 2.0",
+   "credit": "NI Leon Viejo 0411 006",
+   "source": "https://commons.wikimedia.org/wiki/File:NI_Leon_Viejo_0411_006_%2817232695176%29.jpg"
   }
  ],
  "unesco_url": "https://whc.unesco.org/en/list/613",
@@ -177,5 +201,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-30T13:57:51Z"
+ "updated_at": "2026-12-07T13:55:09Z"
 }

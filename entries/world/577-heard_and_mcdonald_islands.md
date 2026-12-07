@@ -14,7 +14,7 @@ year: "1997"
 criteria: "(viii)(ix)"
 lat: -53.078333333
 lon: 73.5075
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:05Z"
 ---
 
 # 赫德岛和麦克唐纳群岛 / Heard and McDonald Islands

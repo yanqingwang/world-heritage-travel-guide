@@ -14,7 +14,7 @@ year: "1981"
 criteria: "(x)"
 lat: 13.074166666
 lon: -12.722222222
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:21Z"
 ---
 
 # 尼奥科罗-科巴国家公园 / Niokolo-Koba National Park
@@ -76,7 +76,7 @@ Situées dans une zone bien irriguée, le long des rives de la Gambie, les forê
 
 **visa_free** · 90 days
 
-Visa not required[6] Visa not required for less than 3 months stay Chinese ordinary passport holders.[127] Holders of passports for public affairs do not require a visa for 30 days.[18]
+Visa not required[6] Visa not required for less than 3 months stay Chinese ordinary passport holders.[128] Holders of passports for public affairs do not require a visa for 30 days.[18]
 
 *签证政策会变化，出行前请核实。*
 

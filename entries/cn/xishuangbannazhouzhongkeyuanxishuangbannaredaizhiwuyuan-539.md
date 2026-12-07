@@ -2,7 +2,7 @@
 id: "cn-539"
 dataset: "china_5a"
 name_zh: "西双版纳州中科院西双版纳热带植物园"
-name_en: "Xishuangbannazhouzhongkeyuanxishuangbannaredaizhiwuyuan"
+name_en: "Xishuangbanna Tropical Botanical Garden"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Yunnan"
 city_en: "Xishuangbanna Dai Autonomous Prefecture"
 lat: 21.931604
 lon: 101.262951
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:08Z"
 ---
 
-# 西双版纳州中科院西双版纳热带植物园 / Xishuangbannazhouzhongkeyuanxishuangbannaredaizhiwuyuan
+# 西双版纳州中科院西双版纳热带植物园 / Xishuangbanna Tropical Botanical Garden
 
 > 云南省 · 西双版纳傣族自治州 · 主题乐园
 
@@ -28,9 +28,7 @@ updated_at: "2026-11-30T13:57:47Z"
 
 ### English
 
-The Xishuangbanna Tropical Botanical Garden of the Chinese Academy of Sciences is the largest botanical garden in China with a rich collection of species and many specialized botanical gardens. It is also a comprehensive research institution and scenic spot that integrates scientific research, species conservation and popular science education. In 2017, it was selected as one of the “First Batch of China’s Top Ten Science and Technology Tourism Bases” by the National Tourism Administration and the Chinese Academy of Sciences.
-
-*English introduction: machine translation.*
+Xishuangbanna Tropical Botanical Garden (XTBG), of the Chinese Academy of Sciences (CAS), founded in 1959, is located in Mengla County, Xishuangbanna at 21º55' N, 101º15'E, covering an area of 1125 ha. Over 13,000 species of tropical plants are preserved in its 35 living collections, including over 301 families and 2110 genera.
 
 ## 交通 / Transport
 
@@ -52,9 +50,10 @@ The Xishuangbanna Tropical Botanical Garden of the Chinese Academy of Sciences i
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh
+- 可用语言 / Available: zh, en
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
+- [Wikipedia](https://zh.wikipedia.org/wiki/中国科学院西双版纳热带植物园)
 - [OpenStreetMap](https://www.openstreetmap.org/)

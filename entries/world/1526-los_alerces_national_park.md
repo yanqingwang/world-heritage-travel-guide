@@ -8,13 +8,13 @@ country: "AR"
 country_zh: "阿根廷"
 country_en: "Argentina"
 unesco_id: "1526"
-tier: "basic"
+tier: "full"
 category: "Natural"
 year: "2017"
 criteria: "(vii)(x)"
 lat: -42.8075
 lon: -71.89888889
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:01Z"
 ---
 
 # 洛斯阿莱尔塞斯国家公园 / Los Alerces National Park
@@ -27,9 +27,21 @@ updated_at: "2026-11-30T13:57:55Z"
 
 *Cerro y glaciar Torrecillas - Lago Menéndez - Parque Nacional Los Alerces - Chubut - Argentina - panoramio.jpg · see Wikimedia Commons file page*
 
-![Los Alerces National Park](https://whc.unesco.org/uploads/sites/site_1526.jpg)
+![Carretera Austral.png](https://upload.wikimedia.org/wikipedia/commons/a/a1/Carretera_Austral.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
 
-*Los Alerces National Park · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
+*Carretera Austral.png · User:B1mbo · CC BY-SA 3.0*
+
+![Alerce - Parque Nacional Los Alerces - Chubut - Argentina - panoramio.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Alerce_-_Parque_Nacional_Los_Alerces_-_Chubut_-_Argentina_-_panoramio.jpg/1280px-Alerce_-_Parque_Nacional_Los_Alerces_-_Chubut_-_Argentina_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Alerce - Parque Nacional Los Alerces - Chubut - Argentina - panoramio.jpg · littletroll · CC BY-SA 3.0*
+
+![Alerce milenario.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Alerce_milenario.jpg/1280px-Alerce_milenario.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Alerce milenario.jpg · PatagoniaArgentina · CC BY-SA 3.0*
+
+![ALERCE O LAHUAN - Parque Nacional Los Alerces - Chubut - Argentina - panoramio.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/ALERCE_O_LAHUAN_-_Parque_Nacional_Los_Alerces_-_Chubut_-_Argentina_-_panoramio.jpg/1280px-ALERCE_O_LAHUAN_-_Parque_Nacional_Los_Alerces_-_Chubut_-_Argentina_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*ALERCE O LAHUAN - Parque Nacional Los Alerces - Chubut - Argentina - panoramio.jpg · littletroll · CC BY-SA 3.0*
 
 ## 简介 / Introduction
 
@@ -53,6 +65,12 @@ Situado al norte de la Patagonia, en la cordillera andina, el territorio del Par
 - ✈ **Mocopulli Airport (MHC)** — 157.6 km
 - ✈ **El Tepual International Airport (PMC)** — 180.9 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **19299.4 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

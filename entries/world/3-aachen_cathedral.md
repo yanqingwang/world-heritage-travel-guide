@@ -14,7 +14,7 @@ year: "1978"
 criteria: "(i)(ii)(iv)(vi)"
 lat: 50.77475
 lon: 6.083922222
-updated_at: "2026-11-30T13:57:48Z"
+updated_at: "2026-12-07T13:54:09Z"
 ---
 
 # 亚琛大教堂 / Aachen Cathedral

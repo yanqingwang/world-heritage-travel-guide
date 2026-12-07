@@ -14,7 +14,7 @@ year: "1978"
 criteria: "(vii)(viii)(ix)(x)"
 lat: -0.666666666
 lon: -90.55
-updated_at: "2026-11-30T13:57:48Z"
+updated_at: "2026-12-07T13:54:09Z"
 ---
 
 # 加拉帕戈斯群岛 / Galápagos Islands
@@ -85,7 +85,7 @@ Situadas en el Pacífico, a unos mil kilómetros del subcontinente sudamericano,
 
 **evisa**
 
-eVisa[6] Effective from 1 July 2024, Ecuador reinstates visa requirements for Chinese citizens.[46]
+eVisa[6] Effective from 1 July 2024, Ecuador reinstates visa requirements for Chinese citizens.[47]
 
 *签证政策会变化，出行前请核实。*
 

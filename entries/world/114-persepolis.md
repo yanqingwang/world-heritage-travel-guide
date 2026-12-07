@@ -8,13 +8,13 @@ country: "IR"
 country_zh: "伊朗"
 country_en: "Iran"
 unesco_id: "114"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "1979"
 criteria: "(i)(iii)(vi)"
 lat: 29.935
 lon: 52.89
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:15Z"
 ---
 
 # 波斯波利斯 / Persepolis
@@ -64,28 +64,13 @@ Founded by Darius I in 518 B.C., Persepolis was the capital of the Achaemenid Em
 - ✈ **Shiraz Shahid Dastghaib International Airport (SYZ)** — 52.7 km
 - ✈ **Gachsaran Airport (GCH)** — 202.6 km
 - ✈ **Bushehr Airport (BUZ)** — 227.5 km
-- 🚉 **ایستگاه قطار تخت جمشید** — 9.5 km
-- 🚉 **ایستگاه راه آهن سعادت شهر** — 27.3 km
-- 🚉 **ایستگاه راه آهن شیراز** — 48.1 km
-- 🚉 **ایستگاه مترو امام حسین** — 48.9 km
-- 🚉 **ایستگاه مترو نمازی** — 49.2 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **5833.4 km**
-
-## 附近酒店 / Nearby hotels
-
-- **هتل بزرگ شیراز** — 46.1 km — star — Shiraz Grand Hotel · 5★
-- **هتل هما** — 48.0 km — star — Homa Hotel · 5★
-- **هتل بزرگ چمران** — 49.4 km — star — Chamran Grand Hotel · 5★
-- **هتل رویال شیراز** — 46.6 km — star — Royal Shiraz Hotel · 4★
-- **هتل بین المللی ستارگان** — 48.2 km — star — Stars Hotel · 4★
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_free** · 21 days
 
-Visa not required[6][60] nan
+Visa not required[6][61] nan
 
 *签证政策会变化，出行前请核实。*
 

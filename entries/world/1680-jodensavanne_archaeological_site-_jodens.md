@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(iii)"
 lat: 5.4312
 lon: -54.9823
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:26Z"
 ---
 
 # 尤登萨瓦内考古遗址：尤登萨瓦内定居地与卡西波拉溪墓地 / Jodensavanne Archaeological Site: Jodensavanne Settlement and Cassipora Creek Cemetery
@@ -58,7 +58,7 @@ Jodensavanne is een voormalige woonplaats van Sefardische Joden en hun slaven in
 
 **visa_free** · 30 days
 
-Visa not required[6][140] An entrance fee of USD 50 or EUR 50 must be paid online prior to arrival.[141] Multiple entry e-Visa is also available.[142]
+Visa not required[6][141] An entrance fee of USD 50 or EUR 50 must be paid online prior to arrival.[142] Multiple entry e-Visa is also available.[143]
 
 *签证政策会变化，出行前请核实。*
 

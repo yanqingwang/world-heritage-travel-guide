@@ -8,13 +8,13 @@ country: "IT"
 country_zh: "意大利"
 country_en: "Italy"
 unesco_id: "1068"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2003"
 criteria: "(ii)(iv)"
 lat: 45.974555555
 lon: 9.169555555
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:56:39Z"
 ---
 
 # 皮埃蒙特及伦巴第圣山 / Sacri Monti of Piedmont and Lombardy
@@ -52,7 +52,27 @@ I Sacri Monti del Piemonte e della Lombardia sono un sito seriale inserito dall'
 - ✈ **Lugano Airport (LUG)** — 20.3 km
 - ✈ **Milan Malpensa International Airport (MXP)** — 51.3 km
 - ✈ **Il Caravaggio International Airport (BGY)** — 53.8 km
+- 🚉 **Monte Generoso Vetta** — 12.8 km
+- 🚉 **Bellavista** — 14.8 km
+- 🚉 **Maroggia-Melano** — 15.8 km
+- 🚉 **Capolago-Riva San Vitale** — 16.8 km
+- 🚉 **San Nicolao** — 17.1 km
+- ⛴ **Argegno** — 4.7 km
+- ⛴ **Nesso** — 7.1 km
+- ⛴ **Osteno** — 7.7 km
+- ⛴ **Brienno** — 7.7 km
+- ⛴ **Porlezza** — 7.8 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **8054.2 km**
+
+## 附近酒店 / Nearby hotels
+
+- **Villa Lario** — 10.6 km — star — 5★
+- **Hotel Meliá Campione** — 15.3 km — star — 5★
+- **La Romantica** — 16.8 km — star — 5★ · Swiss Diamond Group
+- **Swiss Diamond Hotel** — 19.1 km — star — 5★ · Swiss Diamond Group
+- **Vista** — 19.2 km — star — 5★
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

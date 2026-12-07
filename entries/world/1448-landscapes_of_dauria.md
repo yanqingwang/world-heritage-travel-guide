@@ -14,7 +14,7 @@ year: "2017"
 criteria: "(ix)(x)"
 lat: 49.93022
 lon: 115.42544
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:57:44Z"
 ---
 
 # 达乌里亚景观 / Landscapes of Dauria
@@ -52,7 +52,7 @@ Shared between Mongolia and the Russian Federation, this site is an outstanding 
 
 **evisa** · 30 days
 
-eVisa[6][90] nan
+eVisa[6][91] nan
 
 *签证政策会变化，出行前请核实。*
 

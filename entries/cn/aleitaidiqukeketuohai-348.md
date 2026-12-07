@@ -2,7 +2,7 @@
 id: "cn-348"
 dataset: "china_5a"
 name_zh: "阿勒泰地区可可托海景区"
-name_en: "Keketuohaishuidianzhan Scenic Area"
+name_en: "Aleitaidiqukeketuohai Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Xinjiang"
 city_en: "Altay Prefecture"
 lat: 47.216809
 lon: 89.875277
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:08Z"
 ---
 
-# 阿勒泰地区可可托海景区 / Keketuohaishuidianzhan Scenic Area
+# 阿勒泰地区可可托海景区 / Aleitaidiqukeketuohai Scenic Area
 
 > 新疆维吾尔自治区 · 阿勒泰地区 · 度假休闲
 
@@ -53,5 +53,4 @@ The Fuyun Keketuo Sea Scenic Area in the Altay region covers an area of 788 squa
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/可可托海水电站)
 - [OpenStreetMap](https://www.openstreetmap.org/)

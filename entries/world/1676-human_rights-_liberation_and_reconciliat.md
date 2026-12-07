@@ -14,7 +14,7 @@ year: "2024"
 criteria: "(vi)"
 lat: -33.943927777
 lon: 18.527155555
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:26Z"
 ---
 
 # 人权、解放与和解：纳尔逊·曼德拉纪念地 / Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites
@@ -51,7 +51,7 @@ The serial property represents the legacy of the South African struggle for huma
 
 **evisa** · 90 days
 
-Electronic Travel Authorization / eVisa[136] With ETA, Chinese passport holders may enter via O. R. Tambo International Airport or Cape Town Airport for stays up to 90 days. ETA is valid for 1 year, multi-entry, with each stay up to 90 days. ETA issuance is usually within an hour. In addition to ETA, e-Visa is also available.
+Electronic Travel Authorization / eVisa[137] With ETA, Chinese passport holders may enter via O. R. Tambo International Airport or Cape Town Airport for stays up to 90 days. ETA is valid for 1 year, multi-entry, with each stay up to 90 days. ETA issuance is usually within an hour. In addition to ETA, e-Visa is also available.
 
 *签证政策会变化，出行前请核实。*
 

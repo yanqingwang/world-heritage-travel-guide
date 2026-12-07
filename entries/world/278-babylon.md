@@ -14,7 +14,7 @@ year: "2019"
 criteria: "(iii)(vi)"
 lat: 32.541780555
 lon: 44.431644444
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:38Z"
 ---
 
 # 巴比伦 / Babylon
@@ -70,7 +70,7 @@ Situated 85 km south of Baghdad, the property includes the ruins of the city whi
 
 **evisa** · 30 days
 
-eVisa[6][61] Effective 1 March 2025, citizens of the countries that used have a visa on arrival facility are advised to apply for an e-visa before traveling to Iraq via the link.[62]
+eVisa[6][62] Effective 1 March 2025, citizens of the countries that used have a visa on arrival facility are advised to apply for an e-visa before traveling to Iraq via the link.[63]
 
 *签证政策会变化，出行前请核实。*
 

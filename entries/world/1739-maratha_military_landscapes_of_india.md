@@ -14,7 +14,7 @@ year: "2025"
 criteria: "(iv)(vi)"
 lat: 20.7225
 lon: 73.9425
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:46Z"
 ---
 
 # 印度马拉塔军事景观 / Maratha Military Landscapes of India
@@ -48,7 +48,7 @@ The property includes twelve major fortifications, mostly in Maharashtra State, 
 
 **visa_required**
 
-Visa required[6] e-Visa is no longer available due to military tension between China and India.[58]
+Visa required[6] e-Visa is no longer available due to military tension between China and India.[59]
 
 *签证政策会变化，出行前请核实。*
 

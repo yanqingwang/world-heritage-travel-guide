@@ -14,7 +14,7 @@ year: "1999"
 criteria: "(ii)(iv)(v)"
 lat: -2.8979
 lon: -79.0049
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:55:49Z"
 ---
 
 # 昆卡的洛斯－里奥斯的圣安娜历史中心 / Historic Centre of Santa Ana de los Ríos de Cuenca
@@ -58,7 +58,7 @@ Santa Ana de los Ríos de Cuenca está enclavada en un valle de la cordillera de
 
 **evisa**
 
-eVisa[6] Effective from 1 July 2024, Ecuador reinstates visa requirements for Chinese citizens.[46]
+eVisa[6] Effective from 1 July 2024, Ecuador reinstates visa requirements for Chinese citizens.[47]
 
 *签证政策会变化，出行前请核实。*
 

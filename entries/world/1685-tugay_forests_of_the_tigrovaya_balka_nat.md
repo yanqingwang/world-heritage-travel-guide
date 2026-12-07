@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(ix)"
 lat: 37.25
 lon: 68.5
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:29Z"
 ---
 
 # 蒂格罗瓦亚·巴尔卡自然保护区的托喀依森林 / Tugay forests of the Tigrovaya Balka Nature Reserve
@@ -58,7 +58,7 @@ This property is located between the Vakhsh and Panj rivers in southwestern Taji
 
 **visa_free** · 14 days
 
-Visa not required (conditional) / eVisa[6][144] Holders of passports for public affairs do not require a visa.[18] Holders of passports which are 55 years old and more do not require a visa for 14 days.[145]
+Visa not required (conditional) / eVisa[6][145] Holders of passports for public affairs do not require a visa.[18] Holders of passports which are 55 years old and more do not require a visa for 14 days.[146]
 
 *签证政策会变化，出行前请核实。*
 
@@ -71,6 +71,6 @@ Visa not required (conditional) / eVisa[6][144] Holders of passports for public 
 ## 来源 / Sources
 
 - [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/1685)
-- [Wikipedia](https://en.wikipedia.org/wiki/Tigrovaya%20Balka%20Nature%20Reserve)
+- [Wikidata](https://www.wikidata.org/wiki/None)
 - [OpenStreetMap](https://www.openstreetmap.org/)
 - [OurAirports](https://ourairports.com/data/)

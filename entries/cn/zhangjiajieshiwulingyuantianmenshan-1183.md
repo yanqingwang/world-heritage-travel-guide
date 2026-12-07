@@ -2,7 +2,7 @@
 id: "cn-1183"
 dataset: "china_5a"
 name_zh: "张家界市武陵源-天门山旅游区"
-name_en: "Zhangjiajieshiwulingyuan-tianmenshan Tourist Area"
+name_en: "Tianmen Mountain"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Hunan"
 city_en: "Zhangjiajie"
 lat: 29.360276
 lon: 110.402594
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
-# 张家界市武陵源-天门山旅游区 / Zhangjiajieshiwulingyuan-tianmenshan Tourist Area
+# 张家界市武陵源-天门山旅游区 / Tianmen Mountain
 
 > 湖南省 · 张家界市 · 历史遗址
 
@@ -53,9 +53,10 @@ The scenic area includes two tourist areas, Wulingyuan and Tianmen Mountain. Amo
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh
+- 可用语言 / Available: zh, en, ja, ko
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
+- [Wikipedia](https://zh.wikipedia.org/wiki/天门山)
 - [OpenStreetMap](https://www.openstreetmap.org/)

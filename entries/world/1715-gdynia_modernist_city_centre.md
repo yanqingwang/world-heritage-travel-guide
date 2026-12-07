@@ -14,7 +14,7 @@ year: "2026"
 criteria: "(iv)"
 lat: 54.51953
 lon: 18.53891
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:37Z"
 ---
 
 # 格丁尼亚现代主义市中心 / Gdynia Modernist City Centre
@@ -47,11 +47,11 @@ updated_at: "2026-11-30T13:57:56Z"
 
 ### 中文
 
-“格丁尼亚现代主义市中心”位于波罗的海沿岸，涵盖了两条最重要的东西向和南北向街道，以两次世界大战期间的规划街区和市中心保存的大部分那个时期的建筑为特色，反映了现代主义思想在建筑设计中的大规模运用。其结果是形成一个城市有机体，利用基于构建块的规划方法来开发具有特色、紧凑的现代主义建筑群，并具有强大的个性化建筑表达。市中心及其卡缅纳古拉山上的建筑、别墅和这一时期的其他住宅建筑，说明了格丁尼亚在第一次和第二次世界大战之间将格丁尼亚村转变为波兰第一共和国新的主要海上门户的过程中与历史主义的重大决裂。
+“格丁尼亚现代主义市中心”位于波罗的海沿岸，涵盖了两条最重要的东西向和南北向街道，以两次世界大战期间的规划街区和市中心保存的大部分那个时期的建筑为特色，反映了现代主义思想在建筑设计中的大规模运用。其结果是形成一个城市有机体，利用基于构建块的规划方法来开发具有特色、紧凑的现代主义建筑群，并具有强大的个性化建筑表达。市中心及其这一时期的建筑和其他住宅建筑表明，在第一次和第二次世界大战之间，格丁尼亚村成为波兰第二共和国新的主要海上门户的过程中与历史主义的重大决裂。
 
 ### English
 
-Located on the Baltic Sea coast, "Gdynia Modernist City Centre" encompasses the two most significant east-west and north-south streets, featuring interwar planning blocks and the majority of the city centre’s preserved buildings from that period, which reflect the large-scale application of modernist ideas in architectural design. The result is an urban organism that harnesses a building-block-based planning approach to develop a characteristic, compact complex of modernist architecture, with robust individual architectural expressions. The city centre, with its buildings, villas on Kamienna Góra hill, and other residential buildings of this period, illustrates a critical break with historicism in the progression of turning the village of Gdynia into a new major sea gateway of the first Polish Republic between the First and Second World Wars.
+Located on the Baltic Sea coast, "Gdynia Modernist City Centre" encompasses the two most significant east-west and north-south streets, featuring interwar planning blocks and the majority of the city centre’s preserved buildings from that period, which reflect the large-scale application of modernist ideas in architectural design. The result is an urban organism that harnesses a building-block-based planning approach to develop a characteristic, compact complex of modernist architecture, with robust individual architectural expressions. The city centre, with its buildings and other residential buildings of this period, illustrates a critical break with historicism in the progression of turning the village of Gdynia into a new major sea gateway of the Second Polish Republic between the First and Second World Wars.
 
 *中文简介：机器翻译。*
 

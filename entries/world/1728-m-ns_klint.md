@@ -14,7 +14,7 @@ year: "2025"
 criteria: "(viii)"
 lat: 54.964167
 lon: 12.552222
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:42Z"
 ---
 
 # 默恩崖 / Møns Klint

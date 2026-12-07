@@ -14,7 +14,7 @@ year: "2017"
 criteria: "(iii)(iv)(vi)"
 lat: -16.836111111
 lon: -151.359166666
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:01Z"
 ---
 
 # 塔普塔普阿泰 / Taputapuātea

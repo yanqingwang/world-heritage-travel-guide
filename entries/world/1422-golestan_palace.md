@@ -14,7 +14,7 @@ year: "2013"
 criteria: "(ii)(iii)(iv)"
 lat: 35.679722222
 lon: 51.420277777
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:41Z"
 ---
 
 # 古列斯坦宮 / Golestan Palace
@@ -90,7 +90,7 @@ The lavish Golestan Palace is a masterpiece of the Qajar era, embodying the succ
 
 **visa_free** · 21 days
 
-Visa not required[6][60] nan
+Visa not required[6][61] nan
 
 *签证政策会变化，出行前请核实。*
 

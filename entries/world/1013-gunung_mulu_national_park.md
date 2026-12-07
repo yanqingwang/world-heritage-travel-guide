@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(vii)(viii)(ix)(x)"
 lat: 4.0425
 lon: 114.8125
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:56:26Z"
 ---
 
 # 穆鲁山国家公园 / Gunung Mulu National Park
@@ -78,7 +78,7 @@ Taman Negara Gunung Mulu, atau Taman Negara Mulu yang terletak di sebelah utara 
 
 **visa_free** · 30 days
 
-Visa not required[6][84] 90 days within any 180-day period.
+Visa not required[6][85] 90 days within any 180-day period.
 
 *签证政策会变化，出行前请核实。*
 

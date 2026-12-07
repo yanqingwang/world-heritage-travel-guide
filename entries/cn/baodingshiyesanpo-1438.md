@@ -2,7 +2,7 @@
 id: "cn-1438"
 dataset: "china_5a"
 name_zh: "保定市野三坡景区"
-name_en: "Yesanpo National Park"
+name_en: "Baodingshiyesanpo Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Hebei"
 city_en: "Baoding"
 lat: 39.766881
 lon: 115.225481
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
-# 保定市野三坡景区 / Yesanpo National Park
+# 保定市野三坡景区 / Baodingshiyesanpo Scenic Area
 
 > 河北省 · 保定市 · 山地风光
 
@@ -28,7 +28,9 @@ updated_at: "2026-11-30T13:57:47Z"
 
 ### English
 
-Yesanpo National Park (Chinese: 野三坡; pinyin: Yěsānpō; lit. 'Wild Three Slope') (also, Yesanpo Scenic Site, or Yesanpo Geopark, and component areas) is a national park in Laishui County, Hebei Province, China about 2 hours west of Beijing. Yesanpo consists of six main scenic sites, including the Bai Li Xia Gorge ("hundred li gorge", which is about 31 miles), portions of the Juma River, Baicaopan Forest, and Jinhua Mountain. The park is located where the Taihang Mountains meet the Yan Mountains. Although designated as a national park, Yesanpo is not listed as an IUCN Level II "protected area" in the World Database of Protected Areas (WDPA). However, "Yesanpo Scenic Area" is listed by the governmental China National Tourism Administration, and components are listed in the WDPA. For example, Binlixia Nature Reserve is listed as an IUCN Level V Protected Area.
+The main scenic spots in Yesanpo include Baili Gorge Scenic Area, Juma River Scenic Area, Longmen Tianguan Scenic Area, Baicaopan Forest Tourist Area, Yugu Cave, Impression Yesanpo, etc. It is an extremely rare scenic spot in northern China that combines majestic mountains and clear waters, strange gorges and springs, cultural relics, famous trees and ancient Zen.
+
+*English introduction: machine translation.*
 
 ## 交通 / Transport
 
@@ -48,10 +50,9 @@ Yesanpo National Park (Chinese: 野三坡; pinyin: Yěsānpō; lit. 'Wild Three 
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh, en
+- 可用语言 / Available: zh
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/野三坡)
 - [OpenStreetMap](https://www.openstreetmap.org/)

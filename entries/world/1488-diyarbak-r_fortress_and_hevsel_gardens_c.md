@@ -14,7 +14,7 @@ year: "2015"
 criteria: "(iv)"
 lat: 37.9075
 lon: 40.2475
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:57:52Z"
 ---
 
 # 迪亚巴克要塞和哈乌塞尔花园文化景观 / Diyarbakır Fortress and Hevsel Gardens Cultural Landscape
@@ -58,7 +58,7 @@ Hevsel Bahçeleri, Dicle Nehri kıyısında, Diyarbakır Kalesi ile nehir vadisi
 
 **visa_free** · 90 days
 
-Visa not required[6] 90 days within any 180-day period.[151]
+Visa not required[6] 90 days within any 180-day period.[152]
 
 *签证政策会变化，出行前请核实。*
 

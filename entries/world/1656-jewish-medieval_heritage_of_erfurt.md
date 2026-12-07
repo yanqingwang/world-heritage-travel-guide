@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(iv)"
 lat: 50.978644
 lon: 11.029246
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:18Z"
 ---
 
 # 埃尔福特的中世纪犹太遗产 / Jewish-Medieval Heritage of Erfurt

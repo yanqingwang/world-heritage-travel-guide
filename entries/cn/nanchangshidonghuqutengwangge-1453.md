@@ -13,7 +13,7 @@ province_en: "Jiangxi"
 city_en: "Nanchang"
 lat: 28.687376
 lon: 115.887675
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
 # 南昌市东湖区滕王阁旅游区 / Pavilion of Prince Teng

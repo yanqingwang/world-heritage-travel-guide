@@ -14,7 +14,7 @@ year: "1987"
 criteria: "(vii)"
 lat: -3.066666666
 lon: 37.366666666
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:54:56Z"
 ---
 
 # 乞力马扎罗国家公园 / Kilimanjaro National Park
@@ -83,7 +83,7 @@ Hifadhi ya Mlima Kilimanjaro ni hifadhi ya taifa inayopatikananchini Tanzania, l
 
 **visa_on_arrival** · 90 days
 
-eVisa / Visa on arrival[6][146] nan
+eVisa / Visa on arrival[6][147] nan
 
 *签证政策会变化，出行前请核实。*
 

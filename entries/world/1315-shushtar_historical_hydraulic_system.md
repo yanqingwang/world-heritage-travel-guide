@@ -14,7 +14,7 @@ year: "2009"
 criteria: "(i)(ii)(v)"
 lat: 32.053723
 lon: 48.848687
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:25Z"
 ---
 
 # 舒什塔尔历史水力系统 / Shushtar Historical Hydraulic System
@@ -58,7 +58,7 @@ Shushtar, Historical Hydraulic System, inscribed as a masterpiece of creative ge
 
 **visa_free** · 21 days
 
-Visa not required[6][60] nan
+Visa not required[6][61] nan
 
 *签证政策会变化，出行前请核实。*
 

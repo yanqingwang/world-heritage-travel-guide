@@ -2,7 +2,7 @@
 id: "cn-347"
 dataset: "china_5a"
 name_zh: "苏州市周庄古镇景区"
-name_en: "Suzhou"
+name_en: "Suzhoushi Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Jiangsu"
 city_en: "Suzhou"
 lat: 31.119926
 lon: 120.858268
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:08Z"
 ---
 
-# 苏州市周庄古镇景区 / Suzhou
+# 苏州市周庄古镇景区 / Suzhoushi Scenic Area
 
 > 江苏省 · 苏州市 · 度假休闲
 
@@ -28,7 +28,9 @@ updated_at: "2026-11-30T13:57:47Z"
 
 ### English
 
-Suzhou is a prefecture-level city in Jiangsu province, Eastern China. Suzhou is a major tourist destination and industrial hub of Eastern China, specializing in high-end manufacturing. Renowned as the cradle of Wu culture, Suzhou flourished as a hub of trade, arts, and intellectual life along the Grand Canal, helping shape China's economic and cultural development for centuries. The city is internationally famous for its classical gardens, which harmonize architecture, water, rocks, and plants into poetic expressions of nature. Long admired for its silk production, refined cuisine, and lyrical Kunqu opera, Suzhou has been praised in Chinese poetry, along with Hangzhou, as "paradise on earth," a reputation that endures today as the city blends its timeless canals, whitewashed lanes, and scholarly heritage with modern industries. Suzhou is part of the Yangtze Delta megalopolis. Founded in 514 BC, Suzhou rapidly grew in size by the Eastern Han dynasty, mostly due to emigration from northern China. From the 10th century onwards, it has been an important economic, cultural, and commercial center, as well as the largest non-capital city in the world, until it was overtaken by Shanghai in
+Zhouzhuang is one of the first batch of Chinese historical and cultural towns and the first batch of national characteristic landscape towns, and has been included in the World Cultural Heritage Preliminary List by UNESCO. Nanhu Bay is located in the south of Zhouzhuang Town, and mainly includes Nanhu Changqiao, Nanhu Qiuyue Garden, and Xuanxisi Resort Hotel. Jianjiang Bay is located at the north end of Hebei City in the north and south of Guzhen District. It is an important north-south axis entering the Guzhen District.
+
+*English introduction: machine translation.*
 
 ## 交通 / Transport
 
@@ -51,7 +53,7 @@ Suzhou is a prefecture-level city in Jiangsu province, Eastern China. Suzhou is 
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh, en, ja, ko
+- 可用语言 / Available: zh
 
 ## 来源 / Sources
 

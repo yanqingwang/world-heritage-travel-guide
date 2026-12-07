@@ -14,7 +14,7 @@ year: "2014"
 criteria: "(iv)"
 lat: 36.191
 lon: 44.009
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:44Z"
 ---
 
 # 埃尔比勒城堡 / Erbil Citadel
@@ -82,7 +82,7 @@ Erbil Citadel is a fortified settlement on top of an imposing ovoid-shaped tell 
 
 **evisa** · 30 days
 
-eVisa[6][61] Effective 1 March 2025, citizens of the countries that used have a visa on arrival facility are advised to apply for an e-visa before traveling to Iraq via the link.[62]
+eVisa[6][62] Effective 1 March 2025, citizens of the countries that used have a visa on arrival facility are advised to apply for an e-visa before traveling to Iraq via the link.[63]
 
 *签证政策会变化，出行前请核实。*
 

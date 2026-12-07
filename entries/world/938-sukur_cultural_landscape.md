@@ -8,13 +8,13 @@ country: "NG"
 country_zh: "尼日利亚"
 country_en: "Nigeria"
 unesco_id: "938"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "1999"
 criteria: "(iii)(v)(vi)"
 lat: 10.740555555
 lon: 13.571666666
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:56:04Z"
 ---
 
 # 宿库卢文化景观 / Sukur Cultural Landscape
@@ -27,9 +27,21 @@ updated_at: "2026-11-30T13:57:52Z"
 
 *Sukur Cultural Landscape (3).jpg · see Wikimedia Commons file page*
 
-![Sukur Cultural Landscape](https://whc.unesco.org/uploads/sites/site_938.jpg)
+![Ancient storage at Sukur Cultural Landscape.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Ancient_storage_at_Sukur_Cultural_Landscape.jpg/1280px-Ancient_storage_at_Sukur_Cultural_Landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Sukur Cultural Landscape · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
+*Ancient storage at Sukur Cultural Landscape.jpg · Culture Hero · CC BY-SA 4.0*
+
+![Camping in the Mountains.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Camping_in_the_Mountains.jpg/1280px-Camping_in_the_Mountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Camping in the Mountains.jpg · Aminucrus · CC BY-SA 4.0*
+
+![Cultural Landscape.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Cultural_Landscape.jpg/1280px-Cultural_Landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Cultural Landscape.jpg · Aminucrus · CC BY-SA 4.0*
+
+![First Gate viewpoint.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/First_Gate_viewpoint.jpg/1280px-First_Gate_viewpoint.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*First Gate viewpoint.jpg · Aminucrus · CC BY-SA 4.0*
 
 ## 简介 / Introduction
 
@@ -48,11 +60,17 @@ The Sukur Cultural Landscape, with the Palace of the Hidi (Chief) on a hill domi
 - ✈ **Garoua International Airport (GOU)** — 157.8 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **10287.0 km**
 
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
+
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **evisa** · 90 days
 
-eVisa[6][104] Holders of passports for public affairs do not require a visa.[18]
+eVisa[6][105] Holders of passports for public affairs do not require a visa.[18]
 
 *签证政策会变化，出行前请核实。*
 

@@ -8,13 +8,13 @@ country: "ES"
 country_zh: "西班牙"
 country_en: "Spain"
 unesco_id: "665"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "1993"
 criteria: "(iv)(vi)"
 lat: 39.452777777
 lon: -5.3275
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:16Z"
 ---
 
 # 瓜达卢佩的圣玛利皇家修道院 / Royal Monastery of Santa María de Guadalupe
@@ -53,6 +53,12 @@ Este monasterio posee un interés excepcional porque ilustra cuatro siglos de ar
 - ✈ **Salamanca Airport (SLM)** — 167.4 km
 - ✈ **Córdoba Airport (ODB)** — 183.9 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **9520.6 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

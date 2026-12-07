@@ -14,7 +14,7 @@ year: "2006"
 criteria: "(v)"
 lat: 22.998889
 lon: 57.536056
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:09Z"
 ---
 
 # 阿曼的阿夫拉贾灌溉体系 / Aflaj Irrigation Systems of Oman
@@ -80,7 +80,7 @@ The property includes five aflaj irrigation systems and is representative of som
 
 **visa_free** · 14 days
 
-Visa not required / eVisa[6][106] Chinese national are also eligible for single / multiple entry e-Visa valid for 30 days.
+Visa not required / eVisa[6][107] Chinese national are also eligible for single / multiple entry e-Visa valid for 30 days.
 
 *签证政策会变化，出行前请核实。*
 

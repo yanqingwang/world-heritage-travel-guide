@@ -3,7 +3,7 @@
  "unesco_id": "861",
  "dataset": "unesco",
  "tier": "basic",
- "popularity_rank": 748,
+ "popularity_rank": 1167,
  "popularity_score": 3643,
  "country": "CZ",
  "country_zh": "捷克",
@@ -27,8 +27,8 @@
  "local_lang": "cs",
  "local_lang_name": "Czech",
  "slug": "861-holašovice_historic_village",
- "lat": 48.966666666,
- "lon": 14.266666666,
+ "lat": 48.9695,
+ "lon": 14.2727,
  "coord_accuracy": "site",
  "category": "Cultural",
  "category_zh": "文化遗产",
@@ -74,7 +74,7 @@
     "lat": 48.948171,
     "lon": 14.42832,
     "type": "large_airport",
-    "distance_km": 12.0
+    "distance_km": 11.6
    },
    {
     "name": "Linz-Hörsching Airport",
@@ -84,7 +84,7 @@
     "lat": 48.235362,
     "lon": 14.188128,
     "type": "large_airport",
-    "distance_km": 81.5,
+    "distance_km": 81.9,
     "name_zh": "林茨機場"
    },
    {
@@ -95,11 +95,11 @@
     "lat": 50.100874,
     "lon": 14.259911,
     "type": "large_airport",
-    "distance_km": 126.1,
+    "distance_km": 125.8,
     "name_zh": "布拉格魯濟涅國際機場"
    }
   ],
-  "nearest_airport_km": 12.0,
+  "nearest_airport_km": 11.6,
   "distance_beijing_km": 7526.1,
   "ferry_terminals": [],
   "railway_stations": []
@@ -157,7 +157,7 @@
    "ru",
    "ar"
   ],
-  "wikipedia_editions": 42
+  "wikipedia_editions": 43
  },
  "sources": [
   {
@@ -177,5 +177,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-30T13:57:52Z"
+ "updated_at": "2026-12-07T13:55:49Z"
 }

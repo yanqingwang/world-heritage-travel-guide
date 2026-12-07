@@ -14,7 +14,7 @@ year: "1998"
 criteria: "(iii)(vi)"
 lat: 50.98333333
 lon: 11.31666667
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:55:49Z"
 ---
 
 # 古典魏玛 / Classical Weimar
@@ -71,6 +71,6 @@ Visa required[6] nan
 ## 来源 / Sources
 
 - [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/846)
-- [Wikipedia](https://en.wikipedia.org/wiki/Classical%20Weimar%20%28World%20Heritage%20Site%29)
+- [Wikidata](https://www.wikidata.org/wiki/None)
 - [OpenStreetMap](https://www.openstreetmap.org/)
 - [OurAirports](https://ourairports.com/data/)

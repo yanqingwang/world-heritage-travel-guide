@@ -14,7 +14,7 @@ year: "1999"
 criteria: "(i)(iv)(vi)"
 lat: 36.7565
 lon: 139.5994
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:56:01Z"
 ---
 
 # 日光神殿和庙宇 / Shrines and Temples of Nikko

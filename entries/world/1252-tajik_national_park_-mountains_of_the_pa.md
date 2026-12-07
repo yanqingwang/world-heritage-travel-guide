@@ -8,13 +8,13 @@ country: "TJ"
 country_zh: "塔吉克斯坦"
 country_en: "Tajikistan"
 unesco_id: "1252"
-tier: "basic"
+tier: "full"
 category: "Natural"
 year: "2013"
 criteria: "(vii)(viii)"
 lat: 38.741231
 lon: 72.119751
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:18Z"
 ---
 
 # 塔吉克国家公园（帕米尔山脉） / Tajik National Park (Mountains of the Pamirs)
@@ -54,11 +54,17 @@ Tajikistan National Park covers more than 2.5 million hectares in the east of th
 - ✈ **Kulob International Airport (TJU)** — 218.5 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **3765.4 km**
 
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
+
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_free** · 14 days
 
-Visa not required (conditional) / eVisa[6][144] Holders of passports for public affairs do not require a visa.[18] Holders of passports which are 55 years old and more do not require a visa for 14 days.[145]
+Visa not required (conditional) / eVisa[6][145] Holders of passports for public affairs do not require a visa.[18] Holders of passports which are 55 years old and more do not require a visa for 14 days.[146]
 
 *签证政策会变化，出行前请核实。*
 

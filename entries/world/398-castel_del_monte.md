@@ -13,8 +13,8 @@ category: "Cultural"
 year: "1996"
 criteria: "(i)(ii)(iii)"
 lat: 41.0847535
-lon: 16.2709346
-updated_at: "2026-11-30T13:57:50Z"
+lon: 16.270934611
+updated_at: "2026-12-07T13:54:56Z"
 ---
 
 # 蒙特堡 / Castel del Monte

@@ -142,3 +142,9 @@
 - 中国 5A：359 条；海外世界遗产：1,213 条。
 - 新增 0 条，移除 0 条，更新 92 条。
 - 变更字段：name_en × 73、intro_en × 60、transport.airports × 9、name_zh × 1
+
+## 2026-12-07
+
+- 中国 5A：359 条；海外世界遗产：1,213 条。
+- 新增 0 条，移除 0 条，更新 310 条。
+- 变更字段：tier × 208、images × 124、hotels × 107、name_en × 65、transport.ferry_terminals × 58、intro_en × 56、intro_local × 26、intro_zh × 9

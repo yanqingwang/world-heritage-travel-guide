@@ -14,7 +14,7 @@ year: "2003"
 criteria: "(iii)(iv)"
 lat: 35.456666666
 lon: 43.2625
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:56:58Z"
 ---
 
 # 亚述古城 / Ashur (Qal'at Sherqat)
@@ -83,7 +83,7 @@ The ancient city of Ashur is located on the Tigris River in northern Mesopotamia
 
 **evisa** · 30 days
 
-eVisa[6][61] Effective 1 March 2025, citizens of the countries that used have a visa on arrival facility are advised to apply for an e-visa before traveling to Iraq via the link.[62]
+eVisa[6][62] Effective 1 March 2025, citizens of the countries that used have a visa on arrival facility are advised to apply for an e-visa before traveling to Iraq via the link.[63]
 
 *签证政策会变化，出行前请核实。*
 

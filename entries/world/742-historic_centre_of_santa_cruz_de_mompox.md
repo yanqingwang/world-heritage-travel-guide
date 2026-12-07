@@ -14,7 +14,7 @@ year: "1995"
 criteria: "(iv)(v)"
 lat: 9.239444444
 lon: -74.425
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:30Z"
 ---
 
 # 蒙波斯的圣克鲁斯历史中心 / Historic Centre of Santa Cruz de Mompox
@@ -84,7 +84,7 @@ Fundada en 1540, a orillas del rí­o Magdalena, Mompox desempeñó un important
 
 **visa_required**
 
-Online Visa[6][40] National visa may be substituted with a visa or residence permit issued by a Schengen Area member state or the United States which is valid for a minimum of 180 days from the arrival date.[41]
+Online Visa[6][41] National visa may be substituted with a visa or residence permit issued by a Schengen Area member state or the United States which is valid for a minimum of 180 days from the arrival date.[42]
 
 *签证政策会变化，出行前请核实。*
 

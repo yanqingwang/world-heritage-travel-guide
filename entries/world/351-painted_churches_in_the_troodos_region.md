@@ -8,13 +8,13 @@ country: "CY"
 country_zh: "塞浦路斯"
 country_en: "Cyprus"
 unesco_id: "351"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "1985"
 criteria: "(ii)(iii)(iv)"
 lat: 34.920277777
 lon: 33.095833333
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:54:51Z"
 ---
 
 # 特罗多斯地区的彩绘教堂 / Painted Churches in the Troodos Region
@@ -54,11 +54,17 @@ This region is characterized by one of the largest groups of churches and monast
 - ✈ **Paphos International Airport (PFO)** — 60.1 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7061.5 km**
 
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
+
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_required**
 
-Visa required[6] Holders of valid double or multiple entry Schengen visa, as well as residence permits issued by Schengen Member States are not required to hold a short-stay visa to enter the Republic of Cyprus for a time period that does not exceed 90 days in any 180 day period.[44]
+Visa required[6] Holders of valid double or multiple entry Schengen visa, as well as residence permits issued by Schengen Member States are not required to hold a short-stay visa to enter the Republic of Cyprus for a time period that does not exceed 90 days in any 180 day period.[45]
 
 *签证政策会变化，出行前请核实。*
 

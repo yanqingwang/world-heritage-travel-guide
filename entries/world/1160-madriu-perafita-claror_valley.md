@@ -8,13 +8,13 @@ country: "AD"
 country_zh: "安道尔"
 country_en: "Andorra"
 unesco_id: "1160"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2004"
 criteria: "(v)"
 lat: 42.492147
 lon: 1.594426
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:03Z"
 ---
 
 # 马德留－配拉菲塔－克拉罗尔大峡谷 / Madriu-Perafita-Claror Valley
@@ -27,9 +27,21 @@ updated_at: "2026-11-30T13:57:53Z"
 
 *Perafita.jpg · see Wikimedia Commons file page*
 
-![Madriu-Perafita-Claror Valley](https://whc.unesco.org/uploads/sites/site_1160.jpg)
+![Andorra (29729022868).jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Andorra_%2829729022868%29.jpg/1280px-Andorra_%2829729022868%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Madriu-Perafita-Claror Valley · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
+*Andorra (29729022868).jpg · Kent Wang from Barcelona, Spain · CC BY-SA 2.0*
+
+![Andorra (43552022062).jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Andorra_%2843552022062%29.jpg/1280px-Andorra_%2843552022062%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Andorra (43552022062).jpg · Kent Wang from Barcelona, Spain · CC BY-SA 2.0*
+
+![Andorra 1991 05.jpg](https://upload.wikimedia.org/wikipedia/commons/5/56/Andorra_1991_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+
+*Andorra 1991 05.jpg · LBM1948 · CC BY-SA 4.0*
+
+![Benvinguts Madriu-Perafita-Claror.jpg](https://upload.wikimedia.org/wikipedia/commons/f/f7/Benvinguts_Madriu-Perafita-Claror.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+
+*Benvinguts Madriu-Perafita-Claror.jpg · Ferran Llorens · CC BY-SA 2.0*
 
 ## 简介 / Introduction
 
@@ -53,6 +65,12 @@ La vall del Madriu-Perafita-Claror és una vall glacial del sud-est del Principa
 - ✈ **Carcassonne Salvaza Airport (CCF)** — 99.2 km
 - ✈ **Perpignan-Rivesaltes (Llabanère) Airport (PGF)** — 108.0 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **8769.9 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

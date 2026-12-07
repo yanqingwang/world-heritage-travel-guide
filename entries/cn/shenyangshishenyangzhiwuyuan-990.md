@@ -13,7 +13,7 @@ province_en: "Liaoning"
 city_en: "Shenyang"
 lat: 41.874927
 lon: 123.655984
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
 # 沈阳市沈阳植物园 / Shenyang Botanical Garden

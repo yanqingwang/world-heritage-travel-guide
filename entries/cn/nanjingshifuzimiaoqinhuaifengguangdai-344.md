@@ -2,7 +2,7 @@
 id: "cn-344"
 dataset: "china_5a"
 name_zh: "南京市夫子庙-秦淮风光带"
-name_en: "Nanjing Fuzimiao"
+name_en: "Nanjingfuzimiao"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Jiangsu"
 city_en: "Nanjing"
 lat: 32.027197
 lon: 118.794426
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:08Z"
 ---
 
-# 南京市夫子庙-秦淮风光带 / Nanjing Fuzimiao
+# 南京市夫子庙-秦淮风光带 / Nanjingfuzimiao
 
 > 江苏省 · 南京市 · 皇家园林
 
@@ -28,7 +28,9 @@ updated_at: "2026-11-30T13:57:47Z"
 
 ### English
 
-Nanjing Fuzimiao (Chinese: 南京夫子庙; pinyin: Nánjīng Fūzǐmiào), also known as the Nanjing Confucius Temple, is a historic Confucian temple complex located on the northern bank of the Qinhuai River in Qinhuai District, Nanjing, Jiangsu, China. Established at its present site during the Song dynasty, the temple served as a centre of Confucian worship and education. Together with the adjacent prefectural school and Jiangnan Gongyuan, it formed an important cultural and educational complex during the Ming and Qing dynasties. Following repeated destruction and reconstruction throughout its history, the temple complex underwent extensive restoration beginning in 1984. It now forms the historic core of the Fuzimiao–Qinhuai scenic area.
+The Qinhuai River is five kilometers long and is known as the "Ten Miles of Qinhuai" in history. It is the essence of the Confucius Temple-Qinhuai Scenic Area. Confucius Temple-Qinhuai Scenic Belt is a tourist area integrating natural scenery, landscape gardens, temples and schools, residents and local people.
+
+*English introduction: machine translation.*
 
 ## 交通 / Transport
 
@@ -53,7 +55,7 @@ Nanjing Fuzimiao (Chinese: 南京夫子庙; pinyin: Nánjīng Fūzǐmiào), also
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh, en, ja
+- 可用语言 / Available: zh
 
 ## 来源 / Sources
 

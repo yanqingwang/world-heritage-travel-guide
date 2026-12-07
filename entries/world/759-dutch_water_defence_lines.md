@@ -14,7 +14,7 @@ year: "1996"
 criteria: "(ii)(iv)(v)"
 lat: 52.058611111
 lon: 5.168330555
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:34Z"
 ---
 
 # 荷兰水防线 / Dutch Water Defence Lines

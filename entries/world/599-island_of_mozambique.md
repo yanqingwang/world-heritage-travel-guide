@@ -14,7 +14,7 @@ year: "1991"
 criteria: "(iv)(vi)"
 lat: -15.036666666
 lon: 40.732777777
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:08Z"
 ---
 
 # 莫桑比克岛 / Island of Mozambique
@@ -83,7 +83,7 @@ A Ilha de Moçambique é uma cidade insular situada na província de Nampula, na
 
 **eta** · 30 days
 
-Electronic Travel Authorization[6][92] Visitors must register their ETA on the e-Visa platform at least 48 hours before travel and pay a processing fee of 650 MZN. Can be extendable for another 30 days.[93]
+Electronic Travel Authorization[6][93] Visitors must register their ETA on the e-Visa platform at least 48 hours before travel and pay a processing fee of 650 MZN. Can be extendable for another 30 days.[94]
 
 *签证政策会变化，出行前请核实。*
 

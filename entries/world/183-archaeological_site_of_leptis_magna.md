@@ -14,7 +14,7 @@ year: "1982"
 criteria: "(i)(ii)(iii)"
 lat: 32.636748
 lon: 14.2922
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:26Z"
 ---
 
 # 莱波蒂斯考古遗址 / Archaeological Site of Leptis Magna
@@ -80,7 +80,7 @@ Leptis Magna was enlarged and embellished by Septimius Severus, who was born the
 
 **evisa**
 
-eVisa[6][81] nan
+eVisa[6][82] nan
 
 *签证政策会变化，出行前请核实。*
 

@@ -14,7 +14,7 @@ year: "1999"
 criteria: "(vii)(ix)(x)"
 lat: -24.166666666
 lon: -48.0
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:55:59Z"
 ---
 
 # 大西洋东南热带雨林保护区 / Atlantic Forest South-East Reserves
@@ -58,7 +58,7 @@ As Reservas de Mata Atlântica do Sudeste constituem uma área natural protegida
 
 **visa_free** · 30 days
 
-Visa not required[6] Visa-exemption up to 30 days in 12 months until 31 Dec 2026.[31] As of 19 February 2024, visas are issued with a 10-year validity period for holidays, business and family visit purposes.
+Visa not required[6] Visa-exemption up to 30 days in 12 months until 31 Dec 2028.[31][32] As of 19 February 2024, visas are issued with a 10-year validity period for holidays, business and family visit purposes.
 
 *签证政策会变化，出行前请核实。*
 

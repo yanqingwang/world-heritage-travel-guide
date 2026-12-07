@@ -14,7 +14,7 @@ year: "2006"
 criteria: "(ii)(iv)"
 lat: 44.412222222
 lon: 8.931111111
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:09Z"
 ---
 
 # 热那亚的新街和罗利宫殿体系 / Genoa: Le Strade Nuove and the system of the Palazzi dei Rolli
@@ -57,7 +57,7 @@ The Strade Nuove and the system of the Palazzi dei Rolli in Genoa’s historic c
 
 **Le Strade Nuove e il sistema dei palazzi dei Rolli di Genova**
 
-Le Strade Nuove e il sistema dei palazzi dei Rolli è un sito incluso nel Patrimonio dell'umanità UNESCO situato nel centro storico di Genova (Liguria, Italia). Le Strade Nuove (Via Giuseppe Garibaldi, già Strada Nuova o Via Aurea, Via Cairoli, già Strada Nuovissima, via Bensa e via Balbi) sono un gruppo di strade costruite dall'aristocrazia genovese tra la seconda metà del Cinquecento e la prima metà del Seicento, quando la Repubblica di Genova era all'apice del suo potere marittimo e finanziario. I palazzi dei Rolli sono un gruppo di palazzi nobiliari che, al tempo dell'antica Repubblica, erano obbligati, sulla base di un sorteggio pubblico dalle liste degli alloggiamenti pubblici (dette "rolli"), a ospitare le alte personalità che si trovavano a Genova in visita di Stato. Essi comprendono una serie di edifici tardo-rinascimentali e barocchi che hanno, di norma, tre o quattro piani "con spettacolari scaloni aperti, cortili e loggiati che si affacciano su giardini". Molti degli interni, nonostante il trascorrere dei secoli e i pesanti danni dovuti ai bombardamenti su Genova della seconda guerra mondiale, presentano le decorazioni originali dei maggiori autori del manierismo e del barocco genovese. In epoche successive, le medesime abitazioni hanno ospitato viaggiatori illustri che includevano il capoluogo ligure nel loro Grand Tour.
+Le Strade Nuove e il sistema dei palazzi dei Rolli è un sito incluso nel Patrimonio dell'umanità UNESCO situato nel centro storico di Genova (Liguria, Italia). Le Strade Nuove (Via Giuseppe Garibaldi, già Strada Nuova o Via Aurea, Via Cairoli, già Strada Nuovissima, via Bensa e via Balbi) sono un gruppo di strade costruite dall'aristocrazia genovese tra la seconda metà del Cinquecento e la prima metà del Seicento, quando la Repubblica di Genova era all'apice del suo potere marittimo e finanziario. Nel 1576 la Repubblica di Genova, priva di una residenza pubblica adeguata per accogliere sovrani, principi, ambasciatori e altri visitatori illustri, istituì un sistema di ospitalità affidato alle dimore private delle famiglie aristocratiche. Gli edifici ritenuti idonei venivano registrati nei Rolli degli alloggiamenti pubblici ed erano suddivisi in gruppi, detti bussoli, secondo caratteristiche come prestigio, ampiezza e capacità ricettiva. Da questi gruppi si sorteggiavano le abitazioni destinate a ciascun ospite, in base al suo rango. Gli alloggi comprendono una serie di edifici tardo-rinascimentali e barocchi che hanno, di norma, tre o quattro piani "con spettacolari scaloni aperti, cortili e loggiati che si affacciano su giardini". Molti degli interni, nonostante il trascorrere dei secoli e i pesanti danni dovuti ai bombardamenti su Genova della seconda guerra mondiale, presenta
 
 ## 交通 / Transport
 

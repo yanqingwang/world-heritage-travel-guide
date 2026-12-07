@@ -14,7 +14,7 @@ year: "2007"
 criteria: "(ii)(iii)(iv)"
 lat: 34.1959
 lon: 43.88568
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:38Z"
 ---
 
 # 萨迈拉古城 / Samarra Archaeological City
@@ -85,7 +85,7 @@ Samarra Archaeological City is the site of a powerful Islamic capital city that 
 
 **evisa** · 30 days
 
-eVisa[6][61] Effective 1 March 2025, citizens of the countries that used have a visa on arrival facility are advised to apply for an e-visa before traveling to Iraq via the link.[62]
+eVisa[6][62] Effective 1 March 2025, citizens of the countries that used have a visa on arrival facility are advised to apply for an e-visa before traveling to Iraq via the link.[63]
 
 *签证政策会变化，出行前请核实。*
 

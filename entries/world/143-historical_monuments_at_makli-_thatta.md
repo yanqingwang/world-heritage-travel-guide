@@ -14,7 +14,7 @@ year: "1981"
 criteria: "(iii)"
 lat: 24.756388888
 lon: 67.898611111
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:21Z"
 ---
 
 # 塔塔城的历史建筑 / Historical Monuments at Makli, Thatta
@@ -52,7 +52,7 @@ The capital of three successive dynasties and later ruled by the Mughal emperors
 
 **evisa** · 90 days
 
-Free eVisa[107][108] Online Visa eligible.[109] Issued in 7-10 business days.
+Free eVisa[108][109] Online Visa eligible.[110] Issued in 7-10 business days.
 
 *签证政策会变化，出行前请核实。*
 

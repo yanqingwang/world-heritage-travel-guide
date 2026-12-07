@@ -14,7 +14,7 @@ year: "2008"
 criteria: "(ii)(iii)"
 lat: 26.791667
 lon: 37.952778
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:22Z"
 ---
 
 # 瑪甸沙勒 / Hegra Archaeological Site (al-Hijr / Madā ͐ in Ṣāliḥ)
@@ -84,7 +84,7 @@ The Hegra Archaeological Site (al-Hijr / Madā ͐ in Ṣāliḥ) is the first Wo
 
 **visa_on_arrival** · 90 days
 
-eVisa / Visa on arrival[6][126] nan
+eVisa / Visa on arrival[6][127] nan
 
 *签证政策会变化，出行前请核实。*
 

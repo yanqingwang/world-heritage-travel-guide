@@ -14,7 +14,7 @@ year: "2013"
 criteria: "(ii)(v)"
 lat: 44.61083
 lon: 33.49139
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:40Z"
 ---
 
 # 陶里克切索内斯古城及农地 / Ancient City of Tauric Chersonese and its Chora
@@ -35,13 +35,11 @@ updated_at: "2026-11-30T13:57:54Z"
 
 ### 中文
 
-该遗址拥有多利安希腊人于公元前 5 世纪在黑海北岸建立的一座城市的遗迹。它由六个组成部分组成，其中有城市遗迹和农业用地，分为数百块同等大小的矩形地块。这些土地支撑着葡萄园，其产品由这座城市出口，直到 15 世纪才一直繁荣发展。该遗址拥有多个公共建筑群和住宅区，以及早期基督教纪念碑以及石器时代和青铜时代定居点的遗迹；罗马和中世纪的塔楼防御工事和供水系统；以及保存完好的葡萄园种植和分隔墙的例子。公元 3 世纪，该地区被称为黑海生产力最高的葡萄酒中心，并且仍然是希腊、罗马和拜占庭帝国与黑海以北人民之间的交流中心。它是与古代城邦联系在一起的民主土地组织的杰出范例，反映了城市的社会组织。
+陶瑞克-切森尼斯古城及其城郊位于克里米亚半岛的塞瓦斯托波尔市。最初的时候，陶瑞克-切森尼斯古城及其乔拉是由一小支多利安希腊人创建的，它是黑海边最古老的城市，时间大约是在公元前5世纪。目前古城的大多数建筑已经被毁。 2013年被列入世界遗产名录。
 
 ### English
 
 The site features the remains of a city founded by Dorian Greeks in the 5th century BC on the northern shores of the Black Sea. It encompasses six component sites with urban remains and agricultural lands divided into several hundreds of chora, rectangular plots of equal size. The plots supported vineyards whose production was exported by the city which thrived until the 15th century. The site features several public building complexes and residential neighbourhoods, as well as early Christian monuments alongside remains from Stone and Bronze Age settlements; Roman and medieval tower fortifications and water supply systems; and exceptionally well-preserved examples of vineyard planting and dividing walls. In the 3rd century AD, the site was known as the most productive wine centre of the Black Sea and remained a hub of exchange between the Greek, Roman and Byzantine Empires and populations north of the Black Sea. It is an outstanding example of democratic land organization linked to an ancient polis, reflecting the city’s social organization.
-
-*中文简介：机器翻译。*
 
 ## 交通 / Transport
 
@@ -54,13 +52,13 @@ The site features the remains of a city founded by Dorian Greeks in the 5th cent
 
 **evisa** · 30 days
 
-eVisa[6] Ukraine resumed its eVisa service in February 2025.[154]
+eVisa[6] Ukraine resumed its eVisa service in February 2025.[155]
 
 *签证政策会变化，出行前请核实。*
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: en
+- 可用语言 / Available: zh, en, ja
 
 - UNESCO 官方文本 / official editions: en, fr
 

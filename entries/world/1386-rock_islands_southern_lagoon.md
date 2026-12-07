@@ -14,7 +14,7 @@ year: "2012"
 criteria: "(iii)(v)(vii)(ix)(x)"
 lat: 7.2469
 lon: 134.3525
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:36Z"
 ---
 
 # 洛克群岛南部泻湖 / Rock Islands Southern Lagoon
@@ -58,7 +58,7 @@ Rock Islands Southern Lagoon covers 100,200 ha and includes 445 uninhabited lime
 
 **visa_on_arrival** · 30 days
 
-Free visa on arrival[6] The Chinese government declared Palau as an illegal destination of tour groups in August 2018, individual visitors from China are not affected.[110]
+Free visa on arrival[6] The Chinese government declared Palau as an illegal destination of tour groups in August 2018, individual visitors from China are not affected.[111]
 
 *签证政策会变化，出行前请核实。*
 

@@ -14,7 +14,7 @@ year: "2003"
 criteria: "(iii)(v)(vi)"
 lat: -20.583333333
 lon: 28.666666666
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:54:40Z"
 ---
 
 # 马托博山 / Matobo Hills
@@ -52,7 +52,7 @@ The area exhibits a profusion of distinctive rock landforms rising above the gra
 
 **visa_on_arrival** · 30 days
 
-eVisa / Visa on arrival[6][163] Also eligible for a universal visa allowing access to Zambia.
+eVisa / Visa on arrival[6][164] Also eligible for a universal visa allowing access to Zambia.
 
 *签证政策会变化，出行前请核实。*
 

@@ -8,13 +8,13 @@ country: "BA"
 country_zh: "波斯尼亚和黑塞哥维那"
 country_en: "Bosnia and Herzegovina"
 unesco_id: "1673"
-tier: "basic"
+tier: "full"
 category: "Natural"
 year: "2024"
 criteria: "(x)"
 lat: 42.845833333
 lon: 17.983888888
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:24Z"
 ---
 
 # 拉夫诺的岩溶风洞 / Vjetrenica Cave, Ravno
@@ -53,6 +53,12 @@ Vjetrenica je najveća i najpoznatija špilja u Bosni i Hercegovini, zaštićeni
 - ✈ **Mostar International Airport (OMO)** — 49.8 km
 - ✈ **Tivat Airport (TIV)** — 77.9 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7702.5 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

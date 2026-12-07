@@ -14,7 +14,7 @@ year: "2024"
 criteria: "(iii)"
 lat: 11.089722222
 lon: -0.961555555
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:37Z"
 ---
 
 # 铁贝莱王宫 / Royal Court of Tiébélé
@@ -52,7 +52,7 @@ The property is an earthen architectural complex established since the 16th cent
 
 **evisa**
 
-eVisa[6][33] Holders of passports for public affairs do not require a visa.[18]
+eVisa[6][34] Holders of passports for public affairs do not require a visa.[18]
 
 *签证政策会变化，出行前请核实。*
 
@@ -65,6 +65,6 @@ eVisa[6][33] Holders of passports for public affairs do not require a visa.[18]
 ## 来源 / Sources
 
 - [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/1713)
-- [Wikipedia](https://en.wikipedia.org/wiki/Royal%20Court%20of%20Ti%C3%A9b%C3%A9l%C3%A9)
+- [Wikidata](https://www.wikidata.org/wiki/None)
 - [OpenStreetMap](https://www.openstreetmap.org/)
 - [OurAirports](https://ourairports.com/data/)

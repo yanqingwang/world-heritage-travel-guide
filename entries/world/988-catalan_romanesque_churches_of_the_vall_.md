@@ -8,13 +8,13 @@ country: "ES"
 country_zh: "西班牙"
 country_en: "Spain"
 unesco_id: "988"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2000"
 criteria: "(ii)(iv)"
 lat: 42.50472222
 lon: 0.80361111
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:56:18Z"
 ---
 
 # 博伊谷地的罗马式教堂建筑 / Catalan Romanesque Churches of the Vall de Boí
@@ -53,6 +53,12 @@ Flanqueado por abruptas montañas, el angosto valle del Boí está situado en la
 - ✈ **Lleida-Alguaire Airport (ILD)** — 89.1 km
 - ✈ **Tarbes-Lourdes-Pyrénées Airport (LDE)** — 99.9 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **8769.9 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

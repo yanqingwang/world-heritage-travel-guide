@@ -2,9 +2,9 @@
  "id": "wh-1252",
  "unesco_id": "1252",
  "dataset": "unesco",
- "tier": "basic",
- "popularity_rank": 670,
- "popularity_score": 5500,
+ "tier": "full",
+ "popularity_rank": 561,
+ "popularity_score": 5154,
  "country": "TJ",
  "country_zh": "塔吉克斯坦",
  "country_en": "Tajikistan",
@@ -112,8 +112,8 @@
   "country_en": "Tajikistan",
   "status": "visa_free",
   "days": 14,
-  "requirement": "Visa not required (conditional) / eVisa[6][144]",
-  "notes": "Holders of passports for public affairs do not require a visa.[18] Holders of passports which are 55 years old and more do not require a visa for 14 days.[145]"
+  "requirement": "Visa not required (conditional) / eVisa[6][145]",
+  "notes": "Holders of passports for public affairs do not require a visa.[18] Holders of passports which are 55 years old and more do not require a visa for 14 days.[146]"
  },
  "visa_by_country": [
   {
@@ -122,8 +122,8 @@
    "country_en": "Tajikistan",
    "status": "visa_free",
    "days": 14,
-   "requirement": "Visa not required (conditional) / eVisa[6][144]",
-   "notes": "Holders of passports for public affairs do not require a visa.[18] Holders of passports which are 55 years old and more do not require a visa for 14 days.[145]"
+   "requirement": "Visa not required (conditional) / eVisa[6][145]",
+   "notes": "Holders of passports for public affairs do not require a visa.[18] Holders of passports which are 55 years old and more do not require a visa for 14 days.[146]"
   }
  ],
  "visa_summary": "visa_free",
@@ -154,7 +154,7 @@
    "en",
    "fr"
   ],
-  "wikipedia_editions": 39
+  "wikipedia_editions": 40
  },
  "sources": [
   {
@@ -174,5 +174,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-30T13:57:53Z"
+ "updated_at": "2026-12-07T13:57:18Z"
 }

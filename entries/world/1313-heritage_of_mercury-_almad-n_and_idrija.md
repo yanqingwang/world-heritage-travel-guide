@@ -8,13 +8,13 @@ country: "ES"
 country_zh: "西班牙"
 country_en: "Spain"
 unesco_id: "1313"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2012"
 criteria: "(ii)(iv)"
 lat: 46.003888888
 lon: 14.026666666
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:25Z"
 ---
 
 # 水银的遗产：阿尔马登和伊德里亚 / Heritage of Mercury. Almadén and Idrija
@@ -53,6 +53,12 @@ El sitio comprende las minas de Almadén, en España, donde se ha extraído merc
 - ✈ **Trieste Airport (TRS)** — 47.5 km
 - ✈ **Klagenfurt Airport (KLU)** — 74.9 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7704.4 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

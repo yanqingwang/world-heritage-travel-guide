@@ -13,7 +13,7 @@ province_en: "Fujian"
 city_en: "Xiamen"
 lat: 24.449908
 lon: 118.079275
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
 # 厦门市鼓浪屿风景名胜区 / Huanglong Scenic and Historic Interest Area

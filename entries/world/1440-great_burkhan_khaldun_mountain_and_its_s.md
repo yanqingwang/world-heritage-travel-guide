@@ -14,7 +14,7 @@ year: "2015"
 criteria: "(iv)(vi)"
 lat: 48.783333333
 lon: 109.166666666
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:44Z"
 ---
 
 # 布尔罕和乐敦圣山及其周围景观 / Great Burkhan Khaldun Mountain and its surrounding sacred landscape
@@ -57,7 +57,7 @@ The site is situated in the north-east of the country in the central part of the
 
 **evisa** · 30 days
 
-eVisa[6][90] nan
+eVisa[6][91] nan
 
 *签证政策会变化，出行前请核实。*
 

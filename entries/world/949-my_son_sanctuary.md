@@ -14,7 +14,7 @@ year: "1999"
 criteria: "(ii)(iii)"
 lat: 15.76324
 lon: 108.124446
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:56:04Z"
 ---
 
 # 圣子修道院 / My Son Sanctuary
@@ -57,7 +57,7 @@ Between the 4th and 13th centuries a unique culture which owed its spiritual ori
 
 **Thánh địa Mỹ Sơn**
 
-Thánh địa Mỹ Sơn thuộc xã Thu Bồn, thành phố Đà Nẵng, cách trung tâm thành phố khoảng 40 km (đường bộ) và gần thành cổ Trà Kiệu, bao gồm nhiều đền đài Chăm Pa, trong một thung lũng đường kính khoảng 2 km, bao quanh bởi đồi núi. Đây từng là nơi tổ chức cúng tế của vương triều Chăm Pa. Thánh địa Mỹ Sơn được coi là một trong những trung tâm đền đài chính của Ấn Độ giáo ở khu vực Đông Nam Á và là di sản duy nhất của thể loại này tại Việt Nam. Thông thường người ta hay so sánh Thánh địa này với các tổ hợp đền đài chính khác ở Đông Nam Á như Borobudur (Java, Indonesia), Pagan (Myanmar), Wat Phou (Lào), Angkor Wat (Campuchia) và Prasat Hin Phimai (Thái Lan). Từ năm 1999, Thánh địa Mỹ Sơn đã được UNESCO chọn là một trong các di sản thế giới tân thời và hiện đại tại phiên họp thứ 23 của Ủy ban di sản thế giới theo tiêu chuẩn C (III) như là một ví dụ điển hình về trao đổi văn hoá và theo tiêu chuẩn C (III) như là bằng chứng duy nhất của nền văn minh châu Á đã biến mất. Hiện nay, nơi đây đã được thủ tướng chính phủ Việt Nam đưa vào danh sách xếp hạng 23 di tích quốc gia đặc biệt quan trọng.
+Thánh địa Mỹ Sơn là một quần thể di tích kiến trúc đền tháp Chăm Pa và từng là kinh đô tôn giáo và chính trị trong suốt thời gian tồn tại của vương quốc Chăm Pa, ngày nay thuộc xã Thu Bồn, thành phố Đà Nẵng. Cách thành cổ Trà Kiệu (Kinh thành Simhapura) 20 km; cách Đô thị cổ Hội An 45 km; cách Quần thể di tích Cố đô Huế 145 km và cách trung tâm thành phố Đà Nẵng 68 km. Thánh địa Mỹ Sơn nằm trong một thung lũng kín có địa thế núi non hùng vĩ, thâm nghiêm với hơn 70 công trình kiến trúc đền tháp Chăm Pa được kết tinh trong những di chứng vật chất trường tồn, mang giá trị lịch sử, văn hoá, kiến trúc, nghệ thuật được tạo lập trong suốt 900 năm (từ thế kỷ IV – XIII). Thời gian và chiến tranh đã tàn phá di tích nặng nề nhưng những gì còn lại ở Mỹ Sơn vẫn sở hữu giá trị ngoại hạng về lịch sử, văn hoá, kiến trúc và nghệ thuật.
 
 ## 交通 / Transport
 
@@ -90,7 +90,7 @@ Thánh địa Mỹ Sơn thuộc xã Thu Bồn, thành phố Đà Nẵng, cách t
 
 **evisa**
 
-eVisa[6][161] e-Visa is valid for 90 days and multiple entry. Holders of passports for public affairs do not require a visa.[18] Visa not required for 30 days for Phu Quoc island, including transiting through Noi Bai International Airport or Tan Son Nhat International Airport. Visa collection on arrival can be ar
+eVisa[6][162] e-Visa is valid for 90 days and multiple entry. Holders of passports for public affairs do not require a visa.[18] Visa not required for 30 days for Phu Quoc island, including transiting through Noi Bai International Airport or Tan Son Nhat International Airport. Visa collection on arrival can be ar
 
 *签证政策会变化，出行前请核实。*
 
@@ -103,6 +103,6 @@ eVisa[6][161] e-Visa is valid for 90 days and multiple entry. Holders of passpor
 ## 来源 / Sources
 
 - [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/949)
-- [Wikipedia](https://en.wikipedia.org/wiki/M%E1%BB%B9%20S%C6%A1n%20archaeological%20site)
+- [Wikipedia](https://en.wikipedia.org/wiki/M%E1%BB%B9%20S%C6%A1n%20Sanctuary)
 - [OpenStreetMap](https://www.openstreetmap.org/)
 - [OurAirports](https://ourairports.com/data/)

@@ -13,7 +13,7 @@ province_en: "Fujian"
 city_en: "Longyan"
 lat: 25.22922
 lon: 116.830373
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
 # 龙岩市古田旅游区 / Longyanshigutian Tourist Area
@@ -58,4 +58,5 @@ Gutian Tourist Area takes the exit of Gutian Tunnel to Gutian Villa as the core 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
+- [Wikipedia](https://zh.wikipedia.org/wiki/古田会议会址)
 - [OpenStreetMap](https://www.openstreetmap.org/)

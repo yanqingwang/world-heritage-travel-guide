@@ -14,7 +14,7 @@ year: "2001"
 criteria: "(i)(ii)(iv)"
 lat: 39.66861
 lon: 67.0
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:08Z"
 ---
 
 # 处在文化十字路口的撒马尔罕城 / Samarkand – Crossroad of Cultures

@@ -13,7 +13,7 @@ province_en: "Jiangsu"
 city_en: "Wuxi"
 lat: 31.479468
 lon: 120.280659
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:08Z"
 ---
 
 # 无锡市鼋头渚旅游风景区 / Yuantouzhu
@@ -53,7 +53,7 @@ Yuantouzhu (Chinese: 鼋头渚; pinyin: Yuán tóu zhǔ) is a peninsula which li
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh, en
+- 可用语言 / Available: zh, en, ja, ko
 
 ## 来源 / Sources
 

@@ -13,7 +13,7 @@ province_en: "Henan"
 city_en: "Zhoukou City"
 lat: 33.756252
 lon: 114.894006
-updated_at: "2026-11-30T13:57:46Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
 # 周口市太昊伏羲陵文化旅游区 / Fuxi

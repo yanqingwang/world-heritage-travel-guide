@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(ii)(iii)(vi)"
 lat: -6.164944444
 lon: 39.198788888
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:26Z"
 ---
 
 # 桑给巴尔石头城 / Stone Town of Zanzibar
@@ -80,7 +80,7 @@ Mji Mkongwe (kwa Kiingereza: Stone Town) ndio sehemu ya kale ya Jiji la Zanzibar
 
 **visa_on_arrival** · 90 days
 
-eVisa / Visa on arrival[6][146] nan
+eVisa / Visa on arrival[6][147] nan
 
 *签证政策会变化，出行前请核实。*
 

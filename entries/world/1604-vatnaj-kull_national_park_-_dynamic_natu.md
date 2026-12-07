@@ -8,13 +8,13 @@ country: "IS"
 country_zh: "冰岛"
 country_en: "Iceland"
 unesco_id: "1604"
-tier: "full"
+tier: "basic"
 category: "Natural"
 year: "2019"
 criteria: "(viii)"
 lat: 64.5
 lon: -17.0
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:09Z"
 ---
 
 # 瓦特纳冰川国家公园-火与冰的动态 / Vatnajökull National Park - Dynamic Nature of Fire and Ice
@@ -27,21 +27,21 @@ updated_at: "2026-11-30T13:57:55Z"
 
 *Skaftafellsjökull 2010.jpg · see Wikimedia Commons file page*
 
-![193 Herd of Reindeers running in Southern Iceland Photo by Giles Laurent.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/193_Herd_of_Reindeers_running_in_Southern_Iceland_Photo_by_Giles_Laurent.jpg/1280px-193_Herd_of_Reindeers_running_in_Southern_Iceland_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+!["Das größte Schutzgebiet Islands". 01.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/%22Das_gr%C3%B6%C3%9Fte_Schutzgebiet_Islands%22._01.jpg/1280px-%22Das_gr%C3%B6%C3%9Fte_Schutzgebiet_Islands%22._01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*193 Herd of Reindeers running in Southern Iceland Photo by Giles Laurent.jpg · Giles Laurent · CC BY-SA 4.0*
+*"Das größte Schutzgebiet Islands". 01.jpg · Holger Uwe Schmitt · CC BY-SA 4.0*
 
-![View from Skaftafell National Park July 2014 -2.JPG](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/View_from_Skaftafell_National_Park_July_2014_-2.JPG/1280px-View_from_Skaftafell_National_Park_July_2014_-2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+!["Das größte Schutzgebiet Islands". 02.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/%22Das_gr%C3%B6%C3%9Fte_Schutzgebiet_Islands%22._02.jpg/1280px-%22Das_gr%C3%B6%C3%9Fte_Schutzgebiet_Islands%22._02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*View from Skaftafell National Park July 2014 -2.JPG · Martin Falbisoner · CC BY-SA 4.0*
+*"Das größte Schutzgebiet Islands". 02.jpg · Holger Uwe Schmitt · CC BY-SA 4.0*
 
-![View from Skaftafell National Park July 2014 -4.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/View_from_Skaftafell_National_Park_July_2014_-4.jpg/1280px-View_from_Skaftafell_National_Park_July_2014_-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+!["Das größte Schutzgebiet Islands". 03.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/%22Das_gr%C3%B6%C3%9Fte_Schutzgebiet_Islands%22._03.jpg/1280px-%22Das_gr%C3%B6%C3%9Fte_Schutzgebiet_Islands%22._03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*View from Skaftafell National Park July 2014 -4.jpg · Martin Falbisoner · CC BY-SA 4.0*
+*"Das größte Schutzgebiet Islands". 03.jpg · Holger Uwe Schmitt · CC BY-SA 4.0*
 
-![Vatnajökull National Park - Dynamic Nature of Fire and Ice](https://whc.unesco.org/uploads/sites/site_1604.jpg)
+!["Das größte Schutzgebiet Islands". 04.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/%22Das_gr%C3%B6%C3%9Fte_Schutzgebiet_Islands%22._04.jpg/1280px-%22Das_gr%C3%B6%C3%9Fte_Schutzgebiet_Islands%22._04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Vatnajökull National Park - Dynamic Nature of Fire and Ice · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
+*"Das größte Schutzgebiet Islands". 04.jpg · Holger Uwe Schmitt · CC BY-SA 4.0*
 
 ## 简介 / Introduction
 
@@ -66,12 +66,6 @@ Vatnajökulsþjóðgarður var stofnaður árið 2008. Hann nær yfir allan Vatn
 - ✈ **Egilsstaðir Airport (EGS)** — 150.4 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7668.9 km**
 
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
-
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_required**
@@ -89,6 +83,6 @@ Visa required[6] nan
 ## 来源 / Sources
 
 - [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/1604)
-- [Wikipedia](https://en.wikipedia.org/wiki/Vatnaj%C3%B6kull%20National%20Park)
+- [Wikidata](https://www.wikidata.org/wiki/None)
 - [OpenStreetMap](https://www.openstreetmap.org/)
 - [OurAirports](https://ourairports.com/data/)

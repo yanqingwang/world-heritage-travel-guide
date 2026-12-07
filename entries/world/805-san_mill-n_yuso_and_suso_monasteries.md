@@ -8,13 +8,13 @@ country: "ES"
 country_zh: "西班牙"
 country_en: "Spain"
 unesco_id: "805"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "1997"
 criteria: "(ii)(iv)(vi)"
 lat: 42.325833333
 lon: -2.86505
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:55:41Z"
 ---
 
 # 圣米延尤索和素索修道院 / San Millán Yuso and Suso Monasteries
@@ -53,6 +53,12 @@ El emplazamiento de la comunidad monástica fundada por San Millán a mediados d
 - ✈ **Vitoria Airport (VIT)** — 63.0 km
 - ✈ **Bilbao Airport (BIO)** — 108.5 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **8972.2 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

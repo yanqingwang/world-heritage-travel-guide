@@ -14,7 +14,7 @@ year: "2021"
 criteria: "(iii)"
 lat: 61.7299
 lon: 36.012639
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:18Z"
 ---
 
 # 奥涅加湖和白海的岩刻 / Petroglyphs of Lake Onega and the White Sea
@@ -58,7 +58,7 @@ The site contains 4,500 petroglyphs carved in the rocks during the Neolithic per
 
 **visa_free** · 30 days
 
-Visa not required Visa-free until 31 December 2027.[118] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
+Visa not required Visa-free until 31 December 2027.[119] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
 
 *签证政策会变化，出行前请核实。*
 

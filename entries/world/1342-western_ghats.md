@@ -14,7 +14,7 @@ year: "2012"
 criteria: "(ix)(x)"
 lat: 10.169722222
 lon: 77.061111111
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:25Z"
 ---
 
 # 西高止山脉 / Western Ghats
@@ -85,7 +85,7 @@ Older than the Himalaya mountains, the mountain chain of the Western Ghats repre
 
 **visa_required**
 
-Visa required[6] e-Visa is no longer available due to military tension between China and India.[58]
+Visa required[6] e-Visa is no longer available due to military tension between China and India.[59]
 
 *签证政策会变化，出行前请核实。*
 

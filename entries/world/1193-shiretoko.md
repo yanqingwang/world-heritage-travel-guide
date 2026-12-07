@@ -14,7 +14,7 @@ year: "2005"
 criteria: "(ix)(x)"
 lat: 43.933333333
 lon: 144.95
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:08Z"
 ---
 
 # 知床半岛 / Shiretoko

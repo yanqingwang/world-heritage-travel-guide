@@ -14,7 +14,7 @@ year: "1982"
 criteria: "(ii)(iii)(vi)"
 lat: 32.816666666
 lon: 21.85
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:26Z"
 ---
 
 # 昔兰尼考古遗址 / Archaeological Site of Cyrene
@@ -80,7 +80,7 @@ A colony of the Greeks of Thera, Cyrene was one of the principal cities in the H
 
 **evisa**
 
-eVisa[6][81] nan
+eVisa[6][82] nan
 
 *签证政策会变化，出行前请核实。*
 

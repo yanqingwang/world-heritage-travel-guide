@@ -8,13 +8,13 @@ country: "SI"
 country_zh: "斯洛文尼亚"
 country_en: "Slovenia"
 unesco_id: "1643"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2021"
 criteria: "(iv)"
 lat: 46.043333
 lon: 14.502222
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:18Z"
 ---
 
 # 卢布尔雅那的约热·普列赤涅克作品——以人为本的城市设计 / The works of Jože Plečnik in Ljubljana – Human Centred Urban Design
@@ -53,6 +53,12 @@ Dela Jožeta Plečnika v Ljubljani – urbano oblikovanje po meri človeka je iz
 - ✈ **Klagenfurt Airport (KLU)** — 67.8 km
 - ✈ **Trieste Airport (TRS)** — 83.6 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7704.4 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

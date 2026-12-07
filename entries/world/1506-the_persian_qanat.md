@@ -14,7 +14,7 @@ year: "2016"
 criteria: "(iii)(iv)"
 lat: 34.29
 lon: 58.654444444
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:57:56Z"
 ---
 
 # 波斯坎儿井 / The Persian Qanat
@@ -70,7 +70,7 @@ Throughout the arid regions of Iran, agricultural and permanent settlements are 
 
 **visa_free** · 21 days
 
-Visa not required[6][60] nan
+Visa not required[6][61] nan
 
 *签证政策会变化，出行前请核实。*
 

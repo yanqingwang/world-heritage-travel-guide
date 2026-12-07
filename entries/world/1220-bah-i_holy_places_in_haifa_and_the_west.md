@@ -14,7 +14,7 @@ year: "2008"
 criteria: "(iii)(vi)"
 lat: 32.81378
 lon: 34.98655
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:10Z"
 ---
 
 # 海法和西加利利的巴海圣地 / Bahá’i Holy Places in Haifa and the Western Galilee
@@ -81,7 +81,7 @@ The Bahá’i Holy Places in Haifa and Western Galilee are inscribed for their p
 
 **visa_required**
 
-Visa required[6] As of 2017 visas are issued with a 10-year validity period.[65]
+Visa required[6] As of 2017 visas are issued with a 10-year validity period.[66]
 
 *签证政策会变化，出行前请核实。*
 

@@ -14,7 +14,7 @@ year: "1999"
 criteria: "(ix)(x)"
 lat: 44.0
 lon: 40.0
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:55:59Z"
 ---
 
 # 西高加索山 / Western Caucasus
@@ -70,7 +70,7 @@ The Western Caucasus, extending over 275,000 ha of the extreme western end of th
 
 **visa_free** · 30 days
 
-Visa not required Visa-free until 31 December 2027.[118] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
+Visa not required Visa-free until 31 December 2027.[119] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
 
 *签证政策会变化，出行前请核实。*
 

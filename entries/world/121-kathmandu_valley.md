@@ -14,7 +14,7 @@ year: "1979"
 criteria: "(iii)(iv)(vi)"
 lat: 27.703944444
 lon: 85.308583333
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:15Z"
 ---
 
 # 加德满都谷地 / Kathmandu Valley
@@ -80,7 +80,7 @@ The cultural heritage of the Kathmandu Valley is illustrated by seven groups of 
 
 **visa_on_arrival** · 90 days
 
-Online Visa / Free visa on arrival[6][98] Visa is issued free of charge for Chinese tourists.[99]
+Online Visa / Free visa on arrival[6][99] Visa is issued free of charge for Chinese tourists.[100]
 
 *签证政策会变化，出行前请核实。*
 

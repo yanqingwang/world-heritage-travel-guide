@@ -14,7 +14,7 @@ year: "2014"
 criteria: "(i)(ii)(iii)(iv)(vi)"
 lat: 39.12583
 lon: 27.18
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:57:46Z"
 ---
 
 # 帕加马及其多层文化景观 / Pergamon and its Multi-Layered Cultural Landscape
@@ -54,7 +54,7 @@ This site rises high above the Bakirçay Plain in Turkey’s Aegean region. The 
 
 **visa_free** · 90 days
 
-Visa not required[6] 90 days within any 180-day period.[151]
+Visa not required[6] 90 days within any 180-day period.[152]
 
 *签证政策会变化，出行前请核实。*
 

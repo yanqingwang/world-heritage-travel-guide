@@ -14,7 +14,7 @@ year: "1989"
 criteria: "(ix)(x)"
 lat: 20.234722222
 lon: -16.108888888
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:55:00Z"
 ---
 
 # 阿尔金岩石礁国家公园 / Banc d'Arguin National Park
@@ -77,7 +77,7 @@ Situé le long de la côte atlantique, ce parc est formé de dunes de sable, de 
 
 **evisa**
 
-eVisa[6][85] Available at Nouakchott–Oumtounsy International Airport. Holders of passports for public affairs do not require a visa.[18]
+eVisa[6][86] Available at Nouakchott–Oumtounsy International Airport. Holders of passports for public affairs do not require a visa.[18]
 
 *签证政策会变化，出行前请核实。*
 

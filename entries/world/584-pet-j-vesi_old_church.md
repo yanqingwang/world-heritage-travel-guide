@@ -8,13 +8,13 @@ country: "FI"
 country_zh: "芬兰"
 country_en: "Finland"
 unesco_id: "584"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "1994"
 criteria: "(iv)"
 lat: 62.2501367
 lon: 25.1839449
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:07Z"
 ---
 
 # 佩泰耶韦西老教堂 / Petäjävesi Old Church
@@ -27,9 +27,21 @@ updated_at: "2026-11-30T13:57:51Z"
 
 *Petäjävesi Old Church 2018.jpg · see Wikimedia Commons file page*
 
-![Petäjävesi Old Church](https://whc.unesco.org/uploads/sites/site_584.jpg)
+![Petäjävesi - Petäjävesi Old Church - 20200509155422.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Pet%C3%A4j%C3%A4vesi_-_Pet%C3%A4j%C3%A4vesi_Old_Church_-_20200509155422.jpg/1280px-Pet%C3%A4j%C3%A4vesi_-_Pet%C3%A4j%C3%A4vesi_Old_Church_-_20200509155422.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Petäjävesi Old Church · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
+*Petäjävesi - Petäjävesi Old Church - 20200509155422.jpg · Mikko.Tenhunen · CC BY-SA 4.0*
+
+![Petäjävesi - Petäjävesi Old Church - 20200509155436.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Pet%C3%A4j%C3%A4vesi_-_Pet%C3%A4j%C3%A4vesi_Old_Church_-_20200509155436.jpg/1280px-Pet%C3%A4j%C3%A4vesi_-_Pet%C3%A4j%C3%A4vesi_Old_Church_-_20200509155436.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Petäjävesi - Petäjävesi Old Church - 20200509155436.jpg · Mikko.Tenhunen · CC BY-SA 4.0*
+
+![Petäjävesi - Petäjävesi Old Church - 20200509155509.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Pet%C3%A4j%C3%A4vesi_-_Pet%C3%A4j%C3%A4vesi_Old_Church_-_20200509155509.jpg/1280px-Pet%C3%A4j%C3%A4vesi_-_Pet%C3%A4j%C3%A4vesi_Old_Church_-_20200509155509.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Petäjävesi - Petäjävesi Old Church - 20200509155509.jpg · Mikko.Tenhunen · CC BY-SA 4.0*
+
+![Petäjävesi - Petäjävesi Old Church - 20200509155604.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Pet%C3%A4j%C3%A4vesi_-_Pet%C3%A4j%C3%A4vesi_Old_Church_-_20200509155604.jpg/1280px-Pet%C3%A4j%C3%A4vesi_-_Pet%C3%A4j%C3%A4vesi_Old_Church_-_20200509155604.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Petäjävesi - Petäjävesi Old Church - 20200509155604.jpg · Mikko.Tenhunen · CC BY-SA 4.0*
 
 ## 简介 / Introduction
 
@@ -53,6 +65,12 @@ Petäjäveden vanha kirkko on vuosina 1763–1764 rakennettu puukirkko Petäjäv
 - ✈ **Tampere-Pirkkala Airport (TMP)** — 124.6 km
 - ✈ **Kuopio Airport (KUO)** — 157.9 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **6182.4 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

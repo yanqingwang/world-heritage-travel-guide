@@ -8,13 +8,13 @@ country: "AU"
 country_zh: "澳大利亚"
 country_en: "Australia"
 unesco_id: "917"
-tier: "basic"
+tier: "full"
 category: "Natural"
 year: "2000"
 criteria: "(ix)(x)"
 lat: -33.7
 lon: 150.0
-updated_at: "2026-11-30T13:57:52Z"
+updated_at: "2026-12-07T13:56:03Z"
 ---
 
 # 大蓝山山脉地区 / Greater Blue Mountains Area
@@ -27,9 +27,21 @@ updated_at: "2026-11-30T13:57:52Z"
 
 *Jamison Valley, Blue Mountains, Australia - Nov 2008.jpg · see Wikimedia Commons file page*
 
-![Greater Blue Mountains Area](https://whc.unesco.org/uploads/sites/site_917.jpg)
+![Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1946.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Blue_Mountains_National_Park_%28AU%29%2C_Three_Sisters_--_2019_--_1946.jpg/1280px-Blue_Mountains_National_Park_%28AU%29%2C_Three_Sisters_--_2019_--_1946.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Greater Blue Mountains Area · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
+*Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1946.jpg · Dietmar Rabich · CC BY-SA 4.0*
+
+![Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1983.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Blue_Mountains_National_Park_%28AU%29%2C_Three_Sisters_--_2019_--_1983.jpg/1280px-Blue_Mountains_National_Park_%28AU%29%2C_Three_Sisters_--_2019_--_1983.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1983.jpg · Dietmar Rabich · CC BY-SA 4.0*
+
+![Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Blue_Mountains_National_Park_%28AU%29%2C_Three_Sisters_--_2019_--_1987-9.jpg/1280px-Blue_Mountains_National_Park_%28AU%29%2C_Three_Sisters_--_2019_--_1987-9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9.jpg · Dietmar Rabich · CC BY-SA 4.0*
+
+![Blue Mountains National Park (AU), Three Sisters -- 2019 -- 2009.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Blue_Mountains_National_Park_%28AU%29%2C_Three_Sisters_--_2019_--_2009.jpg/1280px-Blue_Mountains_National_Park_%28AU%29%2C_Three_Sisters_--_2019_--_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Blue Mountains National Park (AU), Three Sisters -- 2019 -- 2009.jpg · Dietmar Rabich · CC BY-SA 4.0*
 
 ## 简介 / Introduction
 
@@ -47,6 +59,12 @@ The Greater Blue Mountains Area consists of 1.03 million ha of sandstone plateau
 - ✈ **Western Sydney International (Nancy-Bird Walton) Airport (WSI)** — 69.0 km
 - ✈ **Sydney Kingsford Smith International Airport (SYD)** — 112.1 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **8849.4 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

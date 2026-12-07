@@ -14,7 +14,7 @@ year: "2012"
 criteria: "(iii)(v)(vi)"
 lat: -8.259166667
 lon: 115.4027778
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:08Z"
 ---
 
 # 巴厘岛文化景观：苏巴克体系 / Cultural Landscape of Bali Province: the Subak System as a Manifestation of the Tri Hita Karana Philosophy
@@ -60,7 +60,7 @@ Lanskap kultur Provinsi Bali adalah sebuah lanskap yang berada di Provinsi Bali,
 
 **visa_on_arrival** · 30 days
 
-e-VOA / Visa on arrival[6][59] nan
+e-VOA / Visa on arrival[6][60] nan
 
 *签证政策会变化，出行前请核实。*
 

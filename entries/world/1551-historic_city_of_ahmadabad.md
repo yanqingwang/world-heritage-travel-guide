@@ -14,7 +14,7 @@ year: "2017"
 criteria: "(ii)(v)"
 lat: 23.021944444
 lon: 72.579722222
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:05Z"
 ---
 
 # 艾哈迈达巴德 / Historic City of Ahmadabad
@@ -85,7 +85,7 @@ The walled city of Ahmadabad, founded by Sultan Ahmad Shah in the 15th century, 
 
 **visa_required**
 
-Visa required[6] e-Visa is no longer available due to military tension between China and India.[58]
+Visa required[6] e-Visa is no longer available due to military tension between China and India.[59]
 
 *签证政策会变化，出行前请核实。*
 

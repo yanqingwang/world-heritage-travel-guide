@@ -14,7 +14,7 @@ year: "2010"
 criteria: "(iv)(v)(vi)"
 lat: 24.733333
 lon: 46.575556
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:25Z"
 ---
 
 # 德拉伊耶遗址的阿图赖夫区 / At-Turaif District in ad-Dir'iyah
@@ -81,7 +81,7 @@ This property was the first capital of the Saudi Dynasty, in the heart of the Ar
 
 **visa_on_arrival** · 90 days
 
-eVisa / Visa on arrival[6][126] nan
+eVisa / Visa on arrival[6][127] nan
 
 *签证政策会变化，出行前请核实。*
 

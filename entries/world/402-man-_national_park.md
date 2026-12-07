@@ -14,7 +14,7 @@ year: "1987"
 criteria: "(ix)(x)"
 lat: -12.14
 lon: -71.66
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:54:56Z"
 ---
 
 # 玛努国家公园 / Manú National Park
@@ -76,7 +76,7 @@ Este inmenso parque de 1.500.000 hectáreas posee una gran variedad de vegetaci�
 
 **visa_required**
 
-Visa required[6] Nationals of China who have a valid US, Canada, Australia, Schengen Area, or UK visa or permanent resident permit can stay a visa-free up to 180 days for tourist or business purposes. The visa must be valid for a minimum of 6 months from the arrival date.[112][113]
+Visa required[6] Nationals of China who have a valid US, Canada, Australia, Schengen Area, or UK visa or permanent resident permit can stay a visa-free up to 180 days for tourist or business purposes. The visa must be valid for a minimum of 6 months from the arrival date.[113][114]
 
 *签证政策会变化，出行前请核实。*
 

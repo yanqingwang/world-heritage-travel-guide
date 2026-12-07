@@ -14,7 +14,7 @@ year: "2012"
 criteria: "(i)(ii)(iii)(iv)"
 lat: 37.258121354
 lon: 55.168991133
-updated_at: "2026-11-30T13:57:54Z"
+updated_at: "2026-12-07T13:57:40Z"
 ---
 
 # 貢巴德·卡武斯高塔 / Gonbad-e Qābus
@@ -80,7 +80,7 @@ The 53 m high tomb built in ad 1006 for Qābus Ibn Voshmgir, Ziyarid ruler and l
 
 **visa_free** · 21 days
 
-Visa not required[6][60] nan
+Visa not required[6][61] nan
 
 *签证政策会变化，出行前请核实。*
 

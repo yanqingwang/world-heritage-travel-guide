@@ -13,7 +13,7 @@ province_en: "Ningxia"
 city_en: "Wuzhong City"
 lat: 37.895592
 lon: 106.006717
-updated_at: "2026-11-30T13:57:46Z"
+updated_at: "2026-12-07T13:54:07Z"
 ---
 
 # 吴忠市青铜峡黄河大峡谷旅游区 / Qingtongxiashuiku Tourist Area

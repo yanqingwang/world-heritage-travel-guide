@@ -14,7 +14,7 @@ year: "2026"
 criteria: "(vi)(x)"
 lat: 40.0783
 lon: 22.3489
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:38Z"
 ---
 
 # 奥林匹斯山及周边区域 / The wider area of Mount Olympus
@@ -39,7 +39,7 @@ updated_at: "2026-11-30T13:57:56Z"
 
 ### English
 
-Mount Olympus is situated in northern Greece and is the highest mountain in the country. Its microclimate, resulting from its proximity to the sea and abrupt elevation, produces a remarkable diversity in terrain, climate, and vegetation. In this landscape, the ancient Greeks situated the abode of their Twelve Olympian Gods, with Zeus as their sovereign, as well as the Muses and Graces. Through the writings of Hesiod and Homer, Mount Olympus became a central point of reference for Greek mythology throughout the Greek and Roman worlds, rendering Mount Olympus an enduring emblem of Greek civilisation. The serial property features striking landforms, including glacial cirques, limestone cliffs, karstic sinkholes, and olistolith fields, while sharp ridges like the Mytikas-Stefani complex and deep gorges such as the Enipeas illustrate ongoing neotectonic activity. Mount Olympus has served as a glacial refugium for forest species and is also a Mediterranean plant biodiversity and endemism hotspot.
+Mount Olympus is situated in northern Greece and is the highest mountain in the country. Its microclimate, resulting from its proximity to the sea and abrupt elevation, produces a remarkable diversity in terrain, climate, and vegetation. In this landscape, the ancient Greeks situated the abode of their Twelve Olympian Gods, with Zeus as their sovereign, as well as the Muses and Graces. Through the writings of Hesiod and Homer, Mount Olympus became a central point of reference for Greek mythology throughout the Greek and Roman worlds, rendering Mount Olympus an enduring emblem of Greek civilisation. Its foothills contain important archaeological remains, most notably the site of Dion, which bears exceptional testimony to the worship of the Olympian gods. The serial property features striking landforms, including glacial cirques, limestone cliffs, karstic sinkholes, and olistolith fields, while sharp ridges such as the Mytikas-Stefani complex and deep gorges such as the Enipeas illustrate ongoing neotectonic activity. Mount Olympus has served as a glacial refugium for forest species and is also a Mediterranean plant biodiversity and endemism hotspot.
 
 ## 交通 / Transport
 

@@ -8,13 +8,13 @@ country: "FI"
 country_zh: "芬兰"
 country_en: "Finland"
 unesco_id: "582"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "1991"
 criteria: "(iv)(v)"
 lat: 61.128269
 lon: 21.513215
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:06Z"
 ---
 
 # 劳马古城 / Old Rauma
@@ -27,9 +27,21 @@ updated_at: "2026-11-30T13:57:51Z"
 
 *Rauma 3.jpg · see Wikimedia Commons file page*
 
-![Old Rauma](https://whc.unesco.org/uploads/sites/site_582.jpg)
+![Old Rauma on 10th July 2017 13.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Old_Rauma_on_10th_July_2017_13.jpg/1280px-Old_Rauma_on_10th_July_2017_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Old Rauma · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
+*Old Rauma on 10th July 2017 13.jpg · Lauren Stevens · CC BY-SA 4.0*
+
+![Old Rauma on 10th July 2017 17.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Old_Rauma_on_10th_July_2017_17.jpg/1280px-Old_Rauma_on_10th_July_2017_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Old Rauma on 10th July 2017 17.jpg · Lauren Stevens · CC BY-SA 4.0*
+
+![Old Rauma on 10th July 2017 9.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Old_Rauma_on_10th_July_2017_9.jpg/1280px-Old_Rauma_on_10th_July_2017_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Old Rauma on 10th July 2017 9.jpg · Lauren Stevens · CC BY-SA 4.0*
+
+![Rauma 3.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Rauma_3.jpg/1280px-Rauma_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Rauma 3.jpg · pjt56 · CC BY 3.0*
 
 ## 简介 / Introduction
 
@@ -53,6 +65,12 @@ Vanha Rauma on Raumalla sijaitseva vanha puutalokaupunginosa. Se on Pohjoismaide
 - ✈ **Turku Airport (TKU)** — 79.5 km
 - ✈ **Tampere-Pirkkala Airport (TMP)** — 116.2 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **6410.1 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

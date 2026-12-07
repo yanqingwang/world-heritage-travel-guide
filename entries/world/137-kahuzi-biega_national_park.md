@@ -8,13 +8,13 @@ country: "CD"
 country_zh: "刚果民主共和国"
 country_en: "Democratic Republic of the Congo"
 unesco_id: "137"
-tier: "basic"
+tier: "full"
 category: "Natural"
 year: "1980"
 criteria: "(x)"
 lat: -2.314805555
 lon: 28.758666666
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:21Z"
 ---
 
 # 卡胡兹－别加国家公园 / Kahuzi-Biega National Park
@@ -54,11 +54,17 @@ Vaste étendue de forêt tropicale primaire, le parc est dominé par deux volcan
 - ✈ **Bujumbura Melchior Ndadaye International Airport (BJM)** — 128.3 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **9986.4 km**
 
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
+
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **evisa** · 7 days
 
-eVisa[6][42] nan
+eVisa[6][43] nan
 
 *签证政策会变化，出行前请核实。*
 

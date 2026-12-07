@@ -14,7 +14,7 @@ year: "1994"
 criteria: "(vii)(viii)"
 lat: 20.9
 lon: 107.2
-updated_at: "2026-11-30T13:57:51Z"
+updated_at: "2026-12-07T13:55:16Z"
 ---
 
 # 下龙湾-吉婆群岛 / Ha Long Bay - Cat Ba Archipelago
@@ -57,7 +57,7 @@ Covering an area of 65,650 ha and including 1,133 islands and islets, Ha Long Ba
 
 **Vịnh Hạ Long**
 
-Vịnh Hạ Long là một vịnh nhỏ thuộc phần bờ tây vịnh Bắc Bộ tại khu vực biển Đông Bắc Việt Nam, bao gồm vùng biển đảo của khu vực đô thị Hạ Long thuộc thành phố Quảng Ninh. Là trung tâm của một khu vực rộng lớn có những yếu tố ít nhiều tương đồng về địa chất, địa mạo, cảnh quan, khí hậu và văn hóa, với vịnh Bái Tử Long phía Đông Bắc và quần đảo Cát Bà phía Tây Nam, vịnh Hạ Long giới hạn trong diện tích khoảng 1.553 km² bao gồm 1.969 hòn đảo lớn nhỏ, phần lớn là đảo đá vôi, trong đó vùng lõi của vịnh có diện tích 335 km² quần tụ dày đặc 775 hòn đảo. Lịch sử kiến tạo địa chất đá vôi của vịnh đã trải qua khoảng 500 triệu năm với những hoàn cảnh cổ địa lý rất khác nhau; và quá trình tiến hóa karst đầy đủ trải qua trên 20 triệu năm với sự kết hợp các yếu tố như tầng đá vôi dày, khí hậu nóng ẩm và tiến trình nâng kiến tạo chậm chạp trên tổng thể. Sự kết hợp của môi trường, khí hậu, địa chất, địa mạo, đã khiến vịnh Hạ Long trở thành quần tụ của đa dạng sinh học bao gồm hệ sinh thái rừng kín thường xanh mưa ẩm nhiệt đới và hệ sinh thái biển và ven bờ với nhiều tiểu hệ sinh thái. 17 loài thực vật đặc hữu và khoảng 60 loài động vật đặc hữu đã được phát hiện trong số hàng ngàn động, thực vật quần cư tại vịnh. Những kết quả nghiên cứu, thám sát khảo cổ học và văn hóa học cho thấy sự hiện diện của những cư dân tiền sử trên vùng vịnh Hạ Long từ khá sớm, đã tạo lập những hình thái văn hóa cổ đ
+Vịnh Hạ Long nằm ở phía Đông Bắc Việt Nam, thuộc địa phận thành phố Quảng Ninh, cách thủ đô Hà Nội về phía tây 165 km. Vịnh Hạ Long có diện tích 1553 km vuông bao gồm 1969 hòn đảo (trong đó 980 hòn đảo đã được đặt tên). Phía Bắc và Tây Bắc kéo dài qua các phường Hà An, Tuần Châu, Bãi Cháy, Hồng Gai, Hạ Long, Hà Tu, Quang Hanh và đặc khu Vân Đồn. Phía Nam giáp vịnh Bắc Bộ. Phía Tây Nam giáp đặc khu Cát Hải, thành phố Hải Phòng. Khu vực được UNESCO công nhận di sản (một bộ phận thuộc Di sản Thiên nhiên Thế giới Vịnh Hạ Long – Quần đảo Cát Bà) có diện tích 434 km vuông với 775 hòn đảo (441 hòn đảo đã được đặt tên) là khu vực trung tâm của vịnh, quy tụ hàng loạt đảo đá, hang động, bãi tắm đẹp và nổi tiếng thế giới.
 
 ## 交通 / Transport
 
@@ -90,7 +90,7 @@ Vịnh Hạ Long là một vịnh nhỏ thuộc phần bờ tây vịnh Bắc B�
 
 **evisa**
 
-eVisa[6][161] e-Visa is valid for 90 days and multiple entry. Holders of passports for public affairs do not require a visa.[18] Visa not required for 30 days for Phu Quoc island, including transiting through Noi Bai International Airport or Tan Son Nhat International Airport. Visa collection on arrival can be ar
+eVisa[6][162] e-Visa is valid for 90 days and multiple entry. Holders of passports for public affairs do not require a visa.[18] Visa not required for 30 days for Phu Quoc island, including transiting through Noi Bai International Airport or Tan Son Nhat International Airport. Visa collection on arrival can be ar
 
 *签证政策会变化，出行前请核实。*
 

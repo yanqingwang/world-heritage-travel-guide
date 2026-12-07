@@ -14,7 +14,7 @@ year: "1983"
 criteria: "(vii)(viii)(ix)(x)"
 lat: -1.833333333
 lon: -78.333333333
-updated_at: "2026-11-30T13:57:49Z"
+updated_at: "2026-12-07T13:54:32Z"
 ---
 
 # 桑盖国家公园 / Sangay National Park
@@ -58,7 +58,7 @@ Este parque de extraordinaria belleza natural posee dos volcanes activos y cuent
 
 **evisa**
 
-eVisa[6] Effective from 1 July 2024, Ecuador reinstates visa requirements for Chinese citizens.[46]
+eVisa[6] Effective from 1 July 2024, Ecuador reinstates visa requirements for Chinese citizens.[47]
 
 *签证政策会变化，出行前请核实。*
 

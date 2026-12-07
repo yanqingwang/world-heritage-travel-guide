@@ -14,7 +14,7 @@ year: "2024"
 criteria: "(iii)"
 lat: 32.326666666
 lon: 36.369722222
-updated_at: "2026-11-30T13:57:56Z"
+updated_at: "2026-12-07T13:58:40Z"
 ---
 
 # 乌姆吉马尔 / Umm Al-Jimāl
@@ -72,7 +72,7 @@ The property is a rural settlement in northern Jordan that developed organically
 
 **visa_on_arrival**
 
-eVisa / Visa on arrival[6][69] Visa can be obtained upon arrival, it will cost a total of 40 JOD, obtainable at most international ports of entry and land border crossings. (except King Hussein/Allenby Bridge)
+eVisa / Visa on arrival[6][70] Visa can be obtained upon arrival, it will cost a total of 40 JOD, obtainable at most international ports of entry and land border crossings. (except King Hussein/Allenby Bridge)
 
 *签证政策会变化，出行前请核实。*
 

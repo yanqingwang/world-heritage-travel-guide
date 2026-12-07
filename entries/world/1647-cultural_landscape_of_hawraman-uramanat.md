@@ -14,7 +14,7 @@ year: "2021"
 criteria: "(iii)(v)"
 lat: 35.107358333
 lon: 46.47785
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:18Z"
 ---
 
 # 豪拉曼/乌拉玛纳特文化景观 / Cultural Landscape of Hawraman/Uramanat
@@ -58,7 +58,7 @@ The remote and mountainous landscape of Hawraman/Uramanat bears testimony to the
 
 **visa_free** · 21 days
 
-Visa not required[6][60] nan
+Visa not required[6][61] nan
 
 *签证政策会变化，出行前请核实。*
 

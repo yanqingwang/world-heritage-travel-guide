@@ -3,8 +3,8 @@
  "unesco_id": "1653",
  "dataset": "unesco",
  "tier": "basic",
- "popularity_rank": 754,
- "popularity_score": 3416,
+ "popularity_rank": 625,
+ "popularity_score": 3233,
  "country": "GA",
  "country_zh": "加蓬",
  "country_en": "Gabon",
@@ -111,7 +111,7 @@
   "country_en": "Gabon",
   "status": "evisa",
   "days": 90,
-  "requirement": "eVisa[6][51]",
+  "requirement": "eVisa[6][52]",
   "notes": "e-Visa holders must arrive via Libreville International Airport. Holders of passports for public affairs do not require a visa.[18]"
  },
  "visa_by_country": [
@@ -121,7 +121,7 @@
    "country_en": "Gabon",
    "status": "evisa",
    "days": 90,
-   "requirement": "eVisa[6][51]",
+   "requirement": "eVisa[6][52]",
    "notes": "e-Visa holders must arrive via Libreville International Airport. Holders of passports for public affairs do not require a visa.[18]"
   }
  ],
@@ -156,7 +156,7 @@
    "ru",
    "ar"
   ],
-  "wikipedia_editions": 31
+  "wikipedia_editions": 32
  },
  "sources": [
   {
@@ -176,5 +176,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-30T13:57:55Z"
+ "updated_at": "2026-12-07T13:58:18Z"
 }

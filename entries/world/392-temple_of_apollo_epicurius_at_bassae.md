@@ -8,13 +8,13 @@ country: "GR"
 country_zh: "希腊"
 country_en: "Greece"
 unesco_id: "392"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "1986"
 criteria: "(i)(ii)(iii)"
 lat: 37.429655
 lon: 21.900387
-updated_at: "2026-11-30T13:57:50Z"
+updated_at: "2026-12-07T13:54:56Z"
 ---
 
 # 巴赛的阿波罗•伊壁鸠鲁神庙 / Temple of Apollo Epicurius at Bassae
@@ -53,6 +53,12 @@ This famous temple to the god of healing and the sun was built towards the middl
 - ✈ **Patras Araxos Agamemnon Airport (GPA)** — 90.4 km
 - ✈ **Zakynthos International Airport "Dionysios Solomos" (ZTH)** — 96.4 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7800.3 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

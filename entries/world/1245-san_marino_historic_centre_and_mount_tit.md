@@ -14,7 +14,7 @@ year: "2008"
 criteria: "(iii)"
 lat: 43.93277778
 lon: 12.45194444
-updated_at: "2026-11-30T13:57:53Z"
+updated_at: "2026-12-07T13:57:16Z"
 ---
 
 # 圣马力诺历史中心和蒂塔诺山 / San Marino Historic Centre and Mount Titano
@@ -54,7 +54,7 @@ San Marino Historic Centre and Mount Titano covers 55 ha, including Mount Titano
 
 **visa_free** · 90 days
 
-Visa not required[122][6] Although officially no visa is required, at least a Single Entry Schengen visa is required to enter San Marino since it does not have an own airport facility and no border controls.
+Visa not required[123][6] Although officially no visa is required, at least a Single Entry Schengen visa is required to enter San Marino since it does not have an own airport facility and no border controls.
 
 *签证政策会变化，出行前请核实。*
 

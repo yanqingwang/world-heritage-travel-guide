@@ -14,7 +14,7 @@ year: "2021"
 criteria: "(ix)(x)"
 lat: 0.088
 lon: 12.63
-updated_at: "2026-11-30T13:57:55Z"
+updated_at: "2026-12-07T13:58:18Z"
 ---
 
 # 伊温多国家公园 / Ivindo National Park
@@ -58,7 +58,7 @@ Situé sur l’équateur, dans le nord du Gabon, le site, essentiellement intact
 
 **evisa** · 90 days
 
-eVisa[6][51] e-Visa holders must arrive via Libreville International Airport. Holders of passports for public affairs do not require a visa.[18]
+eVisa[6][52] e-Visa holders must arrive via Libreville International Airport. Holders of passports for public affairs do not require a visa.[18]
 
 *签证政策会变化，出行前请核实。*
 

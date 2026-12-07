@@ -3,8 +3,8 @@
  "unesco_id": "63",
  "dataset": "unesco",
  "tier": "full",
- "popularity_rank": 234,
- "popularity_score": 37987,
+ "popularity_rank": 199,
+ "popularity_score": 37741,
  "country": "CD",
  "country_zh": "刚果民主共和国",
  "country_en": "Democratic Republic of the Congo",
@@ -190,7 +190,7 @@
   "country_en": "Democratic Republic of the Congo",
   "status": "evisa",
   "days": 7,
-  "requirement": "eVisa[6][42]",
+  "requirement": "eVisa[6][43]",
   "notes": "nan"
  },
  "visa_by_country": [
@@ -200,7 +200,7 @@
    "country_en": "Democratic Republic of the Congo",
    "status": "evisa",
    "days": 7,
-   "requirement": "eVisa[6][42]",
+   "requirement": "eVisa[6][43]",
    "notes": "nan"
   }
  ],
@@ -239,7 +239,7 @@
    "ru",
    "ar"
   ],
-  "wikipedia_editions": 73
+  "wikipedia_editions": 74
  },
  "sources": [
   {
@@ -259,5 +259,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-30T13:57:48Z"
+ "updated_at": "2026-12-07T13:54:11Z"
 }

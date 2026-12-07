@@ -2,9 +2,9 @@
  "id": "wh-1068",
  "unesco_id": "1068",
  "dataset": "unesco",
- "tier": "basic",
- "popularity_rank": 608,
- "popularity_score": 7566,
+ "tier": "full",
+ "popularity_rank": 515,
+ "popularity_score": 7059,
  "country": "IT",
  "country_zh": "意大利",
  "country_en": "Italy",
@@ -102,10 +102,148 @@
   ],
   "nearest_airport_km": 20.3,
   "distance_beijing_km": 8054.2,
-  "ferry_terminals": [],
-  "railway_stations": []
+  "ferry_terminals": [
+   {
+    "name": "Argegno",
+    "name_en": null,
+    "lat": 45.9427959,
+    "lon": 9.1285444,
+    "distance_km": 4.7,
+    "operator": "Navigazione Laghi"
+   },
+   {
+    "name": "Nesso",
+    "name_en": null,
+    "lat": 45.9113839,
+    "lon": 9.1541412,
+    "distance_km": 7.1,
+    "operator": "Navigazione Laghi"
+   },
+   {
+    "name": "Osteno",
+    "name_en": null,
+    "lat": 46.0074727,
+    "lon": 9.0812065,
+    "distance_km": 7.7,
+    "operator": null
+   },
+   {
+    "name": "Brienno",
+    "name_en": null,
+    "lat": 45.9108172,
+    "lon": 9.1318052,
+    "distance_km": 7.7,
+    "operator": "Navigazione Laghi"
+   },
+   {
+    "name": "Porlezza",
+    "name_en": null,
+    "lat": 46.0351789,
+    "lon": 9.1177228,
+    "distance_km": 7.8,
+    "operator": null
+   }
+  ],
+  "railway_stations": [
+   {
+    "name": "Monte Generoso Vetta",
+    "name_en": null,
+    "lat": 45.927938,
+    "lon": 9.0188671,
+    "distance_km": 12.8,
+    "operator": "MG"
+   },
+   {
+    "name": "Bellavista",
+    "name_en": null,
+    "lat": 45.9111955,
+    "lon": 9.0012632,
+    "distance_km": 14.8,
+    "operator": "MG"
+   },
+   {
+    "name": "Maroggia-Melano",
+    "name_en": null,
+    "lat": 45.932419,
+    "lon": 8.9738734,
+    "distance_km": 15.8,
+    "operator": "SBB"
+   },
+   {
+    "name": "Capolago-Riva San Vitale",
+    "name_en": null,
+    "lat": 45.9028807,
+    "lon": 8.9788841,
+    "distance_km": 16.8,
+    "operator": "SBB"
+   },
+   {
+    "name": "San Nicolao",
+    "name_en": null,
+    "lat": 45.886367,
+    "lon": 8.988868,
+    "distance_km": 17.1,
+    "operator": "MG"
+   }
+  ]
  },
- "hotels": [],
+ "hotels": [
+  {
+   "name": "Villa Lario",
+   "name_en": null,
+   "stars": 5,
+   "brand": null,
+   "lat": 45.8800435,
+   "lon": 9.1574616,
+   "distance_km": 10.6,
+   "kind": "star",
+   "source": "OpenStreetMap"
+  },
+  {
+   "name": "Hotel Meliá Campione",
+   "name_en": null,
+   "stars": 5,
+   "brand": null,
+   "lat": 45.9719244,
+   "lon": 8.9718671,
+   "distance_km": 15.3,
+   "kind": "star",
+   "source": "OpenStreetMap"
+  },
+  {
+   "name": "La Romantica",
+   "name_en": null,
+   "stars": 5,
+   "brand": "Swiss Diamond Group",
+   "lat": 45.9533064,
+   "lon": 8.9540215,
+   "distance_km": 16.8,
+   "kind": "star",
+   "source": "OpenStreetMap"
+  },
+  {
+   "name": "Swiss Diamond Hotel",
+   "name_en": null,
+   "stars": 5,
+   "brand": "Swiss Diamond Group",
+   "lat": 45.9330365,
+   "lon": 8.9293922,
+   "distance_km": 19.1,
+   "kind": "star",
+   "source": "OpenStreetMap"
+  },
+  {
+   "name": "Vista",
+   "name_en": null,
+   "stars": 5,
+   "brand": null,
+   "lat": 45.8135612,
+   "lon": 9.0814102,
+   "distance_km": 19.2,
+   "kind": "star",
+   "source": "OpenStreetMap"
+  }
+ ],
  "visa": {
   "iso2": "IT",
   "country_zh": "意大利",
@@ -177,5 +315,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-11-30T13:57:53Z"
+ "updated_at": "2026-12-07T13:56:39Z"
 }

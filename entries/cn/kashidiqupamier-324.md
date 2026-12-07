@@ -2,7 +2,7 @@
 id: "cn-324"
 dataset: "china_5a"
 name_zh: "喀什地区帕米尔旅游区"
-name_en: "Pamieryanzicai Tourist Area"
+name_en: "Pamiris"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Xinjiang"
 city_en: "Kashgar Prefecture"
 lat: 37.787016
 lon: 75.230587
-updated_at: "2026-11-30T13:57:47Z"
+updated_at: "2026-12-07T13:54:08Z"
 ---
 
-# 喀什地区帕米尔旅游区 / Pamieryanzicai Tourist Area
+# 喀什地区帕米尔旅游区 / Pamiris
 
 > 新疆维吾尔自治区 · 喀什地区 · 宗教文化
 
@@ -28,9 +28,7 @@ updated_at: "2026-11-30T13:57:47Z"
 
 ### English
 
-The Pamir Tourist Area in Kashgar Prefecture has a total area of ​​3.1 square kilometers and consists of five major areas: Stone City Scenic Area, Golden Grass Beach, Tajik Folk Village, Comprehensive Service Center, and Tourist Shopping Center. It is the only place that the ancient Silk Road's southern and middle routes lead to West Asia, South Asia and Europe. In 2014, it was awarded the title of National "International Plateau Style Tourism Destination" by the National Tourism Administration.
-
-*English introduction: machine translation.*
+The Pamiris, also known as Badakhshanis are an Eastern Iranian ethnic group, native to Central Asia, living primarily in Tajikistan (Gorno-Badakhshan), Afghanistan (Badakhshan), Siachen, Pakistan (Gilgit-Baltistan, Chitral) and China (Taxkorgan Tajik Autonomous County). They speak a variety of different languages, amongst which languages of the Eastern Iranian Pamir language group stand out. The languages of the Shughni-Rushani group, alongside Wakhi, are the most widely spoken Pamiri languages.
 
 ## 交通 / Transport
 
@@ -55,5 +53,5 @@ The Pamir Tourist Area in Kashgar Prefecture has a total area of ​​3.1 squar
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/帕米尔眼子菜)
+- [Wikipedia](https://zh.wikipedia.org/wiki/帕米尔人)
 - [OpenStreetMap](https://www.openstreetmap.org/)
