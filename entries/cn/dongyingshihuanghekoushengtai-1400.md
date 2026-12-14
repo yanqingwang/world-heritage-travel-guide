@@ -13,7 +13,7 @@ province_en: "Shandong"
 city_en: "Dongying"
 lat: 37.809776
 lon: 119.082774
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 东营市黄河口生态旅游区 / Dongyingshihuanghekoushengtai Tourist Area
@@ -55,5 +55,4 @@ The scenic area has unique eco-tourism resources in the Yellow River Delta such 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/东营市黄河口湿地博物馆)
 - [OpenStreetMap](https://www.openstreetmap.org/)

@@ -8,13 +8,13 @@ country: "BO"
 country_zh: "玻利维亚"
 country_en: "Bolivia"
 unesco_id: "529"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "1990"
 criteria: "(iv)(v)"
 lat: -16.2748
 lon: -62.5072
-updated_at: "2026-12-07T13:55:00Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 奇基托斯耶稣传教区 / Jesuit Missions of the Chiquitos
@@ -27,21 +27,9 @@ updated_at: "2026-12-07T13:55:00Z"
 
 *Kerk Conception Exterieur.jpg · see Wikimedia Commons file page*
 
-![A Current Description of the Province of the Society of Jesus in Paraguay with Neighboring Areas WDL2581.png](https://upload.wikimedia.org/wikipedia/commons/0/08/A_Current_Description_of_the_Province_of_the_Society_of_Jesus_in_Paraguay_with_Neighboring_Areas_WDL2581.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+![Jesuit Missions of the Chiquitos](https://whc.unesco.org/uploads/sites/site_529.jpg)
 
-*A Current Description of the Province of the Society of Jesus in Paraguay with Neighboring Areas WDL2581.png · Retz, Francisco · Public domain*
-
-![Carte du paraguay et del pays voisins Echelle 1756.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Carte_du_paraguay_et_del_pays_voisins_Echelle_1756.jpg/1280px-Carte_du_paraguay_et_del_pays_voisins_Echelle_1756.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Carte du paraguay et del pays voisins Echelle 1756.jpg · Echelle · Public domain*
-
-![Chiquitos map 1789.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Chiquitos_map_1789.jpg/1280px-Chiquitos_map_1789.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Chiquitos map 1789.jpg · unknown 18th century cartographer · Public domain*
-
-![Chiquitos mission church plan.svg](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Chiquitos_mission_church_plan.svg/1280px-Chiquitos_mission_church_plan.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Chiquitos mission church plan.svg · Bamse · CC BY-SA 3.0*
+*Jesuit Missions of the Chiquitos · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
 
 ## 简介 / Introduction
 
@@ -65,12 +53,6 @@ Este sitio comprende seis reducciones fundadas por los jesuitas entre 1696 y 176
 - ✈ **El Trompillo Airport (SRZ)** — 184.9 km
 - ✈ **Chimore Airport (CCA)** — 291.7 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **17520.3 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

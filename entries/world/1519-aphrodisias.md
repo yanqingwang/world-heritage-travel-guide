@@ -14,7 +14,7 @@ year: "2017"
 criteria: "(ii)(iii)(iv)(vi)"
 lat: 37.708333333
 lon: 28.723611111
-updated_at: "2026-12-07T13:58:00Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 阿弗罗狄西亚 / Aphrodisias
@@ -85,7 +85,7 @@ Afrodisias veya Afrodisyas (Grekçe: Ἀφροδισιάς, romanize: Aphrodisi�
 
 **visa_free** · 90 days
 
-Visa not required[6] 90 days within any 180-day period.[152]
+Visa not required[6] 90 days within any 180-day period.[151]
 
 *签证政策会变化，出行前请核实。*
 

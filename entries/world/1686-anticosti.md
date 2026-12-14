@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(viii)"
 lat: 49.538611111
 lon: -63.245277777
-updated_at: "2026-12-07T13:58:29Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 安蒂科斯蒂 / Anticosti

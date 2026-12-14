@@ -14,7 +14,7 @@ year: "2007"
 criteria: "(i)(iv)"
 lat: 44.994386111
 lon: -75.765125
-updated_at: "2026-12-07T13:57:10Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 丽都运河 / Rideau Canal
@@ -51,7 +51,7 @@ Ce canal monumental qui date du début du XIXe siècle s’étend sur 202 km, le
 
 - ✈ **Ottawa Macdonald-Cartier International Airport (YOW)** — 37.3 km
 - ✈ **Ogdensburg International Airport (OGS)** — 42.0 km
-- ✈ **Ottawa / Rockcliffe Airport (YRO)** — 52.7 km
+- ✈ **Ottawa / Gatineau Airport (YND)** — 60.7 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **10440.5 km**
 
 ## 签证（中国护照） / Visa (Chinese passport)

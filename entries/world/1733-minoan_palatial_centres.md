@@ -14,7 +14,7 @@ year: "2025"
 criteria: "(ii)(iii)(iv)(vi)"
 lat: 35.297222222
 lon: 25.1625
-updated_at: "2026-12-07T13:58:45Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 米诺斯王宫中心 / Minoan Palatial Centres

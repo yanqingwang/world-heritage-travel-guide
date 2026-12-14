@@ -14,7 +14,7 @@ year: "1983"
 criteria: "(vii)(viii)(ix)(x)"
 lat: 9.4069
 lon: -82.9386
-updated_at: "2026-12-07T13:54:30Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 塔拉曼卡仰芝－拉阿米斯泰德保护区 / Talamanca Range-La Amistad Reserves / La Amistad National Park

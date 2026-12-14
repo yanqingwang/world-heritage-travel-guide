@@ -13,7 +13,7 @@ province_en: "Shandong"
 city_en: "Jining"
 lat: 35.60299
 lon: 116.997127
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 济宁市明故城三孔旅游区 / Qufuluguogucheng Tourist Area

@@ -14,7 +14,7 @@ year: "1993"
 criteria: "(ii)(iv)"
 lat: 10.64191
 lon: 122.23549
-updated_at: "2026-12-07T13:55:16Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 菲律宾的巴洛克教堂 / Baroque Churches of the Philippines
@@ -79,7 +79,7 @@ These four churches, the first of which was built by the Spanish in the late 16t
 
 **visa_free** · 14 days
 
-Visa not required eVisas issued to Chinese citizens are good for single-entry only. Holders of a valid eVisa must arrive via Ninoy Aquino International Airport (in Manila) or Mactan-Cebu International Airport (in Cebu).[115] Holders of a visa issued by Australia, Japan, Canada, USA or Schengen area do not require a v
+Visa not required eVisas issued to Chinese citizens are good for single-entry only. Holders of a valid eVisa must arrive via Ninoy Aquino International Airport (in Manila) or Mactan-Cebu International Airport (in Cebu).[114] Holders of a visa issued by Australia, Japan, Canada, USA or Schengen area do not require a v
 
 *签证政策会变化，出行前请核实。*
 

@@ -14,7 +14,7 @@ year: "1997"
 criteria: "(ii)(iii)(iv)"
 lat: 37.579444444
 lon: 126.991666666
-updated_at: "2026-12-07T13:55:44Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 昌德宫建筑群 / Changdeokgung Palace Complex

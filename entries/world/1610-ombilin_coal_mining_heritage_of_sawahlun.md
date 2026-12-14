@@ -8,13 +8,13 @@ country: "ID"
 country_zh: "印度尼西亚"
 country_en: "Indonesia"
 unesco_id: "1610"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "2019"
 criteria: "(ii)(iv)"
 lat: -0.683333
 lon: 100.767
-updated_at: "2026-12-07T13:58:11Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 沙哇伦多的翁比林煤矿遗产 / Ombilin Coal Mining Heritage of Sawahlunto
@@ -53,12 +53,6 @@ Tambang Batu Bara Ombilin (dahulu PT Tambang Batubara Ombilin (TBO)) adalah tamb
 - ✈ **Sultan Syarif Kasim II International Airport / Roesmin Nurjadin AFB (PKU)** — 147.6 km
 - ✈ **Departi Parbo Airport (KRC)** — 175.3 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **4836.1 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

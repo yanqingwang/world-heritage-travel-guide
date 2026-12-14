@@ -14,7 +14,7 @@ year: "2024"
 criteria: "(ii)(iii)(iv)"
 lat: 47.180789
 lon: 23.159411
-updated_at: "2026-12-07T13:58:38Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 罗马帝国的边疆——达契亚 / Frontiers of the Roman Empire – Dacia

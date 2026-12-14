@@ -14,7 +14,7 @@ year: "2005"
 criteria: "(ii)(iv)"
 lat: 22.14555556
 lon: -80.43638889
-updated_at: "2026-12-07T13:57:08Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 西恩富戈斯古城 / Urban Historic Centre of Cienfuegos

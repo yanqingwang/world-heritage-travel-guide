@@ -14,7 +14,7 @@ year: "2010"
 criteria: "(vii)(x)"
 lat: -21.0994
 lon: 55.48
-updated_at: "2026-12-07T13:57:25Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 留尼汪岛的山峰，冰斗和峭壁 / Pitons, cirques and remparts of Reunion Island

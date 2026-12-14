@@ -8,13 +8,13 @@ country: "CY"
 country_zh: "塞浦路斯"
 country_en: "Cyprus"
 unesco_id: "351"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "1985"
 criteria: "(ii)(iii)(iv)"
 lat: 34.920277777
 lon: 33.095833333
-updated_at: "2026-12-07T13:54:51Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 特罗多斯地区的彩绘教堂 / Painted Churches in the Troodos Region
@@ -53,12 +53,6 @@ This region is characterized by one of the largest groups of churches and monast
 - ✈ **Larnaca International Airport (LCA)** — 48.5 km
 - ✈ **Paphos International Airport (PFO)** — 60.1 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7061.5 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

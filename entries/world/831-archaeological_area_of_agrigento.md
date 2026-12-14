@@ -14,7 +14,7 @@ year: "1997"
 criteria: "(i)(ii)(iii)(iv)"
 lat: 37.28972222
 lon: 13.59
-updated_at: "2026-12-07T13:55:44Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 阿克里真托考古区 / Archaeological Area of Agrigento

@@ -14,7 +14,7 @@ year: "1995"
 criteria: "(vii)(ix)"
 lat: 65.06666667
 lon: 60.15
-updated_at: "2026-12-07T13:55:25Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 科米原始森林 / Virgin Komi Forests
@@ -76,7 +76,7 @@ The Virgin Komi Forests cover 3.28 million ha of tundra and mountain tundra in t
 
 **visa_free** · 30 days
 
-Visa not required Visa-free until 31 December 2027.[119] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
+Visa not required Visa-free until 31 December 2027.[118] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
 
 *签证政策会变化，出行前请核实。*
 

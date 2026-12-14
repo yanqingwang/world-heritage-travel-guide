@@ -8,13 +8,13 @@ country: "HR"
 country_zh: "克罗地亚"
 country_en: "Croatia"
 unesco_id: "1240"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2008"
 criteria: "(ii)(iii)(v)"
 lat: 43.181666666
 lon: 16.638611111
-updated_at: "2026-12-07T13:57:16Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 斯塔里格勒平原 / Stari Grad Plain
@@ -27,9 +27,21 @@ updated_at: "2026-12-07T13:57:16Z"
 
 *Aerial image of the Stari Grad Plain (view from the southwest).jpg · see Wikimedia Commons file page*
 
-![Stari Grad Plain](https://whc.unesco.org/uploads/sites/site_1240.jpg)
+![Aerial image of the Stari Grad Plain (view from the southwest).jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Aerial_image_of_the_Stari_Grad_Plain_%28view_from_the_southwest%29.jpg/1280px-Aerial_image_of_the_Stari_Grad_Plain_%28view_from_the_southwest%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Stari Grad Plain · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
+*Aerial image of the Stari Grad Plain (view from the southwest).jpg · Carsten Steger · CC BY-SA 4.0*
+
+![Dragovoljcima s otoka Hvara.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Dragovoljcima_s_otoka_Hvara.jpg/1280px-Dragovoljcima_s_otoka_Hvara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Dragovoljcima s otoka Hvara.jpg · August Dominus · CC BY-SA 4.0*
+
+![Horvátoszág, Vidova gora - panoramio.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Horv%C3%A1tosz%C3%A1g%2C_Vidova_gora_-_panoramio.jpg/1280px-Horv%C3%A1tosz%C3%A1g%2C_Vidova_gora_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Horvátoszág, Vidova gora - panoramio.jpg · Sztudva Gyöngyi · CC BY-SA 3.0*
+
+![Info tabla Glorijin put.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Info_tabla_Glorijin_put.jpg/1280px-Info_tabla_Glorijin_put.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Info tabla Glorijin put.jpg · Emaus78 · CC BY-SA 4.0*
 
 ## 简介 / Introduction
 
@@ -53,6 +65,12 @@ Starogradsko polje (mjesna čakavica: Starogrojsko poje) na otoku Hvaru zaštić
 - ✈ **Split Saint Jerome Airport (SPU)** — 48.3 km
 - ✈ **Mostar International Airport (OMO)** — 98.5 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7759.3 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

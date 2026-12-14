@@ -2,8 +2,8 @@
  "id": "wh-985",
  "unesco_id": "985",
  "dataset": "unesco",
- "tier": "full",
- "popularity_rank": 580,
+ "tier": "basic",
+ "popularity_rank": 662,
  "popularity_score": 4461,
  "country": "LS",
  "country_zh": "莱索托",
@@ -91,7 +91,7 @@
     "lon": 31.117942,
     "type": "large_airport",
     "distance_km": 167.6,
-    "name_zh": "沙卡國王國際機場"
+    "name_zh": "德班國際機場"
    },
    {
     "name": "Moshoeshoe I International Airport",
@@ -136,7 +136,7 @@
    "country_en": "South Africa",
    "status": "evisa",
    "days": 90,
-   "requirement": "Electronic Travel Authorization / eVisa[137]",
+   "requirement": "Electronic Travel Authorization / eVisa[136]",
    "notes": "With ETA, Chinese passport holders may enter via O. R. Tambo International Airport or Cape Town Airport for stays up to 90 days. ETA is valid for 1 year, multi-entry, with each stay up to 90 days. ETA issuance is usually within an hour. In addition to ETA, e-Visa is also available."
   }
  ],
@@ -188,5 +188,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-12-07T13:56:16Z"
+ "updated_at": "2026-12-14T20:03:11Z"
 }

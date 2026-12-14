@@ -2,7 +2,7 @@
 id: "cn-348"
 dataset: "china_5a"
 name_zh: "阿勒泰地区可可托海景区"
-name_en: "Aleitaidiqukeketuohai Scenic Area"
+name_en: "Koktokay"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Xinjiang"
 city_en: "Altay Prefecture"
 lat: 47.216809
 lon: 89.875277
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
-# 阿勒泰地区可可托海景区 / Aleitaidiqukeketuohai Scenic Area
+# 阿勒泰地区可可托海景区 / Koktokay
 
 > 新疆维吾尔自治区 · 阿勒泰地区 · 度假休闲
 
@@ -28,9 +28,7 @@ updated_at: "2026-12-07T13:54:08Z"
 
 ### English
 
-The Fuyun Keketuo Sea Scenic Area in the Altay region covers an area of 788 square kilometers. It is mainly composed of the Karasengar Earthquake Fault Zone, Kekesuli, Iremu Lake, and the Irtysh Grand Canyon. It integrates beautiful canyon and river source scenery, swamp wetland landscape, cold arctic lakes, unique landforms and other natural features. The scenery is integrated into one, integrating grassland nomadic culture, ethnic customs of the Western Regions, regional folk customs and other cultural landscapes. It is a national 5A tourist attraction and an international original ecological tourist attraction with the main features of sightseeing, leisure vacation, special tourism (hiking, photography, etc.), scientific investigation, etc.
-
-*English introduction: machine translation.*
+Koktokay (Chinese: 可可托海; pinyin: Kěkětuōhǎi; Wade–Giles: Kʻo-kʻo-tʻo-hai, Kazakh: Köktoğay qalaşığı) is a town of Fuyun County, Altay Prefecture, Xinjiang, China. The Irtysh River flows through Köktokay. It has abundant mineral and touristic resources, including the Koktokay National Geopark (可可托海國家地質公園). As of 2000 it had a population of 6,014.
 
 ## 交通 / Transport
 
@@ -48,9 +46,10 @@ The Fuyun Keketuo Sea Scenic Area in the Altay region covers an area of 788 squa
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh
+- 可用语言 / Available: zh, en
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
+- [Wikipedia](https://zh.wikipedia.org/wiki/可可托海镇)
 - [OpenStreetMap](https://www.openstreetmap.org/)

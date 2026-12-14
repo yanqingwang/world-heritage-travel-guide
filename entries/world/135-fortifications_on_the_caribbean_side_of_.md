@@ -8,13 +8,13 @@ country: "PA"
 country_zh: "巴拿马"
 country_en: "Panama"
 unesco_id: "135"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "1980"
 criteria: "(i)(iv)"
 lat: 9.553888888
 lon: -79.655833333
-updated_at: "2026-12-07T13:54:19Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 巴拿马加勒比海岸的防御工事：波托韦洛－圣洛伦索 / Fortifications on the Caribbean Side of Panama: Portobelo-San Lorenzo
@@ -53,12 +53,6 @@ Estos fuertes panameños son magníficos prototipos de la arquitectura militar d
 - ✈ **Tocumen International Airport (PTY)** — 61.4 km
 - ✈ **Marcos A. Gelabert International Airport (PAC)** — 65.5 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **14263.1 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

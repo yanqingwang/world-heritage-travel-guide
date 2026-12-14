@@ -13,7 +13,7 @@ province_en: "Anhui"
 city_en: "Huangshan"
 lat: 29.869137
 lon: 118.442534
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 黄山市古徽州文化旅游区 / Huangshan

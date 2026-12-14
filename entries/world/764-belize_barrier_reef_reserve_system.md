@@ -14,7 +14,7 @@ year: "1996"
 criteria: "(vii)(ix)(x)"
 lat: 17.2625
 lon: -88.052777777
-updated_at: "2026-12-07T13:55:36Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 伯利兹堡礁保护区 / Belize Barrier Reef Reserve System

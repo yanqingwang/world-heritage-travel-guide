@@ -14,7 +14,7 @@ year: "2012"
 criteria: "(iii)(v)(vi)"
 lat: -8.259166667
 lon: 115.4027778
-updated_at: "2026-12-07T13:57:08Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 巴厘岛文化景观：苏巴克体系 / Cultural Landscape of Bali Province: the Subak System as a Manifestation of the Tri Hita Karana Philosophy

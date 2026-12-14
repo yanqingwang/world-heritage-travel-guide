@@ -14,7 +14,7 @@ year: "1998"
 criteria: "(ii)(iv)"
 lat: 18.613025
 lon: -95.656273611
-updated_at: "2026-12-07T13:55:49Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 塔拉科塔潘历史遗迹区 / Historic Monuments Zone of Tlacotalpan

@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(ii)(iv)"
 lat: 34.439613877
 lon: 35.825911341
-updated_at: "2026-12-07T13:58:35Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 拉希德·卡拉米国际博览会（的黎波里） / Rachid Karami International Fair-Tripoli
@@ -52,8 +52,8 @@ Located in northern Lebanon, the Rachid Karameh International Fair of Tripoli wa
 ## 交通 / Transport
 
 - ✈ **Beirut Rafic Hariri International Airport (BEY)** — 75.6 km
-- ✈ **Latakia International Airport (LTK)** — 107.5 km
 - ✈ **Damascus International Airport (DAM)** — 130.8 km
+- ✈ **Uri Michaeli Haifa International Airport (HFA)** — 195.1 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **6985.7 km**
 
 ## 签证（中国护照） / Visa (Chinese passport)

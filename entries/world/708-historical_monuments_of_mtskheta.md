@@ -14,7 +14,7 @@ year: "1994"
 criteria: "(iii)(iv)"
 lat: 41.84389
 lon: 44.71639
-updated_at: "2026-12-07T13:55:22Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 姆茨赫塔古城 / Historical Monuments of Mtskheta

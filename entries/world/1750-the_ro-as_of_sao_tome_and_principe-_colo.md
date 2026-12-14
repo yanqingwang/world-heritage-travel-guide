@@ -14,7 +14,7 @@ year: "2026"
 criteria: "(iv)"
 lat: 0.140222222
 lon: 6.646222222
-updated_at: "2026-12-07T13:58:48Z"
+updated_at: "2026-12-14T20:03:15Z"
 ---
 
 # 圣多美和普林西比罗萨种植园：殖民农业体系与强迫迁徙 / The Roças of Sao Tome and Principe: Colonial Agricultural System and Forced Migration
@@ -52,7 +52,7 @@ The serial property comprises six geographically separate roças (Portuguese col
 
 **visa_on_arrival** · 15 days
 
-eVisa / Visa on arrival[6][125] Holders of a visa issued by the United States and the Schengen Area do not require a visa. Holders of passports for public affairs do not require a visa.[18]
+eVisa / Visa on arrival[6][124] Holders of a visa issued by the United States and the Schengen Area do not require a visa. Holders of passports for public affairs do not require a visa.[18]
 
 *签证政策会变化，出行前请核实。*
 

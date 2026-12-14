@@ -13,7 +13,7 @@ province_en: "Shandong"
 city_en: "Zibo"
 lat: 36.804704
 lon: 117.847544
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 淄博市周村古商城景区 / Zhoucungushangyejie Scenic Area

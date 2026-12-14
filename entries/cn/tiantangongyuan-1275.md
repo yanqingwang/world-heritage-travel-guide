@@ -13,7 +13,7 @@ province_en: "Beijing"
 city_en: "Dongcheng District"
 lat: 39.885038
 lon: 116.428525
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 天坛公园 / Temple of Heaven

@@ -14,7 +14,7 @@ year: "2024"
 criteria: "(vii)(viii)"
 lat: -2.483333333
 lon: -43.133333333
-updated_at: "2026-12-07T13:58:13Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 伦索伊斯-马拉年塞斯国家公园 / Lençóis Maranhenses National Park

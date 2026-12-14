@@ -13,7 +13,7 @@ province_en: "Henan"
 city_en: "Anyang"
 lat: 36.148807
 lon: 114.31621
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 安阳市殷墟景区 / Yinxu

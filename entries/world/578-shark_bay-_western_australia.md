@@ -14,7 +14,7 @@ year: "1991"
 criteria: "(vii)(viii)(ix)(x)"
 lat: -25.92897
 lon: 113.604655
-updated_at: "2026-12-07T13:55:05Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 西澳大利亚鲨鱼湾 / Shark Bay, Western Australia

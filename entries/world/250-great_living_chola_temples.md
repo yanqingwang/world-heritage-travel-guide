@@ -14,7 +14,7 @@ year: "1987"
 criteria: "(ii)(iii)"
 lat: 10.783055555
 lon: 79.1325
-updated_at: "2026-12-07T13:54:32Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 朱罗王朝现存的神庙 / Great Living Chola Temples

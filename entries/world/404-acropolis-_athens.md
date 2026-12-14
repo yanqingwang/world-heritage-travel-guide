@@ -14,7 +14,7 @@ year: "1987"
 criteria: "(i)(ii)(iii)(iv)(vi)"
 lat: 37.971527
 lon: 23.726601
-updated_at: "2026-12-07T13:54:56Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 雅典卫城 / Acropolis, Athens

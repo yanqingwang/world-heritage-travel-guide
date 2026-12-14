@@ -14,7 +14,7 @@ year: "1986"
 criteria: "(vii)(viii)"
 lat: 55.240833333
 lon: -6.511666666
-updated_at: "2026-12-07T13:54:54Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # “巨人之路”及其海岸 / Giant's Causeway and Causeway Coast

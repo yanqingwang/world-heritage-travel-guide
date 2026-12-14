@@ -14,7 +14,7 @@ year: "1980"
 criteria: "(i)(vi)"
 lat: 35.897777777
 lon: 14.5125
-updated_at: "2026-12-07T13:54:17Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 瓦莱塔古城 / City of Valletta

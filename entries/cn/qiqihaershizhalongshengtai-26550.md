@@ -13,7 +13,7 @@ province_en: "Heilongjiang"
 city_en: "Qiqihaer City"
 lat: 47.209125
 lon: 124.242091
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 齐齐哈尔市扎龙生态旅游区 / Zhalongzhen Tourist Area

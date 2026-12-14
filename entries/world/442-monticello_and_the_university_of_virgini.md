@@ -14,7 +14,7 @@ year: "1987"
 criteria: "(i)(iv)(vi)"
 lat: 38.03277778
 lon: -78.50388889
-updated_at: "2026-12-07T13:55:00Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 夏洛茨维尔的蒙蒂塞洛和弗吉尼亚大学 / Monticello and the University of Virginia in Charlottesville
@@ -52,7 +52,7 @@ Thomas Jefferson (1743–1826), author of the American Declaration of Independen
 
 **visa_required**
 
-Visa required[6] Chinese citizens who do receive a visa are normally issued "120-month multiple-entry combination B1/B2 visas." However, such B1/B2 visas are limited to "One month single-entry" for Chinese Communist Party members, their spouses and children under 21-year-old.[157] 10-year multiple-entry B visa holde
+Visa required[6] Chinese citizens who do receive a visa are normally issued "120-month multiple-entry combination B1/B2 visas." However, such B1/B2 visas are limited to "One month single-entry" for Chinese Communist Party members, their spouses and children under 21-year-old.[156] 10-year multiple-entry B visa holde
 
 *签证政策会变化，出行前请核实。*
 

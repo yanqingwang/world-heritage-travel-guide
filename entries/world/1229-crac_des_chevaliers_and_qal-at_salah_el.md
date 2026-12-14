@@ -14,7 +14,7 @@ year: "2006"
 criteria: "(ii)(iv)"
 lat: 34.78166667
 lon: 36.26305556
-updated_at: "2026-12-07T13:57:11Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 武士堡和萨拉丁堡 / Crac des Chevaliers and Qal’at Salah El-Din
@@ -49,16 +49,16 @@ These two castles represent the most significant examples illustrating the excha
 
 ## 交通 / Transport
 
-- ✈ **Latakia International Airport (LTK)** — 74.6 km
 - ✈ **Beirut Rafic Hariri International Airport (BEY)** — 128.5 km
 - ✈ **Damascus International Airport (DAM)** — 154.1 km
-- ✈ 距北京直线距离 / great-circle from Beijing: **6858.1 km**
+- ✈ **Hatay Airport (HTY)** — 175.6 km
+- ✈ 距北京直线距离 / great-circle from Beijing: **6985.7 km**
 
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **evisa**
 
-eVisa[6][144] nan
+eVisa[6][143] nan
 
 *签证政策会变化，出行前请核实。*
 

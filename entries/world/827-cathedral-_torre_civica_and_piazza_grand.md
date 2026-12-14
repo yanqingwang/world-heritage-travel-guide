@@ -14,7 +14,7 @@ year: "1997"
 criteria: "(i)(ii)(iii)(iv)"
 lat: 44.64624
 lon: 10.92568
-updated_at: "2026-12-07T13:55:44Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 摩德纳的大教堂、市民塔和大广场 / Cathedral, Torre Civica and Piazza Grande, Modena

@@ -13,18 +13,12 @@ province_en: "Guangdong"
 city_en: "Huizhou"
 lat: 23.266942
 lon: 114.074208
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 惠州市博罗县罗浮山景区 / Mount Luofu
 
 > 广东省 · 惠州市 · 山地风光
-
-## 图片 / Images
-
-![Luo Fu Shan.JPG](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Luo_Fu_Shan.JPG/1280px-Luo_Fu_Shan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Luo Fu Shan.JPG · 圍棋一級 · CC BY-SA 3.0*
 
 ## 简介 / Introduction
 
@@ -34,9 +28,7 @@ updated_at: "2026-12-07T13:54:07Z"
 
 ### English
 
-Luofu Mountain is known as the "No. 1 Mountain in Lingnan" and is one of the ten famous Taoist mountains in China. Luofu Mountain has many natural landscapes, integrating natural and cultural landscapes. It has mountains, water, springs, waterfalls, pools, caves, temples, pagodas, forests and other landscapes. It has the natural characteristics of "one axis of the sky, two heavens of immortality" and "one mountain is divided into four seasons, and the temperature is different for ten miles".
-
-*English introduction: machine translation.*
+Mount Luofu (simplified Chinese: 罗浮山; traditional Chinese: 羅浮山; pinyin: Luófú Shān; Cantonese Yale: lo4 fau4 saan1) is a sacred Taoist mountain situated on the north bank of the Dongjiang in the northwest of Boluo County, Huizhou in Guangdong Province, China. It covers 250 kilometers. It is one of the ten greater dongtian of Taoism. Among the many temples on Mt. Luofu is Wa Sau Toi, which is linked to both the Dragon and Bak Mei styles of Kung Fu. Mok Gar masters studied meditation and traditional Chinese medicine at the Temple of Emptiness[1] on Mt. Luofu. Choy Fook, one of the teachers of Choy Lee Fut founder Chan Heung, is said to have been a monk on Mt. Luofu.
 
 ## 交通 / Transport
 

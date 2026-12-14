@@ -14,7 +14,7 @@ year: "2010"
 criteria: "(iii)(iv)"
 lat: 26.924722222
 lon: 75.825
-updated_at: "2026-12-07T13:57:25Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 简塔•曼塔天文台 / The Jantar Mantar, Jaipur

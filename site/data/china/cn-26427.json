@@ -10,8 +10,8 @@
  "city_zh": "通州区",
  "city_en": "Tongzhou District",
  "name_zh": "北京（通州）大运河文化旅游景区",
- "name_en": "Tongzhouquwenhuaguan Scenic Area",
- "name_en_source": "pinyin",
+ "name_en": "Grand Canal (China)",
+ "name_en_source": "wikipedia",
  "slug": "beijingtongzhoudayunhewenhua-26427",
  "lat": 39.920145,
  "lon": 116.674039,
@@ -159,10 +159,11 @@
  "hotels_nearby_30km": 568,
  "info_languages": {
   "zh": true,
-  "en": false,
+  "en": true,
   "ja": false,
-  "ko": false,
+  "ko": true,
   "source": [
+   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -181,7 +182,7 @@
   "voltage": "220V/50Hz"
  },
  "foreign_visitors": {
-  "status": "unknown",
+  "status": "likely_open",
   "note_zh": "中国 5A 景区通常对境外游客开放；部分景区需护照实名预约，出行前请以官网为准。",
   "note_en": "Most 5A sites admit international visitors; passport-based reservations may be required. Check the official site before travelling."
  },
@@ -192,12 +193,12 @@
   },
   {
    "name": "Wikipedia",
-   "url": "https://zh.wikipedia.org/wiki/通州区文化馆"
+   "url": "https://zh.wikipedia.org/wiki/大运河"
   },
   {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-12-07T13:54:07Z"
+ "updated_at": "2026-12-14T20:03:05Z"
 }

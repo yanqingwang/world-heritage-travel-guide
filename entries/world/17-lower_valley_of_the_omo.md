@@ -14,7 +14,7 @@ year: "1980"
 criteria: "(iii)(iv)"
 lat: 4.4969
 lon: 36.0138
-updated_at: "2026-12-07T13:54:09Z"
+updated_at: "2026-12-14T20:03:06Z"
 ---
 
 # 奥莫低谷 / Lower Valley of the Omo

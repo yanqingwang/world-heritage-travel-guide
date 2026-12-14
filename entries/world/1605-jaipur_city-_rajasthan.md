@@ -14,7 +14,7 @@ year: "2019"
 criteria: "(ii)(iv)(vi)"
 lat: 26.915
 lon: 75.82
-updated_at: "2026-12-07T13:58:09Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 斋浦尔城 / Jaipur City, Rajasthan

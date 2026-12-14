@@ -14,7 +14,7 @@ year: "2003"
 criteria: "(iii)(vi)"
 lat: 13.31747222
 lon: -16.36147222
-updated_at: "2026-12-07T13:55:34Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 詹姆斯岛及附近区域 / Kunta Kinteh Island and Related Sites

@@ -14,7 +14,7 @@ year: "1985"
 criteria: "(iii)"
 lat: 36.9464
 lon: 11.0992
-updated_at: "2026-12-07T13:54:47Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 科克瓦尼布尼城及其陵园 / Punic Town of Kerkuane and its Necropolis
@@ -58,7 +58,7 @@ This Phoenician city was probably abandoned during the First Punic War (c. 250 B
 
 **visa_free** · 90 days
 
-Visa not required[6] For tourism purposes only. When entering the country, a paid hotel reservation (Bon-Voucher) and a round-trip flight ticket that matches the duration of the stay in Tunisia is required.[151]
+Visa not required[6] For tourism purposes only. When entering the country, a paid hotel reservation (Bon-Voucher) and a round-trip flight ticket that matches the duration of the stay in Tunisia is required.[150]
 
 *签证政策会变化，出行前请核实。*
 

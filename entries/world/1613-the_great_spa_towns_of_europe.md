@@ -14,7 +14,7 @@ year: "2021"
 criteria: "(ii)(iii)"
 lat: 50.492222222
 lon: 5.866944444
-updated_at: "2026-12-07T13:58:13Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 欧洲温泉疗养胜地 / The Great Spa Towns of Europe

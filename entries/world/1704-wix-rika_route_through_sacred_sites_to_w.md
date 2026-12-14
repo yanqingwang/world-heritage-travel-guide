@@ -14,7 +14,7 @@ year: "2025"
 criteria: "(iii)(vi)"
 lat: 22.15
 lon: -104.166666666
-updated_at: "2026-12-07T13:58:35Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 通往维里库塔的维哈里卡圣地之路（我们的祖火之路） / Wixárika Route through Sacred Sites to Wirikuta (Tatehuarí Huajuyé)

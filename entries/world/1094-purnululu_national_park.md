@@ -14,7 +14,7 @@ year: "2003"
 criteria: "(vii)(viii)"
 lat: -17.448789
 lon: 128.546055
-updated_at: "2026-12-07T13:56:47Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 波奴鲁鲁国家公园 / Purnululu National Park

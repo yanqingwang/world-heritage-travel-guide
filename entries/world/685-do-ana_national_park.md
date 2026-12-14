@@ -14,7 +14,7 @@ year: "1994"
 criteria: "(vii)(ix)(x)"
 lat: 37.02
 lon: -6.44
-updated_at: "2026-12-07T13:55:18Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 多南那国家公园 / Doñana National Park

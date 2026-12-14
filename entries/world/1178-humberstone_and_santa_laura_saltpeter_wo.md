@@ -14,7 +14,7 @@ year: "2005"
 criteria: "(ii)(iii)(iv)"
 lat: -20.208333333
 lon: -69.794444444
-updated_at: "2026-12-07T13:57:06Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 亨伯斯通和圣劳拉硝石采石场 / Humberstone and Santa Laura Saltpeter Works

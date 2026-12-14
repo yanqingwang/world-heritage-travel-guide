@@ -10,8 +10,8 @@
  "city_zh": "蓟州区",
  "city_en": "Jizhou District",
  "name_zh": "盘山风景名胜区",
- "name_en": "Huanglong Scenic and Historic Interest Area",
- "name_en_source": "wikipedia",
+ "name_en": "Panshan Scenic and Historic Area",
+ "name_en_source": "pinyin",
  "slug": "panshanfengjingmingshengqu-1295",
  "lat": 40.095194,
  "lon": 117.296592,
@@ -26,8 +26,8 @@
  "admission_source": "",
  "admission_checked_at": "2026-11-19",
  "intro_zh": "盘山位于天津市蓟州区，始记于汉，兴于唐，极盛于清，是自然山水与名胜古迹并著，佛家文化与皇家文化共融的旅游休闲胜地。历史上众多帝王将相、文人墨客来到此地。相传清乾隆皇帝先后巡幸盘山32次，留下了大量歌咏盘山的诗作，并发出“早知有盘山，何必下江南”的感叹。",
- "intro_en": "Huanglong (simplified Chinese: 黄龙; traditional Chinese: 黃龍; pinyin: Huánglóng; lit. 'yellow dragon') is a scenic and historic interest area in the northwest part of Sichuan, China. It is located in the southern part of the Minshan mountain range, 370 kilometres (230 mi) north-northwest of the capital Chengdu. This area is known for its colorful travertine pools formed by calcite deposits, especially in Huanglonggou (Yellow Dragon Gully), as well as diverse forest ecosystems, snow-capped peaks, waterfalls and hot springs. Huanglong is also home to many endangered species including the giant panda and the Sichuan golden snub-nosed monkey. In addition, a large population of the endemic orchid species Cypripedium plectrochilum was discovered at the site. Huanglong was declared a World Heritage Site by UNESCO in 1992 because of its outstanding travertine formations, waterfalls and limestone formations as well as its travertine terraces and lakes rating among the three most outstanding examples in the world.",
- "intro_en_source": "wikipedia",
+ "intro_en": "Panshan is located in Jizhou District, Tianjin. It was first recorded in the Han Dynasty, flourished in the Tang Dynasty, and flourished in the Qing Dynasty. It is a tourist and leisure resort with natural landscapes and historical sites, and a blend of Buddhist culture and royal culture. Throughout history, many emperors, generals, ministers, and men of letters came here. According to legend, Emperor Qianlong of the Qing Dynasty visited Panshan 32 times and left a large number of poems praising Panshan. He also lamented, \"If I had known there was Panshan, why would I go to the south of the Yangtze River?\"",
+ "intro_en_source": "machine_translation",
  "images": [],
  "web": "",
  "booking": "http://www.chinapanshan.com/",
@@ -159,9 +159,9 @@
  "hotels_nearby_30km": 0,
  "info_languages": {
   "zh": true,
-  "en": true,
-  "ja": true,
-  "ko": true,
+  "en": false,
+  "ja": false,
+  "ko": false,
   "source": [
    "Wikipedia language editions",
    "official website language switcher"
@@ -182,7 +182,7 @@
   "voltage": "220V/50Hz"
  },
  "foreign_visitors": {
-  "status": "likely_open",
+  "status": "unknown",
   "note_zh": "中国 5A 景区通常对境外游客开放；部分景区需护照实名预约，出行前请以官网为准。",
   "note_en": "Most 5A sites admit international visitors; passport-based reservations may be required. Check the official site before travelling."
  },
@@ -193,12 +193,12 @@
   },
   {
    "name": "Wikipedia",
-   "url": "https://zh.wikipedia.org/wiki/黄龙风景名胜区"
+   "url": "https://zh.wikipedia.org/wiki/龟峰风景名胜区"
   },
   {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-12-07T13:54:07Z"
+ "updated_at": "2026-12-14T20:03:05Z"
 }

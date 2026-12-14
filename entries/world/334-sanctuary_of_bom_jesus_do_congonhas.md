@@ -14,7 +14,7 @@ year: "1985"
 criteria: "(i)(iv)"
 lat: -20.507777777
 lon: -43.860694444
-updated_at: "2026-12-07T13:54:47Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 孔戈尼亚斯的仁慈耶稣圣殿 / Sanctuary of Bom Jesus do Congonhas

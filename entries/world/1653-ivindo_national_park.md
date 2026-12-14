@@ -14,7 +14,7 @@ year: "2021"
 criteria: "(ix)(x)"
 lat: 0.088
 lon: 12.63
-updated_at: "2026-12-07T13:58:18Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 伊温多国家公园 / Ivindo National Park

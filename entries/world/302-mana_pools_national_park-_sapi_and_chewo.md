@@ -14,7 +14,7 @@ year: "1984"
 criteria: "(vii)(ix)(x)"
 lat: -15.81944444
 lon: 29.40805556
-updated_at: "2026-12-07T13:54:40Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 马纳波尔斯国家公园、萨比和切俄雷自然保护区 / Mana Pools National Park, Sapi and Chewore Safari Areas
@@ -52,7 +52,7 @@ On the banks of the Zambezi, great cliffs overhang the river and the floodplains
 
 **visa_on_arrival** · 30 days
 
-eVisa / Visa on arrival[6][164] Also eligible for a universal visa allowing access to Zambia.
+eVisa / Visa on arrival[6][163] Also eligible for a universal visa allowing access to Zambia.
 
 *签证政策会变化，出行前请核实。*
 

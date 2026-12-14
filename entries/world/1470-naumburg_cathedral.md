@@ -14,7 +14,7 @@ year: "2018"
 criteria: "(i)(ii)"
 lat: 51.154722222
 lon: 11.803888888
-updated_at: "2026-12-07T13:57:48Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 瑙姆堡大教堂 / Naumburg Cathedral

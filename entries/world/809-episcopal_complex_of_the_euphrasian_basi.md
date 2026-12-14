@@ -14,7 +14,7 @@ year: "1997"
 criteria: "(ii)(iii)(iv)"
 lat: 45.228611111
 lon: 13.593611111
-updated_at: "2026-12-07T13:55:41Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 波雷奇历史中心的尤弗拉西苏斯大教堂建筑群 / Episcopal Complex of the Euphrasian Basilica in the Historic Centre of Poreč

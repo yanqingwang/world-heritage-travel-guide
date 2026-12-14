@@ -13,7 +13,7 @@ province_en: "Henan"
 city_en: "Nanyang"
 lat: 33.234916
 lon: 111.691965
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 南阳市西峡恐龙遗迹园-伏牛山-老界岭旅游区 / Funiu Mountains

@@ -8,13 +8,13 @@ country: "NE"
 country_zh: "尼日尔"
 country_en: "Niger"
 unesco_id: "573"
-tier: "basic"
+tier: "full"
 category: "Natural"
 year: "1991"
 criteria: "(vii)(ix)(x)"
 lat: 18.0
 lon: 9.0
-updated_at: "2026-12-07T13:55:05Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 阿德尔和泰内雷自然保护区 / Air and Ténéré Natural Reserves
@@ -27,9 +27,21 @@ updated_at: "2026-12-07T13:55:05Z"
 
 *Tamgak mountains Niger.jpg · see Wikimedia Commons file page*
 
-![Air and Ténéré Natural Reserves](https://whc.unesco.org/uploads/sites/site_573.jpg)
+![A camp of touaregs breeders in the desert of Niger.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/A_camp_of_touaregs_breeders_in_the_desert_of_Niger.jpg/1280px-A_camp_of_touaregs_breeders_in_the_desert_of_Niger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Air and Ténéré Natural Reserves · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
+*A camp of touaregs breeders in the desert of Niger.jpg · Silimane Djibril · CC BY-SA 4.0*
+
+![Airmountains oli 2013146 lrg.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Airmountains_oli_2013146_lrg.jpg/1280px-Airmountains_oli_2013146_lrg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Airmountains oli 2013146 lrg.jpg · NASA Earth Observatory images by Robert Simmon and Jesse Allen, using Landsat data from the USGS Earth Explorer and the  · Public domain*
+
+![Arbre-du-tenere-1961 (cropped).jpg](https://upload.wikimedia.org/wikipedia/commons/6/62/Arbre-du-tenere-1961_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+
+*Arbre-du-tenere-1961 (cropped).jpg · Michel Mazeau · CC BY-SA 2.0*
+
+![Arbre-du-tenere-1961.jpg](https://upload.wikimedia.org/wikipedia/commons/f/f0/Arbre-du-tenere-1961.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+
+*Arbre-du-tenere-1961.jpg · Michel Mazeau · CC BY-SA 2.0*
 
 ## 简介 / Introduction
 
@@ -52,6 +64,12 @@ Aïr da Ténéré National Nature Reserve ( French: Réserves naturelles de l'A�
 - ✈ **Zinder Airport (ZND)** — 469.4 km
 - ✈ **Umaru Musa Yar'adua Airport (DKA)** — 573.3 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **10462.6 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

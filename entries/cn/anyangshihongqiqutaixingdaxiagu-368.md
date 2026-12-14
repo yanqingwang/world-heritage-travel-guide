@@ -13,7 +13,7 @@ province_en: "Henan"
 city_en: "Anyang"
 lat: 36.152012
 lon: 113.826832
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 安阳市红旗渠-太行大峡谷旅游景区 / Red Flag Canal

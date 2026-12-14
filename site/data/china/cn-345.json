@@ -10,8 +10,8 @@
  "city_zh": "无锡市",
  "city_en": "Wuxi",
  "name_zh": "无锡市灵山大佛景区",
- "name_en": "Lingshandafu Scenic Area",
- "name_en_source": "pinyin",
+ "name_en": "Grand Buddha at Ling Shan",
+ "name_en_source": "wikipedia",
  "slug": "wuxishilingshandafu-345",
  "lat": 31.4364,
  "lon": 120.102894,
@@ -26,8 +26,8 @@
  "admission_source": "",
  "admission_checked_at": "2026-11-19",
  "intro_zh": "灵山景区北倚灵山，南面太湖，是展示佛教文化的主题园区。释迦牟尼佛青铜立像灵山大佛，千年古刹祥符禅寺，音乐群雕九龙灌浴，世界佛教论坛会址灵山梵宫，形成了一个完整有序、各自独立、又密切关联的展现佛教文化的景观群。",
- "intro_en": "Lingshan Scenic Area is surrounded by Lingshan Mountain in the north and Taihu Lake in the south. It is a theme park displaying Buddhist culture. The bronze standing statue of Sakyamuni Buddha, the Lingshan Giant Buddha, the thousand-year-old Xiangfu Zen Temple, the nine-dragon bath with musical sculptures, and the Lingshan Brahma Palace, the site of the World Buddhist Forum, form a complete, orderly, independent, and closely related landscape group that displays Buddhist culture.",
- "intro_en_source": "machine_translation",
+ "intro_en": "The Grand Buddha (simplified Chinese: 灵山大佛; traditional Chinese: 靈山大佛; pinyin: Língshān Dà Fó) is located on the north shore of Lake Tai, near Wuxi, Jiangsu, within the Lingshan Scenic Area. It is one of the largest Buddha statues in China and also in the world. The Grand Buddha at Ling Shan is an outdoor bronze Amitabha standing Buddha, weighing over 700 metric tons (690 long tons; 770 short tons). It was completed at the end of 1996. The monument is 88 meters (289 ft) in total height, including a 9 m lotus pedestal. In 2008, the Five-signets Palace and a Hinduism-inspired Brahma Palace were built south-east of the Grand Buddha Statue.",
+ "intro_en_source": "wikipedia",
  "images": [],
  "web": "https://www.chinalingshan.com/web?code=10002-01",
  "booking": "https://www.chinalingshan.com/web",
@@ -175,13 +175,14 @@
    "source": "OpenStreetMap"
   }
  ],
- "hotels_nearby_30km": 104,
+ "hotels_nearby_30km": 0,
  "info_languages": {
   "zh": true,
-  "en": false,
+  "en": true,
   "ja": false,
   "ko": false,
   "source": [
+   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -200,7 +201,7 @@
   "voltage": "220V/50Hz"
  },
  "foreign_visitors": {
-  "status": "unknown",
+  "status": "likely_open",
   "note_zh": "中国 5A 景区通常对境外游客开放；部分景区需护照实名预约，出行前请以官网为准。",
   "note_en": "Most 5A sites admit international visitors; passport-based reservations may be required. Check the official site before travelling."
  },
@@ -218,5 +219,5 @@
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-12-07T13:54:08Z"
+ "updated_at": "2026-12-14T20:03:05Z"
 }

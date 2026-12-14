@@ -13,7 +13,7 @@ province_en: "Guizhou"
 city_en: "Guiyang City"
 lat: 26.337982
 lon: 106.692629
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 贵阳市花溪区青岩古镇景区 / Guiyangshihuaxiquqingyanguzhen Scenic Area

@@ -14,7 +14,7 @@ year: "2017"
 criteria: "(ix)(x)"
 lat: 49.93022
 lon: 115.42544
-updated_at: "2026-12-07T13:57:44Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 达乌里亚景观 / Landscapes of Dauria

@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(iii)"
 lat: 35.237263888
 lon: 128.873725
-updated_at: "2026-12-07T13:58:20Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 伽倻古坟群 / Gaya Tumuli

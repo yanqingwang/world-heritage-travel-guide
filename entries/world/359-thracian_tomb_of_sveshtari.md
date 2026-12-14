@@ -14,7 +14,7 @@ year: "1985"
 criteria: "(i)(iii)"
 lat: 43.744964
 lon: 26.7663
-updated_at: "2026-12-07T13:54:51Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 斯韦什塔里的色雷斯人墓 / Thracian Tomb of Sveshtari

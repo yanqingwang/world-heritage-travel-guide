@@ -14,7 +14,7 @@ year: "1985"
 criteria: "(ii)(iii)(iv)(vi)"
 lat: 35.588055555
 lon: 42.718333333
-updated_at: "2026-12-07T13:54:38Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 哈特拉 / Hatra

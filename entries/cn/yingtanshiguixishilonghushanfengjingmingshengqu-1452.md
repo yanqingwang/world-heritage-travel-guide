@@ -13,7 +13,7 @@ province_en: "Jiangxi"
 city_en: "Yingtan City"
 lat: 28.125406
 lon: 116.987892
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 鹰潭市贵溪市龙虎山风景名胜区 / Huanglong Scenic and Historic Interest Area

@@ -8,13 +8,13 @@ country: "NI"
 country_zh: "尼加拉瓜"
 country_en: "Nicaragua"
 unesco_id: "613"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "2000"
 criteria: "(iii)(iv)"
 lat: 12.400547222
 lon: -86.617797222
-updated_at: "2026-12-07T13:55:09Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 莱昂•别霍遗址 / Ruins of León Viejo
@@ -27,21 +27,9 @@ updated_at: "2026-12-07T13:55:09Z"
 
 *Leon Viejo - panoramio.jpg · see Wikimedia Commons file page*
 
-![Cordoba 2500.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Cordoba_2500.jpg/1280px-Cordoba_2500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Ruins of León Viejo](https://whc.unesco.org/uploads/sites/site_613.jpg)
 
-*Cordoba 2500.jpg · Nolabob · CC BY-SA 4.0*
-
-![Leon Viejo - panoramio.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Leon_Viejo_-_panoramio.jpg/1280px-Leon_Viejo_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Leon Viejo - panoramio.jpg · pr47 · CC BY-SA 3.0*
-
-![NI Leon Viejo 0411 001 (17072460929).jpg](https://upload.wikimedia.org/wikipedia/commons/a/ac/NI_Leon_Viejo_0411_001_%2817072460929%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
-
-*NI Leon Viejo 0411 001 (17072460929).jpg · Diego Tirira from Quito, Ecuador · CC BY-SA 2.0*
-
-![NI Leon Viejo 0411 006 (17232695176).jpg](https://upload.wikimedia.org/wikipedia/commons/f/f9/NI_Leon_Viejo_0411_006_%2817232695176%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
-
-*NI Leon Viejo 0411 006 (17232695176).jpg · Diego Tirira from Quito, Ecuador · CC BY-SA 2.0*
+*Ruins of León Viejo · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
 
 ## 简介 / Introduction
 
@@ -65,12 +53,6 @@ León Viejo es uno de los más antiguos asentamientos coloniales españoles de A
 - ✈ **Toncontín Airport (TGU)** — 195.7 km
 - ✈ **Daniel Oduber Quirós International Airport (LIR)** — 232.5 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **13751.4 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

@@ -13,7 +13,7 @@ province_en: "Sichuan"
 city_en: "Mianyang"
 lat: 31.819425
 lon: 104.456375
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:06Z"
 ---
 
 # 绵阳市羌城旅游区 / Poqiangcheng Tourist Area

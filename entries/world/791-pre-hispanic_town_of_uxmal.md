@@ -14,7 +14,7 @@ year: "1996"
 criteria: "(i)(ii)(iii)"
 lat: 20.3617
 lon: -89.7703
-updated_at: "2026-12-07T13:55:36Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 乌斯马尔古镇 / Pre-Hispanic Town of Uxmal

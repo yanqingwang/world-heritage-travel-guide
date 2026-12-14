@@ -13,7 +13,7 @@ province_en: "Shanxi"
 city_en: "Linfen"
 lat: 35.745722
 lon: 111.045101
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 临汾市云丘山景区 / Linfenshiyunqiushan Scenic Area

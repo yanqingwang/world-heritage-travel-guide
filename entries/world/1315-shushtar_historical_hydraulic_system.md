@@ -14,7 +14,7 @@ year: "2009"
 criteria: "(i)(ii)(v)"
 lat: 32.053723
 lon: 48.848687
-updated_at: "2026-12-07T13:57:25Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 舒什塔尔历史水力系统 / Shushtar Historical Hydraulic System

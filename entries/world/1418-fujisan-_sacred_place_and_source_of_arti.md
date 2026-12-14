@@ -12,9 +12,9 @@ tier: "basic"
 category: "Cultural"
 year: "2013"
 criteria: "(iii)(vi)"
-lat: 35.3608
+lat: 35.360555555
 lon: 138.7275
-updated_at: "2026-12-07T13:57:41Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 富士山——信仰之对象与艺术之源 / Fujisan, sacred place and source of artistic inspiration

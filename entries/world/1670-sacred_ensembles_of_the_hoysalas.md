@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(i)(ii)(iv)"
 lat: 13.212453
 lon: 75.994072
-updated_at: "2026-12-07T13:58:22Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 曷萨拉王朝神庙群 / Sacred Ensembles of the Hoysalas

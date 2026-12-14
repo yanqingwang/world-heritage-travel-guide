@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(iii)(iv)"
 lat: 15.426769444
 lon: 45.335227777
-updated_at: "2026-12-07T13:58:35Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 马里卜示巴古国地标建筑 / Landmarks of the Ancient Kingdom of Saba, Marib

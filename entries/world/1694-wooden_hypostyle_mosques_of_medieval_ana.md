@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(ii)(iv)"
 lat: 38.755036111
 lon: 30.529575
-updated_at: "2026-12-07T13:58:31Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 中世纪安纳托利亚的木柱式清真寺 / Wooden Hypostyle Mosques of Medieval Anatolia
@@ -58,7 +58,7 @@ Anadolu'nun Orta Çağ Dönemi Ahşap Hipostil Camileri, Türkiye'de yer alan ve
 
 **visa_free** · 90 days
 
-Visa not required[6] 90 days within any 180-day period.[152]
+Visa not required[6] 90 days within any 180-day period.[151]
 
 *签证政策会变化，出行前请核实。*
 

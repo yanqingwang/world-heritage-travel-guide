@@ -14,7 +14,7 @@ year: "1989"
 criteria: "(i)(ii)(iii)(iv)(vi)"
 lat: 23.47944444
 lon: 77.73972222
-updated_at: "2026-12-07T13:55:00Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 桑吉佛教古迹 / Buddhist Monuments at Sanchi

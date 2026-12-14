@@ -14,7 +14,7 @@ year: "2001"
 criteria: "(ii)(iv)"
 lat: 49.207222222
 lon: 16.615833333
-updated_at: "2026-12-07T13:56:32Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 布尔诺的图根哈特别墅 / Tugendhat Villa in Brno

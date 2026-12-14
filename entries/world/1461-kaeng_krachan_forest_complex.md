@@ -14,7 +14,7 @@ year: "2021"
 criteria: "(x)"
 lat: 12.798888888
 lon: 99.453333333
-updated_at: "2026-12-07T13:57:46Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 岗卡章森林保护区 / Kaeng Krachan Forest Complex

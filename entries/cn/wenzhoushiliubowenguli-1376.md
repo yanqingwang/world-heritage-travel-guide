@@ -13,7 +13,7 @@ province_en: "Zhejiang"
 city_en: "Wenzhou City"
 lat: 27.85048
 lon: 120.017937
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 温州市刘伯温故里景区 / Liu Bowen

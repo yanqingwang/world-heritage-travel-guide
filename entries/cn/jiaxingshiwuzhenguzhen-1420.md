@@ -2,7 +2,7 @@
 id: "cn-1420"
 dataset: "china_5a"
 name_zh: "嘉兴市乌镇古镇旅游区"
-name_en: "Jiaxingshiwuzhenguzhen Tourist Area"
+name_en: "Wuzhen"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Zhejiang"
 city_en: "Jiaxing City"
 lat: 30.754046
 lon: 120.496778
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
-# 嘉兴市乌镇古镇旅游区 / Jiaxingshiwuzhenguzhen Tourist Area
+# 嘉兴市乌镇古镇旅游区 / Wuzhen
 
 > 浙江省 · 嘉兴市 · 古镇村落
 
@@ -28,9 +28,7 @@ updated_at: "2026-12-07T13:54:07Z"
 
 ### English
 
-As one of the six ancient towns in Jiangnan Water Town, Wuzhen has a history of 1,300 years. Carved beams, painted buildings, stone alleys, and old houses bear witness to the ancient town’s vicissitudes of history and mottled light and shadow. This is the birthplace of Mao Dun, a giant of modern Chinese literature, and the permanent site of the World Internet Conference. It is one of the first batch of Chinese historical and cultural towns and one of the top ten charming towns in China. It is known as the "Land of Fish and Rice and the House of Silk".
-
-*English introduction: machine translation.*
+Wuzhen (Chinese: 乌镇; pinyin: Wūzhèn, Wu: Whu-tsen lit. "Wu Town") is a historic scenic town, part of Tongxiang, located in the north of Zhejiang Province, China. It was primarily built in the 7th century during the Tang dynasty. It lies within the triangle formed by Hangzhou, Suzhou and Shanghai. Covering an area of 71.19 km2 (27.49 sq mi), Wuzhen has a total population of 60,000, of which 12,000 are permanent residents. Wuzhen has been the permanent host place of the annual World Internet Conference, an international Internet conference held in China, since 2014.
 
 ## 交通 / Transport
 
@@ -54,9 +52,10 @@ As one of the six ancient towns in Jiangnan Water Town, Wuzhen has a history of 
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh, en
+- 可用语言 / Available: zh, en, ja, ko
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
+- [Wikipedia](https://zh.wikipedia.org/wiki/乌镇镇)
 - [OpenStreetMap](https://www.openstreetmap.org/)

@@ -14,7 +14,7 @@ year: "1981"
 criteria: "(iii)(vi)"
 lat: 44.13572222
 lon: 4.808416667
-updated_at: "2026-12-07T13:54:24Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 奥朗日古罗马剧场和凯旋门 / Roman Theatre and its Surroundings and the "Triumphal Arch" of Orange

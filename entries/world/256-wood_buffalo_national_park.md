@@ -14,7 +14,7 @@ year: "1983"
 criteria: "(vii)(ix)(x)"
 lat: 59.3833
 lon: -112.983
-updated_at: "2026-12-07T13:54:32Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 伍德布法罗国家公园 / Wood Buffalo National Park

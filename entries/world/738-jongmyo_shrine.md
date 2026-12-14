@@ -14,7 +14,7 @@ year: "1995"
 criteria: "(iv)"
 lat: 37.574722222
 lon: 126.993611111
-updated_at: "2026-12-07T13:55:28Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 宗庙 / Jongmyo Shrine

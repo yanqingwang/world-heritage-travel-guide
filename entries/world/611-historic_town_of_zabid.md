@@ -14,7 +14,7 @@ year: "1993"
 criteria: "(ii)(iv)(vi)"
 lat: 14.2
 lon: 43.316666666
-updated_at: "2026-12-07T13:55:08Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 乍比得历史古城 / Historic Town of Zabid

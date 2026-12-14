@@ -14,7 +14,7 @@ year: "2001"
 criteria: "(ii)(iv)"
 lat: 40.0364
 lon: -3.60934
-updated_at: "2026-12-07T13:56:32Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 阿兰胡埃斯文化景观 / Aranjuez Cultural Landscape

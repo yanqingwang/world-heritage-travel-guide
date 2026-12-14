@@ -8,13 +8,13 @@ country: "HU"
 country_zh: "匈牙利"
 country_en: "Hungary"
 unesco_id: "725"
-tier: "full"
+tier: "basic"
 category: "Natural"
 year: "1995"
 criteria: "(viii)"
 lat: 48.471776789
 lon: 20.495324815
-updated_at: "2026-12-07T13:55:28Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 阿格泰列克洞穴和斯洛伐克喀斯特地貌 / Caves of Aggtelek Karst and Slovak Karst
@@ -53,12 +53,6 @@ Magyarország és Szlovákia közös felterjesztése alapján 1995-ben kerültek
 - ✈ **Poprad-Tatry Airport (TAT)** — 69.2 km
 - ✈ **Sliač Airport (SLD)** — 101.9 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7130.7 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

@@ -14,7 +14,7 @@ year: "2008"
 criteria: "(iii)(iv)"
 lat: -5.7825
 lon: 144.33
-updated_at: "2026-12-07T13:55:59Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 库克早期农业遗址 / Kuk Early Agricultural Site
@@ -74,7 +74,7 @@ Kuk Early Agricultural Site consists of 116 ha of swamps in the western highland
 
 **evisa** · 30 days
 
-eVisa[6][112] Holders of passports for public affairs do not require a visa.[18] Chinese tourists traveling in registered and organized travel groups are eligible for a free 30-day single-entry visitor visa.
+eVisa[6][111] Holders of passports for public affairs do not require a visa.[18] Chinese tourists traveling in registered and organized travel groups are eligible for a free 30-day single-entry visitor visa.
 
 *签证政策会变化，出行前请核实。*
 

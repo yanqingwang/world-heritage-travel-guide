@@ -13,7 +13,7 @@ province_en: "Jiangsu"
 city_en: "Wuxi"
 lat: 31.481725
 lon: 120.239237
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 无锡市中央电视台无锡影视基地三国水浒城景区 / Wuxiyingshijidi Scenic Area

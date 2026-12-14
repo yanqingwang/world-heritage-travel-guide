@@ -13,7 +13,7 @@ province_en: "Hubei"
 city_en: "Jingmen City"
 lat: 31.215108
 lon: 112.644097
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 荆门市明显陵文化旅游景区 / Mingxianling Scenic Area

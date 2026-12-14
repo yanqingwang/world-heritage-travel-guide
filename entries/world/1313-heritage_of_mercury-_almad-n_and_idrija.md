@@ -14,7 +14,7 @@ year: "2012"
 criteria: "(ii)(iv)"
 lat: 46.003888888
 lon: 14.026666666
-updated_at: "2026-12-07T13:57:25Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 水银的遗产：阿尔马登和伊德里亚 / Heritage of Mercury. Almadén and Idrija

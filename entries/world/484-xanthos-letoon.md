@@ -14,7 +14,7 @@ year: "1988"
 criteria: "(ii)(iii)"
 lat: 36.335
 lon: 29.32028
-updated_at: "2026-12-07T13:55:00Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 桑索斯和莱顿 / Xanthos-Letoon
@@ -52,7 +52,7 @@ This site, which was the capital of Lycia, illustrates the blending of Lycian tr
 
 **visa_free** · 90 days
 
-Visa not required[6] 90 days within any 180-day period.[152]
+Visa not required[6] 90 days within any 180-day period.[151]
 
 *签证政策会变化，出行前请核实。*
 

@@ -14,7 +14,7 @@ year: "2010"
 criteria: "(ii)(iii)"
 lat: 39.516666666
 lon: 67.566666666
-updated_at: "2026-12-07T13:56:58Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 萨拉子目古城的原型城市遗址 / Proto-urban Site of Sarazm
@@ -62,8 +62,8 @@ Sarazm, which means “where the land begins”, is an archaeological site beari
 ## 交通 / Transport
 
 - ✈ **Samarkand International Airport (SKD)** — 54.2 km
+- ✈ **Shahrisabz Southwest Airport (RBZ)** — 87.0 km
 - ✈ **Zomin Airport (OMN)** — 90.9 km
-- ✈ **Dushanbe International Airport (DYU)** — 153.2 km
 - 🚉 **Jartepa** — 15.7 km
 - 🚉 **Urgut** — 30.2 km
 - 🚉 **Paxtaboshi** — 36.2 km
@@ -85,7 +85,7 @@ Sarazm, which means “where the land begins”, is an archaeological site beari
 
 **visa_free** · 14 days
 
-Visa not required (conditional) / eVisa[6][145] Holders of passports for public affairs do not require a visa.[18] Holders of passports which are 55 years old and more do not require a visa for 14 days.[146]
+Visa not required (conditional) / eVisa[6][144] Holders of passports for public affairs do not require a visa.[18] Holders of passports which are 55 years old and more do not require a visa for 14 days.[145]
 
 *签证政策会变化，出行前请核实。*
 

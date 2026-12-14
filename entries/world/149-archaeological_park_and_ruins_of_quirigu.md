@@ -14,7 +14,7 @@ year: "1981"
 criteria: "(i)(ii)(iv)"
 lat: 15.269444444
 lon: -89.040277777
-updated_at: "2026-12-07T13:54:21Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 基里瓜考古公园和玛雅文化遗址 / Archaeological Park and Ruins of Quirigua

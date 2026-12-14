@@ -8,13 +8,13 @@ country: "SA"
 country_zh: "沙特阿拉伯"
 country_en: "Saudi Arabia"
 unesco_id: "1472"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "2015"
 criteria: "(i)(iii)"
 lat: 28.0
 lon: 40.9
-updated_at: "2026-12-07T13:57:50Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 沙特阿拉伯哈伊勒地区岩画 / Rock Art in the Hail Region of Saudi Arabia
@@ -54,17 +54,11 @@ This property includes two components situated in a desert landscape: Jabel Umm 
 - ✈ **Rafha Domestic Airport (RAH)** — 310.5 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **6864.3 km**
 
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
-
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_on_arrival** · 90 days
 
-eVisa / Visa on arrival[6][127] nan
+eVisa / Visa on arrival[6][126] nan
 
 *签证政策会变化，出行前请核实。*
 

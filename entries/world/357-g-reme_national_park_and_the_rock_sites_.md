@@ -14,7 +14,7 @@ year: "1985"
 criteria: "(i)(iii)(v)(vii)"
 lat: 38.66667
 lon: 34.85
-updated_at: "2026-12-07T13:54:51Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 希拉波利斯和帕姆卡莱 / Göreme National Park and the Rock Sites of Cappadocia
@@ -58,7 +58,7 @@ Göreme Millî Parkı ve Kapadokya, Türkiye'nin Nevşehir ve Kayseri illerinde 
 
 **visa_free** · 90 days
 
-Visa not required[6] 90 days within any 180-day period.[152]
+Visa not required[6] 90 days within any 180-day period.[151]
 
 *签证政策会变化，出行前请核实。*
 

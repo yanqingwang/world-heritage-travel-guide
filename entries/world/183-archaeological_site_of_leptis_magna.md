@@ -14,7 +14,7 @@ year: "1982"
 criteria: "(i)(ii)(iii)"
 lat: 32.636748
 lon: 14.2922
-updated_at: "2026-12-07T13:54:26Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 莱波蒂斯考古遗址 / Archaeological Site of Leptis Magna

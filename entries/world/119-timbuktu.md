@@ -14,7 +14,7 @@ year: "1988"
 criteria: "(ii)(iv)(v)"
 lat: 16.77348
 lon: -3.00742
-updated_at: "2026-12-07T13:54:15Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 廷巴克图 / Timbuktu

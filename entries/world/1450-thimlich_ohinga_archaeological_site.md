@@ -8,13 +8,13 @@ country: "KE"
 country_zh: "肯尼亚"
 country_en: "Kenya"
 unesco_id: "1450"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "2018"
 criteria: "(iii)(iv)(v)"
 lat: -0.891338055
 lon: 34.326106944
-updated_at: "2026-12-07T13:57:46Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 西穆里奇定居点考古遗址 / Thimlich Ohinga Archaeological Site
@@ -47,12 +47,6 @@ Situated north-west of the town of Migori, in the Lake Victoria region, this dry
 - ✈ **Mara Serena Lodge Airstrip (MRE)** — 94.9 km
 - ✈ **Kisumu International Airport (KIS)** — 100.1 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **9502.4 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

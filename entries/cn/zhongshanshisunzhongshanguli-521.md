@@ -13,7 +13,7 @@ province_en: "Guangdong"
 city_en: "Zhongshan City"
 lat: 22.452651
 lon: 113.536789
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 中山市孙中山故里旅游区 / Zhongshanshisunzhongshanguli Tourist Area

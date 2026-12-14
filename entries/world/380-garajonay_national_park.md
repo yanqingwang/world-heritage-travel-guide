@@ -14,7 +14,7 @@ year: "1986"
 criteria: "(vii)(ix)"
 lat: 28.12625
 lon: -17.23722222
-updated_at: "2026-12-07T13:54:54Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 加拉霍艾国家公园 / Garajonay National Park

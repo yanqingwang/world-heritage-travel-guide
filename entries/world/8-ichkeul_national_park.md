@@ -14,7 +14,7 @@ year: "1980"
 criteria: "(x)"
 lat: 37.123444
 lon: 9.655444
-updated_at: "2026-12-07T13:54:09Z"
+updated_at: "2026-12-14T20:03:06Z"
 ---
 
 # 伊其克乌尔国家公园 / Ichkeul National Park
@@ -58,7 +58,7 @@ The Ichkeul lake and wetland are a major stopover point for hundreds of thousand
 
 **visa_free** · 90 days
 
-Visa not required[6] For tourism purposes only. When entering the country, a paid hotel reservation (Bon-Voucher) and a round-trip flight ticket that matches the duration of the stay in Tunisia is required.[151]
+Visa not required[6] For tourism purposes only. When entering the country, a paid hotel reservation (Bon-Voucher) and a round-trip flight ticket that matches the duration of the stay in Tunisia is required.[150]
 
 *签证政策会变化，出行前请核实。*
 

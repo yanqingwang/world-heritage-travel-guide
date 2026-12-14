@@ -14,7 +14,7 @@ year: "1996"
 criteria: "(i)(ii)(iv)(vi)"
 lat: 34.29577
 lon: 132.320105
-updated_at: "2026-12-07T13:55:36Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 严岛神殿 / Itsukushima Shinto Shrine

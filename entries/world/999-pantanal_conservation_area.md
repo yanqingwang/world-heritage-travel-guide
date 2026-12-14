@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(vii)(ix)(x)"
 lat: -17.4
 lon: -57.5
-updated_at: "2026-12-07T13:56:22Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 潘塔奈尔保护区 / Pantanal Conservation Area

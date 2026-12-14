@@ -2,7 +2,7 @@
 id: "cn-26428"
 dataset: "china_5a"
 name_zh: "唐山市南湖·开滦旅游景区"
-name_en: "Guangchang Subdistrict, Tangshan"
+name_en: "Tangshanshinanhu·kailuan Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Hebei"
 city_en: "Tangshan"
 lat: 39.605971
 lon: 118.168681
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
-# 唐山市南湖·开滦旅游景区 / Guangchang Subdistrict, Tangshan
+# 唐山市南湖·开滦旅游景区 / Tangshanshinanhu·kailuan Scenic Area
 
 > 河北省 · 唐山市 · 山地风光
 
@@ -28,7 +28,9 @@ updated_at: "2026-12-07T13:54:07Z"
 
 ### English
 
-Guangchang Subdistrict (simplified Chinese: 广场街道; traditional Chinese: 廣場街道; pinyin: Guǎngchǎng Jiēdào) is a subdistrict of Lunan District, in the heart of Tangshan, Hebei, People's Republic of China. As of 2011, it has 12 residential communities (居委会) under its administration.
+Tangshan Nanhu Kailuan Tourist Attraction is located in the center of Tangshan City, covering an area of ​​5.8 square kilometers. It is composed of the "Kailuan National Mine Park", a century-old industrial heritage protection site, and the "Tangshan Nanhu Tourist Attraction", a coal mining subsidence restoration site in Kailuan. It perfectly presents Tangshan's transformation from industrial civilization to ecological civilization.
+
+*English introduction: machine translation.*
 
 ## 交通 / Transport
 
@@ -51,10 +53,9 @@ Guangchang Subdistrict (simplified Chinese: 广场街道; traditional Chinese: �
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh, en
+- 可用语言 / Available: zh
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/广场街道 (唐山市))
 - [OpenStreetMap](https://www.openstreetmap.org/)

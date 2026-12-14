@@ -14,7 +14,7 @@ year: "1980"
 criteria: "(ii)(iii)"
 lat: 27.329166666
 lon: 68.138888888
-updated_at: "2026-12-07T13:54:21Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 摩亨佐达罗考古遗迹 / Archaeological Ruins at Moenjodaro
@@ -85,7 +85,7 @@ The ruins of the huge city of Moenjodaro – built entirely of unbaked brick in 
 
 **evisa** · 90 days
 
-Free eVisa[108][109] Online Visa eligible.[110] Issued in 7-10 business days.
+Free eVisa[107][108] Online Visa eligible.[109] Issued in 7-10 business days.
 
 *签证政策会变化，出行前请核实。*
 

@@ -14,7 +14,7 @@ year: "1995"
 criteria: "(iii)"
 lat: 1.884444444
 lon: -76.296111111
-updated_at: "2026-12-07T13:55:32Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 圣奥古斯丁考古公园 / San Agustín Archaeological Park

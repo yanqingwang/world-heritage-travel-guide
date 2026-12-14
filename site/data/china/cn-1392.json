@@ -10,8 +10,8 @@
  "city_zh": "临沂市",
  "city_en": "Linyi",
  "name_zh": "临沂市萤火虫水洞•地下大峡谷旅游区",
- "name_en": "Yarlung Tsangpo Grand Canyon",
- "name_en_source": "wikipedia",
+ "name_en": "Linyishiyinghuochongshuidong•dixiadaxiagu Tourist Area",
+ "name_en_source": "pinyin",
  "slug": "linyishiyinghuochongshuidong-dixiadaxiagu-1392",
  "lat": 35.715492,
  "lon": 118.458368,
@@ -26,8 +26,8 @@
  "admission_source": "",
  "admission_checked_at": "2026-11-19",
  "intro_zh": "山东地下大峡谷是一座风貌奇特的溶洞王国，沂蒙地下奇观核心景区。峡谷洞体长度6100米，目前开发3100米，由巨大的喀斯特裂隙发育而成，是中国著名特大型溶洞之一。",
- "intro_en": "The Yarlung Tsangpo Grand Canyon, also known as the Yarlung Zangbo Grand Canyon, the Tsangpo Canyon, the Brahmaputra Canyon or the Tsangpo Gorge (simplified Chinese: 雅鲁藏布大峡谷; traditional Chinese: 雅魯藏布大峽谷; pinyin: Yǎlǔzàngbù Dàxiágǔ), is a canyon along the Yarlung Tsangpo River in Tibet Autonomous Region, China. It is the deepest canyon in the world, and at 504.6 kilometres (313.5 mi) is slightly longer than the Grand Canyon in the United States, making it one of the world's largest. The Yarlung Tsangpo (Tibetan name for the upper course of the Brahmaputra) originates near Mount Kailash and runs east for about 1,700 kilometres (1,100 mi), draining a northern section of the Himalayas before it enters the gorge just downstream of Pei, Tibet, near the settlement of Zhibe. The canyon has a length of about 240 kilometres (150 mi) as the gorge bends around Mount Namcha Barwa (7,782 metres or 25,531 feet) and cuts its way through the eastern Himalayas. Its waters drop from about 2,900 metres (9,500 ft) near Pei to about 1,500 metres (4,900 ft) at the end of the Upper Gorge where the Po Tsangpo River enters. The river continues through the Lower Gorge to the Indian border at an elevation of",
- "intro_en_source": "wikipedia",
+ "intro_en": "Shandong Underground Grand Canyon is a unique cave kingdom and the core scenic spot of Yimeng underground wonders. The length of the canyon cave is 6,100 meters, of which 3,100 meters are currently under development. It is developed from huge karst fissures and is one of the famous extra-large karst caves in China.",
+ "intro_en_source": "machine_translation",
  "images": [],
  "web": "http://www.langya.cn/lyzt/yinghuochong/",
  "booking": "http://www.langya.cn/lyzt/yinghuochong/",
@@ -148,11 +148,10 @@
  "hotels_nearby_30km": 0,
  "info_languages": {
   "zh": true,
-  "en": true,
-  "ja": true,
+  "en": false,
+  "ja": false,
   "ko": false,
   "source": [
-   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -171,7 +170,7 @@
   "voltage": "220V/50Hz"
  },
  "foreign_visitors": {
-  "status": "likely_open",
+  "status": "unknown",
   "note_zh": "中国 5A 景区通常对境外游客开放；部分景区需护照实名预约，出行前请以官网为准。",
   "note_en": "Most 5A sites admit international visitors; passport-based reservations may be required. Check the official site before travelling."
  },
@@ -182,12 +181,12 @@
   },
   {
    "name": "Wikipedia",
-   "url": "https://zh.wikipedia.org/wiki/雅鲁藏布大峡谷"
+   "url": "https://zh.wikipedia.org/wiki/矮寨·十八洞·德夯大峡谷景区"
   },
   {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-12-07T13:54:07Z"
+ "updated_at": "2026-12-14T20:03:05Z"
 }

@@ -14,7 +14,7 @@ year: "2013"
 criteria: "(ii)(iv)"
 lat: -17.68337778
 lon: 178.8345333
-updated_at: "2026-12-07T13:57:40Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 莱武卡历史港口镇 / Levuka Historical Port Town

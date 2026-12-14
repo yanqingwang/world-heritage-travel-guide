@@ -13,7 +13,7 @@ province_en: "Gansu"
 city_en: "Pingliang City"
 lat: 35.442341
 lon: 105.659367
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 平凉市崆峒山风景名胜区 / Huanglong Scenic and Historic Interest Area
@@ -28,7 +28,9 @@ updated_at: "2026-12-07T13:54:07Z"
 
 ### English
 
-Huanglong (simplified Chinese: 黄龙; traditional Chinese: 黃龍; pinyin: Huánglóng; lit. 'yellow dragon') is a scenic and historic interest area in the northwest part of Sichuan, China. It is located in the southern part of the Minshan mountain range, 370 kilometres (230 mi) north-northwest of the capital Chengdu. This area is known for its colorful travertine pools formed by calcite deposits, especially in Huanglonggou (Yellow Dragon Gully), as well as diverse forest ecosystems, snow-capped peaks, waterfalls and hot springs. Huanglong is also home to many endangered species including the giant panda and the Sichuan golden snub-nosed monkey. In addition, a large population of the endemic orchid species Cypripedium plectrochilum was discovered at the site. Huanglong was declared a World Heritage Site by UNESCO in 1992 because of its outstanding travertine formations, waterfalls and limestone formations as well as its travertine terraces and lakes rating among the three most outstanding examples in the world.
+Kongtong Mountain is located in Pingliang City, Gansu Province. It is a fortress on the west exit of Guanzhong on the ancient Silk Road. The scenic area covers an area of ​​84 square kilometers. Kongtong Mountain has eight platforms, nine palaces, twelve courtyards, forty-two building complexes, and seventy-two stone caves. It is a religious holy land for Taoism and Buddhism in the northwest region. It has been known as "the first Taoist mountain in China" since ancient times.
+
+*English introduction: machine translation.*
 
 ## 交通 / Transport
 

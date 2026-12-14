@@ -13,7 +13,7 @@ province_en: "Liaoning"
 city_en: "Dalian"
 lat: 38.912757
 lon: 121.497166
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 大连市老虎滩海洋公园—老虎滩极地馆 / Laohutanhaiyanggongyuan

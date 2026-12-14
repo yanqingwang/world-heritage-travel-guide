@@ -14,7 +14,7 @@ year: "1998"
 criteria: "(ii)(iii)(iv)"
 lat: 34.796725
 lon: 33.343719444
-updated_at: "2026-12-07T13:55:49Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 乔伊鲁科蒂亚 / Choirokoitia

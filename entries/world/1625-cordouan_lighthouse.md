@@ -14,7 +14,7 @@ year: "2021"
 criteria: "(i)(iv)"
 lat: 45.5863198
 lon: -1.1733254
-updated_at: "2026-12-07T13:58:16Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 科尔杜昂灯塔 / Cordouan Lighthouse

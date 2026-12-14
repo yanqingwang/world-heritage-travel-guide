@@ -14,7 +14,7 @@ year: "1981"
 criteria: "(vii)(x)"
 lat: 16.358494949
 lon: -16.27410156
-updated_at: "2026-12-07T13:54:10Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 朱贾国家鸟类保护区 / Djoudj National Bird Sanctuary
@@ -58,7 +58,7 @@ Dans le delta du fleuve Sénégal, le parc est une zone humide de 16 000 ha comp
 
 **visa_free** · 90 days
 
-Visa not required[6] Visa not required for less than 3 months stay Chinese ordinary passport holders.[128] Holders of passports for public affairs do not require a visa for 30 days.[18]
+Visa not required[6] Visa not required for less than 3 months stay Chinese ordinary passport holders.[127] Holders of passports for public affairs do not require a visa for 30 days.[18]
 
 *签证政策会变化，出行前请核实。*
 

@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(ii)(iii)(vi)"
 lat: 26.2086
 lon: 127.683
-updated_at: "2026-12-07T13:56:06Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 琉球王国时期的遗迹 / Gusuku Sites and Related Properties of the Kingdom of Ryukyu

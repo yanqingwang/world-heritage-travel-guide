@@ -14,7 +14,7 @@ year: "1996"
 criteria: "(iv)(v)"
 lat: 42.91639
 lon: 43.01139
-updated_at: "2026-12-07T13:55:22Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 上斯瓦涅季 / Upper Svaneti

@@ -14,7 +14,7 @@ year: "2011"
 criteria: "(ii)(iv)"
 lat: -4.071166666
 lon: 39.682055555
-updated_at: "2026-12-07T13:57:22Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 蒙巴萨的耶稣堡 / Fort Jesus, Mombasa

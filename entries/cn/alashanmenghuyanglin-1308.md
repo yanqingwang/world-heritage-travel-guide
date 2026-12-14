@@ -13,7 +13,7 @@ province_en: "Inner Mongolia"
 city_en: "Alashan League"
 lat: 41.088816
 lon: 101.071953
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 阿拉善盟胡杨林旅游区 / Populus euphratica

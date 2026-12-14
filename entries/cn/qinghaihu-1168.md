@@ -13,7 +13,7 @@ province_en: "Qinghai"
 city_en: "Hainan Tibetan Autonomous Prefecture"
 lat: 36.562486
 lon: 100.620492
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 青海湖风景区 / Qinghaihufeng Scenic Area

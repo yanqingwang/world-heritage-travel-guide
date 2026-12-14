@@ -3,7 +3,7 @@
  "unesco_id": "1221",
  "dataset": "unesco",
  "tier": "basic",
- "popularity_rank": 756,
+ "popularity_rank": 838,
  "popularity_score": null,
  "country": "CA",
  "country_zh": "加拿大",
@@ -92,14 +92,14 @@
     "name_zh": "奥格登斯堡国际机场"
    },
    {
-    "name": "Ottawa / Rockcliffe Airport",
-    "iata": "YRO",
-    "city": "Ottawa",
+    "name": "Ottawa / Gatineau Airport",
+    "iata": "YND",
+    "city": "Gatineau",
     "country": "CA",
-    "lat": 45.460496,
-    "lon": -75.644001,
+    "lat": 45.521702,
+    "lon": -75.563599,
     "type": "medium_airport",
-    "distance_km": 52.7
+    "distance_km": 60.7
    }
   ],
   "nearest_airport_km": 37.3,
@@ -180,5 +180,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-12-07T13:57:10Z"
+ "updated_at": "2026-12-14T20:03:12Z"
 }

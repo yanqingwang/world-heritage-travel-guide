@@ -14,7 +14,7 @@ year: "2025"
 criteria: "(iii)"
 lat: 38.481944444
 lon: 28.045277777
-updated_at: "2026-12-07T13:58:45Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 萨第斯及宾特佩的吕底亚陵墓群 / Sardis and the Lydian Tumuli of Bin Tepe
@@ -52,7 +52,7 @@ Sardis was the capital of the Lydians, a powerful Iron Age civilization (8th-6th
 
 **visa_free** · 90 days
 
-Visa not required[6] 90 days within any 180-day period.[152]
+Visa not required[6] 90 days within any 180-day period.[151]
 
 *签证政策会变化，出行前请核实。*
 

@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(i)(ii)"
 lat: 52.085333
 lon: 5.147597
-updated_at: "2026-12-07T13:56:04Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 里特维德-施罗德住宅 / Rietveld Schröderhuis (Rietveld Schröder House)

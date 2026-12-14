@@ -14,7 +14,7 @@ year: "1996"
 criteria: "(i)(ii)(iv)(vi)"
 lat: 43.61111111
 lon: 1.41833333
-updated_at: "2026-12-07T13:55:36Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 米迪运河 / Canal du Midi

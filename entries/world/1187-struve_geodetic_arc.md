@@ -14,7 +14,7 @@ year: "2005"
 criteria: "(ii)(iv)(vi)"
 lat: 52.289444444
 lon: 25.649444444
-updated_at: "2026-12-07T13:57:08Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 斯特鲁维地理探测弧线 / Struve Geodetic Arc

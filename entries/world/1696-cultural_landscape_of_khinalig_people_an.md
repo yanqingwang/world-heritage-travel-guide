@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(iii)(v)"
 lat: 40.7059
 lon: 48.8854
-updated_at: "2026-12-07T13:58:32Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 希纳利格人文化景观和移牧路线 / Cultural Landscape of Khinalig People and “Köç Yolu” Transhumance Route

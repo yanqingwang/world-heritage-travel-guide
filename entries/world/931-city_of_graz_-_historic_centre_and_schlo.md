@@ -14,7 +14,7 @@ year: "1999"
 criteria: "(ii)(iv)"
 lat: 47.074166666667
 lon: 15.391666666667
-updated_at: "2026-12-07T13:56:03Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 格拉茨城历史中心与埃根博格城堡 / City of Graz – Historic Centre and Schloss Eggenberg

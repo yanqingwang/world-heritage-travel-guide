@@ -14,7 +14,7 @@ year: "1999"
 criteria: "(iii)(vi)"
 lat: -25.967231
 lon: 27.66244
-updated_at: "2026-12-07T13:56:01Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 斯泰克方丹、 斯瓦特科兰斯、 科罗姆德拉伊和维罗恩斯的化石遗址 / Fossil Hominid Sites of South Africa
@@ -79,7 +79,7 @@ The Taung Skull Fossil Site, part of the extension to the site inscribed in 1999
 
 **evisa** · 90 days
 
-Electronic Travel Authorization / eVisa[137] With ETA, Chinese passport holders may enter via O. R. Tambo International Airport or Cape Town Airport for stays up to 90 days. ETA is valid for 1 year, multi-entry, with each stay up to 90 days. ETA issuance is usually within an hour. In addition to ETA, e-Visa is also available.
+Electronic Travel Authorization / eVisa[136] With ETA, Chinese passport holders may enter via O. R. Tambo International Airport or Cape Town Airport for stays up to 90 days. ETA is valid for 1 year, multi-entry, with each stay up to 90 days. ETA issuance is usually within an hour. In addition to ETA, e-Visa is also available.
 
 *签证政策会变化，出行前请核实。*
 

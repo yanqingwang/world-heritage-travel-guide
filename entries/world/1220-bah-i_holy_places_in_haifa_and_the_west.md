@@ -14,7 +14,7 @@ year: "2008"
 criteria: "(iii)(vi)"
 lat: 32.81378
 lon: 34.98655
-updated_at: "2026-12-07T13:57:10Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 海法和西加利利的巴海圣地 / Bahá’i Holy Places in Haifa and the Western Galilee

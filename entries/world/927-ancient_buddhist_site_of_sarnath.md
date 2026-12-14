@@ -14,7 +14,7 @@ year: "2026"
 criteria: "(iii)(vi)"
 lat: 25.381111111
 lon: 83.021388888
-updated_at: "2026-12-07T13:56:03Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 鹿野苑古佛教遗址 / Ancient Buddhist Site of Sarnath

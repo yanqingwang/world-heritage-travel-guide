@@ -14,7 +14,7 @@ year: "1985"
 criteria: "(vii)(ix)(x)"
 lat: 26.716666666
 lon: 90.933333333
-updated_at: "2026-12-07T13:54:49Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 马纳斯野生动植物保护区 / Manas Wildlife Sanctuary

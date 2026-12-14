@@ -14,7 +14,7 @@ year: "1998"
 criteria: "(ii)(iv)"
 lat: 56.166666666
 lon: 15.583333333
-updated_at: "2026-12-07T13:55:51Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 卡尔斯克鲁纳军港 / Naval Port of Karlskrona

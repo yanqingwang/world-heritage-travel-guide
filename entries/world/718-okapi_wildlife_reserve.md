@@ -14,7 +14,7 @@ year: "1996"
 criteria: "(x)"
 lat: 2.0
 lon: 28.5
-updated_at: "2026-12-07T13:55:25Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 俄卡皮鹿野生动物保护地 / Okapi Wildlife Reserve

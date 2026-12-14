@@ -14,7 +14,7 @@ year: "1987"
 criteria: "(vii)(x)"
 lat: 19.383333333
 lon: -87.791666666
-updated_at: "2026-12-07T13:54:56Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 圣卡安 / Sian Ka'an

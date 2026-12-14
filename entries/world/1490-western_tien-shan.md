@@ -14,7 +14,7 @@ year: "2016"
 criteria: "(x)"
 lat: 42.5
 lon: 74.583333333
-updated_at: "2026-12-07T13:57:52Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 西部天山 / Western Tien-Shan

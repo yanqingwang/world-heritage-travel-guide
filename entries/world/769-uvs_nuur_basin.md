@@ -14,7 +14,7 @@ year: "2003"
 criteria: "(ix)(x)"
 lat: 50.338055555
 lon: 92.7575
-updated_at: "2026-12-07T13:55:36Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 乌布苏盆地 / Uvs Nuur Basin

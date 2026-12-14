@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(i)(iii)"
 lat: 47.742777777
 lon: 101.225833333
-updated_at: "2026-12-07T13:58:15Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 鹿石遗迹以及相关青铜时代遗址 / Deer Stone Monuments and Related Bronze Age Sites

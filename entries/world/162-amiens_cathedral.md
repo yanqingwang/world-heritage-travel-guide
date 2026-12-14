@@ -14,7 +14,7 @@ year: "1981"
 criteria: "(i)(ii)"
 lat: 49.89457
 lon: 2.3021
-updated_at: "2026-12-07T13:54:24Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 亚眠大教堂 / Amiens Cathedral

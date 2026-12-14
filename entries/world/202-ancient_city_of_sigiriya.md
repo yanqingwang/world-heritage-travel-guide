@@ -14,7 +14,7 @@ year: "1982"
 criteria: "(ii)(iii)(iv)"
 lat: 7.956944444
 lon: 80.759722222
-updated_at: "2026-12-07T13:54:30Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 锡吉里亚古城 / Ancient City of Sigiriya
@@ -58,7 +58,7 @@ The ruins of the capital built by the parricidal King Kassapa I (477–95) lie o
 
 **visa_on_arrival** · 30 days
 
-Free ETA / Visa on arrival[6][139] Sri Lanka introduced an ETA valid for 30 days.[140]
+Free ETA / Visa on arrival[6][138] Sri Lanka introduced an ETA valid for 30 days.[139]
 
 *签证政策会变化，出行前请核实。*
 

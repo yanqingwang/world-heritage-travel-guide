@@ -13,7 +13,7 @@ province_en: "Inner Mongolia"
 city_en: "Chifeng City"
 lat: 43.941128
 lon: 117.527176
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 赤峰市阿斯哈图石林景区 / Shilintielu Scenic Area

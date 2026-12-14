@@ -14,7 +14,7 @@ year: "2026"
 criteria: "(iv)"
 lat: 41.3086
 lon: 69.2417
-updated_at: "2026-12-07T13:58:53Z"
+updated_at: "2026-12-14T20:03:17Z"
 ---
 
 # 塔什干现代主义建筑：中亚的现代性和传统 / Tashkent Modernist Architecture. Modernity and Tradition in Central Asia
@@ -44,8 +44,8 @@ The property embodies a representative ensemble of ten modernist buildings and u
 ## 交通 / Transport
 
 - ✈ **Tashkent International Airport (TAS)** — 6.5 km
-- ✈ **Tashkent-Khumo International Airport (TVT)** — 12.9 km
 - ✈ **Shymkent International Airport (CIT)** — 119.1 km
+- ✈ **Khujand International Airport (LBD)** — 127.4 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **3941.7 km**
 
 ## 签证（中国护照） / Visa (Chinese passport)

@@ -14,7 +14,7 @@ year: "1993"
 criteria: "(iv)(v)"
 lat: 49.0397
 lon: 19.2784
-updated_at: "2026-12-07T13:55:09Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 伏尔考林耐克 / Vlkolínec

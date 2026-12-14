@@ -13,7 +13,7 @@ province_en: "Beijing"
 city_en: "Zhaoyang District"
 lat: 39.999245
 lon: 116.399206
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 北京奥林匹克公园 / Aolinpike Gongyuan (Olympic Park) station

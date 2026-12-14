@@ -14,7 +14,7 @@ year: "1997"
 criteria: "(ii)(iv)(v)"
 lat: 35.5710625
 lon: -5.3664659
-updated_at: "2026-12-07T13:55:46Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 缔头万城 / Medina of Tétouan (formerly known as Titawin)

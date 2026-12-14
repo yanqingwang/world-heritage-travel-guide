@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(ii)(iv)(vi)"
 lat: 51.20891
 lon: 3.22527
-updated_at: "2026-12-07T13:56:20Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 布鲁日历史中心 / Historic Centre of Brugge

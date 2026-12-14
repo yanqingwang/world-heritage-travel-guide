@@ -14,7 +14,7 @@ year: "2008"
 criteria: "(ix)"
 lat: 63.30402566
 lon: -20.604713791
-updated_at: "2026-12-07T13:57:20Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 叙尔特塞岛 / Surtsey

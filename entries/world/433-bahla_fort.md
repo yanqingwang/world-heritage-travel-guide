@@ -14,7 +14,7 @@ year: "1987"
 criteria: "(iv)"
 lat: 22.9644
 lon: 57.3007
-updated_at: "2026-12-07T13:55:00Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 巴赫莱要塞 / Bahla Fort
@@ -80,7 +80,7 @@ The oasis of Bahla owes its prosperity to the Banu Nebhan, the dominant tribe in
 
 **visa_free** · 14 days
 
-Visa not required / eVisa[6][107] Chinese national are also eligible for single / multiple entry e-Visa valid for 30 days.
+Visa not required / eVisa[6][106] Chinese national are also eligible for single / multiple entry e-Visa valid for 30 days.
 
 *签证政策会变化，出行前请核实。*
 

@@ -14,7 +14,7 @@ year: "1999"
 criteria: "(ii)(iv)"
 lat: 22.75877910565116
 lon: 78.97488981386047
-updated_at: "2026-12-07T13:56:04Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 印度山区铁路 / Mountain Railways of India

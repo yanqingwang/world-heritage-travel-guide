@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(ix)(x)"
 lat: -33.7
 lon: 150.0
-updated_at: "2026-12-07T13:56:03Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 大蓝山山脉地区 / Greater Blue Mountains Area

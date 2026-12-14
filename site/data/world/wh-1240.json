@@ -2,9 +2,9 @@
  "id": "wh-1240",
  "unesco_id": "1240",
  "dataset": "unesco",
- "tier": "basic",
- "popularity_rank": 765,
- "popularity_score": 7690,
+ "tier": "full",
+ "popularity_rank": 591,
+ "popularity_score": 6700,
  "country": "HR",
  "country_zh": "克罗地亚",
  "country_en": "Croatia",
@@ -53,12 +53,36 @@
    "provider": "wikimedia_commons"
   },
   {
-   "url": "https://whc.unesco.org/uploads/sites/site_1240.jpg",
-   "title": "Stari Grad Plain",
-   "author": "UNESCO World Heritage Centre",
-   "license": "UNESCO / linked thumbnail",
-   "source": "https://whc.unesco.org/en/list/1240",
-   "provider": "unesco"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Aerial_image_of_the_Stari_Grad_Plain_%28view_from_the_southwest%29.jpg/1280px-Aerial_image_of_the_Stari_Grad_Plain_%28view_from_the_southwest%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Aerial image of the Stari Grad Plain (view from the southwest).jpg",
+   "author": "Carsten Steger",
+   "license": "CC BY-SA 4.0",
+   "credit": "Own work",
+   "source": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Stari_Grad_Plain_%28view_from_the_southwest%29.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Dragovoljcima_s_otoka_Hvara.jpg/1280px-Dragovoljcima_s_otoka_Hvara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Dragovoljcima s otoka Hvara.jpg",
+   "author": "August Dominus",
+   "license": "CC BY-SA 4.0",
+   "credit": "Own work",
+   "source": "https://commons.wikimedia.org/wiki/File:Dragovoljcima_s_otoka_Hvara.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Horv%C3%A1tosz%C3%A1g%2C_Vidova_gora_-_panoramio.jpg/1280px-Horv%C3%A1tosz%C3%A1g%2C_Vidova_gora_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Horvátoszág, Vidova gora - panoramio.jpg",
+   "author": "Sztudva Gyöngyi",
+   "license": "CC BY-SA 3.0",
+   "credit": "https://web.archive.org/web/20161025060026/http://www.panoramio.com/photo/77695767",
+   "source": "https://commons.wikimedia.org/wiki/File:Horv%C3%A1tosz%C3%A1g%2C_Vidova_gora_-_panoramio.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Info_tabla_Glorijin_put.jpg/1280px-Info_tabla_Glorijin_put.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Info tabla Glorijin put.jpg",
+   "author": "Emaus78",
+   "license": "CC BY-SA 4.0",
+   "credit": "Own work",
+   "source": "https://commons.wikimedia.org/wiki/File:Info_tabla_Glorijin_put.jpg"
   }
  ],
  "unesco_url": "https://whc.unesco.org/en/list/1240",
@@ -176,5 +200,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-12-07T13:57:16Z"
+ "updated_at": "2026-12-14T20:03:12Z"
 }

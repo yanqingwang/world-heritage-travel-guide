@@ -13,7 +13,7 @@ province_en: "Shanxi"
 city_en: "Xinzhou"
 lat: 38.90908
 lon: 113.65576
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 忻州市五台山风景名胜区 / Huanglong Scenic and Historic Interest Area

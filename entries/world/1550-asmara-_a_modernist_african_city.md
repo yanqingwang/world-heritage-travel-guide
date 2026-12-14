@@ -14,7 +14,7 @@ year: "2017"
 criteria: "(ii)(iv)"
 lat: 15.335278
 lon: 38.935833
-updated_at: "2026-12-07T13:58:05Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 阿斯马拉：现代主义非洲城市 / Asmara: A Modernist African City

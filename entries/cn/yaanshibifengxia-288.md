@@ -13,7 +13,7 @@ province_en: "Sichuan"
 city_en: "Ya'an"
 lat: 30.078428
 lon: 102.997037
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:06Z"
 ---
 
 # 雅安市碧峰峡旅游景区 / Yaanshibifengxia Scenic Area

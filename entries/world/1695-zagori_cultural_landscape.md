@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(v)"
 lat: 39.8667
 lon: 20.7
-updated_at: "2026-12-07T13:58:32Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 扎戈里文化景观 / Zagori Cultural Landscape

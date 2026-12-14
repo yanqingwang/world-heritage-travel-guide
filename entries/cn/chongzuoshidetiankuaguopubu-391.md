@@ -2,7 +2,7 @@
 id: "cn-391"
 dataset: "china_5a"
 name_zh: "崇左市德天跨国瀑布景区"
-name_en: "Ban Gioc–Detian Falls"
+name_en: "Chongzuoshidetiankuaguopubu Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Guangxi"
 city_en: "Chongzuo City"
 lat: 22.858761
 lon: 106.735011
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
-# 崇左市德天跨国瀑布景区 / Ban Gioc–Detian Falls
+# 崇左市德天跨国瀑布景区 / Chongzuoshidetiankuaguopubu Scenic Area
 
 > 广西壮族自治区 · 崇左市 · 自然风光
 
@@ -28,7 +28,9 @@ updated_at: "2026-12-07T13:54:08Z"
 
 ### English
 
-Bản Giốc – Detian Falls or Bản Giốc Falls is a collective name for two waterfalls on the Quây Sơn River (Vietnamese: Sông Quây Sơn, chữ Nôm: 滝𢮿山; Chinese: 归春河, Pinyin: Guīchūn hé) that straddle the international border between China and Vietnam; more specifically located between the Karst hills of Daxin County, Guangxi and Trùng Khánh District, Cao Bằng Province. The waterfalls are located 272 km (169 mi) north of Hanoi.
+Detian Waterfall is located in Chongzuo City, Guangxi, on the upper reaches of the Guichun River on the border between China and Vietnam. The waterfall is majestic and spectacular. It is connected to the neighboring Ban Gioc Waterfall in Vietnam. It is the largest transnational waterfall in Asia and the fourth largest in the world.
+
+*English introduction: machine translation.*
 
 ## 交通 / Transport
 
@@ -51,10 +53,9 @@ Bản Giốc – Detian Falls or Bản Giốc Falls is a collective name for two
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh, en, ja, ko
+- 可用语言 / Available: zh
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/板约瀑布)
 - [OpenStreetMap](https://www.openstreetmap.org/)

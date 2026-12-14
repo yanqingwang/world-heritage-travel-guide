@@ -2,8 +2,8 @@
  "id": "wh-1160",
  "unesco_id": "1160",
  "dataset": "unesco",
- "tier": "full",
- "popularity_rank": 567,
+ "tier": "basic",
+ "popularity_rank": 647,
  "popularity_score": 4896,
  "country": "AD",
  "country_zh": "安道尔",
@@ -53,36 +53,12 @@
    "provider": "wikimedia_commons"
   },
   {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Andorra_%2829729022868%29.jpg/1280px-Andorra_%2829729022868%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "Andorra (29729022868).jpg",
-   "author": "Kent Wang from Barcelona, Spain",
-   "license": "CC BY-SA 2.0",
-   "credit": "Andorra",
-   "source": "https://commons.wikimedia.org/wiki/File:Andorra_%2829729022868%29.jpg"
-  },
-  {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Andorra_%2843552022062%29.jpg/1280px-Andorra_%2843552022062%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "Andorra (43552022062).jpg",
-   "author": "Kent Wang from Barcelona, Spain",
-   "license": "CC BY-SA 2.0",
-   "credit": "Andorra",
-   "source": "https://commons.wikimedia.org/wiki/File:Andorra_%2843552022062%29.jpg"
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Andorra_1991_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "title": "Andorra 1991 05.jpg",
-   "author": "LBM1948",
-   "license": "CC BY-SA 4.0",
-   "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:Andorra_1991_05.jpg"
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Benvinguts_Madriu-Perafita-Claror.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "title": "Benvinguts Madriu-Perafita-Claror.jpg",
-   "author": "Ferran Llorens",
-   "license": "CC BY-SA 2.0",
-   "credit": "This image has been extracted from another file",
-   "source": "https://commons.wikimedia.org/wiki/File:Benvinguts_Madriu-Perafita-Claror.jpg"
+   "url": "https://whc.unesco.org/uploads/sites/site_1160.jpg",
+   "title": "Madriu-Perafita-Claror Valley",
+   "author": "UNESCO World Heritage Centre",
+   "license": "UNESCO / linked thumbnail",
+   "source": "https://whc.unesco.org/en/list/1160",
+   "provider": "unesco"
   }
  ],
  "unesco_url": "https://whc.unesco.org/en/list/1160",
@@ -200,5 +176,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-12-07T13:57:03Z"
+ "updated_at": "2026-12-14T20:03:12Z"
 }

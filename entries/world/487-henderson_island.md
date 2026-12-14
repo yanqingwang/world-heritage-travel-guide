@@ -14,7 +14,7 @@ year: "1988"
 criteria: "(vii)(x)"
 lat: -24.375
 lon: -128.325
-updated_at: "2026-12-07T13:55:00Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 享德森岛 / Henderson Island

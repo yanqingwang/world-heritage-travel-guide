@@ -14,7 +14,7 @@ year: "1987"
 criteria: "(i)(ii)(iv)(vi)"
 lat: 43.723428
 lon: 10.394778
-updated_at: "2026-12-07T13:54:56Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 比萨大教堂广场 / Piazza del Duomo, Pisa

@@ -14,7 +14,7 @@ year: "1996"
 criteria: "(iii)(iv)(v)"
 lat: 40.7825
 lon: 17.23694
-updated_at: "2026-12-07T13:55:36Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 阿尔贝罗贝洛的圆顶石屋 / The Trulli of Alberobello

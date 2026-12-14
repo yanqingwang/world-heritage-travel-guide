@@ -14,7 +14,7 @@ year: "2001"
 criteria: "(ii)(iv)"
 lat: 53.83717
 lon: -1.79026
-updated_at: "2026-12-07T13:56:28Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 索尔泰尔 / Saltaire

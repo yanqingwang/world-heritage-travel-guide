@@ -14,7 +14,7 @@ year: "2024"
 criteria: "(iii)"
 lat: 11.089722222
 lon: -0.961555555
-updated_at: "2026-12-07T13:58:37Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 铁贝莱王宫 / Royal Court of Tiébélé

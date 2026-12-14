@@ -10,8 +10,8 @@
  "city_zh": "延安市",
  "city_en": "Yan'an",
  "name_zh": "黄河壶口瀑布旅游区(陕西省延安市·山西省临汾市)",
- "name_en": "Hukou Waterfalls",
- "name_en_source": "wikipedia",
+ "name_en": "Huanghehukoupubulvyouqu(shanxishengyananshi·shanxishenglinfenshi)",
+ "name_en_source": "pinyin",
  "slug": "huanghehukoupubulvyouqushanxishengyananshishanxishenglinfenshi-26330-26330",
  "lat": 36.077286,
  "lon": 110.47329,
@@ -26,8 +26,8 @@
  "admission_source": "景区公告/政府发布（2026-11 核验）",
  "admission_checked_at": "2026-11-19",
  "intro_zh": "黄河壶口瀑布东临山西省临汾市吉县壶口镇，西临陕西省延安市宜川县壶口镇，为两省共有旅游景区，因其气势雄浑而享誉中外。黄河壶口瀑布旅游区是以壶口瀑布为中心的风景区，集黄河峡谷、黄土高原、古塬村寨为一体，展现了黄河流域壮美的自然景观和丰富多彩的历史文化积淀。1988年被确定为国家重点风景名胜区，2002年确定为国家地质公园。",
- "intro_en": "The Hukou Waterfalls (simplified Chinese: 壶口瀑布; traditional Chinese: 壺口瀑布; pinyin: Húkǒu Pùbù) is the largest waterfall on the Yellow River, the second largest waterfall in China (after the Huangguoshu Waterfall in Guizhou), and the world's largest yellow waterfall. It is located at the intersection of the provinces of Shanxi and Shaanxi, 165 km (103 mi) to the west of Fenxi County, and 50 km (31 mi) to the east of Yichuan County where the middle reaches of the Yellow River flow through Jinxia Grand Canyon. The width of the waterfall changes with the season, usually 30 metres (98 ft) wide but increasing to 50 m (164 ft) during flood season. It has a height of over 20 m (66 ft). When the Yellow River approaches the Hukou Mountain, blocked by mountains on both sides, its width is abruptly narrowed down to 20–30 m (66–98 ft). The water's velocity increases, and then plunges over a narrow opening on a cliff, forming a waterfall 15 m (49 ft) high and 20 m (66 ft) wide, as if water were pouring down from a huge teapot. Hence it gets the nickname Hukou (literally, \"flask mouth\") Waterfall. Just below the waterfall, there is a shining stone called guǐshí (鬼石). What makes the stone mysterio",
- "intro_en_source": "wikipedia",
+ "intro_en": "The Hukou Falls of the Yellow River borders Hukou Town, Jixian County, Linfen City, Shanxi Province to the east and Hukou Town, Yichuan County, Yan'an City, Shaanxi Province to the west. It is a tourist attraction shared by the two provinces and is well-known at home and abroad for its majestic momentum. The Yellow River Hukou Waterfall Tourist Area is a scenic area with Hukou Waterfall as the center. It integrates the Yellow River Gorge, Loess Plateau, and ancient plateau villages, showing the magnificent natural landscape and rich historical and cultural accumulation of the Yellow River Basin. It was designated as a national key scenic spot in 1988 and a national geological park in 2002.",
+ "intro_en_source": "machine_translation",
  "images": [],
  "web": "",
  "booking": "http://hhhkpb.com/tickets2.html",
@@ -137,11 +137,10 @@
  "hotels_nearby_30km": 3,
  "info_languages": {
   "zh": true,
-  "en": true,
+  "en": false,
   "ja": false,
-  "ko": true,
+  "ko": false,
   "source": [
-   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -160,7 +159,7 @@
   "voltage": "220V/50Hz"
  },
  "foreign_visitors": {
-  "status": "likely_open",
+  "status": "unknown",
   "note_zh": "中国 5A 景区通常对境外游客开放；部分景区需护照实名预约，出行前请以官网为准。",
   "note_en": "Most 5A sites admit international visitors; passport-based reservations may be required. Check the official site before travelling."
  },
@@ -170,13 +169,9 @@
    "url": "https://lyfw.mct.gov.cn/site/special/home"
   },
   {
-   "name": "Wikipedia",
-   "url": "https://zh.wikipedia.org/wiki/壶口瀑布"
-  },
-  {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-12-07T13:54:07Z"
+ "updated_at": "2026-12-14T20:03:05Z"
 }

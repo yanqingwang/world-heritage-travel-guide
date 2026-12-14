@@ -14,7 +14,7 @@ year: "2001"
 criteria: "(ii)(iv)(vi)"
 lat: 48.2084
 lon: 16.3722
-updated_at: "2026-12-07T13:56:28Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 维也纳历史中心 / Historic Centre of Vienna

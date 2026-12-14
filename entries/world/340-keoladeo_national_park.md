@@ -14,7 +14,7 @@ year: "1985"
 criteria: "(x)"
 lat: 27.166667
 lon: 77.516667
-updated_at: "2026-12-07T13:54:49Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 凯奥拉德奥国家公园 / Keoladeo National Park

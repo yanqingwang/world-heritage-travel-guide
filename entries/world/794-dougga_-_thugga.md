@@ -14,7 +14,7 @@ year: "1997"
 criteria: "(ii)(iii)"
 lat: 36.42333333
 lon: 9.22027778
-updated_at: "2026-12-07T13:55:36Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 沙格镇 / Dougga / Thugga
@@ -85,7 +85,7 @@ Before the Roman annexation of Numidia, the town of Thugga, built on an elevated
 
 **visa_free** · 90 days
 
-Visa not required[6] For tourism purposes only. When entering the country, a paid hotel reservation (Bon-Voucher) and a round-trip flight ticket that matches the duration of the stay in Tunisia is required.[151]
+Visa not required[6] For tourism purposes only. When entering the country, a paid hotel reservation (Bon-Voucher) and a round-trip flight ticket that matches the duration of the stay in Tunisia is required.[150]
 
 *签证政策会变化，出行前请核实。*
 

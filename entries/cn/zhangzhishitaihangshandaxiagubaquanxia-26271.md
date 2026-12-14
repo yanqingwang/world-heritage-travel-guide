@@ -13,7 +13,7 @@ province_en: "Shanxi"
 city_en: "Changzhi"
 lat: 35.952601
 lon: 113.452974
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 长治市太行山大峡谷八泉峡景区 / Zhangzhishitaihangshandaxiagubaquanxia Scenic Area

@@ -14,7 +14,7 @@ year: "1979"
 criteria: "(i)(iii)(iv)(ix)(x)"
 lat: 17.21666667
 lon: -89.61666667
-updated_at: "2026-12-07T13:54:11Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 蒂卡尔国家公园 / Tikal National Park

@@ -14,7 +14,7 @@ year: "1991"
 criteria: "(i)(ii)(vi)"
 lat: -7.60778
 lon: 110.20361
-updated_at: "2026-12-07T13:55:07Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 婆罗浮屠寺庙群 / Borobudur Temple Compounds

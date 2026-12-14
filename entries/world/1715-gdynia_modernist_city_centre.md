@@ -14,7 +14,7 @@ year: "2026"
 criteria: "(iv)"
 lat: 54.51953
 lon: 18.53891
-updated_at: "2026-12-07T13:58:37Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 格丁尼亚现代主义市中心 / Gdynia Modernist City Centre

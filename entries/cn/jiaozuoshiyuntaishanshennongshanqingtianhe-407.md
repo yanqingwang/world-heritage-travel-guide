@@ -13,7 +13,7 @@ province_en: "Henan"
 city_en: "Jiaozuo"
 lat: 35.441412
 lon: 113.383373
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 焦作市云台山-神农山-青天河风景区 / Qingtianhe Scenic Area

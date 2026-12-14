@@ -14,7 +14,7 @@ year: "1997"
 criteria: "(ii)(iii)(iv)"
 lat: 54.039722222
 lon: 19.027777777
-updated_at: "2026-12-07T13:55:49Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 马尔堡的条顿骑士团城堡 / Castle of the Teutonic Order in Malbork

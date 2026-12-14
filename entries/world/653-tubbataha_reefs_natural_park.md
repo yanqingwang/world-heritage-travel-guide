@@ -14,7 +14,7 @@ year: "1993"
 criteria: "(vii)(ix)(x)"
 lat: 8.953333333
 lon: 119.8675
-updated_at: "2026-12-07T13:55:14Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 图巴塔哈群礁 / Tubbataha Reefs Natural Park
@@ -58,7 +58,7 @@ The Tubbataha Reef Marine Park covers 96,828 ha, including the North and South A
 
 **visa_free** · 14 days
 
-Visa not required eVisas issued to Chinese citizens are good for single-entry only. Holders of a valid eVisa must arrive via Ninoy Aquino International Airport (in Manila) or Mactan-Cebu International Airport (in Cebu).[115] Holders of a visa issued by Australia, Japan, Canada, USA or Schengen area do not require a v
+Visa not required eVisas issued to Chinese citizens are good for single-entry only. Holders of a valid eVisa must arrive via Ninoy Aquino International Airport (in Manila) or Mactan-Cebu International Airport (in Cebu).[114] Holders of a visa issued by Australia, Japan, Canada, USA or Schengen area do not require a v
 
 *签证政策会变化，出行前请核实。*
 

@@ -13,7 +13,7 @@ province_en: "Chongqing"
 city_en: "Youyangtujiazumiaozuzizhi County"
 lat: 28.864319
 lon: 108.758913
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 桃花源旅游景区 / Tao Hua Yuan

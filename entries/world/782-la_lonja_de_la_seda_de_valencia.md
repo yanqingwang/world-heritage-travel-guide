@@ -14,7 +14,7 @@ year: "1996"
 criteria: "(i)(iv)"
 lat: 39.474444444
 lon: -0.378333333
-updated_at: "2026-12-07T13:55:36Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 瓦伦西亚丝绸交易厅 / La Lonja de la Seda de Valencia

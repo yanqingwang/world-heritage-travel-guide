@@ -13,7 +13,7 @@ province_en: "Gansu"
 city_en: "Jiayuguan City"
 lat: 39.807534
 lon: 98.221721
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 嘉峪关市嘉峪关文物景区 / Jiayu Pass
@@ -28,7 +28,9 @@ updated_at: "2026-12-07T13:54:07Z"
 
 ### English
 
-Jiayu Pass or (simplified Chinese: 嘉峪关; traditional Chinese: 嘉峪關; pinyin: Jiāyù Guān) is the first frontier fortress at the west end of the Ming dynasty Great Wall, near the city of Jiayuguan in Gansu province. Along with Juyong Pass and Shanhai Pass, it is one of the main passes of the Great Wall. In the Ming period, foreign merchants and envoys from Central Asia and West Asia mostly entered China through Jiayu Pass.
+Jiayuguan is the westernmost pass of the Great Wall in the Ming Dynasty. It was once known as the "Throat of Hexi" in history. Due to its dangerous terrain and majestic architecture, it is known as "the most majestic pass in the world" and "the key to the border". Jiayuguan was built in 1372 AD. It consists of the inner city, outer city, Luocheng, Wengcheng, moat and the Great Wall on the north and south wings, with a total length of about 60 kilometers.
+
+*English introduction: machine translation.*
 
 ## 交通 / Transport
 

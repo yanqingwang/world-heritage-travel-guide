@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(iv)"
 lat: 53.187375
 lon: 5.543752777
-updated_at: "2026-12-07T13:58:29Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 弗拉讷克的艾辛哈天文馆 / Eisinga Planetarium in Franeker

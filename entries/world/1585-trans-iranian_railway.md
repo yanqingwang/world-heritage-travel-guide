@@ -14,7 +14,7 @@ year: "2021"
 criteria: "(ii)(iv)"
 lat: 35.658305555
 lon: 51.398333333
-updated_at: "2026-12-07T13:58:08Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 伊朗纵贯铁路 / Trans-Iranian Railway

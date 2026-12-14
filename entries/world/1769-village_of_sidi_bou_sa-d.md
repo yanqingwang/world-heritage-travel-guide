@@ -14,7 +14,7 @@ year: "2026"
 criteria: "(iii)"
 lat: 36.869758
 lon: 10.341014
-updated_at: "2026-12-07T13:58:53Z"
+updated_at: "2026-12-14T20:03:17Z"
 ---
 
 # 西迪布赛义德村 / Village of Sidi Bou Saïd
@@ -58,7 +58,7 @@ The property is a picturesque village, perched on a promontory overlooking the M
 
 **visa_free** · 90 days
 
-Visa not required[6] For tourism purposes only. When entering the country, a paid hotel reservation (Bon-Voucher) and a round-trip flight ticket that matches the duration of the stay in Tunisia is required.[151]
+Visa not required[6] For tourism purposes only. When entering the country, a paid hotel reservation (Bon-Voucher) and a round-trip flight ticket that matches the duration of the stay in Tunisia is required.[150]
 
 *签证政策会变化，出行前请核实。*
 

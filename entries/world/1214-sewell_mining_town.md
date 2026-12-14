@@ -14,7 +14,7 @@ year: "2006"
 criteria: "(ii)"
 lat: -34.085
 lon: -70.3825
-updated_at: "2026-12-07T13:57:10Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 塞维尔铜矿城 / Sewell Mining Town

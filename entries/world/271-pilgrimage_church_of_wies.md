@@ -14,7 +14,7 @@ year: "1983"
 criteria: "(i)(iii)"
 lat: 47.6806
 lon: 10.900445
-updated_at: "2026-12-07T13:54:38Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 维斯教堂 / Pilgrimage Church of Wies

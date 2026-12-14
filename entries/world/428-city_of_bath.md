@@ -14,7 +14,7 @@ year: "1987"
 criteria: "(i)(ii)(iv)"
 lat: 51.381388888
 lon: -2.359722222
-updated_at: "2026-12-07T13:55:00Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 巴斯城 / City of Bath

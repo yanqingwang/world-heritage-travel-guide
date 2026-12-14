@@ -2,8 +2,8 @@
  "id": "wh-1252",
  "unesco_id": "1252",
  "dataset": "unesco",
- "tier": "full",
- "popularity_rank": 561,
+ "tier": "basic",
+ "popularity_rank": 641,
  "popularity_score": 5154,
  "country": "TJ",
  "country_zh": "塔吉克斯坦",
@@ -78,6 +78,16 @@
     "name_zh": "費爾干納國際機場"
    },
    {
+    "name": "Kokand Airport",
+    "iata": "OQN",
+    "city": "Kokand",
+    "country": "UZ",
+    "lat": 40.447781,
+    "lon": 70.991149,
+    "type": "small_airport",
+    "distance_km": 213.0
+   },
+   {
     "name": "Osh International Airport",
     "iata": "OSS",
     "city": "Osh",
@@ -87,17 +97,6 @@
     "type": "large_airport",
     "distance_km": 215.5,
     "name_zh": "奥什机场"
-   },
-   {
-    "name": "Kulob International Airport",
-    "iata": "TJU",
-    "city": "Kulob",
-    "country": "TJ",
-    "lat": 37.988098,
-    "lon": 69.805,
-    "type": "large_airport",
-    "distance_km": 218.5,
-    "name_zh": "庫洛布機場"
    }
   ],
   "nearest_airport_km": 182.7,
@@ -112,8 +111,8 @@
   "country_en": "Tajikistan",
   "status": "visa_free",
   "days": 14,
-  "requirement": "Visa not required (conditional) / eVisa[6][145]",
-  "notes": "Holders of passports for public affairs do not require a visa.[18] Holders of passports which are 55 years old and more do not require a visa for 14 days.[146]"
+  "requirement": "Visa not required (conditional) / eVisa[6][144]",
+  "notes": "Holders of passports for public affairs do not require a visa.[18] Holders of passports which are 55 years old and more do not require a visa for 14 days.[145]"
  },
  "visa_by_country": [
   {
@@ -122,8 +121,8 @@
    "country_en": "Tajikistan",
    "status": "visa_free",
    "days": 14,
-   "requirement": "Visa not required (conditional) / eVisa[6][145]",
-   "notes": "Holders of passports for public affairs do not require a visa.[18] Holders of passports which are 55 years old and more do not require a visa for 14 days.[146]"
+   "requirement": "Visa not required (conditional) / eVisa[6][144]",
+   "notes": "Holders of passports for public affairs do not require a visa.[18] Holders of passports which are 55 years old and more do not require a visa for 14 days.[145]"
   }
  ],
  "visa_summary": "visa_free",
@@ -174,5 +173,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-12-07T13:57:18Z"
+ "updated_at": "2026-12-14T20:03:12Z"
 }

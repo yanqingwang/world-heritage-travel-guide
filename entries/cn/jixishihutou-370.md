@@ -13,7 +13,7 @@ province_en: "Heilongjiang"
 city_en: "Jixi City"
 lat: 45.991375
 lon: 133.674895
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 鸡西市虎头旅游景区 / Jixishihutou Scenic Area

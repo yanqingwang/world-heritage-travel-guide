@@ -14,7 +14,7 @@ year: "1999"
 criteria: "(ix)(x)"
 lat: 32.76666667
 lon: -17.0
-updated_at: "2026-12-07T13:56:03Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 马德拉月桂树公园 / Laurisilva of Madeira

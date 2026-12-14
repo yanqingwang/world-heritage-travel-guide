@@ -13,7 +13,7 @@ province_en: "Gansu"
 city_en: "Gannanzangzu Autonomous Prefecture"
 lat: 35.019003
 lon: 103.628622
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 甘南州冶力关旅游区 / Gannanzhouyeliguan Tourist Area
@@ -53,4 +53,5 @@ Yeliguan Tourist Area is located in the northeastern part of Lintan County, Gann
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
+- [Wikipedia](https://zh.wikipedia.org/wiki/陈涛 (甘南))
 - [OpenStreetMap](https://www.openstreetmap.org/)

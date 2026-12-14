@@ -14,7 +14,7 @@ year: "2017"
 criteria: "(ii)(iii)"
 lat: 34.245
 lon: 130.1056
-updated_at: "2026-12-07T13:58:01Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 「神宿之岛」宗像·冲之岛及相关遗产群 / Sacred Island of Okinoshima and Associated Sites in the Munakata Region

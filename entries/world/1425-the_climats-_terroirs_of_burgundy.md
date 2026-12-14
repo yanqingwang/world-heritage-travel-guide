@@ -14,7 +14,7 @@ year: "2015"
 criteria: "(iii)(v)"
 lat: 47.058055555
 lon: 4.864444444
-updated_at: "2026-12-07T13:57:44Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 勃艮第风土和气候 / The Climats, terroirs of Burgundy

@@ -14,7 +14,7 @@ year: "1988"
 criteria: "(i)(ii)(iii)(v)(vi)"
 lat: 35.683333333
 lon: 10.1
-updated_at: "2026-12-07T13:55:00Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 凯鲁万 / Kairouan
@@ -85,7 +85,7 @@ Founded in 670, Kairouan flourished under the Aghlabid dynasty in the 9th centur
 
 **visa_free** · 90 days
 
-Visa not required[6] For tourism purposes only. When entering the country, a paid hotel reservation (Bon-Voucher) and a round-trip flight ticket that matches the duration of the stay in Tunisia is required.[151]
+Visa not required[6] For tourism purposes only. When entering the country, a paid hotel reservation (Bon-Voucher) and a round-trip flight ticket that matches the duration of the stay in Tunisia is required.[150]
 
 *签证政策会变化，出行前请核实。*
 

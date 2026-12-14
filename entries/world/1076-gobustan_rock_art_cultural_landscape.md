@@ -14,7 +14,7 @@ year: "2007"
 criteria: "(iii)"
 lat: 40.10555556
 lon: 49.38888889
-updated_at: "2026-12-07T13:56:39Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 戈布斯坦岩石艺术文化景观 / Gobustan Rock Art Cultural Landscape

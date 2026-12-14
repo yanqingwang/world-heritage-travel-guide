@@ -14,7 +14,7 @@ year: "1996"
 criteria: "(iii)(iv)"
 lat: 51.771111111
 lon: -10.540555555
-updated_at: "2026-12-07T13:55:34Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 斯凯利格•迈克尔岛 / Sceilg Mhichíl

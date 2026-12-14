@@ -2,8 +2,8 @@
  "id": "wh-12",
  "unesco_id": "12",
  "dataset": "unesco",
- "tier": "full",
- "popularity_rank": 557,
+ "tier": "basic",
+ "popularity_rank": 636,
  "popularity_score": 5266,
  "country": "ET",
  "country_zh": "埃塞俄比亚",
@@ -53,36 +53,12 @@
    "provider": "wikimedia_commons"
   },
   {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/19-028_26_-_Tiya_Stele_Field.jpg/1280px-19-028_26_-_Tiya_Stele_Field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "19-028 26 - Tiya Stele Field.jpg",
-   "author": "Philip Kromer from Austin, TX",
-   "license": "CC BY-SA 2.0",
-   "credit": "19-028_26 - Tiya Stele Field",
-   "source": "https://commons.wikimedia.org/wiki/File:19-028_26_-_Tiya_Stele_Field.jpg"
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/20-022_20_-_Tiya_Stele_Field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "title": "20-022 20 - Tiya Stele Field.jpg",
-   "author": "Philip Kromer from Austin, TX",
-   "license": "CC BY-SA 2.0",
-   "credit": "20-022_20 - Tiya Stele Field",
-   "source": "https://commons.wikimedia.org/wiki/File:20-022_20_-_Tiya_Stele_Field.jpg"
-  },
-  {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/At_Tiya_World_Heritage_Site.jpg/1280px-At_Tiya_World_Heritage_Site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "At Tiya World Heritage Site.jpg",
-   "author": "Asfaw Seyoum Biratu",
-   "license": "CC BY-SA 4.0",
-   "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:At_Tiya_World_Heritage_Site.jpg"
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Bos_taurus_DT_-ET_Tiya-_0204_%281%29_%2821251821264%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "title": "Bos taurus DT -ET Tiya- 0204 (1) (21251821264).jpg",
-   "author": "Diego Tirira from Quito, Ecuador",
-   "license": "CC BY-SA 2.0",
-   "credit": "Bos taurus DT [ET Tiya] 0204 (1)",
-   "source": "https://commons.wikimedia.org/wiki/File:Bos_taurus_DT_-ET_Tiya-_0204_%281%29_%2821251821264%29.jpg"
+   "url": "https://whc.unesco.org/uploads/sites/site_12.jpg",
+   "title": "Tiya",
+   "author": "UNESCO World Heritage Centre",
+   "license": "UNESCO / linked thumbnail",
+   "source": "https://whc.unesco.org/en/list/12",
+   "provider": "unesco"
   }
  ],
  "unesco_url": "https://whc.unesco.org/en/list/12",
@@ -201,5 +177,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-12-07T13:54:09Z"
+ "updated_at": "2026-12-14T20:03:06Z"
 }

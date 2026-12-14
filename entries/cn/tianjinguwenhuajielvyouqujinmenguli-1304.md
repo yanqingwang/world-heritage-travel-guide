@@ -2,7 +2,7 @@
 id: "cn-1304"
 dataset: "china_5a"
 name_zh: "天津古文化街旅游区（津门故里）"
-name_en: "Tianjinqianxiangyichoubudian"
+name_en: "Guwenhua Jie"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Tianjin"
 city_en: "Nankai District"
 lat: 39.148444
 lon: 117.182192
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
-# 天津古文化街旅游区（津门故里） / Tianjinqianxiangyichoubudian
+# 天津古文化街旅游区（津门故里） / Guwenhua Jie
 
 > 天津市 · 南开区 · 宗教文化
 
@@ -28,9 +28,7 @@ updated_at: "2026-12-07T13:54:07Z"
 
 ### English
 
-Tianjin Ancient Culture Street, also known as Jinmen Hometown, mainly sells cultural supplies. There are nearly a hundred shops in Ancient Culture Street. It is a gathering place for time-honored folk handicraft shops in Tianjin. There are authentic delicacies such as Goubuli steamed buns, Er'eryan fried cakes, pancakes and fruits, Lao Zhai medicinal candies, Tianjin twists, etc., as well as scenic spots such as Tianhou Temple and clay figurine Zhang painted sculptures.
-
-*English introduction: machine translation.*
+Guwenhua Jie, Tianjin's Ancient Culture Street, is a pedestrian pathway complex dotted with temple gates and kiosks on the west bank of the Hai River in Tianjin, China. The Nankai District area is classified as a AAAAA scenic area by the China National Tourism Administration. Tianjin Ancient Culture Street was opened on New Year's Day in 1986. It preserves the architectural style of Qing dynasty, with its Niangniang Palace honoring the sea-goddess Mazu in the center. There are many tourist attractions along the street.
 
 ## 交通 / Transport
 
@@ -54,10 +52,10 @@ Tianjin Ancient Culture Street, also known as Jinmen Hometown, mainly sells cult
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh
+- 可用语言 / Available: zh, en
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/天津谦祥益绸布店)
+- [Wikipedia](https://zh.wikipedia.org/wiki/古文化街)
 - [OpenStreetMap](https://www.openstreetmap.org/)

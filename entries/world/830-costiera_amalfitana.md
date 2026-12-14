@@ -14,7 +14,7 @@ year: "1997"
 criteria: "(ii)(iv)(v)"
 lat: 40.633333333
 lon: 14.6
-updated_at: "2026-12-07T13:55:44Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 阿马尔菲海岸景观 / Costiera Amalfitana

@@ -14,7 +14,7 @@ year: "1996"
 criteria: "(i)(ii)(iii)"
 lat: 41.0847535
 lon: 16.270934611
-updated_at: "2026-12-07T13:54:56Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 蒙特堡 / Castel del Monte

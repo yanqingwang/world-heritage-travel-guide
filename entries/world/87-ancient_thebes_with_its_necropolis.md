@@ -14,7 +14,7 @@ year: "1979"
 criteria: "(i)(iii)(vi)"
 lat: 25.720555555
 lon: 32.610277777
-updated_at: "2026-12-07T13:54:12Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 底比斯古城及其墓地 / Ancient Thebes with its Necropolis

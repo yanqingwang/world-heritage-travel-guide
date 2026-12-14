@@ -14,7 +14,7 @@ year: "1979"
 criteria: "(i)(v)(vi)"
 lat: 30.046
 lon: 31.2627
-updated_at: "2026-12-07T13:54:12Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 开罗古城 / Historic Cairo

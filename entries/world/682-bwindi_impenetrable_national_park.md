@@ -14,7 +14,7 @@ year: "1994"
 criteria: "(vii)(x)"
 lat: -1.05
 lon: 29.71666667
-updated_at: "2026-12-07T13:55:16Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 布恩迪难以穿越的国家公园 / Bwindi Impenetrable National Park
@@ -81,7 +81,7 @@ Hifadhi ya Taifa ya Bwindi (BINP) iko kusini magharibi mwa Uganda . Mbuga hii ni
 
 **evisa** · 90 days
 
-eVisa[6][153] Can also be entered on an East Africa Tourist Visa issued by Kenya or Rwanda.[154]
+eVisa[6][152] Can also be entered on an East Africa Tourist Visa issued by Kenya or Rwanda.[153]
 
 *签证政策会变化，出行前请核实。*
 

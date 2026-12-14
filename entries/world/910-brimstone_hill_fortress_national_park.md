@@ -14,7 +14,7 @@ year: "1999"
 criteria: "(iii)(iv)"
 lat: 17.347
 lon: -62.836
-updated_at: "2026-12-07T13:56:01Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 硫磺石山要塞国家公园 / Brimstone Hill Fortress National Park

@@ -14,7 +14,7 @@ year: "2014"
 criteria: "(iv)"
 lat: 36.191
 lon: 44.009
-updated_at: "2026-12-07T13:57:44Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 埃尔比勒城堡 / Erbil Citadel

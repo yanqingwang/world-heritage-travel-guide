@@ -14,7 +14,7 @@ year: "1981"
 criteria: "(iii)"
 lat: -8.95777778
 lon: 39.52277778
-updated_at: "2026-12-07T13:54:21Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 基尔瓦基斯瓦尼遗址和松戈马拉遗址 / Ruins of Kilwa Kisiwani and Ruins of Songo Mnara
@@ -52,7 +52,7 @@ The remains of two great East African ports admired by early European explorers 
 
 **visa_on_arrival** · 90 days
 
-eVisa / Visa on arrival[6][147] nan
+eVisa / Visa on arrival[6][146] nan
 
 *签证政策会变化，出行前请核实。*
 

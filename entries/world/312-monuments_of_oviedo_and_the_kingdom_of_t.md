@@ -14,7 +14,7 @@ year: "1985"
 criteria: "(i)(ii)(iv)"
 lat: 43.37888889
 lon: -5.86583333
-updated_at: "2026-12-07T13:54:42Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 奥维耶多古建筑和阿斯图里亚斯王国 / Monuments of Oviedo and the Kingdom of the Asturias

@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(x)"
 lat: -2.5282157
 lon: 29.2758463
-updated_at: "2026-12-07T13:58:34Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 纽恩威国家公园 / Nyungwe National Park
@@ -58,7 +58,7 @@ Ce bien en série représente un site important pour la conservation des forêts
 
 **visa_on_arrival** · 30 days
 
-eVisa / Visa on arrival[6][120] nan
+eVisa / Visa on arrival[6][119] nan
 
 *签证政策会变化，出行前请核实。*
 

@@ -2,7 +2,7 @@
 id: "cn-303"
 dataset: "china_5a"
 name_zh: "宜昌市清江画廊景区"
-name_en: "Yichangshiqingjianghualang Scenic Area"
+name_en: "Qing River"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Hubei"
 city_en: "Yichang"
 lat: 30.474394
 lon: 111.14602
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:06Z"
 ---
 
-# 宜昌市清江画廊景区 / Yichangshiqingjianghualang Scenic Area
+# 宜昌市清江画廊景区 / Qing River
 
 > 湖北省 · 宜昌市 · 地质奇观
 
@@ -28,9 +28,7 @@ updated_at: "2026-12-07T13:54:08Z"
 
 ### English
 
-Qingjiang Gallery Scenic Area is a national geological park. The Qingjiang River Basin forms a wonderful natural landscape of 3.86 million acres that is both a river and a lake. The unique karst landforms on both sides of the bank are filled with peaks and peaks that pierce the sky. Hundreds of emerald-like islands in the lake are dotted around, shining like green pearls.
-
-*English introduction: machine translation.*
+The Qing River (Chinese: 清江; pinyin: Qīng Jiāng; lit. 'Pure River') is a right (southern) tributary of the Yangtze River (Chang Jiang) in Hubei province of south-central China.
 
 ## 交通 / Transport
 
@@ -53,9 +51,10 @@ Qingjiang Gallery Scenic Area is a national geological park. The Qingjiang River
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh
+- 可用语言 / Available: zh, en, ja
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
+- [Wikipedia](https://zh.wikipedia.org/wiki/清江)
 - [OpenStreetMap](https://www.openstreetmap.org/)

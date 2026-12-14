@@ -14,7 +14,7 @@ year: "1996"
 criteria: "(ii)(v)"
 lat: 40.0766
 lon: -2.13175
-updated_at: "2026-12-07T13:55:36Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 城墙围绕的历史名城昆卡 / Historic Walled Town of Cuenca

@@ -14,7 +14,7 @@ year: "1998"
 criteria: "(ii)(iv)"
 lat: 43.725
 lon: 12.63333
-updated_at: "2026-12-07T13:55:44Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 乌尔比诺历史中心 / Historic Centre of Urbino

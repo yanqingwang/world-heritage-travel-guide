@@ -14,7 +14,7 @@ year: "1993"
 criteria: "(i)(iv)"
 lat: 34.839444444
 lon: 134.693611111
-updated_at: "2026-12-07T13:55:14Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 姬路城 / Himeji-jo

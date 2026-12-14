@@ -14,7 +14,7 @@ year: "1988"
 criteria: "(i)(ii)(iv)"
 lat: 40.96525
 lon: -5.6645
-updated_at: "2026-12-07T13:54:54Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 萨拉曼卡古城 / Old City of Salamanca

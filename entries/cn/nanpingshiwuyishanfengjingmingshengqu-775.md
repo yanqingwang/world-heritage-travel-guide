@@ -13,7 +13,7 @@ province_en: "Fujian"
 city_en: "Nanping"
 lat: 27.668108
 lon: 117.963042
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 南平市武夷山风景名胜区 / Huanglong Scenic and Historic Interest Area

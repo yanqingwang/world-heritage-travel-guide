@@ -14,7 +14,7 @@ year: "2012"
 criteria: "(viii)"
 lat: 61.106944444
 lon: 127.361666666
-updated_at: "2026-12-07T13:57:22Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 勒那河柱状岩自然公园 / Lena Pillars Nature Park
@@ -66,7 +66,7 @@ Lena Pillars Nature Park is marked by spectacular rock pillars that reach a heig
 
 **visa_free** · 30 days
 
-Visa not required Visa-free until 31 December 2027.[119] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
+Visa not required Visa-free until 31 December 2027.[118] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
 
 *签证政策会变化，出行前请核实。*
 

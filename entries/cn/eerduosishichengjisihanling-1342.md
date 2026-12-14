@@ -13,7 +13,7 @@ province_en: "Inner Mongolia"
 city_en: "Ordos"
 lat: 39.349464
 lon: 109.807367
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 鄂尔多斯市成吉思汗陵旅游区 / Mausoleum of Genghis Khan

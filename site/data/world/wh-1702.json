@@ -3,7 +3,7 @@
  "unesco_id": "1702",
  "dataset": "unesco",
  "tier": "basic",
- "popularity_rank": 928,
+ "popularity_rank": 986,
  "popularity_score": 1410,
  "country": "LB",
  "country_zh": "黎巴嫩",
@@ -78,17 +78,6 @@
     "name_zh": "贝鲁特－拉菲克·哈里里国际机场"
    },
    {
-    "name": "Latakia International Airport",
-    "iata": "LTK",
-    "city": "Latakia",
-    "country": "SY",
-    "lat": 35.4011,
-    "lon": 35.9487,
-    "type": "medium_airport",
-    "distance_km": 107.5,
-    "name_zh": "巴塞勒·阿萨德国际机场"
-   },
-   {
     "name": "Damascus International Airport",
     "iata": "DAM",
     "city": "Damascus",
@@ -98,6 +87,17 @@
     "type": "large_airport",
     "distance_km": 130.8,
     "name_zh": "大马士革国际机场"
+   },
+   {
+    "name": "Uri Michaeli Haifa International Airport",
+    "iata": "HFA",
+    "city": "Haifa",
+    "country": "IL",
+    "lat": 32.810219,
+    "lon": 35.043719,
+    "type": "medium_airport",
+    "distance_km": 195.1,
+    "name_zh": "海法機場"
    }
   ],
   "nearest_airport_km": 75.6,
@@ -176,5 +176,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-12-07T13:58:35Z"
+ "updated_at": "2026-12-14T20:03:14Z"
 }

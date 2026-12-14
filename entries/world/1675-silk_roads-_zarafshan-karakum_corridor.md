@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(ii)(iii)(v)"
 lat: 39.441488888
 lon: 69.685558333
-updated_at: "2026-12-07T13:58:26Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 丝绸之路：扎拉夫尚-卡拉库姆廊道 / Silk Roads: Zarafshan-Karakum Corridor
@@ -52,7 +52,7 @@ The Zarafshan-Karakum Corridor is a key section of the Silk Roads in Central Asi
 
 **visa_free** · 14 days
 
-Visa not required (conditional) / eVisa[6][145] Holders of passports for public affairs do not require a visa.[18] Holders of passports which are 55 years old and more do not require a visa for 14 days.[146]
+Visa not required (conditional) / eVisa[6][144] Holders of passports for public affairs do not require a visa.[18] Holders of passports which are 55 years old and more do not require a visa for 14 days.[145]
 
 *签证政策会变化，出行前请核实。*
 

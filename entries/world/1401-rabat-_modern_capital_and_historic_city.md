@@ -14,7 +14,7 @@ year: "2012"
 criteria: "(ii)(iv)"
 lat: 34.021111111
 lon: -6.841388888
-updated_at: "2026-12-07T13:57:40Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 拉巴特 / Rabat, Modern Capital and Historic City: a Shared Heritage

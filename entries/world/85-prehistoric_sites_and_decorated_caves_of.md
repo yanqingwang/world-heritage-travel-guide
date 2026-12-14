@@ -14,7 +14,7 @@ year: "1979"
 criteria: "(i)(iii)"
 lat: 45.0575
 lon: 1.17
-updated_at: "2026-12-07T13:54:12Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 韦泽尔峡谷洞穴群与史前遗迹 / Prehistoric Sites and Decorated Caves of the Vézère Valley

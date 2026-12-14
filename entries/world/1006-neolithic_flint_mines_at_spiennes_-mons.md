@@ -8,13 +8,13 @@ country: "BE"
 country_zh: "比利时"
 country_en: "Belgium"
 unesco_id: "1006"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "2000"
 criteria: "(i)(iii)(iv)"
 lat: 50.419988888
 lon: 3.982575
-updated_at: "2026-12-07T13:56:26Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 斯皮耶纳新石器时代的燧石矿 / Neolithic Flint Mines at Spiennes (Mons)
@@ -53,12 +53,6 @@ Les mines de silex du néolithique à Spiennes, qui couvrent plus de 100 ha, son
 - ✈ **Brussels Airport (BRU)** — 64.2 km
 - ✈ **Lille Airport (LIL)** — 64.4 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7978.7 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

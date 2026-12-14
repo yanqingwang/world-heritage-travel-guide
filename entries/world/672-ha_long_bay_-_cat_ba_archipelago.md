@@ -14,7 +14,7 @@ year: "1994"
 criteria: "(vii)(viii)"
 lat: 20.9
 lon: 107.2
-updated_at: "2026-12-07T13:55:16Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 下龙湾-吉婆群岛 / Ha Long Bay - Cat Ba Archipelago
@@ -90,7 +90,7 @@ Vịnh Hạ Long nằm ở phía Đông Bắc Việt Nam, thuộc địa phận 
 
 **evisa**
 
-eVisa[6][162] e-Visa is valid for 90 days and multiple entry. Holders of passports for public affairs do not require a visa.[18] Visa not required for 30 days for Phu Quoc island, including transiting through Noi Bai International Airport or Tan Son Nhat International Airport. Visa collection on arrival can be ar
+eVisa[6][161] e-Visa is valid for 90 days and multiple entry. Holders of passports for public affairs do not require a visa.[18] Visa not required for 30 days for Phu Quoc island, including transiting through Noi Bai International Airport or Tan Son Nhat International Airport. Visa collection on arrival can be ar
 
 *签证政策会变化，出行前请核实。*
 

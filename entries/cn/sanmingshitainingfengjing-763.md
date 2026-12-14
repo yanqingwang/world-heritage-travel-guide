@@ -13,7 +13,7 @@ province_en: "Fujian"
 city_en: "Sanming"
 lat: 26.869942
 lon: 117.108373
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 三明市泰宁风景旅游区 / Tainingzhan Tourist Area

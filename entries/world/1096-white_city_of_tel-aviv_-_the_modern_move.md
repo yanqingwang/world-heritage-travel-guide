@@ -14,7 +14,7 @@ year: "2003"
 criteria: "(ii)(iv)"
 lat: 32.077777777
 lon: 34.773888888
-updated_at: "2026-12-07T13:56:47Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 特拉维夫白城——现代运动 / White City of Tel-Aviv – the Modern Movement

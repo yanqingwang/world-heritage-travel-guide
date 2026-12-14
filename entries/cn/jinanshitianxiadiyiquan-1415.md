@@ -13,7 +13,7 @@ province_en: "Shandong"
 city_en: "Jinan"
 lat: 36.670473
 lon: 117.02025
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 济南市天下第一泉景区 / Tianxiadiyiquan Scenic Area

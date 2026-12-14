@@ -14,7 +14,7 @@ year: "2025"
 criteria: "(iv)(vi)"
 lat: 20.7225
 lon: 73.9425
-updated_at: "2026-12-07T13:58:46Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 印度马拉塔军事景观 / Maratha Military Landscapes of India

@@ -14,7 +14,7 @@ year: "2008"
 criteria: "(x)"
 lat: 12.5
 lon: 53.4
-updated_at: "2026-12-07T13:57:20Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 索科特拉群岛 / Socotra Archipelago

@@ -13,7 +13,7 @@ province_en: "Ningxia"
 city_en: "Yinchuan"
 lat: 38.623035
 lon: 106.074791
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 银川市宁夏镇北堡西部影视城 / Zhenbeibaoxibuyingcheng

@@ -14,7 +14,7 @@ year: "1982"
 criteria: "(i)(ii)(iii)(iv)(vi)"
 lat: 43.77306
 lon: 11.25611111
-updated_at: "2026-12-07T13:54:26Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 佛罗伦萨历史中心 / Historic Centre of Florence

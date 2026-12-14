@@ -13,7 +13,7 @@ province_en: "Hunan"
 city_en: "Chenzhou City"
 lat: 25.871959
 lon: 113.317574
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 郴州市东江湖旅游区 / Jianghu

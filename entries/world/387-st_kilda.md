@@ -14,7 +14,7 @@ year: "1986"
 criteria: "(iii)(v)(vii)(ix)(x)"
 lat: 57.815
 lon: -8.5875
-updated_at: "2026-12-07T13:54:54Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 圣基尔达岛 / St Kilda

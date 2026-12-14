@@ -14,7 +14,7 @@ year: "1985"
 criteria: "(i)(ii)(vi)"
 lat: 42.88076
 lon: -8.54468
-updated_at: "2026-12-07T13:54:49Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 圣地亚哥–德孔波斯特拉古城 / Santiago de Compostela (Old Town)

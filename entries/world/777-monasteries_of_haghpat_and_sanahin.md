@@ -14,7 +14,7 @@ year: "1996"
 criteria: "(ii)(iv)"
 lat: 41.095
 lon: 44.71028
-updated_at: "2026-12-07T13:55:36Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 哈格帕特修道院和萨那欣修道院 / Monasteries of Haghpat and Sanahin

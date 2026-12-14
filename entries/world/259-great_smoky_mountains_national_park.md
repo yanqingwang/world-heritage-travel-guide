@@ -14,7 +14,7 @@ year: "1983"
 criteria: "(vii)(viii)(ix)(x)"
 lat: 35.611111111
 lon: -83.425
-updated_at: "2026-12-07T13:54:32Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 大烟雾山国家公园 / Great Smoky Mountains National Park
@@ -75,7 +75,7 @@ Stretching over more than 200,000 ha, this exceptionally beautiful park is home 
 
 **visa_required**
 
-Visa required[6] Chinese citizens who do receive a visa are normally issued "120-month multiple-entry combination B1/B2 visas." However, such B1/B2 visas are limited to "One month single-entry" for Chinese Communist Party members, their spouses and children under 21-year-old.[157] 10-year multiple-entry B visa holde
+Visa required[6] Chinese citizens who do receive a visa are normally issued "120-month multiple-entry combination B1/B2 visas." However, such B1/B2 visas are limited to "One month single-entry" for Chinese Communist Party members, their spouses and children under 21-year-old.[156] 10-year multiple-entry B visa holde
 
 *签证政策会变化，出行前请核实。*
 

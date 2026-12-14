@@ -14,7 +14,7 @@ year: "1979"
 criteria: "(i)(iii)(iv)"
 lat: 42.6409
 lon: 18.1091
-updated_at: "2026-12-07T13:54:12Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 杜布罗夫尼克古城 / Old City of Dubrovnik

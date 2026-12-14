@@ -14,7 +14,7 @@ year: "1983"
 criteria: "(ii)(iv)"
 lat: 47.423055555
 lon: 9.377222222
-updated_at: "2026-12-07T13:54:36Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 圣加尔修道院 / Abbey of St Gall

@@ -14,7 +14,7 @@ year: "2012"
 criteria: "(vii)"
 lat: 18.98333333
 lon: 20.66666667
-updated_at: "2026-12-07T13:57:40Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 乌尼昂加湖泊群 / Lakes of Ounianga

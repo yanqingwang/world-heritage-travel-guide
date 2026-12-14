@@ -14,7 +14,7 @@ year: "1991"
 criteria: "(i)(ii)(iv)"
 lat: 48.85
 lon: 2.35889
-updated_at: "2026-12-07T13:55:08Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 巴黎塞纳河畔 / Paris, Banks of the Seine

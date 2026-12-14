@@ -2,8 +2,8 @@
  "id": "wh-1526",
  "unesco_id": "1526",
  "dataset": "unesco",
- "tier": "full",
- "popularity_rank": 539,
+ "tier": "basic",
+ "popularity_rank": 615,
  "popularity_score": 5928,
  "country": "AR",
  "country_zh": "阿根廷",
@@ -53,36 +53,12 @@
    "provider": "wikimedia_commons"
   },
   {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Carretera_Austral.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "title": "Carretera Austral.png",
-   "author": "User:B1mbo",
-   "license": "CC BY-SA 3.0",
-   "credit": "Dibujo propio basado en diferentes mapas",
-   "source": "https://commons.wikimedia.org/wiki/File:Carretera_Austral.png"
-  },
-  {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Alerce_-_Parque_Nacional_Los_Alerces_-_Chubut_-_Argentina_-_panoramio.jpg/1280px-Alerce_-_Parque_Nacional_Los_Alerces_-_Chubut_-_Argentina_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "Alerce - Parque Nacional Los Alerces - Chubut - Argentina - panoramio.jpg",
-   "author": "littletroll",
-   "license": "CC BY-SA 3.0",
-   "credit": "https://web.archive.org/web/20161016125307/http://www.panoramio.com/photo/43176611",
-   "source": "https://commons.wikimedia.org/wiki/File:Alerce_-_Parque_Nacional_Los_Alerces_-_Chubut_-_Argentina_-_panoramio.jpg"
-  },
-  {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Alerce_milenario.jpg/1280px-Alerce_milenario.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "Alerce milenario.jpg",
-   "author": "PatagoniaArgentina",
-   "license": "CC BY-SA 3.0",
-   "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:Alerce_milenario.jpg"
-  },
-  {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/ALERCE_O_LAHUAN_-_Parque_Nacional_Los_Alerces_-_Chubut_-_Argentina_-_panoramio.jpg/1280px-ALERCE_O_LAHUAN_-_Parque_Nacional_Los_Alerces_-_Chubut_-_Argentina_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "ALERCE O LAHUAN - Parque Nacional Los Alerces - Chubut - Argentina - panoramio.jpg",
-   "author": "littletroll",
-   "license": "CC BY-SA 3.0",
-   "credit": "https://web.archive.org/web/20161021091614/http://www.panoramio.com/photo/68770290",
-   "source": "https://commons.wikimedia.org/wiki/File:ALERCE_O_LAHUAN_-_Parque_Nacional_Los_Alerces_-_Chubut_-_Argentina_-_panoramio.jpg"
+   "url": "https://whc.unesco.org/uploads/sites/site_1526.jpg",
+   "title": "Los Alerces National Park",
+   "author": "UNESCO World Heritage Centre",
+   "license": "UNESCO / linked thumbnail",
+   "source": "https://whc.unesco.org/en/list/1526",
+   "provider": "unesco"
   }
  ],
  "unesco_url": "https://whc.unesco.org/en/list/1526",
@@ -199,5 +175,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-12-07T13:58:01Z"
+ "updated_at": "2026-12-14T20:03:14Z"
 }

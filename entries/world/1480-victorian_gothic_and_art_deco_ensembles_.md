@@ -14,7 +14,7 @@ year: "2018"
 criteria: "(ii)(iv)"
 lat: 18.929806
 lon: 72.830083
-updated_at: "2026-12-07T13:57:50Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 孟买维多利亚的哥特式和艺术装饰合奏 / Victorian Gothic and Art Deco Ensembles of Mumbai

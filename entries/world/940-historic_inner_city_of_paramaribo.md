@@ -14,7 +14,7 @@ year: "2002"
 criteria: "(ii)(iv)"
 lat: 5.826
 lon: -55.15387
-updated_at: "2026-12-07T13:56:04Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 帕拉马里博的古内城 / Historic Inner City of Paramaribo
@@ -58,7 +58,7 @@ De historische binnenstad van Paramaribo is het oudste gedeelte van het centrum 
 
 **visa_free** · 30 days
 
-Visa not required[6][141] An entrance fee of USD 50 or EUR 50 must be paid online prior to arrival.[142] Multiple entry e-Visa is also available.[143]
+Visa not required[6][140] An entrance fee of USD 50 or EUR 50 must be paid online prior to arrival.[141] Multiple entry e-Visa is also available.[142]
 
 *签证政策会变化，出行前请核实。*
 

@@ -13,7 +13,7 @@ province_en: "Guangdong"
 city_en: "Guangzhou"
 lat: 23.202789
 lon: 113.293185
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 广州市白云区白云山景区 / Guangzhoushibaiyunqubaiyunshan Scenic Area

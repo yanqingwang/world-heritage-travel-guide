@@ -14,7 +14,7 @@ year: "2025"
 criteria: "(ix)(x)"
 lat: 7.366666666
 lon: -11.2
-updated_at: "2026-12-07T13:58:48Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 戈拉-蒂瓦伊综合体 / Gola-Tiwai Complex
@@ -52,7 +52,7 @@ This serial property includes the Gola Rainforest National Park and the Tiwai Is
 
 **visa_on_arrival** · 30 days
 
-eVisa / Visa on arrival[6][133] Holders of passports for public affairs do not require a visa.[18]
+eVisa / Visa on arrival[6][132] Holders of passports for public affairs do not require a visa.[18]
 
 *签证政策会变化，出行前请核实。*
 

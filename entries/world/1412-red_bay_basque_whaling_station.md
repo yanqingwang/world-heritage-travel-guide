@@ -14,7 +14,7 @@ year: "2013"
 criteria: "(iii)(iv)"
 lat: 51.726916666
 lon: -56.429527777
-updated_at: "2026-12-07T13:57:40Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 红湾巴斯克捕鲸站 / Red Bay Basque Whaling Station

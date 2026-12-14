@@ -14,7 +14,7 @@ year: "2026"
 criteria: "(ix)(x)"
 lat: 29.4307022
 lon: 34.9718427
-updated_at: "2026-12-07T13:58:46Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 亚喀巴海洋保护区 / Aqaba Marine Reserve

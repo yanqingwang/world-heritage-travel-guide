@@ -14,7 +14,7 @@ year: "1988"
 criteria: "(iv)(v)"
 lat: 21.80305556
 lon: -79.98444444
-updated_at: "2026-12-07T13:55:00Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 特立尼达和洛斯因赫尼奥斯山谷 / Trinidad and the Valley de los Ingenios

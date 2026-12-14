@@ -14,7 +14,7 @@ year: "1984"
 criteria: "(iii)(iv)"
 lat: 33.725833333
 lon: 35.929722222
-updated_at: "2026-12-07T13:54:40Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 安杰尔 / Anjar

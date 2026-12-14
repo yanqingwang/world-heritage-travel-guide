@@ -14,7 +14,7 @@ year: "1982"
 criteria: "(i)(iii)(vi)"
 lat: 7.933333333
 lon: 81.0
-updated_at: "2026-12-07T13:54:28Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 波隆纳鲁沃古城 / Ancient City of Polonnaruwa
@@ -58,7 +58,7 @@ Polonnaruwa was the second capital of Sri Lanka after the destruction of Anuradh
 
 **visa_on_arrival** · 30 days
 
-Free ETA / Visa on arrival[6][139] Sri Lanka introduced an ETA valid for 30 days.[140]
+Free ETA / Visa on arrival[6][138] Sri Lanka introduced an ETA valid for 30 days.[139]
 
 *签证政策会变化，出行前请核实。*
 

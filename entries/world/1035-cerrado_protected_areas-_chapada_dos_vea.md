@@ -8,13 +8,13 @@ country: "BR"
 country_zh: "巴西"
 country_en: "Brazil"
 unesco_id: "1035"
-tier: "full"
+tier: "basic"
 category: "Natural"
 year: "2001"
 criteria: "(ix)(x)"
 lat: -15.111111111
 lon: -44.223888888
-updated_at: "2026-12-07T13:56:30Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 塞拉多保护区：查帕达－多斯－维阿迪罗斯和艾玛斯国家公园 / Cerrado Protected Areas: Chapada dos Veadeiros and Emas National Parks
@@ -53,12 +53,6 @@ O Parque Nacional Cavernas do Peruaçu é reconhecido como Patrimônio Mundial N
 - ✈ **Dom Ricardo Weberberger Airport (BRA)** — 347.7 km
 - ✈ **Glauber de Andrade Rocha Airport (VDC)** — 356.1 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **16802.0 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

@@ -14,7 +14,7 @@ year: "1993"
 criteria: "(ii)(iv)"
 lat: 49.0011
 lon: 8.8129
-updated_at: "2026-12-07T13:55:00Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 莫尔布龙修道院 / Maulbronn Monastery Complex

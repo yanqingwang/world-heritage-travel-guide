@@ -14,7 +14,7 @@ year: "1986"
 criteria: "(iv)(v)(vi)"
 lat: 15.3551
 lon: 44.2145
-updated_at: "2026-12-07T13:54:54Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 萨那古城 / Old City of Sana'a

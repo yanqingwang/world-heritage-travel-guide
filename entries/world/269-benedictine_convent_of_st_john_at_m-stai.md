@@ -8,13 +8,13 @@ country: "CH"
 country_zh: "瑞士"
 country_en: "Switzerland"
 unesco_id: "269"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "1983"
 criteria: "(iii)"
 lat: 46.629762
 lon: 10.44827
-updated_at: "2026-12-07T13:54:38Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 米兹泰尔的木笃会圣约翰女修道院 / Benedictine Convent of St John at Müstair
@@ -23,9 +23,9 @@ updated_at: "2026-12-07T13:54:38Z"
 
 ## 图片 / Images
 
-![Benediktinerinnenkloster St. Johann, Gesamtansicht 2.jpg](https://commons.wikimedia.org/wiki/Special:FilePath/Benediktinerinnenkloster%20St.%20Johann%2C%20Gesamtansicht%202.jpg?width=1280)
+![Benediktinerkloster St. Johann.JPG](https://commons.wikimedia.org/wiki/Special:FilePath/Benediktinerkloster%20St.%20Johann.JPG?width=1280)
 
-*Benediktinerinnenkloster St. Johann, Gesamtansicht 2.jpg · see Wikimedia Commons file page*
+*Benediktinerkloster St. Johann.JPG · see Wikimedia Commons file page*
 
 ![Benedictine Convent of St John at Müstair](https://whc.unesco.org/uploads/sites/site_269.jpg)
 
@@ -52,22 +52,7 @@ Das Benediktinerinnenkloster St. Johannes Baptist (rätoromanisch Claustra Son J
 - ✈ **Bolzano Airport (BZO)** — 69.8 km
 - ✈ **Innsbruck Airport (INN)** — 97.7 km
 - ✈ **Sankt Gallen Altenrhein Airport (ACH)** — 116.5 km
-- 🚉 **Scuol-Tarasp** — 22.0 km
-- 🚉 **Ardez** — 24.7 km
-- 🚉 **Guarda** — 27.6 km
-- 🚉 **Zernez** — 28.4 km
-- 🚉 **Lavin** — 30.1 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7878.4 km**
-
-## 附近酒店 / Nearby hotels
-
-- **Grand Hotel Bagni Nuovi** — 17.3 km — star — 5★ · QC Terme
-- **Grandhotel Scuol Palace** — 22.1 km — star — 5★
-- **Hotel Paradies** — 23.6 km — star — 5★
-- **Passhotel Flüela Hospiz AG** — 40.5 km — star — 5★ · Unbound Collection
-- **Trofana** — 43.9 km — star — 5★
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

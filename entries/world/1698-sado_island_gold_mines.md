@@ -14,7 +14,7 @@ year: "2024"
 criteria: "(iv)"
 lat: 38.040833333
 lon: 138.257777777
-updated_at: "2026-12-07T13:58:34Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 佐渡金山 / Sado Island Gold Mines

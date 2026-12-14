@@ -13,7 +13,7 @@ province_en: "Hainan"
 city_en: "Sanya"
 lat: 18.691304
 lon: 109.349044
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 三亚市南山大小洞天旅游区 / Daxiaodongtian Tourist Area

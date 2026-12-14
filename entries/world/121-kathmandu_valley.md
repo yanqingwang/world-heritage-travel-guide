@@ -14,7 +14,7 @@ year: "1979"
 criteria: "(iii)(iv)(vi)"
 lat: 27.703944444
 lon: 85.308583333
-updated_at: "2026-12-07T13:54:15Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 加德满都谷地 / Kathmandu Valley

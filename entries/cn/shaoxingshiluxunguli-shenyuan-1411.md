@@ -13,7 +13,7 @@ province_en: "Zhejiang"
 city_en: "Shaoxing City"
 lat: 29.998999
 lon: 120.591062
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 绍兴市鲁迅故里•沈园景区 / Lu Xun Native Place

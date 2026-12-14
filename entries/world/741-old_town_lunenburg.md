@@ -14,7 +14,7 @@ year: "1995"
 criteria: "(iv)(v)"
 lat: 44.376111111
 lon: -64.309166666
-updated_at: "2026-12-07T13:55:30Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 卢嫩堡旧城 / Old Town Lunenburg

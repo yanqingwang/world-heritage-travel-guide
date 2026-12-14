@@ -14,7 +14,7 @@ year: "2009"
 criteria: "(i)(ii)"
 lat: 50.83514
 lon: 4.41625
-updated_at: "2026-12-07T13:57:22Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 斯托克莱宫 / Stoclet House

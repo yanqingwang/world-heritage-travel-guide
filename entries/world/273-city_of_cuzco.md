@@ -14,7 +14,7 @@ year: "1983"
 criteria: "(iii)(iv)"
 lat: -13.516944444
 lon: -71.978611111
-updated_at: "2026-12-07T13:54:38Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 科斯科古城 / City of Cuzco
@@ -85,7 +85,7 @@ Situada en el corazón de los Andes, esta ciudad se convirtió bajo el gobierno 
 
 **visa_required**
 
-Visa required[6] Nationals of China who have a valid US, Canada, Australia, Schengen Area, or UK visa or permanent resident permit can stay a visa-free up to 180 days for tourist or business purposes. The visa must be valid for a minimum of 6 months from the arrival date.[113][114]
+Visa required[6] Nationals of China who have a valid US, Canada, Australia, Schengen Area, or UK visa or permanent resident permit can stay a visa-free up to 180 days for tourist or business purposes. The visa must be valid for a minimum of 6 months from the arrival date.[112][113]
 
 *签证政策会变化，出行前请核实。*
 

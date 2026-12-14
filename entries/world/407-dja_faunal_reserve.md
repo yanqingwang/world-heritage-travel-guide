@@ -14,7 +14,7 @@ year: "1987"
 criteria: "(ix)(x)"
 lat: 3.0167
 lon: 12.9833
-updated_at: "2026-12-07T13:54:56Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 德贾动物保护区 / Dja Faunal Reserve

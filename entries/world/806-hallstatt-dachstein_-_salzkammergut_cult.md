@@ -14,7 +14,7 @@ year: "1997"
 criteria: "(iii)(iv)"
 lat: 47.5594
 lon: 13.6464
-updated_at: "2026-12-07T13:55:41Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 哈尔施塔特－达特施泰因萨尔茨卡默古特文化景观 / Hallstatt-Dachstein / Salzkammergut Cultural Landscape

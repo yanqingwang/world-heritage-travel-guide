@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(v)"
 lat: 56.9675
 lon: 21.970555555
-updated_at: "2026-12-07T13:58:18Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 库尔迪加老城 / Old town of Kuldīga

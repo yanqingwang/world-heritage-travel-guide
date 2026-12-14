@@ -2,7 +2,7 @@
 id: "cn-304"
 dataset: "china_5a"
 name_zh: "广安市邓小平故里旅游区"
-name_en: "Guanganshidengxiaopingguli Tourist Area"
+name_en: "Deng Xiaoping"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Sichuan"
 city_en: "Guangan City"
 lat: 30.525267
 lon: 106.643279
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:06Z"
 ---
 
-# 广安市邓小平故里旅游区 / Guanganshidengxiaopingguli Tourist Area
+# 广安市邓小平故里旅游区 / Deng Xiaoping
 
 > 四川省 · 广安市 · 度假休闲
 
@@ -28,9 +28,7 @@ updated_at: "2026-12-07T13:54:08Z"
 
 ### English
 
-Deng Xiaoping's hometown tourist attraction is located in Xiexing Town, a suburb of Guang'an City, Sichuan Province, covering an area of ​​3.19 square kilometers. It is a complex tourist attraction that integrates commemoration, patriotic education, ancient town culture, new socialist countryside display, and leisure vacation. The main attractions include: Deng Xiaoping’s former residence, inkstone washing pool, Hanlin Courtyard, Silkworm House Courtyard, Beishan Primary School, Qingshui Pond, Shinto Monument, Dezheng Square and other nearly 20 places where Deng Xiaoping lived during his childhood and youth; Deng Xiaoping’s former residence exhibition hall, Deng Xiaoping Bronze Statue Square, Deng Xiaoping Memorial Hall and other commemorative facilities built with the approval of the Central Committee of the Communist Party of China.
-
-*English introduction: machine translation.*
+Deng Xiaoping (22 August 1904 – 19 February 1997) was a Chinese statesman, revolutionary, and political theorist who served as the paramount leader of the People's Republic of China (PRC) from 1978 to 1989. Emerging as China's most influential figure after Mao Zedong's death in 1976, Deng consolidated political power and guided the country into an era of reform and opening up that transitioned the nation toward a socialist market economy. Credited as the "architect of modern China", he is recognized for shaping both socialism with Chinese characteristics and Deng Xiaoping Theory. Born into a landowning peasant family in Sichuan, Deng was introduced to Marxism–Leninism while studying and working in France during the 1920s as part of the Work–Study Movement, and he joined the Chinese Communist Party (CCP) there in 1924. He then studied in Moscow before returning to China in 1927. During the Chinese Civil War, he worked in the Jiangxi Soviet and maintained close ties with Mao. Despite being purged in 1933, Deng was rehabilitated at the Zunyi Conference and later served as a political commissar in the Chinese Red Army during the Long March and Second Sino-Japanese War, helping secure C
 
 ## 交通 / Transport
 
@@ -53,9 +51,10 @@ Deng Xiaoping's hometown tourist attraction is located in Xiexing Town, a suburb
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh
+- 可用语言 / Available: zh, en, ja, ko
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
+- [Wikipedia](https://zh.wikipedia.org/wiki/邓小平)
 - [OpenStreetMap](https://www.openstreetmap.org/)

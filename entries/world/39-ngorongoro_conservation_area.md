@@ -14,7 +14,7 @@ year: "1979"
 criteria: "(iv)(vii)(viii)(ix)(x)"
 lat: -3.21
 lon: 35.46
-updated_at: "2026-12-07T13:54:11Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 恩戈罗恩戈罗自然保护区 / Ngorongoro Conservation Area
@@ -80,7 +80,7 @@ Hifadhi ya Ngorongoro (kwa Kiingereza: "Ngorongoro Conservation Area") ni hifadh
 
 **visa_on_arrival** · 90 days
 
-eVisa / Visa on arrival[6][147] nan
+eVisa / Visa on arrival[6][146] nan
 
 *签证政策会变化，出行前请核实。*
 

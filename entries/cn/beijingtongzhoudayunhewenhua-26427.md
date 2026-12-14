@@ -2,7 +2,7 @@
 id: "cn-26427"
 dataset: "china_5a"
 name_zh: "北京（通州）大运河文化旅游景区"
-name_en: "Tongzhouquwenhuaguan Scenic Area"
+name_en: "Grand Canal (China)"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Beijing"
 city_en: "Tongzhou District"
 lat: 39.920145
 lon: 116.674039
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
-# 北京（通州）大运河文化旅游景区 / Tongzhouquwenhuaguan Scenic Area
+# 北京（通州）大运河文化旅游景区 / Grand Canal (China)
 
 > 北京市 · 通州区 · 自然风光
 
@@ -53,10 +53,10 @@ Thousands of years of water transportation history have left many cultural relic
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh
+- 可用语言 / Available: zh, en, ko
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/通州区文化馆)
+- [Wikipedia](https://zh.wikipedia.org/wiki/大运河)
 - [OpenStreetMap](https://www.openstreetmap.org/)

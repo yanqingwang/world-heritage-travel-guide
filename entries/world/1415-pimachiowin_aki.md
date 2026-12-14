@@ -14,7 +14,7 @@ year: "2018"
 criteria: "(iii)(vi)(ix)"
 lat: 51.0
 lon: -95.0
-updated_at: "2026-12-07T13:57:41Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 皮玛希旺·阿奇 / Pimachiowin Aki

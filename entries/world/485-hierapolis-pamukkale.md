@@ -14,7 +14,7 @@ year: "1988"
 criteria: "(iii)(iv)(vii)"
 lat: 37.923889
 lon: 29.123333
-updated_at: "2026-12-07T13:55:00Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 赫拉波利斯和帕穆克卡莱 / Hierapolis-Pamukkale
@@ -52,7 +52,7 @@ Deriving from springs in a cliff almost 200 m high overlooking the plain, calcit
 
 **visa_free** · 90 days
 
-Visa not required[6] 90 days within any 180-day period.[152]
+Visa not required[6] 90 days within any 180-day period.[151]
 
 *签证政策会变化，出行前请核实。*
 

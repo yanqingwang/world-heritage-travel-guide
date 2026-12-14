@@ -14,7 +14,7 @@ year: "1997"
 criteria: "(ii)(iv)"
 lat: 43.206439
 lon: 2.363788
-updated_at: "2026-12-07T13:54:49Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 卡尔卡松历史城墙要塞 / Historic Fortified City of Carcassonne

@@ -14,7 +14,7 @@ year: "2017"
 criteria: "(iii)"
 lat: 48.387777777
 lon: 9.765555555
-updated_at: "2026-12-07T13:58:01Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 位于施瓦本侏罗山的冰河时期最古老的艺术洞穴 / Caves and Ice Age Art in the Swabian Jura

@@ -13,7 +13,7 @@ province_en: "Hunan"
 city_en: "Changde City"
 lat: 28.79315
 lon: 111.442847
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 常德市桃花源旅游区 / Tao Hua Yuan

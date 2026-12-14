@@ -14,7 +14,7 @@ year: "1984"
 criteria: "(vii)(viii)"
 lat: 51.424722222
 lon: -116.479722222
-updated_at: "2026-12-07T13:54:40Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 加拿大落基山公园 / Canadian Rocky Mountain Parks

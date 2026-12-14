@@ -13,7 +13,7 @@ province_en: "Guangxi"
 city_en: "Baise City"
 lat: 23.907336
 lon: 106.646025
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 百色市百色起义纪念园景区 / Baiseshidierrenminyiyuan Scenic Area

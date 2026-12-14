@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(iii)(iv)"
 lat: 39.05
 lon: 66.833333333
-updated_at: "2026-12-07T13:55:59Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 沙赫利苏伯兹历史中心 / Historic Centre of Shakhrisyabz
@@ -61,14 +61,14 @@ Shahrisabz — Oʻzbekiston Respublikasining Qashqadaryo viloyatidagi shahar. Am
 
 ## 交通 / Transport
 
+- ✈ **Shahrisabz Southwest Airport (RBZ)** — 5.4 km
 - ✈ **Samarkand International Airport (SKD)** — 73.6 km
 - ✈ **Karshi Airport (KSQ)** — 95.8 km
-- ✈ **Zomin Airport (OMN)** — 172.6 km
 - 🚉 **Kitob** — 4.5 km
 - 🚉 **Танхоз** — 8.8 km
 - 🚉 **Yakkabogʻ** — 15.8 km
 - 🚉 **Qamashi** — 41.2 km
-- ✈ 距北京直线距离 / great-circle from Beijing: **4175.6 km**
+- ✈ 距北京直线距离 / great-circle from Beijing: **4214.9 km**
 
 ## 附近酒店 / Nearby hotels
 

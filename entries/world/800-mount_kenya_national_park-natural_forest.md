@@ -8,13 +8,13 @@ country: "KE"
 country_zh: "肯尼亚"
 country_en: "Kenya"
 unesco_id: "800"
-tier: "full"
+tier: "basic"
 category: "Natural"
 year: "1997"
 criteria: "(vii)(ix)"
 lat: -0.123888888
 lon: 37.336666666
-updated_at: "2026-12-07T13:55:38Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 肯尼亚山国家公园 / Mount Kenya National Park/Natural Forest
@@ -47,12 +47,6 @@ At 5,199 m, Mount Kenya is the second highest peak in Africa. It is an ancient e
 - ✈ **Mulika Lodge Airport (JJM)** — 100.7 km
 - ✈ **Jomo Kenyatta International Airport (NBO)** — 140.4 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **9124.5 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

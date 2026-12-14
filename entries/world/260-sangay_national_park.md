@@ -14,7 +14,7 @@ year: "1983"
 criteria: "(vii)(viii)(ix)(x)"
 lat: -1.833333333
 lon: -78.333333333
-updated_at: "2026-12-07T13:54:32Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 桑盖国家公园 / Sangay National Park

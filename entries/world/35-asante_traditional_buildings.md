@@ -8,13 +8,13 @@ country: "GH"
 country_zh: "加纳"
 country_en: "Ghana"
 unesco_id: "35"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "1980"
 criteria: "(v)"
 lat: 6.40111
 lon: -1.62583
-updated_at: "2026-12-07T13:54:10Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 阿散蒂传统建筑 / Asante Traditional Buildings
@@ -27,21 +27,9 @@ updated_at: "2026-12-07T13:54:10Z"
 
 *Gold Coast Map 1896.jpg · see Wikimedia Commons file page*
 
-![Asenemaso Shrine (a.k.a. Tano Banie Shrine).jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Asenemaso_Shrine_%28a.k.a._Tano_Banie_Shrine%29.jpg/1280px-Asenemaso_Shrine_%28a.k.a._Tano_Banie_Shrine%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Asante Traditional Buildings](https://whc.unesco.org/uploads/sites/site_35.jpg)
 
-*Asenemaso Shrine (a.k.a. Tano Banie Shrine).jpg · Noahalorwu · CC BY-SA 4.0*
-
-![Asenemaso Shrine.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Asenemaso_Shrine.jpg/1280px-Asenemaso_Shrine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Asenemaso Shrine.jpg · Rappmann · CC BY-SA 4.0*
-
-![Kentikrono Shrine (1).jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Kentikrono_Shrine_%281%29.jpg/1280px-Kentikrono_Shrine_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Kentikrono Shrine (1).jpg · Noahalorwu · CC BY-SA 4.0*
-
-![Kentikrono Shrine (2).jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Kentikrono_Shrine_%282%29.jpg/1280px-Kentikrono_Shrine_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Kentikrono Shrine (2).jpg · Noahalorwu · CC BY-SA 4.0*
+*Asante Traditional Buildings · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
 
 ## 简介 / Introduction
 
@@ -59,12 +47,6 @@ To the north-east of Kumasi, these are the last material remains of the great As
 - ✈ **Sunyani Airport (NYI)** — 132.0 km
 - ✈ **Takoradi Airport (TKD)** — 168.2 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **11839.0 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

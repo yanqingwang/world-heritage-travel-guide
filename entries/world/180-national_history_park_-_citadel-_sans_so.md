@@ -14,7 +14,7 @@ year: "1982"
 criteria: "(iv)(vi)"
 lat: 19.573611111
 lon: -72.243888888
-updated_at: "2026-12-07T13:54:26Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 国家历史公园：城堡、圣苏西宫、拉米尔斯堡垒 / National History Park – Citadel, Sans Souci, Ramiers

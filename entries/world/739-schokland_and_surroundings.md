@@ -14,7 +14,7 @@ year: "1995"
 criteria: "(iii)(v)"
 lat: 52.638611111
 lon: 5.771666666
-updated_at: "2026-12-07T13:55:30Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 斯霍克兰及其周围地区 / Schokland and Surroundings

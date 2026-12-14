@@ -14,7 +14,7 @@ year: "1989"
 criteria: "(ii)(iii)(iv)"
 lat: 37.074
 lon: 22.3673
-updated_at: "2026-12-07T13:55:00Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 米斯特拉斯考古遗址 / Archaeological Site of Mystras

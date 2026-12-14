@@ -13,7 +13,7 @@ province_en: "Shandong"
 city_en: "Tai'an"
 lat: 36.210482
 lon: 117.136047
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 泰安市泰山景区 / Mount Tai

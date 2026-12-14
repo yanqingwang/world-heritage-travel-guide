@@ -14,7 +14,7 @@ year: "2004"
 criteria: "(iv)(vi)"
 lat: 43.066666666
 lon: 11.55
-updated_at: "2026-12-07T13:56:28Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 瓦尔•迪奥西亚公园文化景观 / Val d'Orcia

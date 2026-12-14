@@ -1,7 +1,7 @@
 ---
 id: "wh-1438"
 dataset: "unesco"
-name_zh: "长安景观综合体"
+name_zh: "长安名胜群"
 name_en: "Trang An Landscape Complex"
 name_local: "Quần thể danh thắng Tràng An"
 country: "VN"
@@ -14,10 +14,10 @@ year: "2014"
 criteria: "(v)(vii)(viii)"
 lat: 20.256667
 lon: 105.896389
-updated_at: "2026-12-07T13:57:44Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
-# 长安景观综合体 / Trang An Landscape Complex
+# 长安名胜群 / Trang An Landscape Complex
 
 > 越南 · 混合遗产
 
@@ -60,7 +60,7 @@ Quần thể danh thắng Tràng An là một vùng du lịch tổng hợp gồm
 
 **evisa**
 
-eVisa[6][162] e-Visa is valid for 90 days and multiple entry. Holders of passports for public affairs do not require a visa.[18] Visa not required for 30 days for Phu Quoc island, including transiting through Noi Bai International Airport or Tan Son Nhat International Airport. Visa collection on arrival can be ar
+eVisa[6][161] e-Visa is valid for 90 days and multiple entry. Holders of passports for public affairs do not require a visa.[18] Visa not required for 30 days for Phu Quoc island, including transiting through Noi Bai International Airport or Tan Son Nhat International Airport. Visa collection on arrival can be ar
 
 *签证政策会变化，出行前请核实。*
 

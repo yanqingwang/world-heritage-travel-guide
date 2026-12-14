@@ -14,7 +14,7 @@ year: "1983"
 criteria: "(i)(vi)"
 lat: 39.603636
 lon: -8.419258
-updated_at: "2026-12-07T13:54:34Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 托马尔的女修道院 / Convent of Christ in Tomar

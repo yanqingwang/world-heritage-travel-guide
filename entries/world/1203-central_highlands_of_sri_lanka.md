@@ -8,13 +8,13 @@ country: "LK"
 country_zh: "斯里兰卡"
 country_en: "Sri Lanka"
 unesco_id: "1203"
-tier: "full"
+tier: "basic"
 category: "Natural"
 year: "2010"
 criteria: "(ix)(x)"
 lat: 7.45245
 lon: 80.8021
-updated_at: "2026-12-07T13:57:09Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 斯里兰卡中央高地 / Central Highlands of Sri Lanka
@@ -27,21 +27,9 @@ updated_at: "2026-12-07T13:57:09Z"
 
 *Sri Pada 02.jpg · see Wikimedia Commons file page*
 
-![Central highlands of Sri Lanka.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Central_highlands_of_Sri_Lanka.jpg/1280px-Central_highlands_of_Sri_Lanka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Central Highlands of Sri Lanka](https://whc.unesco.org/uploads/sites/site_1203.jpg)
 
-*Central highlands of Sri Lanka.jpg · Satheesha J. · CC BY-SA 4.0*
-
-![Sri Lanka, Horton Plains, Central Highlands.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Sri_Lanka%2C_Horton_Plains%2C_Central_Highlands.jpg/1280px-Sri_Lanka%2C_Horton_Plains%2C_Central_Highlands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Sri Lanka, Horton Plains, Central Highlands.jpg · Vyacheslav Argenberg · CC BY 4.0*
-
-![Sri Lanka, Horton Plains, Central Highlands of Sri Lanka.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Sri_Lanka%2C_Horton_Plains%2C_Central_Highlands_of_Sri_Lanka.jpg/1280px-Sri_Lanka%2C_Horton_Plains%2C_Central_Highlands_of_Sri_Lanka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Sri Lanka, Horton Plains, Central Highlands of Sri Lanka.jpg · Vyacheslav Argenberg · CC BY 4.0*
-
-![Sri Lanka, mountain slopes.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Sri_Lanka%2C_mountain_slopes.jpg/1280px-Sri_Lanka%2C_mountain_slopes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Sri Lanka, mountain slopes.jpg · Vyacheslav Argenberg · CC BY 4.0*
+*Central Highlands of Sri Lanka · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
 
 ## 简介 / Introduction
 
@@ -66,17 +54,11 @@ Sri Lanka's highlands are situated in the south-central part of the island. The 
 - ✈ **Colombo Ratmalana International Airport (RML)** — 123.0 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **4994.5 km**
 
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
-
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_on_arrival** · 30 days
 
-Free ETA / Visa on arrival[6][139] Sri Lanka introduced an ETA valid for 30 days.[140]
+Free ETA / Visa on arrival[6][138] Sri Lanka introduced an ETA valid for 30 days.[139]
 
 *签证政策会变化，出行前请核实。*
 

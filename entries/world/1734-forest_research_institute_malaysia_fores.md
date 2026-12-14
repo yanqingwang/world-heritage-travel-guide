@@ -14,7 +14,7 @@ year: "2025"
 criteria: "(iv)"
 lat: 3.233333333
 lon: 101.633333333
-updated_at: "2026-12-07T13:58:45Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 马来西亚森林研究院雪兰莪森林公园 / Forest Research Institute Malaysia Forest Park Selangor

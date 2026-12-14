@@ -14,7 +14,7 @@ year: "2010"
 criteria: "(iv)(vi)"
 lat: -33.37833333
 lon: 150.9944444
-updated_at: "2026-12-07T13:57:22Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 澳大利亚监狱遗址 / Australian Convict Sites

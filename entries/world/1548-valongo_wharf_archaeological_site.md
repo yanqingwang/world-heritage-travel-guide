@@ -14,7 +14,7 @@ year: "2017"
 criteria: "(vi)"
 lat: -22.897111
 lon: -43.187394
-updated_at: "2026-12-07T13:58:05Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 瓦隆古码头 / Valongo Wharf Archaeological Site

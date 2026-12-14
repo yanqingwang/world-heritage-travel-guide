@@ -14,7 +14,7 @@ year: "1982"
 criteria: "(vii)(ix)(x)"
 lat: -9.416388888
 lon: 46.416388888
-updated_at: "2026-12-07T13:54:26Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 阿尔达布拉环礁 / Aldabra Atoll
@@ -75,7 +75,7 @@ L'atoll comprend quatre grandes îles de corail qui enferment une lagune peu pro
 
 **visa_free** · 90 days
 
-Visa not required[6][130] nan
+Visa not required[6][129] nan
 
 *签证政策会变化，出行前请核实。*
 

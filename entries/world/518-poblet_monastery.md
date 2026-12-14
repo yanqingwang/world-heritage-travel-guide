@@ -14,7 +14,7 @@ year: "1991"
 criteria: "(i)(iv)"
 lat: 41.380833333
 lon: 1.0825
-updated_at: "2026-12-07T13:55:00Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 波夫莱特修道院 / Poblet Monastery

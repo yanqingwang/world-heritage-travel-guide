@@ -8,13 +8,13 @@ country: "BE"
 country_zh: "比利时"
 country_en: "Belgium"
 unesco_id: "1567"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "2023"
 criteria: "(iii)(iv)(vi)"
 lat: 50.96394564616667
 lon: 4.202226197583333
-updated_at: "2026-12-07T13:58:06Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 第一次世界大战（西线）的墓葬和纪念场所 / Funerary and memory sites of the First World War (Western Front)
@@ -27,21 +27,9 @@ updated_at: "2026-12-07T13:58:06Z"
 
 *Tyne Cot Cemetery at dusk 3 - Redvers.jpg · see Wikimedia Commons file page*
 
-![Etaples-cimetiere.JPG](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Etaples-cimetiere.JPG/1280px-Etaples-cimetiere.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Funerary and memory sites of the First World War (Western Front)](https://whc.unesco.org/uploads/sites/site_1567.jpg)
 
-*Etaples-cimetiere.JPG · No machine-readable author provided. Pir6mon assumed (based on copyright claims). · CC BY-SA 3.0*
-
-![Ossuaire de Douaumont - Verdun (France) (17054732347).jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Ossuaire_de_Douaumont_-_Verdun_%28France%29_%2817054732347%29.jpg/1280px-Ossuaire_de_Douaumont_-_Verdun_%28France%29_%2817054732347%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Ossuaire de Douaumont - Verdun (France) (17054732347).jpg · vasse nicolas,antoine from Tarbes, FRANCE · CC BY 2.0*
-
-![Ossuary of Douaumont (Verdun, France 2013) (9124638286).jpg](https://upload.wikimedia.org/wikipedia/commons/f/f0/Ossuary_of_Douaumont_%28Verdun%2C_France_2013%29_%289124638286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
-
-*Ossuary of Douaumont (Verdun, France 2013) (9124638286).jpg · Paul Arps from The Netherlands · CC BY 2.0*
-
-![St. Charles de Potyze 11 1.JPG](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/St._Charles_de_Potyze_11_1.JPG/1280px-St._Charles_de_Potyze_11_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*St. Charles de Potyze 11 1.JPG · Wernervc · CC BY-SA 3.0*
+*Funerary and memory sites of the First World War (Western Front) · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
 
 ## 简介 / Introduction
 
@@ -65,12 +53,6 @@ Tout au long du Front Ouest de la Première Guerre mondiale, qui s’étend sur 
 - ✈ **Antwerp International Airport (Deurne) (ANR)** — 31.1 km
 - ✈ **Brussels South Charleroi Airport (CRL)** — 58.7 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7944.9 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

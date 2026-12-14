@@ -14,7 +14,7 @@ year: "1990"
 criteria: "(vii)(ix)(x)"
 lat: -18.66667
 lon: 44.75
-updated_at: "2026-12-07T13:55:00Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 安德列发那干旱森林 / Andrefana Dry Forests

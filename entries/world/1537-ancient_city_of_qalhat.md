@@ -14,7 +14,7 @@ year: "2018"
 criteria: "(ii)(iii)"
 lat: 22.699996
 lon: 59.369896
-updated_at: "2026-12-07T13:58:05Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 卡尔哈特古城 / Ancient City of Qalhat
@@ -76,7 +76,7 @@ The property, which is located on the east coast of the Sultanate of Oman, inclu
 
 **visa_free** · 14 days
 
-Visa not required / eVisa[6][107] Chinese national are also eligible for single / multiple entry e-Visa valid for 30 days.
+Visa not required / eVisa[6][106] Chinese national are also eligible for single / multiple entry e-Visa valid for 30 days.
 
 *签证政策会变化，出行前请核实。*
 

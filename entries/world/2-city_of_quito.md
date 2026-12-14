@@ -14,7 +14,7 @@ year: "1978"
 criteria: "(ii)(iv)"
 lat: -0.22
 lon: -78.512083
-updated_at: "2026-12-07T13:54:09Z"
+updated_at: "2026-12-14T20:03:06Z"
 ---
 
 # 基多旧城 / City of Quito

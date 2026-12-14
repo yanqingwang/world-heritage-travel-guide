@@ -14,7 +14,7 @@ year: "2007"
 criteria: "(ii)(iii)"
 lat: 37.951147222
 lon: 58.212408333
-updated_at: "2026-12-07T13:57:16Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 尼莎帕提亚要塞 / Parthian Fortresses of Nisa

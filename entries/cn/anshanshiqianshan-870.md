@@ -2,7 +2,7 @@
 id: "cn-870"
 dataset: "china_5a"
 name_zh: "鞍山市千山景区"
-name_en: "Anshanshiqianshan Scenic Area"
+name_en: "Qianshan"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Liaoning"
 city_en: "Anshan City"
 lat: 41.035262
 lon: 123.148632
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
-# 鞍山市千山景区 / Anshanshiqianshan Scenic Area
+# 鞍山市千山景区 / Qianshan
 
 > 辽宁省 · 鞍山市 · 山地风光
 
@@ -28,9 +28,7 @@ updated_at: "2026-12-07T13:54:07Z"
 
 ### English
 
-Qianshan Scenic Area is famous for its beautiful peaks, steep rocks, secluded valleys, ancient temples, tall Buddhas, strange pines and abundant flowers. It has rich history, religion and culture, and its natural scenery is magical and magnificent. Qianshan is divided into five tourist areas: Tianshangtian, Big Buddha, Five Buddha Summit, Peach Blossom Valley and National Forest Park Xianren Terrace.
-
-*English introduction: machine translation.*
+Qianshan is the atonal pinyin romanization of various Chinese placenames related to mountains or islands. It may refer to: Qian Mountains (千山, Qiānshān), a northeastern mountain range Qianshan District (千山区, Qiānshānqū) in Anshan, Liaoning Qianshan County (潜山县, Qianshanxian), Anhui Yanshan County (铅山; Yánshān), Jiangxi (the characters in its name are usually pronounced as Qianshan in standard Mandarin) Qianshan (千山镇, Qianshanzhen), a town within Qianshan District, Anshan, Liaoning Qianshan (钤山镇, Qianshanzhen), a town in Fenyi County, Jiangxi Qianshan Subdistrict (前山街道, Qiánshān Jiēdào), a subdistrict (formerly a separate town) of Xiangzhou District, Zhuhai, Guangdong Qianshan National Park (千山国家公园, Qianshan Guojia Gongyuan) in Anshan, Liaoning
 
 ## 交通 / Transport
 
@@ -53,9 +51,10 @@ Qianshan Scenic Area is famous for its beautiful peaks, steep rocks, secluded va
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh
+- 可用语言 / Available: zh, en
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
+- [Wikipedia](https://zh.wikipedia.org/wiki/千山)
 - [OpenStreetMap](https://www.openstreetmap.org/)

@@ -14,7 +14,7 @@ year: "1993"
 criteria: "(iv)"
 lat: 16.4639
 lon: 107.5867
-updated_at: "2026-12-07T13:55:16Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 顺化历史建筑群 / Complex of Hué Monuments
@@ -90,7 +90,7 @@ Quần thể di tích Cố đô Huế (hay Quần thể kiến trúc Cố đô H
 
 **evisa**
 
-eVisa[6][162] e-Visa is valid for 90 days and multiple entry. Holders of passports for public affairs do not require a visa.[18] Visa not required for 30 days for Phu Quoc island, including transiting through Noi Bai International Airport or Tan Son Nhat International Airport. Visa collection on arrival can be ar
+eVisa[6][161] e-Visa is valid for 90 days and multiple entry. Holders of passports for public affairs do not require a visa.[18] Visa not required for 30 days for Phu Quoc island, including transiting through Noi Bai International Airport or Tan Son Nhat International Airport. Visa collection on arrival can be ar
 
 *签证政策会变化，出行前请核实。*
 

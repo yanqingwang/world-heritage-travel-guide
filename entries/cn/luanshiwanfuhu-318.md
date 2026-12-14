@@ -13,7 +13,7 @@ province_en: "Anhui"
 city_en: "Lu'an"
 lat: 31.321522
 lon: 116.77304
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:06Z"
 ---
 
 # 六安市万佛湖风景区 / Huanwanfuhugonglu Scenic Area

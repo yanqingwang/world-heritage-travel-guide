@@ -14,7 +14,7 @@ year: "1980"
 criteria: "(i)(iii)"
 lat: -20.385773366
 lon: -43.503639899
-updated_at: "2026-12-07T13:54:15Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 欧鲁普雷图历史名镇 / Historic Town of Ouro Preto

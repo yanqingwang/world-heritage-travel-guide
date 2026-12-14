@@ -14,7 +14,7 @@ year: "2011"
 criteria: "(i)(ii)(iii)(iv)(vi)"
 lat: 33.614404428444445
 lon: 51.4889180087037
-updated_at: "2026-12-07T13:57:30Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 波斯园林 / The Persian Garden

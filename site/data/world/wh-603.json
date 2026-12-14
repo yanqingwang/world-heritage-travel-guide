@@ -3,7 +3,7 @@
  "unesco_id": "603",
  "dataset": "unesco",
  "tier": "basic",
- "popularity_rank": 1066,
+ "popularity_rank": 1091,
  "popularity_score": null,
  "country": "UZ",
  "country_zh": "乌兹别克斯坦",
@@ -78,6 +78,16 @@
     "name_zh": "撒馬爾罕國際機場"
    },
    {
+    "name": "Shahrisabz Southwest Airport",
+    "iata": "RBZ",
+    "city": "Shahrisabz",
+    "country": "UZ",
+    "lat": 39.030067,
+    "lon": 66.775825,
+    "type": "small_airport",
+    "distance_km": 73.6
+   },
+   {
     "name": "Zomin Airport",
     "iata": "OMN",
     "city": "Zomin",
@@ -86,17 +96,6 @@
     "lon": 68.41103,
     "type": "medium_airport",
     "distance_km": 126.4
-   },
-   {
-    "name": "Karshi Airport",
-    "iata": "KSQ",
-    "city": "Karshi",
-    "country": "UZ",
-    "lat": 38.802246,
-    "lon": 65.773068,
-    "type": "small_airport",
-    "distance_km": 143.0,
-    "name_zh": "卡爾西機場"
    }
   ],
   "nearest_airport_km": 4.0,
@@ -177,5 +176,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-12-07T13:55:08Z"
+ "updated_at": "2026-12-14T20:03:09Z"
 }

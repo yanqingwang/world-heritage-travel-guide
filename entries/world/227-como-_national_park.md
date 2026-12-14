@@ -14,7 +14,7 @@ year: "1983"
 criteria: "(ix)(x)"
 lat: 8.8225
 lon: -3.590555555
-updated_at: "2026-12-07T13:54:32Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 科莫埃国家公园 / Comoé National Park

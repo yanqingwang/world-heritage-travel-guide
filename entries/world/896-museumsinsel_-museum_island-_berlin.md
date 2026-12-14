@@ -14,7 +14,7 @@ year: "1999"
 criteria: "(ii)(iv)"
 lat: 52.521388888
 lon: 13.395555555
-updated_at: "2026-12-07T13:55:59Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 柏林的博物馆岛 / Museumsinsel (Museum Island), Berlin

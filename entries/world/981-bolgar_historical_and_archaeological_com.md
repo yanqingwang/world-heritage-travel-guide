@@ -14,7 +14,7 @@ year: "2014"
 criteria: "(ii)(vi)"
 lat: 54.97889
 lon: 49.05639
-updated_at: "2026-12-07T13:56:09Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 鞑靼斯坦博尔格尔历史和考古遗址 / Bolgar Historical and Archaeological Complex
@@ -54,7 +54,7 @@ This property lies on the shores of the Volga River, south of its confluence wit
 
 **visa_free** · 30 days
 
-Visa not required Visa-free until 31 December 2027.[119] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
+Visa not required Visa-free until 31 December 2027.[118] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
 
 *签证政策会变化，出行前请核实。*
 

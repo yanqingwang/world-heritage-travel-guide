@@ -14,7 +14,7 @@ year: "2002"
 criteria: "(i)(ii)(iii)(iv)(ix)(x)"
 lat: 18.105
 lon: -89.810555555
-updated_at: "2026-12-07T13:56:37Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 卡拉克穆尔古玛雅城与坎佩切热带森林保护区 / Ancient Maya City and Protected Tropical Forests of Calakmul, Campeche

@@ -13,7 +13,7 @@ province_en: "Heilongjiang"
 city_en: "Yichun City"
 lat: 48.465019
 lon: 129.458354
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 伊春市林海奇石景区 / Jan Lamb

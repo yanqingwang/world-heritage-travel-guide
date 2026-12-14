@@ -14,7 +14,7 @@ year: "2001"
 criteria: "(vii)(ix)(x)"
 lat: -3.866388888
 lon: -33.801944444
-updated_at: "2026-12-07T13:56:22Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 巴西大西洋群岛：费尔南多－迪诺罗尼亚群岛和罗卡斯岛保护区 / Brazilian Atlantic Islands: Fernando de Noronha and Atol das Rocas Reserves

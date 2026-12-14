@@ -14,7 +14,7 @@ year: "1997"
 criteria: "(i)(ii)(iv)"
 lat: 51.88861
 lon: 4.63472
-updated_at: "2026-12-07T13:55:44Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 金德代克-埃尔斯豪特的风车 / Mill Network at Kinderdijk-Elshout

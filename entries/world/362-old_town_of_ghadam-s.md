@@ -14,7 +14,7 @@ year: "1986"
 criteria: "(v)"
 lat: 30.133333333
 lon: 9.5
-updated_at: "2026-12-07T13:54:51Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 加达梅斯古镇 / Old Town of Ghadamès

@@ -14,7 +14,7 @@ year: "1985"
 criteria: "(ix)(x)"
 lat: 26.666666666
 lon: 93.35
-updated_at: "2026-12-07T13:54:49Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 卡齐兰加国家公园 / Kaziranga National Park

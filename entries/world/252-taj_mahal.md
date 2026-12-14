@@ -14,7 +14,7 @@ year: "1983"
 criteria: "(i)"
 lat: 27.175
 lon: 78.041944444
-updated_at: "2026-12-07T13:54:32Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 泰姬陵 / Taj Mahal

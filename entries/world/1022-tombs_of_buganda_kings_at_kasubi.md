@@ -14,7 +14,7 @@ year: "2001"
 criteria: "(i)(iii)(iv)(vi)"
 lat: 0.329166666
 lon: 32.553333333
-updated_at: "2026-12-07T13:56:28Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 巴干达国王们的卡苏比陵 / Tombs of Buganda Kings at Kasubi
@@ -89,7 +89,7 @@ Kasubi ni jina la kilima ndani ya mji wa Kampala mji mkuu wa Uganda. Kasubi imej
 
 **evisa** · 90 days
 
-eVisa[6][153] Can also be entered on an East Africa Tourist Visa issued by Kenya or Rwanda.[154]
+eVisa[6][152] Can also be entered on an East Africa Tourist Visa issued by Kenya or Rwanda.[153]
 
 *签证政策会变化，出行前请核实。*
 

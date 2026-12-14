@@ -14,7 +14,7 @@ year: "1991"
 criteria: "(iv)"
 lat: -19.04799
 lon: -65.259591944
-updated_at: "2026-12-07T13:55:04Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 苏克雷古城 / Historic City of Sucre

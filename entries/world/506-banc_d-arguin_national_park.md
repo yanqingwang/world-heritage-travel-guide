@@ -14,7 +14,7 @@ year: "1989"
 criteria: "(ix)(x)"
 lat: 20.234722222
 lon: -16.108888888
-updated_at: "2026-12-07T13:55:00Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 阿尔金岩石礁国家公园 / Banc d'Arguin National Park

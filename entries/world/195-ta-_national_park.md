@@ -14,7 +14,7 @@ year: "1982"
 criteria: "(vii)(x)"
 lat: 5.75
 lon: -7.12
-updated_at: "2026-12-07T13:54:26Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 塔伊国家公园 / Taï National Park

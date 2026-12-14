@@ -14,7 +14,7 @@ year: "2021"
 criteria: "(ii)(iii)(iv)"
 lat: 46.306111111
 lon: 23.130555555
-updated_at: "2026-12-07T13:58:05Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 罗西亚蒙大拿矿业景观 / Roșia Montană Mining Landscape

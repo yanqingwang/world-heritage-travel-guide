@@ -14,7 +14,7 @@ year: "1995"
 criteria: "(ii)(iv)(v)"
 lat: 38.788388
 lon: -9.433823
-updated_at: "2026-12-07T13:55:25Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 辛特拉文化景观 / Cultural Landscape of Sintra

@@ -14,7 +14,7 @@ year: "1998"
 criteria: "(ii)(iv)"
 lat: 50.84670775
 lon: 4.35253815
-updated_at: "2026-12-07T13:55:49Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 布鲁塞尔大广场 / La Grand-Place, Brussels

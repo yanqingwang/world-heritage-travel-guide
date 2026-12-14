@@ -14,7 +14,7 @@ year: "2009"
 criteria: "(ii)(iii)(iv)"
 lat: -10.893611111
 lon: -77.520277777
-updated_at: "2026-12-07T13:57:20Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 卡拉尔-苏佩圣城 / Sacred City of Caral-Supe
@@ -81,7 +81,7 @@ La Ciudad Sagrada de Caral-Supe es un sitio arqueológico de 5.000 años de anti
 
 **visa_required**
 
-Visa required[6] Nationals of China who have a valid US, Canada, Australia, Schengen Area, or UK visa or permanent resident permit can stay a visa-free up to 180 days for tourist or business purposes. The visa must be valid for a minimum of 6 months from the arrival date.[113][114]
+Visa required[6] Nationals of China who have a valid US, Canada, Australia, Schengen Area, or UK visa or permanent resident permit can stay a visa-free up to 180 days for tourist or business purposes. The visa must be valid for a minimum of 6 months from the arrival date.[112][113]
 
 *签证政策会变化，出行前请核实。*
 

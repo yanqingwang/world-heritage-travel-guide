@@ -14,7 +14,7 @@ year: "2016"
 criteria: "(iii)(iv)"
 lat: 34.29
 lon: 58.654444444
-updated_at: "2026-12-07T13:57:56Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 波斯坎儿井 / The Persian Qanat

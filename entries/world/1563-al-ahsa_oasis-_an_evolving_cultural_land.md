@@ -14,7 +14,7 @@ year: "2018"
 criteria: "(iii)(iv)(v)"
 lat: 25.429444
 lon: 49.621944
-updated_at: "2026-12-07T13:58:05Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 哈萨绿洲，变迁的文化景观 / Al-Ahsa Oasis, an Evolving Cultural Landscape
@@ -68,7 +68,7 @@ In the eastern Arabian Peninsula, the Al-Ahsa Oasis is a serial property compris
 
 **visa_on_arrival** · 90 days
 
-eVisa / Visa on arrival[6][127] nan
+eVisa / Visa on arrival[6][126] nan
 
 *签证政策会变化，出行前请核实。*
 

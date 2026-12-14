@@ -13,7 +13,7 @@ province_en: "Jiangsu"
 city_en: "Yancheng"
 lat: 32.989999
 lon: 120.821875
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 盐城市中华麋鹿园景区 / Père David's deer

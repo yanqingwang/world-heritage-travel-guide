@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(v)"
 lat: 55.274444444
 lon: 20.970833333
-updated_at: "2026-12-07T13:56:18Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 库尔斯沙嘴 / Curonian Spit

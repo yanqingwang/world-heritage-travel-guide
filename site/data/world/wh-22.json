@@ -2,8 +2,8 @@
  "id": "wh-22",
  "unesco_id": "22",
  "dataset": "unesco",
- "tier": "full",
- "popularity_rank": 593,
+ "tier": "basic",
+ "popularity_rank": 677,
  "popularity_score": 4120,
  "country": "SY",
  "country_zh": "叙利亚",
@@ -53,36 +53,12 @@
    "provider": "wikimedia_commons"
   },
   {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/004Bosra.JPG/1280px-004Bosra.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "004Bosra.JPG",
-   "author": "Huldra",
-   "license": "CC0",
-   "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:004Bosra.JPG"
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/005Bosra.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "title": "005Bosra.JPG",
-   "author": "Huldra",
-   "license": "CC0",
-   "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:005Bosra.JPG"
-  },
-  {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/015_Bosra%2C_shop.JPG/1280px-015_Bosra%2C_shop.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "015 Bosra, shop.JPG",
-   "author": "Huldra",
-   "license": "CC0",
-   "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:015_Bosra%2C_shop.JPG"
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/021Bosra.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "title": "021Bosra.JPG",
-   "author": "Huldra",
-   "license": "CC0",
-   "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:021Bosra.JPG"
+   "url": "https://whc.unesco.org/uploads/sites/site_22.jpg",
+   "title": "Ancient City of Bosra",
+   "author": "UNESCO World Heritage Centre",
+   "license": "UNESCO / linked thumbnail",
+   "source": "https://whc.unesco.org/en/list/22",
+   "provider": "unesco"
   }
  ],
  "unesco_url": "https://whc.unesco.org/en/list/22",
@@ -136,7 +112,7 @@
   "country_en": "Syria",
   "status": "evisa",
   "days": null,
-  "requirement": "eVisa[6][144]",
+  "requirement": "eVisa[6][143]",
   "notes": "nan"
  },
  "visa_by_country": [
@@ -146,7 +122,7 @@
    "country_en": "Syria",
    "status": "evisa",
    "days": null,
-   "requirement": "eVisa[6][144]",
+   "requirement": "eVisa[6][143]",
    "notes": "nan"
   }
  ],
@@ -201,5 +177,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-12-07T13:54:10Z"
+ "updated_at": "2026-12-14T20:03:06Z"
 }

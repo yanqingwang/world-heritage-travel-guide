@@ -14,7 +14,7 @@ year: "1982"
 criteria: "(iv)(v)"
 lat: 23.133333
 lon: -82.35
-updated_at: "2026-12-07T13:54:30Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 哈瓦那旧城及其工事体系 / Old Havana and its Fortification System

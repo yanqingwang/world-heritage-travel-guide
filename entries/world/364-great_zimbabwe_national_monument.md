@@ -14,7 +14,7 @@ year: "1986"
 criteria: "(i)(iii)(vi)"
 lat: -20.27
 lon: 30.933
-updated_at: "2026-12-07T13:54:51Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 大津巴布韦国家纪念地 / Great Zimbabwe National Monument
@@ -76,7 +76,7 @@ The ruins of Great Zimbabwe – the capital of the Queen of Sheba, according to 
 
 **visa_on_arrival** · 30 days
 
-eVisa / Visa on arrival[6][164] Also eligible for a universal visa allowing access to Zambia.
+eVisa / Visa on arrival[6][163] Also eligible for a universal visa allowing access to Zambia.
 
 *签证政策会变化，出行前请核实。*
 

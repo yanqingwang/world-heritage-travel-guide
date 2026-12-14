@@ -14,7 +14,7 @@ year: "1979"
 criteria: "(vii)"
 lat: 27.891069
 lon: 86.693033
-updated_at: "2026-12-07T13:54:15Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 萨加玛塔国家公园 / Sagarmatha National Park

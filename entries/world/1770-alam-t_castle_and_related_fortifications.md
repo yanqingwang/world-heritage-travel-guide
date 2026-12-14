@@ -14,7 +14,7 @@ year: "2026"
 criteria: "(iii)"
 lat: 36.44472222
 lon: 50.58611111
-updated_at: "2026-12-07T13:58:53Z"
+updated_at: "2026-12-14T20:03:17Z"
 ---
 
 # 阿拉穆特城堡及相关防御工事 / Alamūt Castle and Related Fortifications

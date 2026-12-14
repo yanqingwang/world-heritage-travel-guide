@@ -14,7 +14,7 @@ year: "2007"
 criteria: "(iii)(v)"
 lat: -20.595583333
 lon: 14.372583333
-updated_at: "2026-12-07T13:57:18Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 推菲尔泉岩画 / Twyfelfontein or /Ui-//aes

@@ -2,7 +2,7 @@
 id: "cn-345"
 dataset: "china_5a"
 name_zh: "无锡市灵山大佛景区"
-name_en: "Lingshandafu Scenic Area"
+name_en: "Grand Buddha at Ling Shan"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Jiangsu"
 city_en: "Wuxi"
 lat: 31.4364
 lon: 120.102894
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
-# 无锡市灵山大佛景区 / Lingshandafu Scenic Area
+# 无锡市灵山大佛景区 / Grand Buddha at Ling Shan
 
 > 江苏省 · 无锡市 · 主题乐园
 
@@ -28,9 +28,7 @@ updated_at: "2026-12-07T13:54:08Z"
 
 ### English
 
-Lingshan Scenic Area is surrounded by Lingshan Mountain in the north and Taihu Lake in the south. It is a theme park displaying Buddhist culture. The bronze standing statue of Sakyamuni Buddha, the Lingshan Giant Buddha, the thousand-year-old Xiangfu Zen Temple, the nine-dragon bath with musical sculptures, and the Lingshan Brahma Palace, the site of the World Buddhist Forum, form a complete, orderly, independent, and closely related landscape group that displays Buddhist culture.
-
-*English introduction: machine translation.*
+The Grand Buddha (simplified Chinese: 灵山大佛; traditional Chinese: 靈山大佛; pinyin: Língshān Dà Fó) is located on the north shore of Lake Tai, near Wuxi, Jiangsu, within the Lingshan Scenic Area. It is one of the largest Buddha statues in China and also in the world. The Grand Buddha at Ling Shan is an outdoor bronze Amitabha standing Buddha, weighing over 700 metric tons (690 long tons; 770 short tons). It was completed at the end of 1996. The monument is 88 meters (289 ft) in total height, including a 9 m lotus pedestal. In 2008, the Five-signets Palace and a Hinduism-inspired Brahma Palace were built south-east of the Grand Buddha Statue.
 
 ## 交通 / Transport
 
@@ -55,7 +53,7 @@ Lingshan Scenic Area is surrounded by Lingshan Mountain in the north and Taihu L
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh
+- 可用语言 / Available: zh, en
 
 ## 来源 / Sources
 

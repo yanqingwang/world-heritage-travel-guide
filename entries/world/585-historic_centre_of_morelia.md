@@ -14,7 +14,7 @@ year: "1991"
 criteria: "(ii)(iv)(vi)"
 lat: 19.7
 lon: -101.1833333
-updated_at: "2026-12-07T13:55:07Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 莫雷利亚城历史中心 / Historic Centre of Morelia

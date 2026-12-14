@@ -14,7 +14,7 @@ year: "1988"
 criteria: "(iii)(iv)"
 lat: 13.90639
 lon: -4.555
-updated_at: "2026-12-07T13:54:15Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 杰内古城 / Old Towns of Djenné

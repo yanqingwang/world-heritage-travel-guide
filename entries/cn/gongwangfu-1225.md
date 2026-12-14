@@ -13,7 +13,7 @@ province_en: "Beijing"
 city_en: "Xicheng District"
 lat: 39.942003
 lon: 116.392385
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 恭王府景区 / Prince Gong's Mansion

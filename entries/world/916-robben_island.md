@@ -14,7 +14,7 @@ year: "1999"
 criteria: "(iii)(vi)"
 lat: -33.805
 lon: 18.37
-updated_at: "2026-12-07T13:56:01Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 罗布恩岛 / Robben Island
@@ -81,7 +81,7 @@ Robben Island was used at various times between the 17th and 20th centuries as a
 
 **evisa** · 90 days
 
-Electronic Travel Authorization / eVisa[137] With ETA, Chinese passport holders may enter via O. R. Tambo International Airport or Cape Town Airport for stays up to 90 days. ETA is valid for 1 year, multi-entry, with each stay up to 90 days. ETA issuance is usually within an hour. In addition to ETA, e-Visa is also available.
+Electronic Travel Authorization / eVisa[136] With ETA, Chinese passport holders may enter via O. R. Tambo International Airport or Cape Town Airport for stays up to 90 days. ETA is valid for 1 year, multi-entry, with each stay up to 90 days. ETA issuance is usually within an hour. In addition to ETA, e-Visa is also available.
 
 *签证政策会变化，出行前请核实。*
 

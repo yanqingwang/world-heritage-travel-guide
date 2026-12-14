@@ -14,7 +14,7 @@ year: "1979"
 criteria: "(vii)(viii)(ix)(x)"
 lat: 61.1975
 lon: -140.992
-updated_at: "2026-12-07T13:54:12Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 克卢恩/兰格尔-圣伊莱亚斯/冰川湾/塔琴希尼-阿尔塞克 / Kluane / Wrangell-St. Elias / Glacier Bay / Tatshenshini-Alsek

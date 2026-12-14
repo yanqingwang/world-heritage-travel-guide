@@ -8,13 +8,13 @@ country: "CZ"
 country_zh: "捷克"
 country_en: "Czech Republic"
 unesco_id: "901"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "1999"
 criteria: "(ii)(iv)"
 lat: 49.873437833
 lon: 16.312648833
-updated_at: "2026-12-07T13:56:01Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 利托米什尔城堡 / Litomyšl Castle
@@ -27,21 +27,9 @@ updated_at: "2026-12-07T13:56:01Z"
 
 *Litomysl zamek.jpg · see Wikimedia Commons file page*
 
-![Litomyšl (Leitomischl) chateau - by Pudelek.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Litomy%C5%A1l_%28Leitomischl%29_chateau_-_by_Pudelek.jpg/1280px-Litomy%C5%A1l_%28Leitomischl%29_chateau_-_by_Pudelek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+![Litomyšl Castle](https://whc.unesco.org/uploads/sites/site_901.jpg)
 
-*Litomyšl (Leitomischl) chateau - by Pudelek.jpg · Pudelek · CC BY-SA 4.0*
-
-![Litomyšl - Renaissance Chateau Litomyšl 1568 by Giovanni Battista Aostalli de Sala & Ulrico Aostalli de Sala - Chateau Litomyšl from east side - Castle chapel - Sgraffito wall decoration 01.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Litomy%C5%A1l_-_Renaissance_Chateau_Litomy%C5%A1l_1568_by_Giovanni_Battista_Aostalli_de_Sala_%26_Ulrico_Aostalli_de_Sala_-_Chateau_Litomy%C5%A1l_from_east_side_-_Castle_chapel_-_Sgraffito_wall_decoration_01.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Litomyšl - Renaissance Chateau Litomyšl 1568 by Giovanni Battista Aostalli de Sala & Ulrico Aostalli de Sala - Chateau Litomyšl from east side - Castle chapel - Sgraffito wall decoration 01.jpg · Txllxt TxllxT · CC BY-SA 4.0*
-
-![Litomyšl - Renaissance Chateau Litomyšl 1568 by Giovanni Battista Aostalli de Sala & Ulrico Aostalli de Sala - Chateau Litomyšl from east side - Castle chapel - Sgraffito wall decoration 02.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Litomy%C5%A1l_-_Renaissance_Chateau_Litomy%C5%A1l_1568_by_Giovanni_Battista_Aostalli_de_Sala_%26_Ulrico_Aostalli_de_Sala_-_Chateau_Litomy%C5%A1l_from_east_side_-_Castle_chapel_-_Sgraffito_wall_decoration_02.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Litomyšl - Renaissance Chateau Litomyšl 1568 by Giovanni Battista Aostalli de Sala & Ulrico Aostalli de Sala - Chateau Litomyšl from east side - Castle chapel - Sgraffito wall decoration 02.jpg · Txllxt TxllxT · CC BY-SA 4.0*
-
-![Litomyšl - Renaissance Chateau Litomyšl 1568 by Giovanni Battista Aostalli de Sala & Ulrico Aostalli de Sala - Chateau Litomyšl from east side - Castle chapel - Sgraffito wall decoration 03.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Litomy%C5%A1l_-_Renaissance_Chateau_Litomy%C5%A1l_1568_by_Giovanni_Battista_Aostalli_de_Sala_%26_Ulrico_Aostalli_de_Sala_-_Chateau_Litomy%C5%A1l_from_east_side_-_Castle_chapel_-_Sgraffito_wall_decoration_03.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Litomyšl - Renaissance Chateau Litomyšl 1568 by Giovanni Battista Aostalli de Sala & Ulrico Aostalli de Sala - Chateau Litomyšl from east side - Castle chapel - Sgraffito wall decoration 03.jpg · Txllxt TxllxT · CC BY-SA 4.0*
+*Litomyšl Castle · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
 
 ## 简介 / Introduction
 
@@ -65,12 +53,6 @@ Státní zámek v Litomyšli je významná architektonická památka nacházejí
 - ✈ **Brno-Tuřany Airport (BRQ)** — 84.9 km
 - ✈ **Leoš Janáček Airport Ostrava (OSR)** — 130.6 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7380.1 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

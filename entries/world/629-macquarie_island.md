@@ -14,7 +14,7 @@ year: "1997"
 criteria: "(vii)(viii)"
 lat: -54.63
 lon: 158.86
-updated_at: "2026-12-07T13:55:09Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 麦夸里岛 / Macquarie Island

@@ -14,7 +14,7 @@ year: "2015"
 criteria: "(iii)(iv)(vi)"
 lat: 37.92917
 lon: 27.35944
-updated_at: "2026-12-07T13:56:28Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 以弗所 / Ephesus
@@ -58,7 +58,7 @@ Efes, Türkiye'nin İzmir ilinin Selçuk ilçesinde yer alan bir Dünya Mirasıd
 
 **visa_free** · 90 days
 
-Visa not required[6] 90 days within any 180-day period.[152]
+Visa not required[6] 90 days within any 180-day period.[151]
 
 *签证政策会变化，出行前请核实。*
 

@@ -14,7 +14,7 @@ year: "1992"
 criteria: "(ii)(iv)(vi)"
 lat: 58.51833333
 lon: 31.28555556
-updated_at: "2026-12-07T13:55:08Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 诺夫哥罗德及其周围的历史古迹 / Historic Monuments of Novgorod and Surroundings
@@ -58,7 +58,7 @@ Situated on the ancient trade route between Central Asia and northern Europe, No
 
 **visa_free** · 30 days
 
-Visa not required Visa-free until 31 December 2027.[119] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
+Visa not required Visa-free until 31 December 2027.[118] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
 
 *签证政策会变化，出行前请核实。*
 

@@ -8,13 +8,13 @@ country: "RU"
 country_zh: "俄罗斯"
 country_en: "Russia"
 unesco_id: "982"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "2000"
 criteria: "(i)(iv)"
 lat: 59.956388888
 lon: 38.5675
-updated_at: "2026-12-07T13:56:13Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 费拉邦多夫修道院遗址群 / Ensemble of the Ferapontov Monastery
@@ -54,17 +54,11 @@ The Ferapontov Monastery, in the Vologda region in northern Russia, is an except
 - ✈ **Golden Ring Yaroslavl International Airport (IAR)** — 281.7 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **5657.6 km**
 
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
-
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_free** · 30 days
 
-Visa not required Visa-free until 31 December 2027.[119] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
+Visa not required Visa-free until 31 December 2027.[118] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
 
 *签证政策会变化，出行前请核实。*
 

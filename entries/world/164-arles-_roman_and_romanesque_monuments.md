@@ -8,13 +8,13 @@ country: "FR"
 country_zh: "法国"
 country_en: "France"
 unesco_id: "164"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "1981"
 criteria: "(ii)(iv)"
 lat: 43.677638888
 lon: 4.630694444
-updated_at: "2026-12-07T13:54:26Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 阿尔勒城的古罗马建筑 / Arles, Roman and Romanesque Monuments
@@ -53,12 +53,6 @@ Arles offre un exemple intéressant d'adaptation d'une cité antique à la civil
 - ✈ **Avignon Caumont airport (AVN)** — 33.6 km
 - ✈ **Marseille Provence Airport (MRS)** — 53.9 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **8484.7 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

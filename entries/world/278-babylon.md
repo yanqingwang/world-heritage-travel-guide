@@ -14,7 +14,7 @@ year: "2019"
 criteria: "(iii)(vi)"
 lat: 32.541780555
 lon: 44.431644444
-updated_at: "2026-12-07T13:54:38Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 巴比伦 / Babylon

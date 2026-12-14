@@ -14,7 +14,7 @@ year: "1981"
 criteria: "(iii)"
 lat: 52.098888888
 lon: -131.2175
-updated_at: "2026-12-07T13:54:24Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 安东尼岛 / S G ang Gwaay

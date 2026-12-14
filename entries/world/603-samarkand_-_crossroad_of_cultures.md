@@ -14,7 +14,7 @@ year: "2001"
 criteria: "(i)(ii)(iv)"
 lat: 39.66861
 lon: 67.0
-updated_at: "2026-12-07T13:55:08Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 处在文化十字路口的撒马尔罕城 / Samarkand – Crossroad of Cultures
@@ -44,8 +44,8 @@ The historic town of Samarkand is a crossroad and melting pot of the world's cul
 ## 交通 / Transport
 
 - ✈ **Samarkand International Airport (SKD)** — 4.0 km
+- ✈ **Shahrisabz Southwest Airport (RBZ)** — 73.6 km
 - ✈ **Zomin Airport (OMN)** — 126.4 km
-- ✈ **Karshi Airport (KSQ)** — 143.0 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **4175.6 km**
 
 ## 签证（中国护照） / Visa (Chinese passport)

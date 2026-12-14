@@ -8,13 +8,13 @@ country: "CH"
 country_zh: "瑞士"
 country_en: "Switzerland"
 unesco_id: "1037"
-tier: "full"
+tier: "basic"
 category: "Natural"
 year: "2001"
 criteria: "(vii)(viii)(ix)"
 lat: 46.5
 lon: 8.033333
-updated_at: "2026-12-07T13:56:32Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 少女峰–阿雷奇冰河–毕奇霍恩峰 / Swiss Alps Jungfrau-Aletsch
@@ -52,27 +52,7 @@ Schweizer Alpen Jungfrau-Aletsch ist ein 824 km² grosses UNESCO-Weltnaturerbe i
 - ✈ **Bern Airport (BRN)** — 61.4 km
 - ✈ **Lugano Airport (LUG)** — 87.1 km
 - ✈ **Milan Malpensa International Airport (MXP)** — 110.5 km
-- 🚉 **Jungfraujoch** — 6.5 km
-- 🚉 **Eigerwand** — 9.3 km
-- 🚉 **Eigergletscher** — 9.4 km
-- 🚉 **Kleine Scheidegg** — 11.0 km
-- 🚉 **Wengernalp** — 11.1 km
-- ⛴ **Bönigen** — 23.5 km
-- ⛴ **Iseltwald (See)** — 24.2 km
-- ⛴ **Goldswil (See)** — 24.6 km
-- ⛴ **Ringgenberg (See)** — 24.7 km
-- ⛴ **Interlaken West (See)** — 24.7 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **8071.0 km**
-
-## 附近酒店 / Nearby hotels
-
-- **Victoria Jungfrau** — 24.7 km — star — 5★
-- **BEATUS Wellness- & Spa Hotel** — 31.4 km — star — 5★ · HLS Hotels & Spa AG
-- **The Capra** — 44.0 km — star — 5★
-- **Walliserhof Grand-Hotel & Spa** — 44.3 km — star — 5★
-- **ONYA** — 12.7 km — star — 4★
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

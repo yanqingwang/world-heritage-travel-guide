@@ -14,7 +14,7 @@ year: "1981"
 criteria: "(i)(ii)(iii)"
 lat: 31.59027778
 lon: 74.30972222
-updated_at: "2026-12-07T13:54:26Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 拉合尔古堡和夏利玛尔公园 / Fort and Shalamar Gardens in Lahore
@@ -52,7 +52,7 @@ These are two masterpieces from the time of the brilliant Mughal civilization, w
 
 **evisa** · 90 days
 
-Free eVisa[108][109] Online Visa eligible.[110] Issued in 7-10 business days.
+Free eVisa[107][108] Online Visa eligible.[109] Issued in 7-10 business days.
 
 *签证政策会变化，出行前请核实。*
 

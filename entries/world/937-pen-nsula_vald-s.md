@@ -14,7 +14,7 @@ year: "1999"
 criteria: "(x)"
 lat: -42.5
 lon: -63.933333
-updated_at: "2026-12-07T13:56:03Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 瓦尔德斯半岛 / Península Valdés

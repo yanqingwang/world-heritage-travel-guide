@@ -10,8 +10,8 @@
  "city_zh": "唐山市",
  "city_en": "Tangshan",
  "name_zh": "唐山市南湖·开滦旅游景区",
- "name_en": "Guangchang Subdistrict, Tangshan",
- "name_en_source": "wikipedia",
+ "name_en": "Tangshanshinanhu·kailuan Scenic Area",
+ "name_en_source": "pinyin",
  "slug": "tangshanshinanhukailuan-26428",
  "lat": 39.605971,
  "lon": 118.168681,
@@ -26,8 +26,8 @@
  "admission_source": "景区公告/政府发布（2026-11 核验）",
  "admission_checked_at": "2026-11-19",
  "intro_zh": "唐山南湖·开滦旅游景区位于唐山城市中央，占地 5.8平方公里，由百年工业遗产保护地“开滦国家矿山公园”与开滦采煤沉降修复地“唐山南湖旅游景区”组成，完美呈现了唐山从工业文明向生态文明的转型蝶变。",
- "intro_en": "Guangchang Subdistrict (simplified Chinese: 广场街道; traditional Chinese: 廣場街道; pinyin: Guǎngchǎng Jiēdào) is a subdistrict of Lunan District, in the heart of Tangshan, Hebei, People's Republic of China. As of 2011, it has 12 residential communities (居委会) under its administration.",
- "intro_en_source": "wikipedia",
+ "intro_en": "Tangshan Nanhu Kailuan Tourist Attraction is located in the center of Tangshan City, covering an area of ​​5.8 square kilometers. It is composed of the \"Kailuan National Mine Park\", a century-old industrial heritage protection site, and the \"Tangshan Nanhu Tourist Attraction\", a coal mining subsidence restoration site in Kailuan. It perfectly presents Tangshan's transformation from industrial civilization to ecological civilization.",
+ "intro_en_source": "machine_translation",
  "images": [],
  "web": "",
  "booking": "http://www.tsnhkljq.com/#/bookTicket?name=note",
@@ -159,11 +159,10 @@
  "hotels_nearby_30km": 87,
  "info_languages": {
   "zh": true,
-  "en": true,
+  "en": false,
   "ja": false,
   "ko": false,
   "source": [
-   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -182,7 +181,7 @@
   "voltage": "220V/50Hz"
  },
  "foreign_visitors": {
-  "status": "likely_open",
+  "status": "unknown",
   "note_zh": "中国 5A 景区通常对境外游客开放；部分景区需护照实名预约，出行前请以官网为准。",
   "note_en": "Most 5A sites admit international visitors; passport-based reservations may be required. Check the official site before travelling."
  },
@@ -192,13 +191,9 @@
    "url": "https://lyfw.mct.gov.cn/site/special/home"
   },
   {
-   "name": "Wikipedia",
-   "url": "https://zh.wikipedia.org/wiki/广场街道 (唐山市)"
-  },
-  {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-12-07T13:54:07Z"
+ "updated_at": "2026-12-14T20:03:05Z"
 }

@@ -14,7 +14,7 @@ year: "1999"
 criteria: "(vii)(ix)(x)"
 lat: -28.0
 lon: 32.5
-updated_at: "2026-12-07T13:56:01Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 伊西曼格利索湿地公园 / iSimangaliso Wetland Park – Maputo National Park

@@ -13,7 +13,7 @@ province_en: "Gansu"
 city_en: "Linxiahuizu Autonomous Prefecture"
 lat: 36.021258
 lon: 103.742572
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 临夏州炳灵寺世界文化遗产旅游区 / List of World Heritage Sites in China

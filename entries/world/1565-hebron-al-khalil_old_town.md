@@ -14,7 +14,7 @@ year: "2017"
 criteria: "(ii)(iv)(vi)"
 lat: 31.525277777
 lon: 35.108333333
-updated_at: "2026-12-07T13:58:05Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 希伯倫舊城 / Hebron/Al-Khalil Old Town

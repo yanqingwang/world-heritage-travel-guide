@@ -14,7 +14,7 @@ year: "1993"
 criteria: "(ii)(iv)(vi)"
 lat: 43.335
 lon: -6.414722
-updated_at: "2026-12-07T13:55:16Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 圣地亚哥康波斯特拉之路：法兰西之路和北西班牙之路 / Routes of Santiago de Compostela: Camino Francés and Routes of Northern Spain

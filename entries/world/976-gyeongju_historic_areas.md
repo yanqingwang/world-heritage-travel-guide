@@ -8,13 +8,13 @@ country: "KR"
 country_zh: "大韩民国"
 country_en: "South Korea"
 unesco_id: "976"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2000"
 criteria: "(ii)(iii)"
 lat: 35.78888889
 lon: 129.22666667
-updated_at: "2026-12-07T13:56:08Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 庆州历史区 / Gyeongju Historic Areas
@@ -64,7 +64,27 @@ The Gyeongju Historic Areas contain a remarkable concentration of outstanding ex
 - ✈ **Ulsan Airport (USN)** — 24.5 km
 - ✈ **Pohang Airport (G-815/K-3) (KPO)** — 28.2 km
 - ✈ **Daegu International Airport (TAE)** — 52.7 km
+- 🚉 **경주** — 8.0 km
+- 🚉 **서경주** — 11.4 km
+- 🚉 **아화** — 20.0 km
+- 🚉 **안강** — 20.2 km
+- 🚉 **북울산** — 23.4 km
+- ⛴ **꼴지나루터** — 29.4 km
+- ⛴ **포항크루즈** — 29.4 km
+- ⛴ **포항여객선터미널** — 32.3 km
+- ⛴ **구룡포항** — 36.9 km
+- ⛴ **방어진항(Bangeojin Bay)** — 38.5 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **1225.6 km**
+
+## 附近酒店 / Nearby hotels
+
+- **힐튼경주** — 7.8 km — star — Hilton Gyeongju · 5★ · Hilton
+- **코모도호텔경주** — 8.1 km — star — Commodore Hotel Gyeonju · 5★
+- **라한셀렉트 경주 (구. 현대호텔)** — 8.2 km — star — LAHAN SELECT GYEONGJU (Old. Hyundai Hotel) · 5★
+- **더케이호텔경주** — 8.0 km — star — THE-K HOTEL GYEONGJU · 4★
+- **스위트호텔경주** — 8.5 km — star — Suites Hotel Gyeongju · 3★
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

@@ -14,7 +14,7 @@ year: "1985"
 criteria: "(iii)"
 lat: 69.946944444
 lon: 23.187777777
-updated_at: "2026-12-07T13:54:51Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 阿尔塔岩画 / Rock Art of Alta

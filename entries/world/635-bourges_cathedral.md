@@ -14,7 +14,7 @@ year: "1992"
 criteria: "(i)(iv)"
 lat: 47.08222
 lon: 2.39917
-updated_at: "2026-12-07T13:55:14Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 布尔日大教堂 / Bourges Cathedral

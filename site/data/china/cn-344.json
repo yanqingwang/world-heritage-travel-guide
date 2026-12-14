@@ -10,8 +10,8 @@
  "city_zh": "南京市",
  "city_en": "Nanjing",
  "name_zh": "南京市夫子庙-秦淮风光带",
- "name_en": "Nanjingfuzimiao",
- "name_en_source": "pinyin",
+ "name_en": "Nanjing Fuzimiao",
+ "name_en_source": "wikipedia",
  "slug": "nanjingshifuzimiaoqinhuaifengguangdai-344",
  "lat": 32.027197,
  "lon": 118.794426,
@@ -26,8 +26,8 @@
  "admission_source": "景区公告/政府发布（2026-11 核验）",
  "admission_checked_at": "2026-11-19",
  "intro_zh": "秦淮河全长五公里，史称“十里秦淮”，是夫子庙-秦淮风光带精华所在。夫子庙-秦淮风光带是集自然风光、山水园林、庙宇学堂、街市民居、乡土人情为一体的旅游区。",
- "intro_en": "The Qinhuai River is five kilometers long and is known as the \"Ten Miles of Qinhuai\" in history. It is the essence of the Confucius Temple-Qinhuai Scenic Area. Confucius Temple-Qinhuai Scenic Belt is a tourist area integrating natural scenery, landscape gardens, temples and schools, residents and local people.",
- "intro_en_source": "machine_translation",
+ "intro_en": "Nanjing Fuzimiao (Chinese: 南京夫子庙; pinyin: Nánjīng Fūzǐmiào), also known as the Nanjing Confucius Temple, is a historic Confucian temple complex located on the northern bank of the Qinhuai River in Qinhuai District, Nanjing, Jiangsu, China. Established at its present site during the Song dynasty, the temple served as a centre of Confucian worship and education. Together with the adjacent prefectural school and Jiangnan Gongyuan, it formed an important cultural and educational complex during the Ming and Qing dynasties. Following repeated destruction and reconstruction throughout its history, the temple complex underwent extensive restoration beginning in 1984. It now forms the historic core of the Fuzimiao–Qinhuai scenic area.",
+ "intro_en_source": "wikipedia",
  "images": [],
  "web": "",
  "booking": "",
@@ -175,13 +175,14 @@
    "source": "OpenStreetMap"
   }
  ],
- "hotels_nearby_30km": 171,
+ "hotels_nearby_30km": 0,
  "info_languages": {
   "zh": true,
-  "en": false,
-  "ja": false,
+  "en": true,
+  "ja": true,
   "ko": false,
   "source": [
+   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -200,7 +201,7 @@
   "voltage": "220V/50Hz"
  },
  "foreign_visitors": {
-  "status": "unknown",
+  "status": "likely_open",
   "note_zh": "中国 5A 景区通常对境外游客开放；部分景区需护照实名预约，出行前请以官网为准。",
   "note_en": "Most 5A sites admit international visitors; passport-based reservations may be required. Check the official site before travelling."
  },
@@ -218,5 +219,5 @@
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-12-07T13:54:08Z"
+ "updated_at": "2026-12-14T20:03:05Z"
 }

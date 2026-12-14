@@ -14,7 +14,7 @@ year: "1979"
 criteria: "(i)(ii)(iii)"
 lat: 61.298055555
 lon: 7.3225
-updated_at: "2026-12-07T13:54:11Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 奥尔内斯木构教堂 / Urnes Stave Church

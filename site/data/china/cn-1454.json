@@ -10,8 +10,8 @@
  "city_zh": "上饶市",
  "city_en": "Shangrao",
  "name_zh": "上饶市弋阳县龟峰景区",
- "name_en": "Shangraoshiyiyangxianguifeng Scenic Area",
- "name_en_source": "pinyin",
+ "name_en": "Yiyang railway station (Jiangxi)",
+ "name_en_source": "wikipedia",
  "slug": "shangraoshiyiyangxianguifeng-1454",
  "lat": 28.332988,
  "lon": 117.421056,
@@ -26,8 +26,8 @@
  "admission_source": "",
  "admission_checked_at": "2026-11-19",
  "intro_zh": "龟峰发育于距今1.35亿年的白垩纪晚期，属典型的丹霞地貌，因景区内有无数形态酷似乌龟的象形石和整个景区远远看去像一只硕大无朋的巨龟而得名。",
- "intro_en": "Guifeng was developed in the late Cretaceous period 135 million years ago. It is a typical Danxia landform. It is named because there are countless pictographic stones that resemble turtles in the scenic area and the entire scenic area looks like a huge giant turtle from a distance.",
- "intro_en_source": "machine_translation",
+ "intro_en": "Yiyang railway station (Chinese: 弋阳站) is a railway station of Hangchangkun Passenger Railway located in Yiyang County, Shangrao, Jiangxi Province, China.",
+ "intro_en_source": "wikipedia",
  "images": [],
  "web": "http://www.guifengly.com/",
  "booking": "http://www.guifengly.com/",
@@ -158,10 +158,11 @@
  "hotels_nearby_30km": 4,
  "info_languages": {
   "zh": true,
-  "en": false,
+  "en": true,
   "ja": false,
   "ko": false,
   "source": [
+   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -180,7 +181,7 @@
   "voltage": "220V/50Hz"
  },
  "foreign_visitors": {
-  "status": "unknown",
+  "status": "likely_open",
   "note_zh": "中国 5A 景区通常对境外游客开放；部分景区需护照实名预约，出行前请以官网为准。",
   "note_en": "Most 5A sites admit international visitors; passport-based reservations may be required. Check the official site before travelling."
  },
@@ -191,12 +192,12 @@
   },
   {
    "name": "Wikipedia",
-   "url": "https://zh.wikipedia.org/wiki/弋阳县各级文物保护单位列表"
+   "url": "https://zh.wikipedia.org/wiki/弋阳站"
   },
   {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-12-07T13:54:07Z"
+ "updated_at": "2026-12-14T20:03:05Z"
 }

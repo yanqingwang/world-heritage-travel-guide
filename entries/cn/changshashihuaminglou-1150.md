@@ -13,7 +13,7 @@ province_en: "Hunan"
 city_en: "Changsha"
 lat: 28.042367
 lon: 112.646618
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 长沙市花明楼景区 / Changshashihuaminglou Scenic Area

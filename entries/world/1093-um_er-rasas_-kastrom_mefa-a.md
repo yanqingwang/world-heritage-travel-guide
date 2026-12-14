@@ -14,7 +14,7 @@ year: "2004"
 criteria: "(i)(iv)(vi)"
 lat: 31.499722222
 lon: 35.919722222
-updated_at: "2026-12-07T13:56:45Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 乌姆赖萨斯考古遗址 / Um er-Rasas (Kastrom Mefa'a)

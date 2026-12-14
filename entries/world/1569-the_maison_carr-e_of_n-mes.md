@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(iv)"
 lat: 43.838194
 lon: 4.356111
-updated_at: "2026-12-07T13:58:06Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 尼姆方形神殿 / The Maison Carrée of Nîmes

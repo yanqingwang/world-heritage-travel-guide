@@ -14,7 +14,7 @@ year: "1993"
 criteria: "(ii)(iv)"
 lat: 49.894085
 lon: 10.889553888
-updated_at: "2026-12-07T13:55:09Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 班贝格城 / Town of Bamberg

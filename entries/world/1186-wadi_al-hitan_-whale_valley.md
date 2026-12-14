@@ -14,7 +14,7 @@ year: "2005"
 criteria: "(viii)"
 lat: 29.270833333
 lon: 30.043888888
-updated_at: "2026-12-07T13:57:08Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 鲸鱼峡谷 / Wadi Al-Hitan (Whale Valley)

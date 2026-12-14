@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(iv)"
 lat: 40.366527777
 lon: 49.837861111
-updated_at: "2026-12-07T13:56:04Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 城墙围绕的巴库城及其希尔凡王宫和少女塔 / Walled City of Baku with the Shirvanshah's Palace and Maiden Tower

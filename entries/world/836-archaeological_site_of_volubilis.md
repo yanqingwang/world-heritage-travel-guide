@@ -14,7 +14,7 @@ year: "1997"
 criteria: "(ii)(iii)(iv)(vi)"
 lat: 34.0399646
 lon: -5.5626871
-updated_at: "2026-12-07T13:55:46Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 瓦卢比利斯考古遗址 / Archaeological Site of Volubilis

@@ -10,7 +10,7 @@
  "city_zh": "伊犁哈萨克自治州",
  "city_en": "Ili Kazakh Autonomous Prefecture",
  "name_zh": "伊犁哈萨克自治州那拉提旅游风景区",
- "name_en": "Yilihasakezizhizhounalatilvyoufeng Scenic Area",
+ "name_en": "Nalatizhen Scenic Area",
  "name_en_source": "pinyin",
  "slug": "yilihasakezizhizhounalatilvyou-349",
  "lat": 43.325552,
@@ -95,13 +95,14 @@
    "source": "OpenStreetMap"
   }
  ],
- "hotels_nearby_30km": 2,
+ "hotels_nearby_30km": 0,
  "info_languages": {
   "zh": true,
   "en": false,
   "ja": false,
   "ko": false,
   "source": [
+   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -130,9 +131,13 @@
    "url": "https://lyfw.mct.gov.cn/site/special/home"
   },
   {
+   "name": "Wikipedia",
+   "url": "https://zh.wikipedia.org/wiki/那拉提镇"
+  },
+  {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-12-07T13:54:08Z"
+ "updated_at": "2026-12-14T20:03:05Z"
 }

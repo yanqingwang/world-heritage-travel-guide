@@ -13,7 +13,7 @@ province_en: "Guangdong"
 city_en: "Jiangmen City"
 lat: 22.378728
 lon: 112.586021
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 江门市开平市开平碉楼文化旅游区 / Kaipingdiaolou Cultural Tourism Area

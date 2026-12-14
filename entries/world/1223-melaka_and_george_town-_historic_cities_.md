@@ -14,7 +14,7 @@ year: "2008"
 criteria: "(ii)(iii)(iv)"
 lat: 2.2
 lon: 102.25
-updated_at: "2026-12-07T13:57:10Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 马六甲海峡的历史名城：马六甲和乔治城 / Melaka and George Town, Historic Cities of the Straits of Malacca

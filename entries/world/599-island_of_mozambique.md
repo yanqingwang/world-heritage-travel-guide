@@ -14,7 +14,7 @@ year: "1991"
 criteria: "(iv)(vi)"
 lat: -15.036666666
 lon: 40.732777777
-updated_at: "2026-12-07T13:55:08Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 莫桑比克岛 / Island of Mozambique

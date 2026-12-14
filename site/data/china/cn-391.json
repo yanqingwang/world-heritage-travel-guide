@@ -10,8 +10,8 @@
  "city_zh": "崇左市",
  "city_en": "Chongzuo City",
  "name_zh": "崇左市德天跨国瀑布景区",
- "name_en": "Ban Gioc–Detian Falls",
- "name_en_source": "wikipedia",
+ "name_en": "Chongzuoshidetiankuaguopubu Scenic Area",
+ "name_en_source": "pinyin",
  "slug": "chongzuoshidetiankuaguopubu-391",
  "lat": 22.858761,
  "lon": 106.735011,
@@ -26,8 +26,8 @@
  "admission_source": "",
  "admission_checked_at": "2026-11-19",
  "intro_zh": "德天瀑布位于广西崇左市境内，中国与越南边境处的归春河上游，瀑布气势磅礴、蔚为壮观，与紧邻的越南板约瀑布相连，是亚洲第一、世界第四大跨国瀑布。",
- "intro_en": "Bản Giốc – Detian Falls or Bản Giốc Falls is a collective name for two waterfalls on the Quây Sơn River (Vietnamese: Sông Quây Sơn, chữ Nôm: 滝𢮿山; Chinese: 归春河, Pinyin: Guīchūn hé) that straddle the international border between China and Vietnam; more specifically located between the Karst hills of Daxin County, Guangxi and Trùng Khánh District, Cao Bằng Province. The waterfalls are located 272 km (169 mi) north of Hanoi.",
- "intro_en_source": "wikipedia",
+ "intro_en": "Detian Waterfall is located in Chongzuo City, Guangxi, on the upper reaches of the Guichun River on the border between China and Vietnam. The waterfall is majestic and spectacular. It is connected to the neighboring Ban Gioc Waterfall in Vietnam. It is the largest transnational waterfall in Asia and the fourth largest in the world.",
+ "intro_en_source": "machine_translation",
  "images": [],
  "web": "",
  "booking": "",
@@ -156,14 +156,13 @@
    "source": "OpenStreetMap"
   }
  ],
- "hotels_nearby_30km": 18,
+ "hotels_nearby_30km": 0,
  "info_languages": {
   "zh": true,
-  "en": true,
-  "ja": true,
-  "ko": true,
+  "en": false,
+  "ja": false,
+  "ko": false,
   "source": [
-   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -182,7 +181,7 @@
   "voltage": "220V/50Hz"
  },
  "foreign_visitors": {
-  "status": "likely_open",
+  "status": "unknown",
   "note_zh": "中国 5A 景区通常对境外游客开放；部分景区需护照实名预约，出行前请以官网为准。",
   "note_en": "Most 5A sites admit international visitors; passport-based reservations may be required. Check the official site before travelling."
  },
@@ -192,13 +191,9 @@
    "url": "https://lyfw.mct.gov.cn/site/special/home"
   },
   {
-   "name": "Wikipedia",
-   "url": "https://zh.wikipedia.org/wiki/板约瀑布"
-  },
-  {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-12-07T13:54:08Z"
+ "updated_at": "2026-12-14T20:03:05Z"
 }

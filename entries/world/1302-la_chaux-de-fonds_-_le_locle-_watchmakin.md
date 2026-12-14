@@ -14,7 +14,7 @@ year: "2009"
 criteria: "(iv)"
 lat: 47.08
 lon: 6.78
-updated_at: "2026-12-07T13:57:22Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 拉绍德封/勒洛克勒，钟表制造城镇规划 / La Chaux-de-Fonds / Le Locle, Watchmaking Town Planning

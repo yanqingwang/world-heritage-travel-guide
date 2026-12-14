@@ -14,7 +14,7 @@ year: "1988"
 criteria: "(iii)(iv)(v)"
 lat: 35.8278
 lon: 10.6386
-updated_at: "2026-12-07T13:55:00Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 苏塞老城 / Medina of Sousse
@@ -58,7 +58,7 @@ Sousse was an important commercial and military port during the Aghlabid period 
 
 **visa_free** · 90 days
 
-Visa not required[6] For tourism purposes only. When entering the country, a paid hotel reservation (Bon-Voucher) and a round-trip flight ticket that matches the duration of the stay in Tunisia is required.[151]
+Visa not required[6] For tourism purposes only. When entering the country, a paid hotel reservation (Bon-Voucher) and a round-trip flight ticket that matches the duration of the stay in Tunisia is required.[150]
 
 *签证政策会变化，出行前请核实。*
 

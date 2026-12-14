@@ -14,7 +14,7 @@ year: "2010"
 criteria: "(iv)(vi)"
 lat: 11.6
 lon: 165.4
-updated_at: "2026-12-07T13:57:25Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 比基尼环礁核试验地 / Bikini Atoll Nuclear Test Site

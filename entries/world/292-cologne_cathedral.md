@@ -14,7 +14,7 @@ year: "1996"
 criteria: "(i)(ii)(iv)"
 lat: 50.941388888
 lon: 6.958333333
-updated_at: "2026-12-07T13:54:40Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 科隆大教堂 / Cologne Cathedral

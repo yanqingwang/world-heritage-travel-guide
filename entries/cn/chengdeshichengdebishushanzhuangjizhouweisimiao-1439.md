@@ -13,7 +13,7 @@ province_en: "Hebei"
 city_en: "Chengde"
 lat: 40.988599
 lon: 117.953661
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 承德市承德避暑山庄及周围寺庙景区 / Chengde Mountain Resort

@@ -14,7 +14,7 @@ year: "2004"
 criteria: "(vii)(viii)"
 lat: 69.15
 lon: -49.55
-updated_at: "2026-12-07T13:57:03Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 伊路利萨特冰湾 / Ilulissat Icefjord

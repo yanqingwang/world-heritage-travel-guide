@@ -13,7 +13,7 @@ province_en: "Jiangxi"
 city_en: "Ji'an"
 lat: 26.636167
 lon: 114.143789
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 吉安市井冈山市井冈山风景旅游区 / Jinggang Mountains

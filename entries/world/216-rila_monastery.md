@@ -14,7 +14,7 @@ year: "1983"
 criteria: "(vi)"
 lat: 42.116666666
 lon: 23.4
-updated_at: "2026-12-07T13:54:30Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 里拉修道院 / Rila Monastery

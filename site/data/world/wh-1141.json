@@ -3,7 +3,7 @@
  "unesco_id": "1141",
  "dataset": "unesco",
  "tier": "full",
- "popularity_rank": 373,
+ "popularity_rank": 424,
  "popularity_score": 13362,
  "country": "TJ",
  "country_zh": "塔吉克斯坦",
@@ -102,6 +102,16 @@
     "name_zh": "撒馬爾罕國際機場"
    },
    {
+    "name": "Shahrisabz Southwest Airport",
+    "iata": "RBZ",
+    "city": "Shahrisabz",
+    "country": "UZ",
+    "lat": 39.030067,
+    "lon": 66.775825,
+    "type": "small_airport",
+    "distance_km": 87.0
+   },
+   {
     "name": "Zomin Airport",
     "iata": "OMN",
     "city": "Zomin",
@@ -110,17 +120,6 @@
     "lon": 68.41103,
     "type": "medium_airport",
     "distance_km": 90.9
-   },
-   {
-    "name": "Dushanbe International Airport",
-    "iata": "DYU",
-    "city": "Dushanbe",
-    "country": "TJ",
-    "lat": 38.543746,
-    "lon": 68.822977,
-    "type": "large_airport",
-    "distance_km": 153.2,
-    "name_zh": "杜尚别机场"
    }
   ],
   "nearest_airport_km": 54.2,
@@ -232,8 +231,8 @@
   "country_en": "Tajikistan",
   "status": "visa_free",
   "days": 14,
-  "requirement": "Visa not required (conditional) / eVisa[6][145]",
-  "notes": "Holders of passports for public affairs do not require a visa.[18] Holders of passports which are 55 years old and more do not require a visa for 14 days.[146]"
+  "requirement": "Visa not required (conditional) / eVisa[6][144]",
+  "notes": "Holders of passports for public affairs do not require a visa.[18] Holders of passports which are 55 years old and more do not require a visa for 14 days.[145]"
  },
  "visa_by_country": [
   {
@@ -242,8 +241,8 @@
    "country_en": "Tajikistan",
    "status": "visa_free",
    "days": 14,
-   "requirement": "Visa not required (conditional) / eVisa[6][145]",
-   "notes": "Holders of passports for public affairs do not require a visa.[18] Holders of passports which are 55 years old and more do not require a visa for 14 days.[146]"
+   "requirement": "Visa not required (conditional) / eVisa[6][144]",
+   "notes": "Holders of passports for public affairs do not require a visa.[18] Holders of passports which are 55 years old and more do not require a visa for 14 days.[145]"
   }
  ],
  "visa_summary": "visa_free",
@@ -298,5 +297,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-12-07T13:56:58Z"
+ "updated_at": "2026-12-14T20:03:12Z"
 }

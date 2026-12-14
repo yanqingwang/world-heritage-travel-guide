@@ -8,13 +8,13 @@ country: "AR"
 country_zh: "阿根廷"
 country_en: "Argentina"
 unesco_id: "995"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "2000"
 criteria: "(ii)(iv)"
 lat: -31.656111111
 lon: -64.435277777
-updated_at: "2026-12-07T13:56:20Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 科尔多巴耶稣会牧场和街区 / Jesuit Block and Estancias of Córdoba
@@ -53,12 +53,6 @@ La manzana jesuítica de la ciudad de Córdoba, que fue uno de los núcleos de d
 - ✈ **Brigadier Mayor D Cesar Raul Ojeda Airport (LUQ)** — 254.6 km
 - ✈ **Capitan V A Almonacid Airport (IRJ)** — 339.2 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **19037.6 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

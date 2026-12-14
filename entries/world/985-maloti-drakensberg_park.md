@@ -8,13 +8,13 @@ country: "LS"
 country_zh: "莱索托"
 country_en: "Lesotho"
 unesco_id: "985"
-tier: "full"
+tier: "basic"
 category: "Mixed"
 year: "2000"
 criteria: "(i)(iii)(vii)(x)"
 lat: -29.4665
 lon: 29.3939
-updated_at: "2026-12-07T13:56:16Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 马罗提-德拉肯斯堡公园 / Maloti-Drakensberg Park
@@ -53,12 +53,6 @@ Phaka ya Maloti-Drakensberg ke sebaka sa bohlokwa ba lefatshe, se thehilweng ka 
 - ✈ **King Shaka International Airport (DUR)** — 167.6 km
 - ✈ **Moshoeshoe I International Airport (MSU)** — 178.1 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **11777.7 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

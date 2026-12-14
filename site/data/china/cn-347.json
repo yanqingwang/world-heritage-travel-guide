@@ -10,8 +10,8 @@
  "city_zh": "苏州市",
  "city_en": "Suzhou",
  "name_zh": "苏州市周庄古镇景区",
- "name_en": "Suzhoushi Scenic Area",
- "name_en_source": "pinyin",
+ "name_en": "Zhouzhuang",
+ "name_en_source": "wikipedia",
  "slug": "suzhoushizhouzhuangguzhen-347",
  "lat": 31.119926,
  "lon": 120.858268,
@@ -26,8 +26,8 @@
  "admission_source": "景区公告/政府发布（2026-11 核验）",
  "admission_checked_at": "2026-11-19",
  "intro_zh": "周庄是首批中国历史文化名镇、首批全国特色景观名镇，被联合国教科文组织列入世界文化遗产预备清单。南湖湾位于周庄镇南部，主要包括南湖长桥、南湖秋月园、莼鲈之思度假酒店板块。蚬江湾位于古镇区南北市河北端，为进入古镇区一条重要的南北轴线。",
- "intro_en": "Zhouzhuang is one of the first batch of Chinese historical and cultural towns and the first batch of national characteristic landscape towns, and has been included in the World Cultural Heritage Preliminary List by UNESCO. Nanhu Bay is located in the south of Zhouzhuang Town, and mainly includes Nanhu Changqiao, Nanhu Qiuyue Garden, and Xuanxisi Resort Hotel. Jianjiang Bay is located at the north end of Hebei City in the north and south of Guzhen District. It is an important north-south axis entering the Guzhen District.",
- "intro_en_source": "machine_translation",
+ "intro_en": "Zhouzhuang (Chinese: 周庄; pinyin: Zhōuzhuāng; Wu: Tseu1-tsaon1) is a water town known for its canals in Jiangsu province, China. It is located within the administrative area of Kunshan, 30 km southeast of the city centre of Suzhou. Zhouzhuang is a popular tourist destination, classified as a AAAAA scenic area by the China National Tourism Administration. It is noted for its profound cultural background, well preserved ancient residential houses, and elegant watery views. A 2017 article in the Smithsonian Magazine described Zhouzhuang as \"the most famous and most commercialized ancient water town in China,\" noting that its architecture \"dates back more than 900 years, with about 60 original brick archways and 100 original courtyards.\" It has also been called \"Venice of the East\". CNN ranked Zhouzhuang the third most beautiful water town in China in 2017 and included it in its 2019 collection of Asia's 13 most picturesque towns.",
+ "intro_en_source": "wikipedia",
  "images": [],
  "web": "http://www.zhouzhuang.net",
  "booking": "http://www.zhouzhuang.net/",
@@ -156,13 +156,14 @@
    "source": "OpenStreetMap"
   }
  ],
- "hotels_nearby_30km": 137,
+ "hotels_nearby_30km": 0,
  "info_languages": {
   "zh": true,
-  "en": false,
-  "ja": false,
-  "ko": false,
+  "en": true,
+  "ja": true,
+  "ko": true,
   "source": [
+   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -181,7 +182,7 @@
   "voltage": "220V/50Hz"
  },
  "foreign_visitors": {
-  "status": "unknown",
+  "status": "likely_open",
   "note_zh": "中国 5A 景区通常对境外游客开放；部分景区需护照实名预约，出行前请以官网为准。",
   "note_en": "Most 5A sites admit international visitors; passport-based reservations may be required. Check the official site before travelling."
  },
@@ -192,12 +193,12 @@
   },
   {
    "name": "Wikipedia",
-   "url": "https://zh.wikipedia.org/wiki/苏州市"
+   "url": "https://zh.wikipedia.org/wiki/周庄镇 (昆山市)"
   },
   {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-12-07T13:54:08Z"
+ "updated_at": "2026-12-14T20:03:05Z"
 }

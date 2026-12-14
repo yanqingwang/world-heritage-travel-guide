@@ -14,7 +14,7 @@ year: "2026"
 criteria: "(iii)"
 lat: 42.78262152251852
 lon: 12.085211656444445
-updated_at: "2026-12-07T13:58:53Z"
+updated_at: "2026-12-14T20:03:17Z"
 ---
 
 # 意大利式共管剧院体系 / The system of Italian-style condominio theatres of the 18th and 19th centuries in Central Italy

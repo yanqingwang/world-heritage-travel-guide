@@ -14,7 +14,7 @@ year: "1981"
 criteria: "(i)(vi)(vii)(ix)(x)"
 lat: -13.0055
 lon: 132.5195
-updated_at: "2026-12-07T13:54:21Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 卡卡杜国家公园 / Kakadu National Park

@@ -8,13 +8,13 @@ country: "MR"
 country_zh: "毛里塔尼亚"
 country_en: "Mauritania"
 unesco_id: "750"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "1996"
 criteria: "(iii)(iv)(v)"
 lat: 20.92889
 lon: -11.62361
-updated_at: "2026-12-07T13:55:34Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 瓦丹、欣盖提、提希特和瓦拉塔古镇 / Ancient Ksour of Ouadane, Chinguetti, Tichitt and Oualata
@@ -51,12 +51,6 @@ Cités fondées aux XIe et XIIe siècles pour répondre aux besoins des caravane
 
 - ✈ **Tazadit Airport (OUZ)** — 221.8 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **11261.9 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

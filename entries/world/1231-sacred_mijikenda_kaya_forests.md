@@ -14,7 +14,7 @@ year: "2008"
 criteria: "(iii)(v)(vi)"
 lat: -3.931944444
 lon: 39.596111111
-updated_at: "2026-12-07T13:57:13Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 米吉肯达卡亚圣林 / Sacred Mijikenda Kaya Forests

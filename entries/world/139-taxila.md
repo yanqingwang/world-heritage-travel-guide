@@ -14,7 +14,7 @@ year: "1980"
 criteria: "(iii)(vi)"
 lat: 33.745833333
 lon: 72.7875
-updated_at: "2026-12-07T13:54:21Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 塔克希拉 / Taxila
@@ -85,7 +85,7 @@ From the ancient Neolithic tumulus of Saraikala to the ramparts of Sirkap (2nd c
 
 **evisa** · 90 days
 
-Free eVisa[108][109] Online Visa eligible.[110] Issued in 7-10 business days.
+Free eVisa[107][108] Online Visa eligible.[109] Issued in 7-10 business days.
 
 *签证政策会变化，出行前请核实。*
 

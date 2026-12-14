@@ -14,7 +14,7 @@ year: "2004"
 criteria: "(ii)"
 lat: -37.80611111
 lon: 144.9702778
-updated_at: "2026-12-07T13:56:58Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 皇家展览馆和卡尔顿园林 / Royal Exhibition Building and Carlton Gardens

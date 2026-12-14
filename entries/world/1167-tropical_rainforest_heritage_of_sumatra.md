@@ -14,7 +14,7 @@ year: "2004"
 criteria: "(vii)(ix)(x)"
 lat: -2.5
 lon: 101.5
-updated_at: "2026-12-07T13:57:03Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 苏门答腊热带雨林 / Tropical Rainforest Heritage of Sumatra

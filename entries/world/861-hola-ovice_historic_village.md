@@ -14,7 +14,7 @@ year: "1998"
 criteria: "(ii)(iv)"
 lat: 48.9695
 lon: 14.2727
-updated_at: "2026-12-07T13:55:49Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 霍拉索维采古村保护区 / Holašovice Historic Village

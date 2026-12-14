@@ -13,7 +13,7 @@ province_en: "Shaanxi"
 city_en: "Weinan"
 lat: 34.532844
 lon: 110.108226
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 渭南市华山风景区 / Mount Hua

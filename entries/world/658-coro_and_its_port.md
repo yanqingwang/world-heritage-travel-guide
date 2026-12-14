@@ -14,7 +14,7 @@ year: "1993"
 criteria: "(iv)(v)"
 lat: 11.4
 lon: -69.6833
-updated_at: "2026-12-07T13:55:14Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 科罗及其港口 / Coro and its Port
@@ -58,7 +58,7 @@ Con sus construcciones en tierra únicas en toda la región del Caribe, la ciuda
 
 **evisa**
 
-eVisa[6][159] Introduction of Electronic Visa System for Tourist and Business Travelers.[160][161] Holders of passports for public affairs do not require a visa.[18]
+eVisa[6][158] Introduction of Electronic Visa System for Tourist and Business Travelers.[159][160] Holders of passports for public affairs do not require a visa.[18]
 
 *签证政策会变化，出行前请核实。*
 

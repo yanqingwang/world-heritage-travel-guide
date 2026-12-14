@@ -13,7 +13,7 @@ province_en: "Guizhou"
 city_en: "Qianxinanbuyizumiaozu Autonomous Prefecture"
 lat: 24.999408
 lon: 104.930256
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 黔西南州万峰林景区 / Wanfenglin Scenic Area

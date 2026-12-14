@@ -13,7 +13,7 @@ province_en: "Shandong"
 city_en: "Yantai"
 lat: 37.827863
 lon: 120.761698
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 烟台市蓬莱阁-三仙山-八仙过海旅游区 / Penglai Pavilion

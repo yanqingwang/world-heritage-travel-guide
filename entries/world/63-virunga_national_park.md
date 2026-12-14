@@ -14,7 +14,7 @@ year: "1979"
 criteria: "(vii)(viii)(x)"
 lat: -0.5
 lon: 29.5
-updated_at: "2026-12-07T13:54:11Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 维龙加国家公园 / Virunga National Park

@@ -13,7 +13,7 @@ province_en: "Hubei"
 city_en: "Yichang"
 lat: 30.832278
 lon: 110.994721
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:06Z"
 ---
 
 # 宜昌市三峡大坝-屈原故里文化旅游区 / Sanxiadapubu Cultural Tourism Area

@@ -14,7 +14,7 @@ year: "1993"
 criteria: "(iv)"
 lat: 48.999444444
 lon: 20.7675
-updated_at: "2026-12-07T13:55:09Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 莱沃恰，斯皮什城堡及相关文化古迹群 / Levoča, Spišský Hrad and the Associated Cultural Monuments

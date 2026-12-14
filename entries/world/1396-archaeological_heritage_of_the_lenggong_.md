@@ -8,13 +8,13 @@ country: "MY"
 country_zh: "马来西亚"
 country_en: "Malaysia"
 unesco_id: "1396"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "2012"
 criteria: "(iii)(iv)"
 lat: 5.06791
 lon: 100.972
-updated_at: "2026-12-07T13:57:40Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 玲珑谷考古遗产 / Archaeological Heritage of the Lenggong Valley
@@ -47,12 +47,6 @@ Situated in the lush Lenggong Valley, the property includes four archaeological 
 - ✈ **Penang International Airport (PEN)** — 81.1 km
 - ✈ **Pulau Pangkor Airport (PKG)** — 102.6 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **4243.4 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

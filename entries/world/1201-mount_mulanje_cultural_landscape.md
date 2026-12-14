@@ -14,7 +14,7 @@ year: "2025"
 criteria: "(iii)(vi)"
 lat: -15.9
 lon: 35.65
-updated_at: "2026-12-07T13:57:08Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 姆兰杰山文化景观 / Mount Mulanje Cultural Landscape

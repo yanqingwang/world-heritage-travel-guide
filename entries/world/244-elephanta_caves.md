@@ -14,7 +14,7 @@ year: "1987"
 criteria: "(i)(iii)"
 lat: 18.963333333
 lon: 72.931388888
-updated_at: "2026-12-07T13:54:32Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 埃勒凡塔石窟（象岛石窟） / Elephanta Caves

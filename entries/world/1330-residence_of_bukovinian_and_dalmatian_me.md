@@ -14,7 +14,7 @@ year: "2011"
 criteria: "(ii)(iii)(iv)"
 lat: 48.296641666
 lon: 25.924905555
-updated_at: "2026-12-07T13:57:25Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 布科维纳与达尔马提亚的城市民居 / Residence of Bukovinian and Dalmatian Metropolitans
@@ -88,7 +88,7 @@ The Residence of Bukovinian and Dalmatian Metropolitans represents a masterful s
 
 **evisa** · 30 days
 
-eVisa[6] Ukraine resumed its eVisa service in February 2025.[155]
+eVisa[6] Ukraine resumed its eVisa service in February 2025.[154]
 
 *签证政策会变化，出行前请核实。*
 

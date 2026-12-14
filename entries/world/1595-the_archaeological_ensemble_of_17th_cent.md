@@ -14,7 +14,7 @@ year: "2025"
 criteria: "(iv)(vi)"
 lat: 17.9375
 lon: -76.841388888
-updated_at: "2026-12-07T13:58:08Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 皇家港17世纪考古景观 / The Archaeological Ensemble of 17th Century Port Royal

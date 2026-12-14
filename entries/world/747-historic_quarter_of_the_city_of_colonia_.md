@@ -14,7 +14,7 @@ year: "1995"
 criteria: "(iv)"
 lat: -34.471543
 lon: -57.851234
-updated_at: "2026-12-07T13:55:32Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 萨拉门多移民镇的历史区 / Historic Quarter of the City of Colonia del Sacramento

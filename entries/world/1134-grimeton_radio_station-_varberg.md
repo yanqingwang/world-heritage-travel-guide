@@ -14,7 +14,7 @@ year: "2004"
 criteria: "(ii)(iv)"
 lat: 57.113983
 lon: 12.404417
-updated_at: "2026-12-07T13:56:58Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 威堡广播站 / Grimeton Radio Station, Varberg

@@ -14,7 +14,7 @@ year: "1980"
 criteria: "(iii)(iv)(v)"
 lat: 62.57388889
 lon: 11.38555556
-updated_at: "2026-12-07T13:54:11Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 勒罗斯矿城及周边地区 / Røros Mining Town and the Circumference

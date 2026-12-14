@@ -14,7 +14,7 @@ year: "2015"
 criteria: "(ii)(iii)"
 lat: 36.461944444
 lon: 127.127222222
-updated_at: "2026-12-07T13:57:50Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 百济遗址区 / Baekje Historic Areas

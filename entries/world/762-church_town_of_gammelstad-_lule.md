@@ -8,13 +8,13 @@ country: "SE"
 country_zh: "瑞典"
 country_en: "Sweden"
 unesco_id: "762"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "1996"
 criteria: "(ii)(iv)(v)"
 lat: 65.64611
 lon: 22.02861
-updated_at: "2026-12-07T13:55:36Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 吕勒欧的格默尔斯达德教堂村 / Church Town of Gammelstad, Luleå
@@ -53,12 +53,6 @@ Gammelstads kyrkstad är en samling kyrkstugor och kyrkstall kring Nederluleå k
 - ✈ **Kemi-Tornio Airport (KEM)** — 117.7 km
 - ✈ **Skellefteå Airport (SFT)** — 122.0 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **6209.6 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

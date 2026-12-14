@@ -10,7 +10,7 @@
  "city_zh": "黑河市",
  "city_en": "Heihe City",
  "name_zh": "黑河市五大连池景区",
- "name_en": "Wudalianchi Scenic Area",
+ "name_en": "Heiheshiwudalianchi Scenic Area",
  "name_en_source": "pinyin",
  "slug": "heiheshiwudalianchi-376",
  "lat": 48.699183,
@@ -134,11 +134,11 @@
    "source": "OpenStreetMap"
   }
  ],
- "hotels_nearby_30km": 3,
+ "hotels_nearby_30km": 0,
  "info_languages": {
   "zh": true,
   "en": false,
-  "ja": true,
+  "ja": false,
   "ko": false,
   "source": [
    "Wikipedia language editions",
@@ -171,12 +171,12 @@
   },
   {
    "name": "Wikipedia",
-   "url": "https://zh.wikipedia.org/wiki/五大连池"
+   "url": "https://zh.wikipedia.org/wiki/朝阳山镇 (五大连池市)"
   },
   {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-12-07T13:54:08Z"
+ "updated_at": "2026-12-14T20:03:05Z"
 }

@@ -13,7 +13,7 @@ province_en: "Anhui"
 city_en: "Fuyang City"
 lat: 32.567479
 lon: 116.321721
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 阜阳市八里河风景区 / Balihefengjingqu Scenic Area

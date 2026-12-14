@@ -14,7 +14,7 @@ year: "1982"
 criteria: "(ii)(iii)(vi)"
 lat: 8.335
 lon: 80.410833333
-updated_at: "2026-12-07T13:54:28Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 阿努拉德普勒圣城 / Sacred City of Anuradhapura
@@ -58,7 +58,7 @@ This sacred city was established around a cutting from the 'tree of enlightenmen
 
 **visa_on_arrival** · 30 days
 
-Free ETA / Visa on arrival[6][139] Sri Lanka introduced an ETA valid for 30 days.[140]
+Free ETA / Visa on arrival[6][138] Sri Lanka introduced an ETA valid for 30 days.[139]
 
 *签证政策会变化，出行前请核实。*
 

@@ -13,7 +13,7 @@ province_en: "Chongqing"
 city_en: "Pengshuimiaozutujiazuzizhi County"
 lat: 29.157019
 lon: 108.126989
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 阿依河景区 / Ayihe Scenic Area

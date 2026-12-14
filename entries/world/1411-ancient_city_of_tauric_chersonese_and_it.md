@@ -14,7 +14,7 @@ year: "2013"
 criteria: "(ii)(v)"
 lat: 44.61083
 lon: 33.49139
-updated_at: "2026-12-07T13:57:40Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 陶里克切索内斯古城及农地 / Ancient City of Tauric Chersonese and its Chora
@@ -52,7 +52,7 @@ The site features the remains of a city founded by Dorian Greeks in the 5th cent
 
 **evisa** · 30 days
 
-eVisa[6] Ukraine resumed its eVisa service in February 2025.[155]
+eVisa[6] Ukraine resumed its eVisa service in February 2025.[154]
 
 *签证政策会变化，出行前请核实。*
 

@@ -14,7 +14,7 @@ year: "2004"
 criteria: "(ix)(x)"
 lat: 71.233333333
 lon: -179.4
-updated_at: "2026-12-07T13:56:28Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 弗兰格尔岛自然保护区 / Natural System of Wrangel Island Reserve
@@ -75,7 +75,7 @@ Located well above the Arctic Circle, the site includes the mountainous Wrangel 
 
 **visa_free** · 30 days
 
-Visa not required Visa-free until 31 December 2027.[119] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
+Visa not required Visa-free until 31 December 2027.[118] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
 
 *签证政策会变化，出行前请核实。*
 

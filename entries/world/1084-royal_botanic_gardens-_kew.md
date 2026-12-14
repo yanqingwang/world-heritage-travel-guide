@@ -14,7 +14,7 @@ year: "2003"
 criteria: "(ii)(iii)(iv)"
 lat: 51.478888888
 lon: -0.293611111
-updated_at: "2026-12-07T13:56:39Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 伦敦基尤皇家植物园 / Royal Botanic Gardens, Kew

@@ -14,7 +14,7 @@ year: "1998"
 criteria: "(iii)(iv)"
 lat: 34.282944
 lon: 35.951611
-updated_at: "2026-12-07T13:55:49Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 夸底•夸底沙(圣谷)和神杉林 / Ouadi Qadisha (the Holy Valley) and the Forest of the Cedars of God (Horsh Arz el-Rab)
@@ -51,7 +51,7 @@ The Qadisha valley is one of the most important early Christian monastic settlem
 
 - ✈ **Beirut Rafic Hariri International Airport (BEY)** — 66.9 km
 - ✈ **Damascus International Airport (DAM)** — 110.0 km
-- ✈ **Latakia International Airport (LTK)** — 124.3 km
+- ✈ **Uri Michaeli Haifa International Airport (HFA)** — 184.1 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **6985.7 km**
 
 ## 签证（中国护照） / Visa (Chinese passport)

@@ -14,7 +14,7 @@ year: "2004"
 criteria: "(ii)(iii)(iv)"
 lat: 47.556666666
 lon: 102.831388888
-updated_at: "2026-12-07T13:56:39Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 鄂尔浑峡谷文化景观 / Orkhon Valley Cultural Landscape

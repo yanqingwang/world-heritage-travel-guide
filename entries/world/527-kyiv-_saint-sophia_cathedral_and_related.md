@@ -14,7 +14,7 @@ year: "1990"
 criteria: "(i)(ii)(iii)(iv)"
 lat: 50.45258
 lon: 30.51686
-updated_at: "2026-12-07T13:55:00Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 基辅：圣•索菲娅教堂和佩乔尔斯克修道院 / Kyiv: Saint-Sophia Cathedral and Related Monastic Buildings, Kyiv-Pechersk Lavra
@@ -51,7 +51,7 @@ Designed to rival Hagia Sophia in Constantinople, Kyiv's Saint-Sophia Cathedral 
 
 **evisa** · 30 days
 
-eVisa[6] Ukraine resumed its eVisa service in February 2025.[155]
+eVisa[6] Ukraine resumed its eVisa service in February 2025.[154]
 
 *签证政策会变化，出行前请核实。*
 

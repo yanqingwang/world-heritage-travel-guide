@@ -14,7 +14,7 @@ year: "2025"
 criteria: "(vi)"
 lat: 11.484388888
 lon: 104.901969444
-updated_at: "2026-12-07T13:58:48Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 柬埔寨纪念地：从压迫中心到和平与反思之所 / Cambodian Memorial Sites: From centres of repression to places of peace and reflection

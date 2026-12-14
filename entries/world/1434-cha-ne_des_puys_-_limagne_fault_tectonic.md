@@ -14,7 +14,7 @@ year: "2018"
 criteria: "(viii)"
 lat: 45.77939
 lon: 2.96511
-updated_at: "2026-12-07T13:57:44Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 多姆山链，利马涅断层构造区 / Chaîne des Puys - Limagne fault tectonic arena

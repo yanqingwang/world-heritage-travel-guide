@@ -14,7 +14,7 @@ year: "1984"
 criteria: "(iv)(vi)"
 lat: 10.41666667
 lon: -75.53333333
-updated_at: "2026-12-07T13:54:38Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 卡塔赫纳港口、要塞和古迹群 / Port, Fortresses and Group of Monuments, Cartagena

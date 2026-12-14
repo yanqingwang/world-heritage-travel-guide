@@ -8,13 +8,13 @@ country: "SA"
 country_zh: "沙特阿拉伯"
 country_en: "Saudi Arabia"
 unesco_id: "1699"
-tier: "full"
+tier: "basic"
 category: "Natural"
 year: "2023"
 criteria: "(vii)(ix)"
 lat: 19.336944444
 lon: 45.903888888
-updated_at: "2026-12-07T13:58:35Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 奥鲁克·巴尼·马阿里德 / ‘Uruq Bani Ma’arid
@@ -54,17 +54,11 @@ The property encompasses the western part of the greatest expanse of windblown s
 - ✈ **Najran Domestic Airport (EAM)** — 247.6 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7003.1 km**
 
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
-
 ## 签证（中国护照） / Visa (Chinese passport)
 
 **visa_on_arrival** · 90 days
 
-eVisa / Visa on arrival[6][127] nan
+eVisa / Visa on arrival[6][126] nan
 
 *签证政策会变化，出行前请核实。*
 

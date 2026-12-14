@@ -14,7 +14,7 @@ year: "2007"
 criteria: "(vii)(viii)"
 lat: 33.36138889
 lon: 126.5325
-updated_at: "2026-12-07T13:57:20Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 济州火山岛和熔岩洞 / Jeju Volcanic Island and Lava Tubes

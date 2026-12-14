@@ -13,7 +13,7 @@ province_en: "Shanghai"
 city_en: "Huangpu District"
 lat: 31.210884
 lon: 121.445075
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 中国共产党一大•二大•四大纪念馆景区 / Zhongguogongchandangyida•erda•sidajinianguan Scenic Area

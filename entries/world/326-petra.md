@@ -14,7 +14,7 @@ year: "1985"
 criteria: "(i)(iii)(iv)"
 lat: 30.328888888
 lon: 35.440277777
-updated_at: "2026-12-07T13:54:47Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 佩特拉 / Petra

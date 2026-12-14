@@ -14,7 +14,7 @@ year: "2001"
 criteria: "(iii)(iv)(v)"
 lat: 41.1657453
 lon: -7.5177429
-updated_at: "2026-12-07T13:56:32Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 葡萄酒产区上杜罗 / Alto Douro Wine Region

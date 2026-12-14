@@ -14,7 +14,7 @@ year: "2007"
 criteria: "(ii)(iii)(iv)"
 lat: 34.1959
 lon: 43.88568
-updated_at: "2026-12-07T13:54:38Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 萨迈拉古城 / Samarra Archaeological City

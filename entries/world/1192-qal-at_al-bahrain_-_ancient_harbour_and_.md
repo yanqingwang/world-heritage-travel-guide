@@ -14,7 +14,7 @@ year: "2005"
 criteria: "(ii)(iii)(iv)"
 lat: 26.233611111
 lon: 50.520555555
-updated_at: "2026-12-07T13:57:08Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 巴林贸易港考古遗址 / Qal’at al-Bahrain – Ancient Harbour and Capital of Dilmun

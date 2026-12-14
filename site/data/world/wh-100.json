@@ -2,9 +2,9 @@
  "id": "wh-100",
  "unesco_id": "100",
  "dataset": "unesco",
- "tier": "basic",
- "popularity_rank": 714,
- "popularity_score": 23129,
+ "tier": "full",
+ "popularity_rank": 321,
+ "popularity_score": 22491,
  "country": "ME",
  "country_zh": "黑山",
  "country_en": "Montenegro",
@@ -129,7 +129,63 @@
   "ferry_terminals": [],
   "railway_stations": []
  },
- "hotels": [],
+ "hotels": [
+  {
+   "name": "Hotel Polar Star",
+   "name_en": null,
+   "stars": 4,
+   "brand": null,
+   "lat": 43.1635211,
+   "lon": 19.174696,
+   "distance_km": 16.6,
+   "kind": "star",
+   "source": "OpenStreetMap"
+  },
+  {
+   "name": "MB Hotel",
+   "name_en": null,
+   "stars": 3,
+   "brand": null,
+   "lat": 43.1533813,
+   "lon": 19.1229716,
+   "distance_km": 14.3,
+   "kind": "star",
+   "source": "OpenStreetMap"
+  },
+  {
+   "name": "Hotel Enigma",
+   "name_en": null,
+   "stars": 3,
+   "brand": null,
+   "lat": 43.1603915,
+   "lon": 19.135312,
+   "distance_km": 14.4,
+   "kind": "star",
+   "source": "OpenStreetMap"
+  },
+  {
+   "name": "Ravnjak",
+   "name_en": null,
+   "stars": 3,
+   "brand": null,
+   "lat": 42.9896282,
+   "lon": 19.4116911,
+   "distance_km": 43.8,
+   "kind": "star",
+   "source": "OpenStreetMap"
+  },
+  {
+   "name": "Hotel Pljevlja",
+   "name_en": null,
+   "stars": 2,
+   "brand": null,
+   "lat": 43.3559619,
+   "lon": 19.3577245,
+   "distance_km": 30.6,
+   "kind": "star",
+   "source": "OpenStreetMap"
+  }
+ ],
  "visa": {
   "iso2": "ME",
   "country_zh": "黑山",
@@ -201,5 +257,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-12-07T13:54:13Z"
+ "updated_at": "2026-12-14T20:03:07Z"
 }

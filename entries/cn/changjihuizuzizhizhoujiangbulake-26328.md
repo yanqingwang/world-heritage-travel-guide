@@ -13,7 +13,7 @@ province_en: "Xinjiang"
 city_en: "Changji Hui Autonomous Prefecture"
 lat: 43.654124
 lon: 89.732454
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 昌吉回族自治州江布拉克景区 / Changjihuizuzizhizhoujiangbulake Scenic Area
@@ -51,5 +51,4 @@ The Jiangbulake Scenic Area is located at the northern foot of the Tianshan Moun
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/石城子遗址 (昌吉回族自治州))
 - [OpenStreetMap](https://www.openstreetmap.org/)

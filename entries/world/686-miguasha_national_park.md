@@ -8,13 +8,13 @@ country: "CA"
 country_zh: "加拿大"
 country_en: "Canada"
 unesco_id: "686"
-tier: "full"
+tier: "basic"
 category: "Natural"
 year: "1999"
 criteria: "(viii)"
 lat: 48.110555555
 lon: -66.369444444
-updated_at: "2026-12-07T13:55:19Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 米瓜莎公园 / Miguasha National Park
@@ -27,9 +27,21 @@ updated_at: "2026-12-07T13:55:19Z"
 
 *Miguasha panorama 1.jpg · see Wikimedia Commons file page*
 
-![Miguasha National Park](https://whc.unesco.org/uploads/sites/site_686.jpg)
+![Acogida en el Miguasha National Park.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Acogida_en_el_Miguasha_National_Park.jpg/1280px-Acogida_en_el_Miguasha_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Miguasha National Park · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
+*Acogida en el Miguasha National Park.jpg · Vanbasten 23 · CC BY-SA 4.0*
+
+![Batiment principal du parc national de Miguasha au Québec.JPG](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Batiment_principal_du_parc_national_de_Miguasha_au_Qu%C3%A9bec.JPG/1280px-Batiment_principal_du_parc_national_de_Miguasha_au_Qu%C3%A9bec.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Batiment principal du parc national de Miguasha au Québec.JPG · ChristianT · CC BY-SA 3.0*
+
+![Bothriolepis canadensis, armoured division.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Bothriolepis_canadensis%2C_armoured_division.jpg/1280px-Bothriolepis_canadensis%2C_armoured_division.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Bothriolepis canadensis, armoured division.jpg · Mike Beauregard · CC BY 2.0*
+
+![Bothriolepis canadensis.jpg](https://upload.wikimedia.org/wikipedia/commons/e/e4/Bothriolepis_canadensis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+
+*Bothriolepis canadensis.jpg · This illustration was made by Citron You must credit this : Citron / CC-BY-SA-3.0 · CC BY-SA 3.0*
 
 ## 简介 / Introduction
 
@@ -53,12 +65,6 @@ Situé dans la région du Québec méridional, sur la côte sud-ouest de la pén
 - ✈ **Bathurst Airport (ZBF)** — 71.2 km
 - ✈ **Mont Joli Airport (YYY)** — 146.7 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **10211.1 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

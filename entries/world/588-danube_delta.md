@@ -14,7 +14,7 @@ year: "1991"
 criteria: "(vii)(x)"
 lat: 45.2
 lon: 29.5
-updated_at: "2026-12-07T13:55:07Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 多瑙河三角洲 / Danube Delta

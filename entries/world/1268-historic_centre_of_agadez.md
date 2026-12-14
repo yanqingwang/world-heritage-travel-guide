@@ -14,7 +14,7 @@ year: "2013"
 criteria: "(ii)(iii)"
 lat: 16.9744
 lon: 7.9896
-updated_at: "2026-12-07T13:57:20Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 阿加德兹历史中心 / Historic Centre of Agadez

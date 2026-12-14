@@ -14,7 +14,7 @@ year: "1982"
 criteria: "(i)(iii)(vii)(viii)"
 lat: 25.666666666
 lon: 9.0
-updated_at: "2026-12-07T13:54:26Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 阿杰尔的塔西利 / Tassili n'Ajjer

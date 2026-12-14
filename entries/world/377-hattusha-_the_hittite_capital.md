@@ -14,7 +14,7 @@ year: "1986"
 criteria: "(i)(ii)(iii)(iv)"
 lat: 40.01389
 lon: 34.62056
-updated_at: "2026-12-07T13:54:54Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 哈图莎：希泰首都 / Hattusha: the Hittite Capital
@@ -52,7 +52,7 @@ The archaeological site of Hattusha, former capital of the Hittite Empire, is no
 
 **visa_free** · 90 days
 
-Visa not required[6] 90 days within any 180-day period.[152]
+Visa not required[6] 90 days within any 180-day period.[151]
 
 *签证政策会变化，出行前请核实。*
 

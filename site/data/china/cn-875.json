@@ -10,8 +10,8 @@
  "city_zh": "天水市",
  "city_en": "Tianshui City",
  "name_zh": "天水市麦积山景区",
- "name_en": "Maijishan Grottoes",
- "name_en_source": "wikipedia",
+ "name_en": "Tianshuishimaijishan Scenic Area",
+ "name_en_source": "pinyin",
  "slug": "tianshuishimaijishan-875",
  "lat": 34.371083,
  "lon": 106.008607,
@@ -169,11 +169,10 @@
  "hotels_nearby_30km": 0,
  "info_languages": {
   "zh": true,
-  "en": true,
-  "ja": true,
+  "en": false,
+  "ja": false,
   "ko": false,
   "source": [
-   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -192,7 +191,7 @@
   "voltage": "220V/50Hz"
  },
  "foreign_visitors": {
-  "status": "likely_open",
+  "status": "unknown",
   "note_zh": "中国 5A 景区通常对境外游客开放；部分景区需护照实名预约，出行前请以官网为准。",
   "note_en": "Most 5A sites admit international visitors; passport-based reservations may be required. Check the official site before travelling."
  },
@@ -202,13 +201,9 @@
    "url": "https://lyfw.mct.gov.cn/site/special/home"
   },
   {
-   "name": "Wikipedia",
-   "url": "https://zh.wikipedia.org/wiki/麦积山石窟"
-  },
-  {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-12-07T13:54:07Z"
+ "updated_at": "2026-12-14T20:03:05Z"
 }

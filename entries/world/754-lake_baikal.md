@@ -14,7 +14,7 @@ year: "1996"
 criteria: "(vii)(viii)(ix)(x)"
 lat: 53.30277778
 lon: 108.00472222
-updated_at: "2026-12-07T13:55:34Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 贝加尔湖 / Lake Baikal
@@ -82,7 +82,7 @@ Situated in south-east Siberia, the 3.15-million-ha Lake Baikal is the oldest (2
 
 **visa_free** · 30 days
 
-Visa not required Visa-free until 31 December 2027.[119] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
+Visa not required Visa-free until 31 December 2027.[118] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
 
 *签证政策会变化，出行前请核实。*
 

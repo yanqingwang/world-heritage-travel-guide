@@ -13,7 +13,7 @@ province_en: "Shaanxi"
 city_en: "Xi'an"
 lat: 34.265569
 lon: 108.977354
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 西安市城墙•碑林历史文化景区 / Xianshidiershiliuzhongxue Scenic Area

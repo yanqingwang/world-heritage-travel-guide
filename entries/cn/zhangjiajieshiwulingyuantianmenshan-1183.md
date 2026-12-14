@@ -13,7 +13,7 @@ province_en: "Hunan"
 city_en: "Zhangjiajie"
 lat: 29.360276
 lon: 110.402594
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 张家界市武陵源-天门山旅游区 / Tianmen Mountain
@@ -28,9 +28,7 @@ updated_at: "2026-12-07T13:54:07Z"
 
 ### English
 
-The scenic area includes two tourist areas, Wulingyuan and Tianmen Mountain. Among them, Wulingyuan Scenic Area is composed of Zhangjiajie Forest Park in Zhangjiajie City, Suoxiyu Nature Reserve in Cili County, and Tianzi Mountain Nature Reserve in Sangzhi County. Tianmen Mountain is a mountain-type natural scenic spot with a total area of ​​96 square kilometers and a top area of ​​2 square kilometers. The main peak of Tianmen Mountain Scenic Area is 1518.6 meters above sea level, making it the highest mountain in Zhangjiajie. It is named after the natural wonder Tianmen Cave.
-
-*English introduction: machine translation.*
+Tianmen Mountain (simplified Chinese: 天门山; traditional Chinese: 天門山; pinyin: Tiānmén Shān; lit. 'Heaven's Gate Mountain') is a mountain located within Tianmen Mountain National Park, Zhangjiajie, in the northwestern part of Hunan Province, China.
 
 ## 交通 / Transport
 

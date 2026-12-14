@@ -14,7 +14,7 @@ year: "2015"
 criteria: "(iii)(iv)"
 lat: 55.356667
 lon: 9.483056
-updated_at: "2026-12-07T13:57:48Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 摩拉维亚居留区 / Moravian Church Settlements

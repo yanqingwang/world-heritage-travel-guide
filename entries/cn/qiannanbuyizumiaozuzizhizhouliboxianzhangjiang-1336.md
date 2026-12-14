@@ -2,7 +2,7 @@
 id: "cn-1336"
 dataset: "china_5a"
 name_zh: "黔南布依族苗族自治州荔波县樟江景区"
-name_en: "Qiannanbuyizumiaozuzizhizhouliboxianzhangjiang Scenic Area"
+name_en: "Yupingjiedao (liboxian) Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Guizhou"
 city_en: "Qiannanbuyizumiaozu Autonomous Prefecture"
 lat: 25.425822
 lon: 107.892801
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
-# 黔南布依族苗族自治州荔波县樟江景区 / Qiannanbuyizumiaozuzizhizhouliboxianzhangjiang Scenic Area
+# 黔南布依族苗族自治州荔波县樟江景区 / Yupingjiedao (liboxian) Scenic Area
 
 > 贵州省 · 黔南布依族苗族自治州 · 地质奇观
 
@@ -55,4 +55,5 @@ Libo Zhangjiang Scenic Area consists of the Big and Small Qikong Scenic Area, Sh
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
+- [Wikipedia](https://zh.wikipedia.org/wiki/玉屏街道 (荔波县))
 - [OpenStreetMap](https://www.openstreetmap.org/)

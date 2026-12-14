@@ -14,7 +14,7 @@ year: "1984"
 criteria: "(iii)(iv)(vi)"
 lat: 34.119501
 lon: 35.646846
-updated_at: "2026-12-07T13:54:40Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 比布鲁斯 / Byblos
@@ -63,7 +63,7 @@ The ruins of many successive civilizations are found at Byblos, one of the oldes
 
 - ✈ **Beirut Rafic Hariri International Airport (BEY)** — 36.4 km
 - ✈ **Damascus International Airport (DAM)** — 112.5 km
-- ✈ **Latakia International Airport (LTK)** — 145.2 km
+- ✈ **Uri Michaeli Haifa International Airport (HFA)** — 156.0 km
 - ⛴ **ميناء طرابلس** — 40.6 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **6985.7 km**
 

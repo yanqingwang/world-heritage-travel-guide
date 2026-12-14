@@ -14,7 +14,7 @@ year: "2004"
 criteria: "(i)(iv)(vi)"
 lat: 55.725972222
 lon: 37.556583333
-updated_at: "2026-12-07T13:56:49Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 新圣女修道院 / Ensemble of the Novodevichy Convent
@@ -58,7 +58,7 @@ The Novodevichy Convent, in south-western Moscow, built in the 16th and 17th cen
 
 **visa_free** · 30 days
 
-Visa not required Visa-free until 31 December 2027.[119] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
+Visa not required Visa-free until 31 December 2027.[118] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
 
 *签证政策会变化，出行前请核实。*
 

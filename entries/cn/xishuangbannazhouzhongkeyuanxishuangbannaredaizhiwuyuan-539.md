@@ -13,7 +13,7 @@ province_en: "Yunnan"
 city_en: "Xishuangbanna Dai Autonomous Prefecture"
 lat: 21.931604
 lon: 101.262951
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 西双版纳州中科院西双版纳热带植物园 / Xishuangbanna Tropical Botanical Garden

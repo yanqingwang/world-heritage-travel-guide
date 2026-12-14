@@ -8,13 +8,13 @@ country: "SE"
 country_zh: "瑞典"
 country_en: "Sweden"
 unesco_id: "557"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "1994"
 criteria: "(i)(iii)(iv)"
 lat: 58.69995
 lon: 11.33641
-updated_at: "2026-12-07T13:55:02Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 塔努姆的岩刻画 / Rock Carvings in Tanum
@@ -64,7 +64,27 @@ Hällristningsområdet i Tanum är ett område i Tanums kommun i Bohuslän där 
 - ✈ **Trollhättan-Vänersborg Airport (THN)** — 72.4 km
 - ✈ **Sandefjord Airport, Torp (TRF)** — 82.2 km
 - ✈ **Göteborg Landvetter Airport (GOT)** — 127.9 km
+- 🚉 **Tanum** — 2.8 km
+- 🚉 **Rabbalshede** — 12.7 km
+- 🚉 **Överby** — 16.5 km
+- 🚉 **Hällevadsholm** — 17.6 km
+- 🚉 **Dingle** — 23.6 km
+- ⛴ **Bohuslänska Jaktklubben** — 5.0 km
+- ⛴ **Fiskhamn** — 15.0 km
+- ⛴ **Hamburgsund** — 16.9 km
+- ⛴ **Hamburgö** — 16.9 km
+- ⛴ **Kilesand** — 25.7 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7040.5 km**
+
+## 附近酒店 / Nearby hotels
+
+- **Tillfälligt boende för asylsökande** — 1.7 km — hotel
+- **Tanums Gestgifveri** — 2.6 km — hotel
+- **Tanumstrand** — 5.2 km — hotel
+- **Fjällbacka Pensionat och Vandrarhem** — 11.6 km — hotel
+- **Stora Hotellet** — 11.7 km — hotel
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

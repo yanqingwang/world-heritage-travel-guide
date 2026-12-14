@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(iii)"
 lat: 39.650103
 lon: 31.97857
-updated_at: "2026-12-07T13:58:20Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 戈尔迪翁 / Gordion
@@ -58,7 +58,7 @@ Gordion (Frigce: Gordum; Grekçe: Γόρδιον; Türkçe: Gordion veya Gordiyo
 
 **visa_free** · 90 days
 
-Visa not required[6] 90 days within any 180-day period.[152]
+Visa not required[6] 90 days within any 180-day period.[151]
 
 *签证政策会变化，出行前请核实。*
 

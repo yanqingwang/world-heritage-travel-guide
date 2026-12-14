@@ -14,7 +14,7 @@ year: "1984"
 criteria: "(vii)(ix)"
 lat: -2.0
 lon: 21.0
-updated_at: "2026-12-07T13:54:38Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 萨隆加国家公园 / Salonga National Park

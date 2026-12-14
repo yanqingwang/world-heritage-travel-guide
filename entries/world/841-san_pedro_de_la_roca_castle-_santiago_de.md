@@ -8,13 +8,13 @@ country: "CU"
 country_zh: "古巴"
 country_en: "Cuba"
 unesco_id: "841"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "1997"
 criteria: "(iv)(v)"
 lat: 19.968705555
 lon: -75.8703
-updated_at: "2026-12-07T13:55:49Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 古巴圣地亚哥的圣佩德罗德拉罗卡堡 / San Pedro de la Roca Castle, Santiago de Cuba
@@ -53,12 +53,6 @@ Las rivalidades comerciales y políticas en la región del Caribe durante el sig
 - ✈ **Carlos Manuel de Cespedes Airport (BYM)** — 91.7 km
 - ✈ **Frank Pais International Airport (HOG)** — 102.0 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **13214.2 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

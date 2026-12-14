@@ -13,7 +13,7 @@ province_en: "Sichuan"
 city_en: "Leshan"
 lat: 29.553048
 lon: 103.779852
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:06Z"
 ---
 
 # 乐山市乐山大佛景区 / Leshan Giant Buddha
@@ -28,7 +28,7 @@ updated_at: "2026-12-07T13:54:08Z"
 
 ### English
 
-The Leshan Giant Buddha is a 71-meter (233 ft) tall stone statue, built between 712 and 804 AD (during the Tang dynasty). It is carved out of a cliff face of Cretaceous red bed sandstones that lies at the confluence of the Min River and Dadu River in the southern part of Sichuan Province in China, near the city of Leshan. The stone sculpture faces Mount Emei, with the rivers flowing below its feet. It is the largest and tallest stone Buddha statue in the world and it is by far the tallest pre-modern statue in the world. It is over 4 kilometers (2.5 mi) from the Wuyou Temple. The Mount Emei Scenic Area, including Leshan Giant Buddha Scenic Area, has been listed as a UNESCO World Heritage Site since 1996.
+The Leshan Giant Buddha (simplified Chinese: 乐山大佛; traditional Chinese: 樂山大佛; pinyin: Lèshān Dàfó) is a 71-metre (233 ft) Maitreya statue carved into a red sandstone cliff at the confluence of the Min, Qingyi and Dadu rivers in Shizhong District, Leshan, Sichuan, China. Its formal name is the Giant Maitreya Stone Statue of Lingyun Temple in Jiazhou; it is also known as the Lingyun Giant Buddha. It is the world's tallest stone Buddha statue. The statue was begun in the early eighth century on the initiative of the monk Haitong, who hoped that a Buddha carved where the rivers meet would calm their dangerous currents. It represents Maitreya, the future Buddha, and reflects the religious patronage and monumental Buddhist sculpture of the Tang dynasty. Tradition dates the start of work to 713, the first year of the Kaiyuan era of the Tang dynasty, but surviving records do not establish an exact beginning. Work was resumed with official support under Zhangqiu Jianqiong and later Wei Gao, and the statue was completed in 803, after roughly ninety years. Carved directly from the mountainside, the figure was originally painted and gilded and sheltered by a wooden pavilion. It has been repair
 
 ## 交通 / Transport
 

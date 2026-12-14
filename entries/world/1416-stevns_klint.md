@@ -14,7 +14,7 @@ year: "2014"
 criteria: "(viii)"
 lat: 55.2822
 lon: 12.45
-updated_at: "2026-12-07T13:57:41Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 斯泰温斯崖 / Stevns Klint

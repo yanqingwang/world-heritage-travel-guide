@@ -14,7 +14,7 @@ year: "2026"
 criteria: "(iii)(iv)"
 lat: -12.260913888
 lon: 44.531758333
-updated_at: "2026-12-07T13:58:53Z"
+updated_at: "2026-12-14T20:03:17Z"
 ---
 
 # 科摩罗历史苏丹国麦地那 / The Medinas of the Historic Sultanates of the Comoros

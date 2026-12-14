@@ -10,8 +10,8 @@
  "city_zh": "龙岩市",
  "city_en": "Longyan",
  "name_zh": "龙岩市古田旅游区",
- "name_en": "Longyanshigutian Tourist Area",
- "name_en_source": "pinyin",
+ "name_en": "Gutian dialect",
+ "name_en_source": "wikipedia",
  "slug": "longyanshigutian-670",
  "lat": 25.22922,
  "lon": 116.830373,
@@ -26,8 +26,8 @@
  "admission_source": "景区公告/政府发布（2026-11 核验）",
  "admission_checked_at": "2026-11-19",
  "intro_zh": "古田旅游区以古田隧道出口处至古田山庄为核心区域，总面积约7.6平方公里。古田旅游区有古田会议旧址、纪念馆、主席园等景点。",
- "intro_en": "Gutian Tourist Area takes the exit of Gutian Tunnel to Gutian Villa as the core area, with a total area of ​​approximately 7.6 square kilometers. Gutian Tourist Area includes Gutian Conference Site, Memorial Hall, Chairman’s Garden and other attractions.",
- "intro_en_source": "machine_translation",
+ "intro_en": "The Gutian dialect (Eastern Min: 古田話) is a dialect of Eastern Min spoken in Gutian, Ningde in northeastern Fujian province, China.",
+ "intro_en_source": "wikipedia",
  "images": [],
  "web": "",
  "booking": "",
@@ -159,10 +159,11 @@
  "hotels_nearby_30km": 0,
  "info_languages": {
   "zh": true,
-  "en": false,
+  "en": true,
   "ja": false,
   "ko": false,
   "source": [
+   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -181,7 +182,7 @@
   "voltage": "220V/50Hz"
  },
  "foreign_visitors": {
-  "status": "unknown",
+  "status": "likely_open",
   "note_zh": "中国 5A 景区通常对境外游客开放；部分景区需护照实名预约，出行前请以官网为准。",
   "note_en": "Most 5A sites admit international visitors; passport-based reservations may be required. Check the official site before travelling."
  },
@@ -192,12 +193,12 @@
   },
   {
    "name": "Wikipedia",
-   "url": "https://zh.wikipedia.org/wiki/古田会议会址"
+   "url": "https://zh.wikipedia.org/wiki/古田话"
   },
   {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-12-07T13:54:07Z"
+ "updated_at": "2026-12-14T20:03:05Z"
 }

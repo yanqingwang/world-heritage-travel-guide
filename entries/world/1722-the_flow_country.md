@@ -14,7 +14,7 @@ year: "2024"
 criteria: "(ix)"
 lat: 58.3715
 lon: -3.65845
-updated_at: "2026-12-07T13:58:41Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 弗罗湿地区 / The Flow Country

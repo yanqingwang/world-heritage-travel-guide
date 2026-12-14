@@ -14,7 +14,7 @@ year: "1978"
 criteria: "(iii)"
 lat: 37.260375
 lon: -108.494444
-updated_at: "2026-12-07T13:54:10Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 梅萨维德印第安遗址 / Mesa Verde National Park
@@ -74,7 +74,7 @@ A great concentration of ancestral Pueblo Indian dwellings, built from the 6th t
 
 **visa_required**
 
-Visa required[6] Chinese citizens who do receive a visa are normally issued "120-month multiple-entry combination B1/B2 visas." However, such B1/B2 visas are limited to "One month single-entry" for Chinese Communist Party members, their spouses and children under 21-year-old.[157] 10-year multiple-entry B visa holde
+Visa required[6] Chinese citizens who do receive a visa are normally issued "120-month multiple-entry combination B1/B2 visas." However, such B1/B2 visas are limited to "One month single-entry" for Chinese Communist Party members, their spouses and children under 21-year-old.[156] 10-year multiple-entry B visa holde
 
 *签证政策会变化，出行前请核实。*
 

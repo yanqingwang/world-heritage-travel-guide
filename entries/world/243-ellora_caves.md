@@ -14,7 +14,7 @@ year: "1983"
 criteria: "(i)(iii)(vi)"
 lat: 20.026388888
 lon: 75.179166666
-updated_at: "2026-12-07T13:54:32Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 埃洛拉石窟群 / Ellora Caves

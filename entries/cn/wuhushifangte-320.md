@@ -2,7 +2,7 @@
 id: "cn-320"
 dataset: "china_5a"
 name_zh: "芜湖市方特旅游区"
-name_en: "Wuhushifangte Tourist Area"
+name_en: "Fangtezhan Tourist Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Anhui"
 city_en: "Wuhu"
 lat: 31.38341
 lon: 118.382539
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
-# 芜湖市方特旅游区 / Wuhushifangte Tourist Area
+# 芜湖市方特旅游区 / Fangtezhan Tourist Area
 
 > 安徽省 · 芜湖市 · 主题乐园
 
@@ -58,5 +58,5 @@ Fantawild Tourism Area in Wuhu City includes four theme parks: Fantawild Adventu
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/湾里街道 (芜湖市))
+- [Wikipedia](https://zh.wikipedia.org/wiki/方特站)
 - [OpenStreetMap](https://www.openstreetmap.org/)

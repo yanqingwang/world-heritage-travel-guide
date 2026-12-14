@@ -2,8 +2,8 @@
  "id": "wh-269",
  "unesco_id": "269",
  "dataset": "unesco",
- "tier": "full",
- "popularity_rank": 578,
+ "tier": "basic",
+ "popularity_rank": 660,
  "popularity_score": 4508,
  "country": "CH",
  "country_zh": "瑞士",
@@ -45,11 +45,11 @@
  "intro_local_source": "wikipedia",
  "images": [
   {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benediktinerinnenkloster%20St.%20Johann%2C%20Gesamtansicht%202.jpg?width=1280",
-   "title": "Benediktinerinnenkloster St. Johann, Gesamtansicht 2.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benediktinerkloster%20St.%20Johann.JPG?width=1280",
+   "title": "Benediktinerkloster St. Johann.JPG",
    "author": "",
    "license": "see Wikimedia Commons file page",
-   "source": "https://commons.wikimedia.org/wiki/File:Benediktinerinnenkloster%20St.%20Johann%2C%20Gesamtansicht%202.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Benediktinerkloster%20St.%20Johann.JPG",
    "provider": "wikimedia_commons"
   },
   {
@@ -103,106 +103,9 @@
   "nearest_airport_km": 69.8,
   "distance_beijing_km": 7878.4,
   "ferry_terminals": [],
-  "railway_stations": [
-   {
-    "name": "Scuol-Tarasp",
-    "name_en": null,
-    "lat": 46.7937874,
-    "lon": 10.286768,
-    "distance_km": 22.0,
-    "operator": "RhB"
-   },
-   {
-    "name": "Ardez",
-    "name_en": null,
-    "lat": 46.7735442,
-    "lon": 10.2010116,
-    "distance_km": 24.7,
-    "operator": "RhB"
-   },
-   {
-    "name": "Guarda",
-    "name_en": null,
-    "lat": 46.7715125,
-    "lon": 10.1503912,
-    "distance_km": 27.6,
-    "operator": "RhB"
-   },
-   {
-    "name": "Zernez",
-    "name_en": null,
-    "lat": 46.6978578,
-    "lon": 10.0900939,
-    "distance_km": 28.4,
-    "operator": "RhB"
-   },
-   {
-    "name": "Lavin",
-    "name_en": null,
-    "lat": 46.7696534,
-    "lon": 10.1110912,
-    "distance_km": 30.1,
-    "operator": "RhB"
-   }
-  ]
+  "railway_stations": []
  },
- "hotels": [
-  {
-   "name": "Grand Hotel Bagni Nuovi",
-   "name_en": null,
-   "stars": 5,
-   "brand": "QC Terme",
-   "lat": 46.4864895,
-   "lon": 10.3608076,
-   "distance_km": 17.3,
-   "kind": "star",
-   "source": "OpenStreetMap"
-  },
-  {
-   "name": "Grandhotel Scuol Palace",
-   "name_en": null,
-   "stars": 5,
-   "brand": null,
-   "lat": 46.7895795,
-   "lon": 10.2757321,
-   "distance_km": 22.1,
-   "kind": "star",
-   "source": "OpenStreetMap"
-  },
-  {
-   "name": "Hotel Paradies",
-   "name_en": null,
-   "stars": 5,
-   "brand": null,
-   "lat": 46.78632,
-   "lon": 10.2393698,
-   "distance_km": 23.6,
-   "kind": "star",
-   "source": "OpenStreetMap"
-  },
-  {
-   "name": "Passhotel Flüela Hospiz AG",
-   "name_en": null,
-   "stars": 5,
-   "brand": "Unbound Collection",
-   "lat": 46.7503015,
-   "lon": 9.9471358,
-   "distance_km": 40.5,
-   "kind": "star",
-   "source": "OpenStreetMap"
-  },
-  {
-   "name": "Trofana",
-   "name_en": null,
-   "stars": 5,
-   "brand": null,
-   "lat": 47.0085158,
-   "lon": 10.286533,
-   "distance_km": 43.9,
-   "kind": "star",
-   "source": "OpenStreetMap"
-  }
- ],
+ "hotels": [],
  "visa": {
   "iso2": "CH",
   "country_zh": "瑞士",
@@ -277,5 +180,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-12-07T13:54:38Z"
+ "updated_at": "2026-12-14T20:03:08Z"
 }

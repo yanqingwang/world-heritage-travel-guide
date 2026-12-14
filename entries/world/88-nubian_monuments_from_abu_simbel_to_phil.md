@@ -8,13 +8,13 @@ country: "EG"
 country_zh: "埃及"
 country_en: "Egypt"
 unesco_id: "88"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "1979"
 criteria: "(i)(iii)(vi)"
 lat: 22.33638889
 lon: 31.62611111
-updated_at: "2026-12-07T13:54:12Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 阿布辛拜勒至菲莱的努比亚遗址 / Nubian Monuments from Abu Simbel to Philae
@@ -27,21 +27,9 @@ updated_at: "2026-12-07T13:54:12Z"
 
 *Abu Simbel 02 977.PNG · see Wikimedia Commons file page*
 
-![Abuhoda church.jpg](https://upload.wikimedia.org/wikipedia/commons/d/d8/Abuhoda_church.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+![Nubian Monuments from Abu Simbel to Philae](https://whc.unesco.org/uploads/sites/site_88.jpg)
 
-*Abuhoda church.jpg · James Breasted · Public domain*
-
-![Ancient civilizations, Nubia - UNESCO - PHOTO0000003069 0000.tiff](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ancient_civilizations%2C_Nubia_-_UNESCO_-_PHOTO0000003069_0000.tiff/lossy-page1-1280px-Ancient_civilizations%2C_Nubia_-_UNESCO_-_PHOTO0000003069_0000.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Ancient civilizations, Nubia - UNESCO - PHOTO0000003069 0000.tiff · Van der Haagen · CC BY-SA 3.0 igo*
-
-![Ancient civilizations, Nubia - UNESCO - PHOTO0000003069 0001.tiff](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Ancient_civilizations%2C_Nubia_-_UNESCO_-_PHOTO0000003069_0001.tiff/lossy-page1-1280px-Ancient_civilizations%2C_Nubia_-_UNESCO_-_PHOTO0000003069_0001.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Ancient civilizations, Nubia - UNESCO - PHOTO0000003069 0001.tiff · Van der Haagen · CC BY-SA 3.0 igo*
-
-![Egyptology, Nubia - UNESCO - PHOTO0000003407 0000.tiff](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Egyptology%2C_Nubia_-_UNESCO_-_PHOTO0000003407_0000.tiff/lossy-page1-1280px-Egyptology%2C_Nubia_-_UNESCO_-_PHOTO0000003407_0000.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
-
-*Egyptology, Nubia - UNESCO - PHOTO0000003407 0000.tiff · CC BY-SA 3.0 igo*
+*Nubian Monuments from Abu Simbel to Philae · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
 
 ## 简介 / Introduction
 
@@ -65,12 +53,6 @@ This outstanding archaeological area contains such magnificent monuments as the 
 - ✈ **Aswan International Airport (ASW)** — 218.0 km
 - ✈ **Dongola Airport (DOG)** — 375.1 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **8018.9 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

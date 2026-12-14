@@ -14,7 +14,7 @@ year: "1979"
 criteria: "(iv)(vi)"
 lat: 35.29638889
 lon: 10.70694444
-updated_at: "2026-12-07T13:54:10Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 杰姆的圆形竞技场 / Amphitheatre of El Jem
@@ -87,7 +87,7 @@ The impressive ruins of the largest colosseum in North Africa, a huge amphitheat
 
 **visa_free** · 90 days
 
-Visa not required[6] For tourism purposes only. When entering the country, a paid hotel reservation (Bon-Voucher) and a round-trip flight ticket that matches the duration of the stay in Tunisia is required.[151]
+Visa not required[6] For tourism purposes only. When entering the country, a paid hotel reservation (Bon-Voucher) and a round-trip flight ticket that matches the duration of the stay in Tunisia is required.[150]
 
 *签证政策会变化，出行前请核实。*
 

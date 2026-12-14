@@ -10,8 +10,8 @@
  "city_zh": "泉州市",
  "city_en": "Quanzhou",
  "name_zh": "泉州市清源山风景名胜区",
- "name_en": "Huanglong Scenic and Historic Interest Area",
- "name_en_source": "wikipedia",
+ "name_en": "Quanzhoushiqingyuanshan Scenic and Historic Area",
+ "name_en_source": "pinyin",
  "slug": "quanzhoushiqingyuanshanfengjingmingshengqu-731",
  "lat": 24.947416,
  "lon": 118.603989,
@@ -26,8 +26,8 @@
  "admission_source": "景区公告/政府发布（2026-11 核验）",
  "admission_checked_at": "2026-11-19",
  "intro_zh": "清源山景区是泉州十八景之一，由清源山、九日山、灵山圣墓三大片区组成，总面积62平方公里。清源山以36洞天、18胜景闻名，其中尤以老君岩、千手岩、弥陀岩、碧霄岩、瑞象岩、虎乳泉、南台岩、清源洞、赐恩岩等为胜。",
- "intro_en": "Huanglong (simplified Chinese: 黄龙; traditional Chinese: 黃龍; pinyin: Huánglóng; lit. 'yellow dragon') is a scenic and historic interest area in the northwest part of Sichuan, China. It is located in the southern part of the Minshan mountain range, 370 kilometres (230 mi) north-northwest of the capital Chengdu. This area is known for its colorful travertine pools formed by calcite deposits, especially in Huanglonggou (Yellow Dragon Gully), as well as diverse forest ecosystems, snow-capped peaks, waterfalls and hot springs. Huanglong is also home to many endangered species including the giant panda and the Sichuan golden snub-nosed monkey. In addition, a large population of the endemic orchid species Cypripedium plectrochilum was discovered at the site. Huanglong was declared a World Heritage Site by UNESCO in 1992 because of its outstanding travertine formations, waterfalls and limestone formations as well as its travertine terraces and lakes rating among the three most outstanding examples in the world.",
- "intro_en_source": "wikipedia",
+ "intro_en": "Qingyuan Mountain Scenic Area is one of the eighteen scenic spots in Quanzhou. It consists of three large areas: Qingyuan Mountain, Jiuri Mountain and Lingshan Holy Tomb, with a total area of ​​62 square kilometers. Qingyuan Mountain is famous for its 36 caves and 18 scenic spots, among which Laojun Rock, Thousand Hands Rock, Mituo Rock, Bixiao Rock, Ruixiang Rock, Huru Spring, Nantai Rock, Qingyuan Cave, Ci'en Rock, etc. are the most popular.",
+ "intro_en_source": "machine_translation",
  "images": [],
  "web": "",
  "booking": "",
@@ -159,9 +159,9 @@
  "hotels_nearby_30km": 0,
  "info_languages": {
   "zh": true,
-  "en": true,
-  "ja": true,
-  "ko": true,
+  "en": false,
+  "ja": false,
+  "ko": false,
   "source": [
    "Wikipedia language editions",
    "official website language switcher"
@@ -182,7 +182,7 @@
   "voltage": "220V/50Hz"
  },
  "foreign_visitors": {
-  "status": "likely_open",
+  "status": "unknown",
   "note_zh": "中国 5A 景区通常对境外游客开放；部分景区需护照实名预约，出行前请以官网为准。",
   "note_en": "Most 5A sites admit international visitors; passport-based reservations may be required. Check the official site before travelling."
  },
@@ -193,12 +193,12 @@
   },
   {
    "name": "Wikipedia",
-   "url": "https://zh.wikipedia.org/wiki/黄龙风景名胜区"
+   "url": "https://zh.wikipedia.org/wiki/武夷山风景名胜区"
   },
   {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-12-07T13:54:07Z"
+ "updated_at": "2026-12-14T20:03:05Z"
 }

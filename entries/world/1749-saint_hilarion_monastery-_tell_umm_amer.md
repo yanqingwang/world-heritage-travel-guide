@@ -14,7 +14,7 @@ year: "2024"
 criteria: "(ii)(iii)(vi)"
 lat: 31.4472
 lon: 34.3663
-updated_at: "2026-12-07T13:58:48Z"
+updated_at: "2026-12-14T20:03:15Z"
 ---
 
 # 圣希拉里翁修道院 / 特尔乌姆阿迈尔 / Saint Hilarion Monastery/ Tell Umm Amer

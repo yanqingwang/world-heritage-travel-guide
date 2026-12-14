@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T13:38:21Z",
+ "fetched_at": "2026-12-14T19:28:52Z",
  "source": "OurAirports (public domain)",
  "count": 4009,
  "airports": [
@@ -2623,15 +2623,6 @@
    "type": "medium_airport"
   },
   {
-   "name": "Ottawa / Rockcliffe Airport",
-   "iata": "YRO",
-   "city": "Ottawa",
-   "country": "CA",
-   "lat": 45.460496,
-   "lon": -75.644001,
-   "type": "medium_airport"
-  },
-  {
    "name": "Red Sucker Lake Airport",
    "iata": "YRS",
    "city": "Red Sucker Lake",
@@ -4830,7 +4821,7 @@
   {
    "name": "Oban Airport",
    "iata": "OBN",
-   "city": "North Connel",
+   "city": "North Connel, Argyll and Bute",
    "country": "GB",
    "lat": 56.463501,
    "lon": -5.39967,
@@ -20119,15 +20110,6 @@
    "type": "medium_airport"
   },
   {
-   "name": "Latakia International Airport",
-   "iata": "LTK",
-   "city": "Latakia",
-   "country": "SY",
-   "lat": 35.4011,
-   "lon": 35.9487,
-   "type": "medium_airport"
-  },
-  {
    "name": "Hamad International Airport",
    "iata": "DOH",
    "city": "Doha",
@@ -23890,6 +23872,15 @@
    "type": "medium_airport"
   },
   {
+   "name": "Dourados Airport",
+   "iata": "DOU",
+   "city": "Dourados",
+   "country": "BR",
+   "lat": -22.203355,
+   "lon": -54.928049,
+   "type": "small_airport"
+  },
+  {
    "name": "Eduardo Gomes International Airport",
    "iata": "MAO",
    "city": "Manaus",
@@ -23930,8 +23921,8 @@
    "iata": "FOR",
    "city": "Fortaleza",
    "country": "BR",
-   "lat": -3.775833,
-   "lon": -38.532222,
+   "lat": -3.776177,
+   "lon": -38.533197,
    "type": "large_airport"
   },
   {
@@ -25912,7 +25903,7 @@
    "country": "SR",
    "lat": 5.863807,
    "lon": -55.189504,
-   "type": "small_airport"
+   "type": "medium_airport"
   },
   {
    "name": "Palo Verde Airport",
@@ -28324,7 +28315,7 @@
    "country": "UZ",
    "lat": 40.984622,
    "lon": 71.5578,
-   "type": "large_airport"
+   "type": "medium_airport"
   },
   {
    "name": "Andijan International Airport",
@@ -28343,6 +28334,15 @@
    "lat": 40.358799,
    "lon": 71.745003,
    "type": "medium_airport"
+  },
+  {
+   "name": "Kokand Airport",
+   "iata": "OQN",
+   "city": "Kokand",
+   "country": "UZ",
+   "lat": 40.447781,
+   "lon": 70.991149,
+   "type": "small_airport"
   },
   {
    "name": "Nukus International Airport",
@@ -28387,7 +28387,7 @@
    "country": "UZ",
    "lat": 38.802246,
    "lon": 65.773068,
-   "type": "small_airport"
+   "type": "medium_airport"
   },
   {
    "name": "Samarkand International Airport",
@@ -28405,15 +28405,6 @@
    "country": "UZ",
    "lat": 37.287261,
    "lon": 67.311869,
-   "type": "medium_airport"
-  },
-  {
-   "name": "Tashkent-Khumo International Airport",
-   "iata": "TVT",
-   "city": "Tashkent",
-   "country": "UZ",
-   "lat": 41.312889,
-   "lon": 69.395535,
    "type": "medium_airport"
   },
   {
@@ -28685,6 +28676,15 @@
    "lat": 53.504902,
    "lon": 50.164299,
    "type": "large_airport"
+  },
+  {
+   "name": "Shahrisabz Southwest Airport",
+   "iata": "RBZ",
+   "city": "Shahrisabz",
+   "country": "UZ",
+   "lat": 39.030067,
+   "lon": 66.775825,
+   "type": "small_airport"
   },
   {
    "name": "Urzhar Airport",

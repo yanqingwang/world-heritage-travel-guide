@@ -14,7 +14,7 @@ year: "2021"
 criteria: "(iii)"
 lat: 38.38194444
 lon: 38.36111111
-updated_at: "2026-12-07T13:58:16Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 阿斯兰特佩土丘 / Arslantepe Mound
@@ -58,7 +58,7 @@ Arslantepe Höyüğü veya Melid, Malatya'nın 7 km kuzeydoğusunda yer alan bir
 
 **visa_free** · 90 days
 
-Visa not required[6] 90 days within any 180-day period.[152]
+Visa not required[6] 90 days within any 180-day period.[151]
 
 *签证政策会变化，出行前请核实。*
 

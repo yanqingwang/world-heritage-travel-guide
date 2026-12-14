@@ -14,7 +14,7 @@ year: "2026"
 criteria: "(vii)(ix)(x)"
 lat: 6.5138
 lon: 32.9586
-updated_at: "2026-12-07T13:58:53Z"
+updated_at: "2026-12-14T20:03:17Z"
 ---
 
 # 博马—巴丁吉罗迁徙景观 / Boma–Badingilo Migratory Landscape
@@ -52,7 +52,7 @@ The property comprises Boma National Park, Badingilo National Park, and the surr
 
 **evisa**
 
-eVisa[6][138] Obtainable online. Printed visa authorization must be presented at the time of travel. Holders of passports for public affairs do not require a visa.[18]
+eVisa[6][137] Obtainable online. Printed visa authorization must be presented at the time of travel. Holders of passports for public affairs do not require a visa.[18]
 
 *签证政策会变化，出行前请核实。*
 

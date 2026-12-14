@@ -14,7 +14,7 @@ year: "2015"
 criteria: "(ii)(iv)"
 lat: 1.3151
 lon: 103.8162
-updated_at: "2026-12-07T13:57:50Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 新加坡植物园 / Singapore Botanic Gardens
@@ -84,7 +84,7 @@ Situated at the heart of the city of Singapore, the site demonstrates the evolut
 
 **visa_free** · 30 days
 
-Visa not required[6] Holders of travel documents other than Chinese passports must obtain visa in advance or transit without visa.[134]
+Visa not required[6] Holders of travel documents other than Chinese passports must obtain visa in advance or transit without visa.[133]
 
 *签证政策会变化，出行前请核实。*
 

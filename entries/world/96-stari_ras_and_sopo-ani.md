@@ -14,7 +14,7 @@ year: "1979"
 criteria: "(i)(iii)"
 lat: 43.11889
 lon: 20.42278
-updated_at: "2026-12-07T13:54:12Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 斯塔里斯和索泼查尼修道院 / Stari Ras and Sopoćani
@@ -52,7 +52,7 @@ On the outskirts of Stari Ras, the first capital of Serbia, there is an impressi
 
 **visa_free** · 30 days
 
-Visa not required[6] Holders of passports for public affairs do not require a visa up to 90 days within a 6-month period. Long stay (up to 180 days) visas are issued free of charge.[129]
+Visa not required[6] Holders of passports for public affairs do not require a visa up to 90 days within a 6-month period. Long stay (up to 180 days) visas are issued free of charge.[128]
 
 *签证政策会变化，出行前请核实。*
 

@@ -14,7 +14,7 @@ year: "1981"
 criteria: "(vii)(viii)"
 lat: -50.330530387
 lon: -73.234164314
-updated_at: "2026-12-07T13:54:21Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 冰川国家公园 / Los Glaciares National Park

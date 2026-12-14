@@ -8,13 +8,13 @@ country: "CI"
 country_zh: "科特迪瓦"
 country_en: "Ivory Coast"
 unesco_id: "155"
-tier: "full"
+tier: "basic"
 category: "Natural"
 year: "1981"
 criteria: "(ix)(x)"
 lat: 7.603
 lon: -8.391
-updated_at: "2026-12-07T13:54:23Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 宁巴山自然保护区 / Mount Nimba Strict Nature Reserve
@@ -53,12 +53,6 @@ Situé aux confins de la Guinée, du Liberia et de la Côte d’Ivoire, le mont 
 - ✈ **Spriggs Payne Airport (MLW)** — 299.4 km
 - ✈ **Bouaké Airport (BYK)** — 365.9 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **12541.2 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

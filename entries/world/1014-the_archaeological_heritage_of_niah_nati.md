@@ -14,7 +14,7 @@ year: "2024"
 criteria: "(iii)(v)"
 lat: 3.813889
 lon: 113.781389
-updated_at: "2026-12-07T13:56:26Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 尼亚国家公园洞穴考古遗产 / The Archaeological Heritage of Niah National Park’s Caves Complex

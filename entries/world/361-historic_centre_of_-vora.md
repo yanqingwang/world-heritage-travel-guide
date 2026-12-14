@@ -14,7 +14,7 @@ year: "1986"
 criteria: "(ii)(iv)"
 lat: 38.57305556
 lon: -7.90777778
-updated_at: "2026-12-07T13:54:51Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 埃武拉历史中心 / Historic Centre of Évora

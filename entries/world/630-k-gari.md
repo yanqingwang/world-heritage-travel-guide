@@ -14,7 +14,7 @@ year: "1992"
 criteria: "(vii)(viii)(ix)"
 lat: -25.24
 lon: 153.15
-updated_at: "2026-12-07T13:55:09Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 弗雷泽岛 / K’gari

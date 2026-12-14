@@ -14,7 +14,7 @@ year: "1989"
 criteria: "(vii)(viii)"
 lat: -17.924777777778
 lon: 25.858055555556
-updated_at: "2026-12-07T13:55:00Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 莫西奥图尼亚瀑布（维多利亚瀑布） / Mosi-oa-Tunya / Victoria Falls
@@ -64,7 +64,7 @@ These are among the most spectacular waterfalls in the world. The Zambezi River,
 
 **visa_free** · 30 days
 
-Visa not required[6][163] Also eligible for a universal visa allowing access to Zimbabwe.
+Visa not required[6][162] Also eligible for a universal visa allowing access to Zimbabwe.
 
 *签证政策会变化，出行前请核实。*
 

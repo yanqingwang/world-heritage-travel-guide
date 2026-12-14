@@ -2,8 +2,8 @@
  "id": "wh-1179",
  "unesco_id": "1179",
  "dataset": "unesco",
- "tier": "full",
- "popularity_rank": 585,
+ "tier": "basic",
+ "popularity_rank": 667,
  "popularity_score": 4391,
  "country": "CH",
  "country_zh": "瑞士",
@@ -53,36 +53,12 @@
    "provider": "wikimedia_commons"
   },
   {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/20180619_WalenseeHwy_5649_%2848402931772%29.jpg/1280px-20180619_WalenseeHwy_5649_%2848402931772%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "20180619 WalenseeHwy 5649 (48402931772).jpg",
-   "author": "Ray Swi-hymn from Sijhih-Taipei, Taiwan",
-   "license": "CC BY-SA 2.0",
-   "credit": "20180619_WalenseeHwy_5649",
-   "source": "https://commons.wikimedia.org/wiki/File:20180619_WalenseeHwy_5649_%2848402931772%29.jpg"
-  },
-  {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Attraction_Switzerland_winter_walk_cassons.jpg/1280px-Attraction_Switzerland_winter_walk_cassons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "Attraction Switzerland winter walk cassons.jpg",
-   "author": "Caumasee",
-   "license": "CC BY-SA 3.0",
-   "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:Attraction_Switzerland_winter_walk_cassons.jpg"
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Dolf_vom_Fil_de_Cassons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "title": "Dolf vom Fil de Cassons.jpg",
-   "author": "Caumasee at de.wikipedia",
-   "license": "Public domain",
-   "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:Dolf_vom_Fil_de_Cassons.jpg"
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Dolf_vom_Segnesboden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "title": "Dolf vom Segnesboden.jpg",
-   "author": "Caumasee at de.wikipedia",
-   "license": "Public domain",
-   "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:Dolf_vom_Segnesboden.jpg"
+   "url": "https://whc.unesco.org/uploads/sites/site_1179.jpg",
+   "title": "Swiss Tectonic Arena Sardona",
+   "author": "UNESCO World Heritage Centre",
+   "license": "UNESCO / linked thumbnail",
+   "source": "https://whc.unesco.org/en/list/1179",
+   "provider": "unesco"
   }
  ],
  "unesco_url": "https://whc.unesco.org/en/list/1179",
@@ -126,148 +102,10 @@
   ],
   "nearest_airport_km": 67.4,
   "distance_beijing_km": 7910.8,
-  "ferry_terminals": [
-   {
-    "name": "Mols (See)",
-    "name_en": null,
-    "lat": 47.1130139,
-    "lon": 9.2781549,
-    "distance_km": 21.9,
-    "operator": "SW"
-   },
-   {
-    "name": "Unterterzen (See)",
-    "name_en": null,
-    "lat": 47.1149212,
-    "lon": 9.2532921,
-    "distance_km": 22.0,
-    "operator": "SW"
-   },
-   {
-    "name": "Murg West (See)",
-    "name_en": null,
-    "lat": 47.1132277,
-    "lon": 9.2112148,
-    "distance_km": 22.1,
-    "operator": "SW"
-   },
-   {
-    "name": "Murg Ost (See)",
-    "name_en": null,
-    "lat": 47.1147715,
-    "lon": 9.2179417,
-    "distance_km": 22.2,
-    "operator": "SW"
-   },
-   {
-    "name": "Mühlehorn (See)",
-    "name_en": null,
-    "lat": 47.118321,
-    "lon": 9.1744264,
-    "distance_km": 23.1,
-    "operator": "SW"
-   }
-  ],
-  "railway_stations": [
-   {
-    "name": "Versam-Safien",
-    "name_en": null,
-    "lat": 46.8072915,
-    "lon": 9.3103409,
-    "distance_km": 13.0,
-    "operator": "RhB"
-   },
-   {
-    "name": "Trin",
-    "name_en": null,
-    "lat": 46.8166075,
-    "lon": 9.3593937,
-    "distance_km": 13.9,
-    "operator": "RhB"
-   },
-   {
-    "name": "Valendas-Sagogn",
-    "name_en": null,
-    "lat": 46.7916727,
-    "lon": 9.2754924,
-    "distance_km": 14.0,
-    "operator": "RhB"
-   },
-   {
-    "name": "Castrisch",
-    "name_en": null,
-    "lat": 46.7783921,
-    "lon": 9.2328803,
-    "distance_km": 15.4,
-    "operator": "RhB"
-   },
-   {
-    "name": "Schwanden GL",
-    "name_en": null,
-    "lat": 46.9968537,
-    "lon": 9.0775166,
-    "distance_km": 15.8,
-    "operator": "SBB"
-   }
-  ]
+  "ferry_terminals": [],
+  "railway_stations": []
  },
- "hotels": [
-  {
-   "name": "Grandhotel Waldhaus",
-   "name_en": null,
-   "stars": 5,
-   "brand": null,
-   "lat": 46.8265445,
-   "lon": 9.2861183,
-   "distance_km": 10.4,
-   "kind": "star",
-   "source": "OpenStreetMap"
-  },
-  {
-   "name": "Grand Hotel Quellenhof",
-   "name_en": null,
-   "stars": 5,
-   "brand": "Resort Ragaz",
-   "lat": 47.0004508,
-   "lon": 9.5039164,
-   "distance_km": 21.4,
-   "kind": "star",
-   "source": "OpenStreetMap"
-  },
-  {
-   "name": "7132 Hotel",
-   "name_en": null,
-   "stars": 5,
-   "brand": null,
-   "lat": 46.6224284,
-   "lon": 9.1818656,
-   "distance_km": 33.1,
-   "kind": "star",
-   "source": "OpenStreetMap"
-  },
-  {
-   "name": "Arosa Kulm Hotel",
-   "name_en": null,
-   "stars": 5,
-   "brand": null,
-   "lat": 46.7748547,
-   "lon": 9.6650356,
-   "distance_km": 35.3,
-   "kind": "star",
-   "source": "OpenStreetMap"
-  },
-  {
-   "name": "Grandhotel Belvédère",
-   "name_en": null,
-   "stars": 5,
-   "brand": null,
-   "lat": 46.8005341,
-   "lon": 9.8261939,
-   "distance_km": 45.7,
-   "kind": "star",
-   "source": "OpenStreetMap"
-  }
- ],
+ "hotels": [],
  "visa": {
   "iso2": "CH",
   "country_zh": "瑞士",
@@ -341,5 +179,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-12-07T13:57:07Z"
+ "updated_at": "2026-12-14T20:03:12Z"
 }

@@ -14,7 +14,7 @@ year: "1981"
 criteria: "(ii)(v)"
 lat: 34.0625
 lon: -4.9725
-updated_at: "2026-12-07T13:54:26Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 非斯的阿拉伯人聚居区 / Medina of Fez

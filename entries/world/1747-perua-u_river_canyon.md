@@ -14,7 +14,7 @@ year: "2025"
 criteria: "(vii)(viii)"
 lat: -14.9
 lon: -44.05
-updated_at: "2026-12-07T13:58:48Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 佩鲁瓦苏河峡谷 / Peruaçu River Canyon

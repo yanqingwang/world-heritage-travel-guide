@@ -13,7 +13,7 @@ province_en: "Guizhou"
 city_en: "Zunyi City"
 lat: 28.542853
 lon: 105.739586
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 遵义市赤水市赤水丹霞旅游区 / Chishuidanxiadimao Tourist Area

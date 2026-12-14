@@ -14,7 +14,7 @@ year: "2023"
 criteria: "(ii)(iii)"
 lat: 35.058352777
 lon: 51.420136111
-updated_at: "2026-12-07T13:58:20Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 波斯商队驿站 / The Persian Caravanserai

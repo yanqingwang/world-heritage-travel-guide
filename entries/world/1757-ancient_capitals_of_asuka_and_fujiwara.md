@@ -8,13 +8,13 @@ country: "JP"
 country_zh: "日本"
 country_en: "Japan"
 unesco_id: "1757"
-tier: "basic"
+tier: "full"
 category: "Cultural"
 year: "2026"
 criteria: "(ii)(iii)"
 lat: 34.470277777
 lon: 135.823611111
-updated_at: "2026-12-07T13:58:50Z"
+updated_at: "2026-12-14T20:03:17Z"
 ---
 
 # 飞鸟与藤原古都 / Ancient Capitals of Asuka and Fujiwara
@@ -27,9 +27,21 @@ updated_at: "2026-12-07T13:58:50Z"
 
 *Yamadadera sisekihi01.jpg · see Wikimedia Commons file page*
 
-![Ancient Capitals of Asuka and Fujiwara](https://whc.unesco.org/uploads/sites/site_1757.jpg)
+![Man'yō Museum World Heritage guidance corner 01.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Man%27y%C5%8D_Museum_World_Heritage_guidance_corner_01.jpg/1280px-Man%27y%C5%8D_Museum_World_Heritage_guidance_corner_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*Ancient Capitals of Asuka and Fujiwara · UNESCO World Heritage Centre · UNESCO / linked thumbnail*
+*Man'yō Museum World Heritage guidance corner 01.jpg · ドクター・イエロー · CC0*
+
+![Man'yō Museum World Heritage guidance corner 02.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Man%27y%C5%8D_Museum_World_Heritage_guidance_corner_02.jpg/1280px-Man%27y%C5%8D_Museum_World_Heritage_guidance_corner_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Man'yō Museum World Heritage guidance corner 02.jpg · ドクター・イエロー · CC0*
+
+![Man'yō Museum World Heritage guidance corner 03.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Man%27y%C5%8D_Museum_World_Heritage_guidance_corner_03.jpg/1280px-Man%27y%C5%8D_Museum_World_Heritage_guidance_corner_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*Man'yō Museum World Heritage guidance corner 03.jpg · ドクター・イエロー · CC0*
+
+![奈文研・藤原宮跡資料室.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/%E5%A5%88%E6%96%87%E7%A0%94%E3%83%BB%E8%97%A4%E5%8E%9F%E5%AE%AE%E8%B7%A1%E8%B3%87%E6%96%99%E5%AE%A4.jpg/1280px-%E5%A5%88%E6%96%87%E7%A0%94%E3%83%BB%E8%97%A4%E5%8E%9F%E5%AE%AE%E8%B7%A1%E8%B3%87%E6%96%99%E5%AE%A4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*奈文研・藤原宮跡資料室.jpg · 番記者 · CC0*
 
 ## 简介 / Introduction
 
@@ -53,6 +65,12 @@ Located in the southern part of the Nara Basin, Asuka and Fujiwara were the two 
 - ✈ **Kansai International Airport (KIX)** — 53.4 km
 - ✈ **Kobe Airport (UKB)** — 57.8 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **1762.0 km**
+
+## 附近酒店 / Nearby hotels
+
+- 暂无 / none
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

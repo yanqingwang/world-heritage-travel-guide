@@ -14,7 +14,7 @@ year: "1980"
 criteria: "(iv)(vi)"
 lat: 14.837963888
 lon: -89.142441666
-updated_at: "2026-12-07T13:54:17Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 科潘玛雅古迹遗址 / Maya Site of Copan

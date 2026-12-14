@@ -14,7 +14,7 @@ year: "2007"
 criteria: "(iv)(v)"
 lat: -28.6
 lon: 17.203888888
-updated_at: "2026-12-07T13:57:20Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 理查德斯维德文化植物景观 / Richtersveld Cultural and Botanical Landscape
@@ -52,7 +52,7 @@ The 160,000 ha Richtersveld Cultural and Botanical Landscape of dramatic mountai
 
 **evisa** · 90 days
 
-Electronic Travel Authorization / eVisa[137] With ETA, Chinese passport holders may enter via O. R. Tambo International Airport or Cape Town Airport for stays up to 90 days. ETA is valid for 1 year, multi-entry, with each stay up to 90 days. ETA issuance is usually within an hour. In addition to ETA, e-Visa is also available.
+Electronic Travel Authorization / eVisa[136] With ETA, Chinese passport holders may enter via O. R. Tambo International Airport or Cape Town Airport for stays up to 90 days. ETA is valid for 1 year, multi-entry, with each stay up to 90 days. ETA issuance is usually within an hour. In addition to ETA, e-Visa is also available.
 
 *签证政策会变化，出行前请核实。*
 

@@ -10,7 +10,7 @@
  "city_zh": "大同市",
  "city_en": "Datong",
  "name_zh": "大同市云冈石窟景区",
- "name_en": "Lubanyaoshiku Scenic Area",
+ "name_en": "Shiku Scenic Area",
  "name_en_source": "pinyin",
  "slug": "datongshiyungangshiku-847",
  "lat": 40.119273,
@@ -160,9 +160,10 @@
  "info_languages": {
   "zh": true,
   "en": false,
-  "ja": false,
-  "ko": false,
+  "ja": true,
+  "ko": true,
   "source": [
+   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -192,12 +193,12 @@
   },
   {
    "name": "Wikipedia",
-   "url": "https://zh.wikipedia.org/wiki/鲁班窑石窟"
+   "url": "https://zh.wikipedia.org/wiki/石窟"
   },
   {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-12-07T13:54:07Z"
+ "updated_at": "2026-12-14T20:03:05Z"
 }

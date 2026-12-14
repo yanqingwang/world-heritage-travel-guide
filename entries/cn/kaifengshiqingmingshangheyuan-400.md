@@ -13,7 +13,7 @@ province_en: "Henan"
 city_en: "Kaifeng"
 lat: 34.813951
 lon: 114.349998
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 开封市清明上河园景区 / Qingmingshangheyuan Scenic Area

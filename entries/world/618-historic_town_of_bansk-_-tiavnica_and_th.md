@@ -14,7 +14,7 @@ year: "1993"
 criteria: "(iv)(v)"
 lat: 48.46111
 lon: 18.9
-updated_at: "2026-12-07T13:55:09Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 历史名城班斯卡－什佳夫尼察及其工程建筑区 / Historic Town of Banská Štiavnica and the Technical Monuments in its Vicinity

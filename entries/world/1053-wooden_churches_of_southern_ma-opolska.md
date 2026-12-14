@@ -8,13 +8,13 @@ country: "PL"
 country_zh: "波兰"
 country_en: "Poland"
 unesco_id: "1053"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "2003"
 criteria: "(iii)(iv)"
 lat: 49.630591
 lon: 21.186051
-updated_at: "2026-12-07T13:56:34Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 南部小波兰木制教堂 / Wooden Churches of Southern Małopolska
@@ -53,12 +53,6 @@ Drewniane kościoły południowej Małopolski – grupa cennych historycznie i c
 - ✈ **Poprad-Tatry Airport (TAT)** — 92.5 km
 - ✈ **Košice International Airport (KSC)** — 107.7 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **6998.1 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

@@ -8,13 +8,13 @@ country: "ME"
 country_zh: "黑山"
 country_en: "Montenegro"
 unesco_id: "100"
-tier: "basic"
+tier: "full"
 category: "Natural"
 year: "1980"
 criteria: "(vii)(viii)(x)"
 lat: 43.250790077
 lon: 19.008466499
-updated_at: "2026-12-07T13:54:13Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 杜米托尔国家公园 / Durmitor National Park
@@ -59,6 +59,16 @@ This breathtaking national park was formed by glaciers and is traversed by river
 - ✈ **Mostar International Airport (OMO)** — 94.2 km
 - ✈ **Tivat Airport (TIV)** — 96.9 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **7616.2 km**
+
+## 附近酒店 / Nearby hotels
+
+- **Hotel Polar Star** — 16.6 km — star — 4★
+- **MB Hotel** — 14.3 km — star — 3★
+- **Hotel Enigma** — 14.4 km — star — 3★
+- **Ravnjak** — 43.8 km — star — 3★
+- **Hotel Pljevlja** — 30.6 km — star — 2★
+
+*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

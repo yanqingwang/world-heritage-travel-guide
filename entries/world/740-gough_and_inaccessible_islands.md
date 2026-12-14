@@ -14,7 +14,7 @@ year: "1995"
 criteria: "(vii)(x)"
 lat: -37.3
 lon: -12.68
-updated_at: "2026-12-07T13:55:30Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 戈夫岛和伊纳克塞瑟布尔岛 / Gough and Inaccessible Islands

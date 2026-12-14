@@ -14,7 +14,7 @@ year: "1979"
 criteria: "(iv)"
 lat: 30.84105
 lon: 29.66349
-updated_at: "2026-12-07T13:54:12Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 阿布米那基督教遗址 / Abu Mena

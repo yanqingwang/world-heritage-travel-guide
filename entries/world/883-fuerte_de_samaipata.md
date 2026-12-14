@@ -8,13 +8,13 @@ country: "BO"
 country_zh: "玻利维亚"
 country_en: "Bolivia"
 unesco_id: "883"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "1998"
 criteria: "(ii)(iii)"
 lat: -18.178355555
 lon: -63.818988888
-updated_at: "2026-12-07T13:55:59Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 萨迈帕塔考古遗址 / Fuerte de Samaipata
@@ -53,12 +53,6 @@ El sitio arqueológico de Samaipata consta de dos partes: el cerro, que posee nu
 - ✈ **Viru Viru International Airport (VVI)** — 93.5 km
 - ✈ **Alcantarí International Airport (SRE)** — 183.7 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **17538.9 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

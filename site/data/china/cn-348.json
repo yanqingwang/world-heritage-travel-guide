@@ -10,8 +10,8 @@
  "city_zh": "阿勒泰地区",
  "city_en": "Altay Prefecture",
  "name_zh": "阿勒泰地区可可托海景区",
- "name_en": "Aleitaidiqukeketuohai Scenic Area",
- "name_en_source": "pinyin",
+ "name_en": "Koktokay",
+ "name_en_source": "wikipedia",
  "slug": "aleitaidiqukeketuohai-348",
  "lat": 47.216809,
  "lon": 89.875277,
@@ -26,8 +26,8 @@
  "admission_source": "",
  "admission_checked_at": "2026-11-19",
  "intro_zh": "阿勒泰地区富蕴可可托海景区占地面积788平方公里，主要由卡拉先格尔地震断裂带、可可苏里、伊雷木湖、额尔齐斯大峡谷组成，集优美峡谷河源风光、沼泽湿地景观、寒极湖泊、独特地貌等自然景色为一体，融合草原游牧文化、西域民族风情、地域特色民俗等人文景观，以观光旅游、休闲度假、特种旅游（徒步、摄影等）、科学考察等为主要特色的国家5A级旅游景区、国际原生态旅游景区。",
- "intro_en": "The Fuyun Keketuo Sea Scenic Area in the Altay region covers an area of 788 square kilometers. It is mainly composed of the Karasengar Earthquake Fault Zone, Kekesuli, Iremu Lake, and the Irtysh Grand Canyon. It integrates beautiful canyon and river source scenery, swamp wetland landscape, cold arctic lakes, unique landforms and other natural features. The scenery is integrated into one, integrating grassland nomadic culture, ethnic customs of the Western Regions, regional folk customs and other cultural landscapes. It is a national 5A tourist attraction and an international original ecological tourist attraction with the main features of sightseeing, leisure vacation, special tourism (hiking, photography, etc.), scientific investigation, etc.",
- "intro_en_source": "machine_translation",
+ "intro_en": "Koktokay (Chinese: 可可托海; pinyin: Kěkětuōhǎi; Wade–Giles: Kʻo-kʻo-tʻo-hai, Kazakh: Köktoğay qalaşığı) is a town of Fuyun County, Altay Prefecture, Xinjiang, China. The Irtysh River flows through Köktokay. It has abundant mineral and touristic resources, including the Koktokay National Geopark (可可托海國家地質公園). As of 2000 it had a population of 6,014.",
+ "intro_en_source": "wikipedia",
  "images": [],
  "web": "",
  "booking": "",
@@ -103,13 +103,14 @@
    "source": "OpenStreetMap"
   }
  ],
- "hotels_nearby_30km": 1,
+ "hotels_nearby_30km": 0,
  "info_languages": {
   "zh": true,
-  "en": false,
+  "en": true,
   "ja": false,
   "ko": false,
   "source": [
+   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -128,7 +129,7 @@
   "voltage": "220V/50Hz"
  },
  "foreign_visitors": {
-  "status": "unknown",
+  "status": "likely_open",
   "note_zh": "中国 5A 景区通常对境外游客开放；部分景区需护照实名预约，出行前请以官网为准。",
   "note_en": "Most 5A sites admit international visitors; passport-based reservations may be required. Check the official site before travelling."
  },
@@ -138,9 +139,13 @@
    "url": "https://lyfw.mct.gov.cn/site/special/home"
   },
   {
+   "name": "Wikipedia",
+   "url": "https://zh.wikipedia.org/wiki/可可托海镇"
+  },
+  {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-12-07T13:54:08Z"
+ "updated_at": "2026-12-14T20:03:05Z"
 }

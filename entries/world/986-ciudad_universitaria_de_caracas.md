@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(i)(iv)"
 lat: 10.490833333
 lon: -66.890555555
-updated_at: "2026-12-07T13:56:16Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 加拉加斯大学城 / Ciudad Universitaria de Caracas
@@ -85,7 +85,7 @@ Construida entre 1940 y 1960 con arreglo a un proyecto del arquitecto Carlos Ra�
 
 **evisa**
 
-eVisa[6][159] Introduction of Electronic Visa System for Tourist and Business Travelers.[160][161] Holders of passports for public affairs do not require a visa.[18]
+eVisa[6][158] Introduction of Electronic Visa System for Tourist and Business Travelers.[159][160] Holders of passports for public affairs do not require a visa.[18]
 
 *签证政策会变化，出行前请核实。*
 

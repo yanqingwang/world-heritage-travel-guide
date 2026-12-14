@@ -2,7 +2,7 @@
 id: "cn-847"
 dataset: "china_5a"
 name_zh: "大同市云冈石窟景区"
-name_en: "Lubanyaoshiku Scenic Area"
+name_en: "Shiku Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Shanxi"
 city_en: "Datong"
 lat: 40.119273
 lon: 113.144291
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
-# 大同市云冈石窟景区 / Lubanyaoshiku Scenic Area
+# 大同市云冈石窟景区 / Shiku Scenic Area
 
 > 山西省 · 大同市 · 石窟艺术
 
@@ -53,10 +53,10 @@ The Yungang Grottoes are excavated on the mountain, with a large scale and majes
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh
+- 可用语言 / Available: zh, ja, ko
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/鲁班窑石窟)
+- [Wikipedia](https://zh.wikipedia.org/wiki/石窟)
 - [OpenStreetMap](https://www.openstreetmap.org/)

@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(iv)"
 lat: 56.038611111
 lon: 12.621944444
-updated_at: "2026-12-07T13:55:20Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 科隆博格城堡 / Kronborg Castle

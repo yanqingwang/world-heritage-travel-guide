@@ -8,13 +8,13 @@ country: "BF"
 country_zh: "布基纳法索"
 country_en: "Burkina Faso"
 unesco_id: "1225"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "2009"
 criteria: "(iii)"
 lat: 10.310277777
 lon: -3.563055555
-updated_at: "2026-12-07T13:57:11Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 洛罗佩尼遗址 / Ruins of Loropéni
@@ -23,9 +23,21 @@ updated_at: "2026-12-07T13:57:11Z"
 
 ## 图片 / Images
 
-![2016.05-441-131ap wall Loropéni Ruins nr.Loropéni(Poni Prv.),BF sun15may2016-1106h.jpg](https://commons.wikimedia.org/wiki/Special:FilePath/2016.05-441-131ap%20wall%20Lorop%C3%A9ni%20Ruins%20nr.Lorop%C3%A9ni%28Poni%20Prv.%29%2CBF%20sun15may2016-1106h.jpg?width=1280)
+![2016.05-441-131ap wall Loropéni Ruins nr.Loropéni(Poni Prv.),BF sun15may2016-1106h.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/2016.05-441-131ap_wall_Lorop%C3%A9ni_Ruins_nr.Lorop%C3%A9ni%28Poni_Prv.%29%2CBF_sun15may2016-1106h.jpg/1280px-2016.05-441-131ap_wall_Lorop%C3%A9ni_Ruins_nr.Lorop%C3%A9ni%28Poni_Prv.%29%2CBF_sun15may2016-1106h.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
-*2016.05-441-131ap wall Loropéni Ruins nr.Loropéni(Poni Prv.),BF sun15may2016-1106h.jpg · see Wikimedia Commons file page*
+*2016.05-441-131ap wall Loropéni Ruins nr.Loropéni(Poni Prv.),BF sun15may2016-1106h.jpg · Rik Schuiling / TropCrop-TCS · CC BY-SA 4.0*
+
+![2016.05-441-134ap archeology,excavation Loropéni Ruins nr.Loropéni(Poni Prv.),BF sun15may2016-1119h.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/2016.05-441-134ap_archeology%2Cexcavation_Lorop%C3%A9ni_Ruins_nr.Lorop%C3%A9ni%28Poni_Prv.%29%2CBF_sun15may2016-1119h.jpg/1280px-2016.05-441-134ap_archeology%2Cexcavation_Lorop%C3%A9ni_Ruins_nr.Lorop%C3%A9ni%28Poni_Prv.%29%2CBF_sun15may2016-1119h.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*2016.05-441-134ap archeology,excavation Loropéni Ruins nr.Loropéni(Poni Prv.),BF sun15may2016-1119h.jpg · Rik Schuiling / TropCrop-TCS · CC BY-SA 4.0*
+
+![Loropéni-location-map.png](https://upload.wikimedia.org/wikipedia/commons/2/27/Lorop%C3%A9ni-location-map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled)
+
+*Loropéni-location-map.png · Burkina_Faso_location_map.svg : Uwe Dedering derivative work: Ericleb01 ( talk ) · CC BY-SA 3.0*
+
+![WL-BF-Loropéni-Carcasse de Bus calciné sur la route.jpg](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/WL-BF-Lorop%C3%A9ni-Carcasse_de_Bus_calcin%C3%A9_sur_la_route.jpg/1280px-WL-BF-Lorop%C3%A9ni-Carcasse_de_Bus_calcin%C3%A9_sur_la_route.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+*WL-BF-Loropéni-Carcasse de Bus calciné sur la route.jpg · WILLAV-FR · CC BY-SA 4.0*
 
 ![Ruins of Loropéni](https://whc.unesco.org/uploads/sites/site_1225.jpg)
 
@@ -55,12 +67,6 @@ Ruins of Loropéni (France: Ruines de Loropéni) a ya yʋum tus a nu ne yʋm tus
 - ✈ **Korhogo Airport (HGO)** — 241.3 km
 - ✈ **Yakubu Tali International Airport (TML)** — 307.1 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **11690.3 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

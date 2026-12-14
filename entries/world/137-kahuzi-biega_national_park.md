@@ -14,7 +14,7 @@ year: "1980"
 criteria: "(x)"
 lat: -2.314805555
 lon: 28.758666666
-updated_at: "2026-12-07T13:54:21Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 卡胡兹－别加国家公园 / Kahuzi-Biega National Park

@@ -14,7 +14,7 @@ year: "1994"
 criteria: "(ii)(iv)(v)"
 lat: 41.26
 lon: 32.68972
-updated_at: "2026-12-07T13:55:09Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 萨夫兰博卢城 / City of Safranbolu
@@ -52,7 +52,7 @@ From the 13th century to the advent of the railway in the early 20th century, Sa
 
 **visa_free** · 90 days
 
-Visa not required[6] 90 days within any 180-day period.[152]
+Visa not required[6] 90 days within any 180-day period.[151]
 
 *签证政策会变化，出行前请核实。*
 

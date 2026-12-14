@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(ii)(iii)"
 lat: 40.159305555
 lon: 44.295138888
-updated_at: "2026-12-07T13:56:26Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 埃奇米河津教堂与兹瓦尔特诺茨考古遗址 / Cathedral and Churches of Echmiatsin and the Archaeological Site of Zvartnots

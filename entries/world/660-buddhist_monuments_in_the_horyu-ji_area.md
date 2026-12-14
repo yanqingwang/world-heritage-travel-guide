@@ -14,7 +14,7 @@ year: "1993"
 criteria: "(i)(ii)(iv)(vi)"
 lat: 34.614275
 lon: 135.734236
-updated_at: "2026-12-07T13:55:14Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 法隆寺地区的佛教古迹 / Buddhist Monuments in the Horyu-ji Area

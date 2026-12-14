@@ -13,7 +13,7 @@ province_en: "Hubei"
 city_en: "Wuhan"
 lat: 30.557869
 lon: 114.420005
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:06Z"
 ---
 
 # 湖北省武汉市东湖景区 / Hubeishengwuhanshidonghu Scenic Area

@@ -8,13 +8,13 @@ country: "CA"
 country_zh: "加拿大"
 country_en: "Canada"
 unesco_id: "1497"
-tier: "full"
+tier: "basic"
 category: "Natural"
 year: "2016"
 criteria: "(viii)"
 lat: 46.6319
 lon: -53.1903
-updated_at: "2026-12-07T13:57:56Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 迷斯塔肯角 / Mistaken Point
@@ -53,12 +53,6 @@ Ce site fossilifère est situé à l’extrémité sud-est de l’île de Terre-
 - ✈ **Saint-Pierre Pointe-Blanche Airport (FSP)** — 228.1 km
 - ✈ **Miquelon Airport (MQC)** — 247.9 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **10206.7 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

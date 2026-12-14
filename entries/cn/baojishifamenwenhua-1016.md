@@ -13,7 +13,7 @@ province_en: "Shaanxi"
 city_en: "Baoji"
 lat: 34.440763
 lon: 107.908118
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 宝鸡市法门文化景区 / Famen Temple

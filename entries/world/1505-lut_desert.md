@@ -14,7 +14,7 @@ year: "2016"
 criteria: "(vii)(viii)"
 lat: 30.263888888
 lon: 59.241111111
-updated_at: "2026-12-07T13:57:56Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 卢特沙漠 / Lut Desert

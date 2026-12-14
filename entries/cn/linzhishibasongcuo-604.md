@@ -2,7 +2,7 @@
 id: "cn-604"
 dataset: "china_5a"
 name_zh: "林芝市巴松措景区"
-name_en: "Linzhishibasongcuo Scenic Area"
+name_en: "Pagsum Lake"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Tibet"
 city_en: "Linzhi Prefecture"
 lat: 30.014093
 lon: 93.974339
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
-# 林芝市巴松措景区 / Linzhishibasongcuo Scenic Area
+# 林芝市巴松措景区 / Pagsum Lake
 
 > 西藏自治区 · 林芝地区 · 地质奇观
 
@@ -28,9 +28,7 @@ updated_at: "2026-12-07T13:54:07Z"
 
 ### English
 
-Basongcuo, also known as Cuogao Lake, is a famous sacred lake and holy place in Tibet. The lake is surrounded by mountains and looks like a piece of jasper embedded in a mountain canyon. Basongcuo is famous for its pool of clear water surrounded by lush forests and towering mountains. The scenic area integrates snow-capped mountains, lakes, forests, cultural relics and historical sites, scenic spots and ancient temples, as well as various rare plants. It is a huge biological gene bank.
-
-*English introduction: machine translation.*
+Dragsum Tsho (Tibetan: བྲག་གསུམ་མཚོ་, Wylie: brag gsum mtsho, THL: Draksum Tso), Pagsum Co (simplified Chinese: 八松错, 巴松措; traditional Chinese: 八松錯; pinyin: Bāsōng Cuò), literally meaning "three rocks" in Tibetan, is a lake covering 28 square kilometres in Gongbo'gyamda County, Nyingchi of the Tibet Autonomous Region, China, approximately 300 km (190 mi) east of Lhasa. At 3,700 metres over sea level it is about 18 km long and has an average width of approximately 1.5 km (0.93 mi). The deepest point of the green lake measures 120 metres. The lake is also known as Gongga Lake.
 
 ## 交通 / Transport
 
@@ -46,9 +44,10 @@ Basongcuo, also known as Cuogao Lake, is a famous sacred lake and holy place in 
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh
+- 可用语言 / Available: zh, en
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
+- [Wikipedia](https://zh.wikipedia.org/wiki/巴松措)
 - [OpenStreetMap](https://www.openstreetmap.org/)

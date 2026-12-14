@@ -14,7 +14,7 @@ year: "2026"
 criteria: "(vi)(x)"
 lat: 40.0783
 lon: 22.3489
-updated_at: "2026-12-07T13:58:38Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 奥林匹斯山及周边区域 / The wider area of Mount Olympus

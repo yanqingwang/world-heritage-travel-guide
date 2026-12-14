@@ -14,7 +14,7 @@ year: "1987"
 criteria: "(iv)"
 lat: 53.86667
 lon: 10.69167
-updated_at: "2026-12-07T13:54:38Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 吕贝克的汉西梯克城 / Hanseatic City of Lübeck

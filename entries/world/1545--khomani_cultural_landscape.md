@@ -14,7 +14,7 @@ year: "2017"
 criteria: "(v)(vi)"
 lat: -25.687611111
 lon: 20.374583055
-updated_at: "2026-12-07T13:58:05Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 蔻瑪尼文化景觀 / ǂKhomani Cultural Landscape
@@ -51,7 +51,7 @@ The ǂKhomani Cultural Landscape is located at the border with Botswana and Nami
 
 **evisa** · 90 days
 
-Electronic Travel Authorization / eVisa[137] With ETA, Chinese passport holders may enter via O. R. Tambo International Airport or Cape Town Airport for stays up to 90 days. ETA is valid for 1 year, multi-entry, with each stay up to 90 days. ETA issuance is usually within an hour. In addition to ETA, e-Visa is also available.
+Electronic Travel Authorization / eVisa[136] With ETA, Chinese passport holders may enter via O. R. Tambo International Airport or Cape Town Airport for stays up to 90 days. ETA is valid for 1 year, multi-entry, with each stay up to 90 days. ETA issuance is usually within an hour. In addition to ETA, e-Visa is also available.
 
 *签证政策会变化，出行前请核实。*
 

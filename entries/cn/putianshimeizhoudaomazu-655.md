@@ -13,7 +13,7 @@ province_en: "Fujian"
 city_en: "Putian"
 lat: 25.096583
 lon: 119.154628
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 莆田市湄洲岛妈祖文化旅游区 / Meizhou Island

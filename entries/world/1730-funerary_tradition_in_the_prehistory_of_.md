@@ -14,7 +14,7 @@ year: "2025"
 criteria: "(iii)"
 lat: 40.085
 lon: 8.951
-updated_at: "2026-12-07T13:58:45Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 撒丁岛史前时期的丧葬传统——仙女之家 / Funerary Tradition in the Prehistory of Sardinia – The domus de janas

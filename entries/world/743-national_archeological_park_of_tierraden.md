@@ -8,13 +8,13 @@ country: "CO"
 country_zh: "哥伦比亚"
 country_en: "Colombia"
 unesco_id: "743"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "1995"
 criteria: "(iii)"
 lat: 2.583
 lon: -76.033
-updated_at: "2026-12-07T13:55:32Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 铁拉登特罗国家考古公园 / National Archeological Park of Tierradentro
@@ -53,12 +53,6 @@ Este parque agrupa estatuas monumentales prehispí¡nicas de personajes humanos 
 - ✈ **Benito Salas Airport (NVA)** — 91.7 km
 - ✈ **Alfonso Bonilla Aragon International Airport (CLO)** — 113.5 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **15098.3 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

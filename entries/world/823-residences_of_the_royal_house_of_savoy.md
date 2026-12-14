@@ -14,7 +14,7 @@ year: "1997"
 criteria: "(i)(ii)(iv)(v)"
 lat: 45.0725
 lon: 7.68583
-updated_at: "2026-12-07T13:55:44Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 萨沃王宫 / Residences of the Royal House of Savoy

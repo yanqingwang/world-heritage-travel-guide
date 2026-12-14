@@ -13,7 +13,7 @@ province_en: "Hubei"
 city_en: "Shiyan"
 lat: 32.510141
 lon: 111.100659
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:06Z"
 ---
 
 # 十堰市武当山风景区 / Wudang Mountains
@@ -28,7 +28,9 @@ updated_at: "2026-12-07T13:54:08Z"
 
 ### English
 
-The Wudang Mountains (simplified Chinese: 武当山; traditional Chinese: 武當山; pinyin: Wǔdāng Shān) are a mountain range in the northwestern part of Hubei, China. They are home to a famous complex of Taoist temples and monasteries associated with the Lord of the North, Xuantian Shangdi. The Wudang Mountains are renowned for the practice of tai chi and Taoism as the Taoist counterpart to the Shaolin Monastery, which is affiliated with Chan Buddhism. The Wudang Mountains are one of the "Four Sacred Mountains of Taoism" in China, an important destination for Taoist pilgrimages. The monasteries such as the Wudang Garden were made a UNESCO World Heritage Site in 1994 because of their religious significance and architectural achievement.
+Wudang Mountain is a famous Taoist holy land and a national key scenic spot. Its ancient buildings are listed as world cultural heritage. Wudang Mountain has beautiful scenery, beautiful mountains and rivers, and craggy peaks. It is also filled with purple air and misty clouds all year round. In addition to the large-scale ancient buildings, it also has extensive and profound martial arts and long-standing Taoist culture, showing its mysterious and ethereal temperament.
+
+*English introduction: machine translation.*
 
 ## 交通 / Transport
 

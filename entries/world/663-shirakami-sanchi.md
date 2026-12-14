@@ -14,7 +14,7 @@ year: "1993"
 criteria: "(ix)"
 lat: 40.450277777
 lon: 140.198611111
-updated_at: "2026-12-07T13:55:14Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 白神山地 / Shirakami-Sanchi

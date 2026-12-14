@@ -8,13 +8,13 @@ country: "BR"
 country_zh: "巴西"
 country_en: "Brazil"
 unesco_id: "1493"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "2016"
 criteria: "(i)(ii)(iv)"
 lat: -19.851944444
 lon: -43.973611111
-updated_at: "2026-12-07T13:57:54Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 潘普利亚现代建筑 / Pampulha Modern Ensemble
@@ -53,12 +53,6 @@ O Conjunto Arquitetônico da Pampulha é um grupo de monumentos situados nos arr
 - ✈ **Usiminas Airport (IPN)** — 161.3 km
 - ✈ **Presidente Itamar Franco Airport (IZA)** — 202.6 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **17082.2 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

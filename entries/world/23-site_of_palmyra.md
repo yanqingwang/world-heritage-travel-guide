@@ -14,7 +14,7 @@ year: "1980"
 criteria: "(i)(ii)(iv)"
 lat: 34.56
 lon: 38.267222
-updated_at: "2026-12-07T13:54:10Z"
+updated_at: "2026-12-14T20:03:06Z"
 ---
 
 # 帕尔米拉古城遗址 / Site of Palmyra
@@ -63,7 +63,7 @@ An oasis in the Syrian desert, north-east of Damascus, Palmyra contains the monu
 
 - ✈ **Aleppo International Airport (ALP)** — 203.5 km
 - ✈ **Damascus International Airport (DAM)** — 205.9 km
-- ✈ **Latakia International Airport (LTK)** — 231.0 km
+- ✈ **Beirut Rafic Hariri International Airport (BEY)** — 268.6 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **6714.7 km**
 
 ## 附近酒店 / Nearby hotels
@@ -80,7 +80,7 @@ An oasis in the Syrian desert, north-east of Damascus, Palmyra contains the monu
 
 **evisa**
 
-eVisa[6][144] nan
+eVisa[6][143] nan
 
 *签证政策会变化，出行前请核实。*
 

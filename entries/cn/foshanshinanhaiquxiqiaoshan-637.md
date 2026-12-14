@@ -13,7 +13,7 @@ province_en: "Guangdong"
 city_en: "Foshan"
 lat: 22.930245
 lon: 112.983731
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 佛山市南海区西樵山景区 / Foshanshinanhaiquxiqiaoshan Scenic Area

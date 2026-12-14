@@ -14,7 +14,7 @@ year: "1988"
 criteria: "(i)(ii)(iv)(v)(vi)(vii)"
 lat: 40.158333333
 lon: 24.327222222
-updated_at: "2026-12-07T13:55:00Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 阿索斯山 / Mount Athos

@@ -14,7 +14,7 @@ year: "1998"
 criteria: "(iii)(vi)"
 lat: 50.98333333
 lon: 11.31666667
-updated_at: "2026-12-07T13:55:49Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 古典魏玛 / Classical Weimar

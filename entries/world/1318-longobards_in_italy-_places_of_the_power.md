@@ -14,7 +14,7 @@ year: "2011"
 criteria: "(ii)(iii)(vi)"
 lat: 46.09416667
 lon: 13.43305556
-updated_at: "2026-12-07T13:57:25Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 意大利伦巴第人遗址 / Longobards in Italy. Places of the Power (568-774 A.D.)

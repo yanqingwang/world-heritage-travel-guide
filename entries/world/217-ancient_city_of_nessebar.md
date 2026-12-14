@@ -14,7 +14,7 @@ year: "1983"
 criteria: "(iii)(iv)"
 lat: 42.65611
 lon: 27.73
-updated_at: "2026-12-07T13:54:30Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 内塞巴尔古城 / Ancient City of Nessebar

@@ -14,7 +14,7 @@ year: "2013"
 criteria: "(ii)(iv)(vi)"
 lat: 40.20781111
 lon: -8.425775
-updated_at: "2026-12-07T13:57:36Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 科英布拉大学—阿尔塔和索菲亚 / University of Coimbra – Alta and Sofia

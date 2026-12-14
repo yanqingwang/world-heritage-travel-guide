@@ -14,7 +14,7 @@ year: "1984"
 criteria: "(i)(ii)(iv)"
 lat: 41.363828
 lon: 2.027819
-updated_at: "2026-12-07T13:54:46Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 安东尼•高迪的建筑作品 / Works of Antoni Gaudí

@@ -14,7 +14,7 @@ year: "1997"
 criteria: "(i)(ii)"
 lat: 56.9485
 lon: 24.1082
-updated_at: "2026-12-07T13:55:49Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 里加历史中心 / Historic Centre of Riga

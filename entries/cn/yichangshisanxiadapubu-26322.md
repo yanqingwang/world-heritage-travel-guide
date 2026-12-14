@@ -13,7 +13,7 @@ province_en: "Hubei"
 city_en: "Yichang"
 lat: 30.930935
 lon: 111.329026
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 宜昌市三峡大瀑布景区 / Sanxiadapubu Scenic Area

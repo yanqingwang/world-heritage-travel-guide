@@ -14,7 +14,7 @@ year: "2003"
 criteria: "(iii)(iv)"
 lat: 42.06134
 lon: 48.29601
-updated_at: "2026-12-07T13:56:39Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 德尔本特城堡、古城及要塞 / Citadel, Ancient City and Fortress Buildings of Derbent
@@ -58,7 +58,7 @@ The Citadel, Ancient City and Fortress Buildings of Derbent were part of the nor
 
 **visa_free** · 30 days
 
-Visa not required Visa-free until 31 December 2027.[119] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
+Visa not required Visa-free until 31 December 2027.[118] Groups of 5 to 50 tourists can enter Russia without a visa for up to 15 days through pre-approved travel agencies.
 
 *签证政策会变化，出行前请核实。*
 

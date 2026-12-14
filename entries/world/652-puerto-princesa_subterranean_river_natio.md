@@ -14,7 +14,7 @@ year: "1999"
 criteria: "(vii)(x)"
 lat: 10.166666666
 lon: 118.916666666
-updated_at: "2026-12-07T13:55:14Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 普林塞萨港地下河国家公园 / Puerto-Princesa Subterranean River National Park
@@ -79,7 +79,7 @@ This park features a spectacular limestone karst landscape with an underground r
 
 **visa_free** · 14 days
 
-Visa not required eVisas issued to Chinese citizens are good for single-entry only. Holders of a valid eVisa must arrive via Ninoy Aquino International Airport (in Manila) or Mactan-Cebu International Airport (in Cebu).[115] Holders of a visa issued by Australia, Japan, Canada, USA or Schengen area do not require a v
+Visa not required eVisas issued to Chinese citizens are good for single-entry only. Holders of a valid eVisa must arrive via Ninoy Aquino International Airport (in Manila) or Mactan-Cebu International Airport (in Cebu).[114] Holders of a visa issued by Australia, Japan, Canada, USA or Schengen area do not require a v
 
 *签证政策会变化，出行前请核实。*
 

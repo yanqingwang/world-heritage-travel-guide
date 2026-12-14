@@ -13,7 +13,7 @@ province_en: "Guizhou"
 city_en: "Qiandongnanmiaozudongzu Autonomous Prefecture"
 lat: 27.055783
 lon: 108.42516
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 黔东南州镇远县镇远古城旅游景区 / Tianhougong (zhenyuanxian) Scenic Area

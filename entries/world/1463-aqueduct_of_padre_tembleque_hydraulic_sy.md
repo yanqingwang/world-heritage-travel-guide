@@ -8,13 +8,13 @@ country: "MX"
 country_zh: "墨西哥"
 country_en: "Mexico"
 unesco_id: "1463"
-tier: "full"
+tier: "basic"
 category: "Cultural"
 year: "2015"
 criteria: "(i)(ii)(iv)"
 lat: 19.836388888
 lon: -98.662222222
-updated_at: "2026-12-07T13:57:48Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 腾布里克神父水道桥水利设施 / Aqueduct of Padre Tembleque Hydraulic System
@@ -53,12 +53,6 @@ Construido en el siglo XVI, este acueducto se halla en la meseta central mexican
 - ✈ **Mexico City Benito Juárez International Airport (MEX)** — 61.7 km
 - ✈ **Hermanos Serdán International Airport (PBC)** — 81.3 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **12408.9 km**
-
-## 附近酒店 / Nearby hotels
-
-- 暂无 / none
-
-*来源：OpenStreetMap；星级与连锁信息可能不完整。*
 
 ## 签证（中国护照） / Visa (Chinese passport)
 

@@ -14,7 +14,7 @@ year: "2007"
 criteria: "(ix)(x)"
 lat: -14.459722
 lon: 49.7025
-updated_at: "2026-12-07T13:57:18Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 阿钦安阿纳雨林 / Rainforests of the Atsinanana

@@ -14,7 +14,7 @@ year: "2003"
 criteria: "(viii)"
 lat: 45.916666666
 lon: 8.95
-updated_at: "2026-12-07T13:56:43Z"
+updated_at: "2026-12-14T20:03:12Z"
 ---
 
 # 圣乔治山 / Monte San Giorgio

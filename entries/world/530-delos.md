@@ -14,7 +14,7 @@ year: "1990"
 criteria: "(ii)(iii)(iv)(vi)"
 lat: 37.38948
 lon: 25.26904
-updated_at: "2026-12-07T13:55:00Z"
+updated_at: "2026-12-14T20:03:09Z"
 ---
 
 # 提洛岛 / Delos

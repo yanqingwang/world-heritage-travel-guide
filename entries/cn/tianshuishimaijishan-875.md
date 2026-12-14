@@ -2,7 +2,7 @@
 id: "cn-875"
 dataset: "china_5a"
 name_zh: "天水市麦积山景区"
-name_en: "Maijishan Grottoes"
+name_en: "Tianshuishimaijishan Scenic Area"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Gansu"
 city_en: "Tianshui City"
 lat: 34.371083
 lon: 106.008607
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
-# 天水市麦积山景区 / Maijishan Grottoes
+# 天水市麦积山景区 / Tianshuishimaijishan Scenic Area
 
 > 甘肃省 · 天水市 · 石窟艺术
 
@@ -54,10 +54,9 @@ Maiji Mountain Scenic Area is rich in natural resources and beautiful scenery, f
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh, en, ja
+- 可用语言 / Available: zh
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/麦积山石窟)
 - [OpenStreetMap](https://www.openstreetmap.org/)

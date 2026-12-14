@@ -14,7 +14,7 @@ year: "2001"
 criteria: "(ii)(iv)(vi)"
 lat: -2.268611111
 lon: 40.900277777
-updated_at: "2026-12-07T13:56:37Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 拉穆古镇 / Lamu Old Town

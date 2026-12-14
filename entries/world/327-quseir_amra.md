@@ -14,7 +14,7 @@ year: "1985"
 criteria: "(i)(iii)(iv)"
 lat: 31.80175
 lon: 36.587305555
-updated_at: "2026-12-07T13:54:47Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 库塞尔阿姆拉 / Quseir Amra

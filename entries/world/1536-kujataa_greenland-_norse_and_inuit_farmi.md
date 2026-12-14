@@ -14,7 +14,7 @@ year: "2017"
 criteria: "(v)"
 lat: 61.164444444
 lon: -45.598055555
-updated_at: "2026-12-07T13:58:04Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 库亚塔 / Kujataa Greenland: Norse and Inuit Farming at the Edge of the Ice Cap

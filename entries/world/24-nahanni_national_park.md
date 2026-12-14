@@ -14,7 +14,7 @@ year: "1978"
 criteria: "(vii)(viii)"
 lat: 61.5971
 lon: -125.852
-updated_at: "2026-12-07T13:54:10Z"
+updated_at: "2026-12-14T20:03:06Z"
 ---
 
 # 纳汉尼国家公园 / Nahanni National Park

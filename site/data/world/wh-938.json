@@ -2,8 +2,8 @@
  "id": "wh-938",
  "unesco_id": "938",
  "dataset": "unesco",
- "tier": "full",
- "popularity_rank": 587,
+ "tier": "basic",
+ "popularity_rank": 670,
  "popularity_score": 4327,
  "country": "NG",
  "country_zh": "尼日利亚",
@@ -53,36 +53,12 @@
    "provider": "wikimedia_commons"
   },
   {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Ancient_storage_at_Sukur_Cultural_Landscape.jpg/1280px-Ancient_storage_at_Sukur_Cultural_Landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "Ancient storage at Sukur Cultural Landscape.jpg",
-   "author": "Culture Hero",
-   "license": "CC BY-SA 4.0",
-   "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:Ancient_storage_at_Sukur_Cultural_Landscape.jpg"
-  },
-  {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Camping_in_the_Mountains.jpg/1280px-Camping_in_the_Mountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "Camping in the Mountains.jpg",
-   "author": "Aminucrus",
-   "license": "CC BY-SA 4.0",
-   "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:Camping_in_the_Mountains.jpg"
-  },
-  {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Cultural_Landscape.jpg/1280px-Cultural_Landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "Cultural Landscape.jpg",
-   "author": "Aminucrus",
-   "license": "CC BY-SA 4.0",
-   "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:Cultural_Landscape.jpg"
-  },
-  {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/First_Gate_viewpoint.jpg/1280px-First_Gate_viewpoint.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "title": "First Gate viewpoint.jpg",
-   "author": "Aminucrus",
-   "license": "CC BY-SA 4.0",
-   "credit": "Own work",
-   "source": "https://commons.wikimedia.org/wiki/File:First_Gate_viewpoint.jpg"
+   "url": "https://whc.unesco.org/uploads/sites/site_938.jpg",
+   "title": "Sukur Cultural Landscape",
+   "author": "UNESCO World Heritage Centre",
+   "license": "UNESCO / linked thumbnail",
+   "source": "https://whc.unesco.org/en/list/938",
+   "provider": "unesco"
   }
  ],
  "unesco_url": "https://whc.unesco.org/en/list/938",
@@ -135,7 +111,7 @@
   "country_en": "Nigeria",
   "status": "evisa",
   "days": 90,
-  "requirement": "eVisa[6][105]",
+  "requirement": "eVisa[6][104]",
   "notes": "Holders of passports for public affairs do not require a visa.[18]"
  },
  "visa_by_country": [
@@ -145,7 +121,7 @@
    "country_en": "Nigeria",
    "status": "evisa",
    "days": 90,
-   "requirement": "eVisa[6][105]",
+   "requirement": "eVisa[6][104]",
    "notes": "Holders of passports for public affairs do not require a visa.[18]"
   }
  ],
@@ -200,5 +176,5 @@
    "url": "https://ourairports.com/data/"
   }
  ],
- "updated_at": "2026-12-07T13:56:04Z"
+ "updated_at": "2026-12-14T20:03:11Z"
 }

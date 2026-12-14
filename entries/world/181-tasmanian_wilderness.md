@@ -14,7 +14,7 @@ year: "1982"
 criteria: "(iii)(iv)(vi)(vii)(viii)(ix)(x)"
 lat: -42.5957
 lon: 146.1729
-updated_at: "2026-12-07T13:54:26Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 塔斯马尼亚荒原 / Tasmanian Wilderness

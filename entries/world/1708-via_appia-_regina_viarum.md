@@ -14,7 +14,7 @@ year: "2024"
 criteria: "(iii)(iv)(vi)"
 lat: 41.841389
 lon: 12.5325
-updated_at: "2026-12-07T13:58:35Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 阿庇亚道：道路女王 / Via Appia. Regina Viarum

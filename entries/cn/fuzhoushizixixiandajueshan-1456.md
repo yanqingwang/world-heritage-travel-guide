@@ -13,7 +13,7 @@ province_en: "Jiangxi"
 city_en: "Fuzhou"
 lat: 27.702518
 lon: 117.150348
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 抚州市资溪县大觉山景区 / Mount Dajue

@@ -14,7 +14,7 @@ year: "1981"
 criteria: "(vii)(ix)(x)"
 lat: 7.73611111
 lon: -77.54722222
-updated_at: "2026-12-07T13:54:24Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 达连国家公园 / Darien National Park

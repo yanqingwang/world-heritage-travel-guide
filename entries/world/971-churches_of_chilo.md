@@ -14,7 +14,7 @@ year: "2000"
 criteria: "(ii)(iii)"
 lat: -42.5
 lon: -73.766666666
-updated_at: "2026-12-07T13:56:06Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 奇洛埃教堂 / Churches of Chiloé

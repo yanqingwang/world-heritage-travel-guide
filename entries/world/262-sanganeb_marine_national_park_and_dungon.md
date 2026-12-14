@@ -14,7 +14,7 @@ year: "2016"
 criteria: "(vii)(ix)(x)"
 lat: 20.937222
 lon: 37.255278
-updated_at: "2026-12-07T13:54:34Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # Sanganeb国家海洋公园和Dungonab海湾—Mukkawar岛国家海洋公园 / Sanganeb Marine National Park and Dungonab Bay – Mukkawar Island Marine National Park

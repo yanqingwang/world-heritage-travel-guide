@@ -14,7 +14,7 @@ year: "2004"
 criteria: "(ii)(iv)"
 lat: 18.9398
 lon: 72.8355
-updated_at: "2026-12-07T13:56:04Z"
+updated_at: "2026-12-14T20:03:11Z"
 ---
 
 # 贾特拉帕蒂•希瓦吉终点站（前维多利亚终点站） / Chhatrapati Shivaji Terminus (formerly Victoria Terminus)

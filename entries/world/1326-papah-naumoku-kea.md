@@ -14,7 +14,7 @@ year: "2010"
 criteria: "(iii)(vi)(viii)(ix)(x)"
 lat: 25.5
 lon: -170.5
-updated_at: "2026-12-07T13:57:25Z"
+updated_at: "2026-12-14T20:03:13Z"
 ---
 
 # 帕帕哈瑙莫夸基亚国家海洋保护区 / Papahānaumokuākea
@@ -69,7 +69,7 @@ Papahānaumokuākea is a vast and isolated linear cluster of small, low lying is
 
 **visa_required**
 
-Visa required[6] Chinese citizens who do receive a visa are normally issued "120-month multiple-entry combination B1/B2 visas." However, such B1/B2 visas are limited to "One month single-entry" for Chinese Communist Party members, their spouses and children under 21-year-old.[157] 10-year multiple-entry B visa holde
+Visa required[6] Chinese citizens who do receive a visa are normally issued "120-month multiple-entry combination B1/B2 visas." However, such B1/B2 visas are limited to "One month single-entry" for Chinese Communist Party members, their spouses and children under 21-year-old.[156] 10-year multiple-entry B visa holde
 
 *签证政策会变化，出行前请核实。*
 

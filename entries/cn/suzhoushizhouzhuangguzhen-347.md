@@ -2,7 +2,7 @@
 id: "cn-347"
 dataset: "china_5a"
 name_zh: "苏州市周庄古镇景区"
-name_en: "Suzhoushi Scenic Area"
+name_en: "Zhouzhuang"
 name_local: ""
 country: "CN"
 country_zh: "中国"
@@ -13,10 +13,10 @@ province_en: "Jiangsu"
 city_en: "Suzhou"
 lat: 31.119926
 lon: 120.858268
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
-# 苏州市周庄古镇景区 / Suzhoushi Scenic Area
+# 苏州市周庄古镇景区 / Zhouzhuang
 
 > 江苏省 · 苏州市 · 度假休闲
 
@@ -28,9 +28,7 @@ updated_at: "2026-12-07T13:54:08Z"
 
 ### English
 
-Zhouzhuang is one of the first batch of Chinese historical and cultural towns and the first batch of national characteristic landscape towns, and has been included in the World Cultural Heritage Preliminary List by UNESCO. Nanhu Bay is located in the south of Zhouzhuang Town, and mainly includes Nanhu Changqiao, Nanhu Qiuyue Garden, and Xuanxisi Resort Hotel. Jianjiang Bay is located at the north end of Hebei City in the north and south of Guzhen District. It is an important north-south axis entering the Guzhen District.
-
-*English introduction: machine translation.*
+Zhouzhuang (Chinese: 周庄; pinyin: Zhōuzhuāng; Wu: Tseu1-tsaon1) is a water town known for its canals in Jiangsu province, China. It is located within the administrative area of Kunshan, 30 km southeast of the city centre of Suzhou. Zhouzhuang is a popular tourist destination, classified as a AAAAA scenic area by the China National Tourism Administration. It is noted for its profound cultural background, well preserved ancient residential houses, and elegant watery views. A 2017 article in the Smithsonian Magazine described Zhouzhuang as "the most famous and most commercialized ancient water town in China," noting that its architecture "dates back more than 900 years, with about 60 original brick archways and 100 original courtyards." It has also been called "Venice of the East". CNN ranked Zhouzhuang the third most beautiful water town in China in 2017 and included it in its 2019 collection of Asia's 13 most picturesque towns.
 
 ## 交通 / Transport
 
@@ -53,10 +51,10 @@ Zhouzhuang is one of the first batch of Chinese historical and cultural towns an
 
 ## 多语言信息 / Language availability
 
-- 可用语言 / Available: zh
+- 可用语言 / Available: zh, en, ja, ko
 
 ## 来源 / Sources
 
 - [文化和旅游部 5A 景区名录](https://lyfw.mct.gov.cn/site/special/home)
-- [Wikipedia](https://zh.wikipedia.org/wiki/苏州市)
+- [Wikipedia](https://zh.wikipedia.org/wiki/周庄镇 (昆山市))
 - [OpenStreetMap](https://www.openstreetmap.org/)

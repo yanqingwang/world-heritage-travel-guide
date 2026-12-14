@@ -14,7 +14,7 @@ year: "2026"
 criteria: "(vi)"
 lat: 49.37085
 lon: -0.87959
-updated_at: "2026-12-07T13:58:08Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 1944年诺曼底登陆海滩 / Beaches of the D-Day Landings, Normandy, 1944

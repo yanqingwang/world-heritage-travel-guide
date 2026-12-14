@@ -14,7 +14,7 @@ year: "1981"
 criteria: "(iii)(viii)"
 lat: -33.618142
 lon: 143.101406
-updated_at: "2026-12-07T13:54:26Z"
+updated_at: "2026-12-14T20:03:07Z"
 ---
 
 # 威兰德拉湖区 / Willandra Lakes Region

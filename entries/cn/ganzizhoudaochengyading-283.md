@@ -13,7 +13,7 @@ province_en: "Sichuan"
 city_en: "Ganzi Tibetan Autonomous Prefecture"
 lat: 28.464938
 lon: 100.293273
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:06Z"
 ---
 
 # 甘孜州稻城亚丁旅游景区 / Yading

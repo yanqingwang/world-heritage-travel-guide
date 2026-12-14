@@ -10,8 +10,8 @@
  "city_zh": "南开区",
  "city_en": "Nankai District",
  "name_zh": "天津古文化街旅游区（津门故里）",
- "name_en": "Tianjinqianxiangyichoubudian",
- "name_en_source": "pinyin",
+ "name_en": "Guwenhua Jie",
+ "name_en_source": "wikipedia",
  "slug": "tianjinguwenhuajielvyouqujinmenguli-1304",
  "lat": 39.148444,
  "lon": 117.182192,
@@ -26,8 +26,8 @@
  "admission_source": "景区公告/政府发布（2026-11 核验）",
  "admission_checked_at": "2026-11-19",
  "intro_zh": "天津古文化街又称津门故里，以经营文化用品为主。古文化街内有近百家店堂。是天津老字号店民间手工艺品店的集中地，有狗不理包子、耳朵眼炸糕、煎饼果子、老翟药糖、天津麻花等地道美食，还有天后宫、泥人张彩塑等景点。",
- "intro_en": "Tianjin Ancient Culture Street, also known as Jinmen Hometown, mainly sells cultural supplies. There are nearly a hundred shops in Ancient Culture Street. It is a gathering place for time-honored folk handicraft shops in Tianjin. There are authentic delicacies such as Goubuli steamed buns, Er'eryan fried cakes, pancakes and fruits, Lao Zhai medicinal candies, Tianjin twists, etc., as well as scenic spots such as Tianhou Temple and clay figurine Zhang painted sculptures.",
- "intro_en_source": "machine_translation",
+ "intro_en": "Guwenhua Jie, Tianjin's Ancient Culture Street, is a pedestrian pathway complex dotted with temple gates and kiosks on the west bank of the Hai River in Tianjin, China. The Nankai District area is classified as a AAAAA scenic area by the China National Tourism Administration. Tianjin Ancient Culture Street was opened on New Year's Day in 1986. It preserves the architectural style of Qing dynasty, with its Niangniang Palace honoring the sea-goddess Mazu in the center. There are many tourist attractions along the street.",
+ "intro_en_source": "wikipedia",
  "images": [],
  "web": "",
  "booking": "",
@@ -169,10 +169,11 @@
  "hotels_nearby_30km": 0,
  "info_languages": {
   "zh": true,
-  "en": false,
+  "en": true,
   "ja": false,
   "ko": false,
   "source": [
+   "Wikipedia language editions",
    "official website language switcher"
   ]
  },
@@ -191,7 +192,7 @@
   "voltage": "220V/50Hz"
  },
  "foreign_visitors": {
-  "status": "unknown",
+  "status": "likely_open",
   "note_zh": "中国 5A 景区通常对境外游客开放；部分景区需护照实名预约，出行前请以官网为准。",
   "note_en": "Most 5A sites admit international visitors; passport-based reservations may be required. Check the official site before travelling."
  },
@@ -202,12 +203,12 @@
   },
   {
    "name": "Wikipedia",
-   "url": "https://zh.wikipedia.org/wiki/天津谦祥益绸布店"
+   "url": "https://zh.wikipedia.org/wiki/古文化街"
   },
   {
    "name": "OpenStreetMap",
    "url": "https://www.openstreetmap.org/"
   }
  ],
- "updated_at": "2026-12-07T13:54:07Z"
+ "updated_at": "2026-12-14T20:03:05Z"
 }

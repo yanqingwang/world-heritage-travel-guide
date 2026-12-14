@@ -14,7 +14,7 @@ year: "2017"
 criteria: "(ii)(iii)(vi)"
 lat: 12.867283
 lon: 105.040025
-updated_at: "2026-12-07T13:58:01Z"
+updated_at: "2026-12-14T20:03:14Z"
 ---
 
 # 三博波雷古寺 / Temple Zone of Sambor Prei Kuk, Archaeological Site of Ancient Ishanapura

@@ -13,7 +13,7 @@ province_en: "Zhejiang"
 city_en: "Zhoushan City"
 lat: 30.007976
 lon: 122.397608
-updated_at: "2026-12-07T13:54:07Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 舟山市普陀山风景区 / Mount Putuo

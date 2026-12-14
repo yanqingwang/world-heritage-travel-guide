@@ -14,7 +14,7 @@ year: "1998"
 criteria: "(ii)(iii)(vi)"
 lat: 39.9575
 lon: 26.238888888
-updated_at: "2026-12-07T13:55:49Z"
+updated_at: "2026-12-14T20:03:10Z"
 ---
 
 # 特洛伊考古遗址 / Archaeological Site of Troy
@@ -85,7 +85,7 @@ Troya veya Truva (Yunanca: Τροία Troia veya Ίλιον İlion, Latince: Tro
 
 **visa_free** · 90 days
 
-Visa not required[6] 90 days within any 180-day period.[152]
+Visa not required[6] 90 days within any 180-day period.[151]
 
 *签证政策会变化，出行前请核实。*
 

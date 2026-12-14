@@ -14,7 +14,7 @@ year: "1984"
 criteria: "(i)(iv)"
 lat: 34.015363
 lon: 36.200556
-updated_at: "2026-12-07T13:54:40Z"
+updated_at: "2026-12-14T20:03:08Z"
 ---
 
 # 巴勒贝克 / Baalbek
@@ -63,7 +63,7 @@ This Phoenician city, where a triad of deities was worshipped, was known as Heli
 
 - ✈ **Beirut Rafic Hariri International Airport (BEY)** — 69.3 km
 - ✈ **Damascus International Airport (DAM)** — 73.2 km
-- ✈ **Latakia International Airport (LTK)** — 155.8 km
+- ✈ **Uri Michaeli Haifa International Airport (HFA)** — 171.7 km
 - 🚉 **محطة قطار جديدة الشيباني** — 49.6 km
 - ✈ 距北京直线距离 / great-circle from Beijing: **6985.7 km**
 

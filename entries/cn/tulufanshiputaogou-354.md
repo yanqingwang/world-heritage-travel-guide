@@ -13,7 +13,7 @@ province_en: "Xinjiang"
 city_en: "Tulufan Prefecture"
 lat: 43.005375
 lon: 89.249626
-updated_at: "2026-12-07T13:54:08Z"
+updated_at: "2026-12-14T20:03:05Z"
 ---
 
 # 吐鲁番市葡萄沟风景区 / Grape Valley
